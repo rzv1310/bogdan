@@ -664,7 +664,7 @@ const HomepageEN = () => {
               <h1 className="text-[26px] md:text-4xl font-semibold leading-tight tracking-tight mb-6 py-0">
                 Criminal Defense Lawyer in Bucharest, Romania
               </h1>
-              <div className="flex justify-start -mt-3 mb-2">
+              <div className="flex justify-start -mt-3 mb-2 md:mb-6">
                 <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
                   <span className="font-semibold">{t.googleRating}</span>
                   <span className="flex text-yellow-400">
