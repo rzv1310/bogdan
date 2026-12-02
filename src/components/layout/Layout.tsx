@@ -43,7 +43,7 @@ export default function Layout() {
       className={`min-h-screen bg-background text-foreground${isServicePage ? " pb-16 md:pb-0" : ""}`}
     >
       <Header />
-      <main className={isHomepage ? undefined : "pt-16 md:pt-0"}>
+      <main className={isHomepage ? undefined : "pt-16"}>
         <Outlet />
       </main>
       <Footer />
