@@ -703,7 +703,7 @@ const HomepageEN = () => {
                   </Button>
                 </a>
               </div>
-              <p className="md:hidden -mt-2 mb-2 text-center text-sm text-hero-foreground/90">Free phone consultation</p>
+              <p className="md:hidden -mt-2 mb-2 text-center text-sm text-hero-foreground/90">100% free and confidential</p>
               <div className="hidden md:flex md:justify-start justify-center mx-[24px] px-0 -mt-2 mb-2">
                 <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
                   <span className="font-semibold">{t.googleRating}</span>
