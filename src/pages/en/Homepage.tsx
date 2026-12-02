@@ -664,7 +664,7 @@ const HomepageEN = () => {
               <h1 className="text-[26px] md:text-4xl font-semibold leading-tight tracking-tight mb-6 py-0">
                 Criminal Defense Lawyer in Bucharest, Romania
               </h1>
-              <div className="md:hidden flex justify-start -mt-3 mb-2">
+              <div className="flex justify-start -mt-3 mb-2">
                 <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
                   <span className="font-semibold">{t.googleRating}</span>
                   <span className="flex text-yellow-400">
@@ -693,28 +693,16 @@ const HomepageEN = () => {
                {/* Tablet/Desktop: keep original two-row layout */}
                <div className="hidden md:block">
                  <p className="mt-2 text-[22px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
-                 <p className="text-lg md:text-xl italic font-light font-signature text-right py-[2px] px-[22px] text-hero-foreground/80 -mt-2">- 18 years by your side !</p>
                </div>
-              <p className="md:hidden mt-[19px] -mb-[10px] text-center font-semibold text-hero-foreground">Questioned, investigated or detained?</p>
-              <div className="mt-0 md:mt-6 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]">
+              <p className="mt-[19px] -mb-[10px] text-center md:text-left md:mx-[24px] font-semibold text-hero-foreground">Questioned, investigated or detained?</p>
+              <div className="mt-0 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]">
                 <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună acum" : "Call now"}>
                   <Button variant="static" size="lg" className="border border-hero-foreground">
                     <Phone /> {t.callNow}
                   </Button>
                 </a>
               </div>
-              <p className="md:hidden -mt-2 mb-2 text-center text-sm text-hero-foreground/90">100% free and confidential</p>
-              <div className="hidden md:flex md:justify-start justify-center mx-[24px] px-0 -mt-2 mb-2">
-                <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
-                  <span className="font-semibold">{t.googleRating}</span>
-                  <span className="flex text-yellow-400">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                    ))}
-                  </span>
-                  <span>{t.googleReviews}</span>
-                </div>
-              </div>
+              <p className="-mt-2 mb-2 text-center md:text-left md:mx-[24px] text-sm text-hero-foreground/90">100% free and confidential</p>
             </div>
             <div className="hidden md:block relative md:max-w-[76.5%] md:ml-auto">
               <Legal500BadgeStrip />
