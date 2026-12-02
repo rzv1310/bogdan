@@ -890,8 +890,8 @@ const Index = () => {
               <div className="h-[25px] md:hidden" aria-hidden="true"></div>
               <blockquote className="border-l-4 border-accent pl-4 md:pl-6 italic text-[17px] md:text-xl text-hero-foreground/90">
                 <div className="hidden md:block">
-                  {t.heroQuote.split("\n").map((line, i) => (
-                    <p key={i} className="mb-2 last:mb-0">{line}</p>
+                  {t.heroQuote.split("\n").slice(lang === "ro" ? 1 : 0).map((line, i) => (
+                    <p key={i} className="mb-2 last:mb-0">{lang === "ro" && i === 0 ? "„" : ""}{line}</p>
                   ))}
                 </div>
                 <div className="md:hidden">
