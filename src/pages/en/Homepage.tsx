@@ -664,10 +664,21 @@ const HomepageEN = () => {
               <h1 className="text-[26px] md:text-4xl font-semibold leading-tight tracking-tight mb-6 py-0">
                 Criminal Defense Lawyer in Bucharest, Romania
               </h1>
+              <div className="md:hidden flex justify-start -mt-3 mb-2">
+                <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
+                  <span className="font-semibold">{t.googleRating}</span>
+                  <span className="flex text-yellow-400">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-3.5 h-3.5 fill-current" />
+                    ))}
+                  </span>
+                  <span>{t.googleReviews}</span>
+                </div>
+              </div>
               {/* Mobile-only image right after H1 */}
               <div className="mt-4 block md:hidden relative max-w-[68%] mx-auto">
                 <Legal500BadgeStrip />
-                <img src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp" alt="Criminal defense attorney in suit, studio portrait" title="Criminal defense attorney Bucharest Bogdan Lamatic" fetchPriority="high" className="w-[95%] h-auto rounded-lg shadow-md mx-auto" />
+                <img src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp" alt="Criminal defense attorney in suit, studio portrait" title="Criminal defense attorney Bucharest Bogdan Lamatic" fetchPriority="high" className="w-[90%] h-auto rounded-lg shadow-md mx-auto" />
               </div>
               <div className="h-[25px] md:hidden" aria-hidden="true"></div>
               <blockquote className="border-l-4 border-accent pl-4 md:pl-6 italic text-[17px] md:text-xl text-hero-foreground/90">
@@ -677,22 +688,23 @@ const HomepageEN = () => {
               </blockquote>
                {/* Mobile: author and years on the same row */}
                <p className="md:hidden mt-2 text-[18px] italic font-light font-signature text-right whitespace-nowrap py-[11px] px-[22px]">
-                 {t.heroAuthor}{" "}
-                 <span className="text-base text-hero-foreground/80">- 18 years by your side !</span>
+                 {t.heroAuthor}
                </p>
                {/* Tablet/Desktop: keep original two-row layout */}
                <div className="hidden md:block">
                  <p className="mt-2 text-[22px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
                  <p className="text-lg md:text-xl italic font-light font-signature text-right py-[2px] px-[22px] text-hero-foreground/80 -mt-2">- 18 years by your side !</p>
                </div>
-              <div className="mt-6 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]">
+              <p className="md:hidden mt-[19px] -mb-[10px] text-center font-semibold text-hero-foreground">Questioned, investigated or detained?</p>
+              <div className="mt-0 md:mt-6 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]">
                 <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună acum" : "Call now"}>
                   <Button variant="static" size="lg" className="border border-hero-foreground">
                     <Phone /> {t.callNow}
                   </Button>
                 </a>
               </div>
-              <div className="flex md:justify-start justify-center mx-[24px] px-0 -mt-2 mb-2">
+              <p className="md:hidden -mt-2 mb-2 text-center text-sm text-hero-foreground/90">Free phone consultation</p>
+              <div className="hidden md:flex md:justify-start justify-center mx-[24px] px-0 -mt-2 mb-2">
                 <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
                   <span className="font-semibold">{t.googleRating}</span>
                   <span className="flex text-yellow-400">
