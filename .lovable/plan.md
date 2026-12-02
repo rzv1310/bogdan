@@ -2,7 +2,7 @@
 
 Pe prima pagină, pe telefon, textul de sub butonul de apel se schimbă:
 - **Română:** „Discuția este gratuită și confidențială.” în loc de „Consultație telefonică gratuită”.
-- **Engleză:** „The consultation is free and confidential.” în loc de „Free phone consultation”.
+- **Engleză:** „100% free and confidential” în loc de „Free phone consultation”.
 
 Aspectul rămâne același.
 
