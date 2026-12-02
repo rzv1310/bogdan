@@ -697,7 +697,7 @@ const HomepageEN = () => {
               <p className="mt-[19px] -mb-[10px] text-center md:text-left md:mx-[24px] font-semibold text-hero-foreground">Questioned, investigated or detained?</p>
               <div className="mt-0 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]">
                 <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună-mă acum" : "Call me now"}>
-                  <Button variant="static" size="lg" className="border border-hero-foreground">
+                  <Button variant="static" size="lg" className="border border-hero-foreground w-[240px] h-[44px]">
                     <Phone /> {t.callNow}
                   </Button>
                 </a>
