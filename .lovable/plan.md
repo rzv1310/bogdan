@@ -5,7 +5,7 @@ Page: /en/services/road-accident-with-victims. Only this page changes, the Roman
 ## Changes
 - Title tag: "Car Accident Lawyer Bucharest | Bogdan Lamatic"
 - Keywords: "car accident lawyer, driver criminal investigation accident, negligent homicide lawyer romania"
-- H1: "Car Accident Lawyer Bucharest - Lawyer for drivers investigated after a road accident with victims" (with a space after the hyphen, since "-Lawyer" without one looks like a typo)
+- H1: "Car Accident Lawyer Bucharest - Attorney for drivers investigated after a road accident with victims" ("Attorney" avoids repeating "Lawyer" and reads more naturally)
 - Check that the old title "Road Accident With Victims Lawyer | Bogdan Lamatic" no longer appears anywhere.
 
 Meta description, breadcrumb, menu labels and schema stay the same.
