@@ -6474,11 +6474,11 @@ export const roadAccidentWithVictimsEn: SubServicePageData = {
   path: "/en/services/road-accident-with-victims",
   altPath: "/servicii/accident-rutier-cu-victime",
   roPath: "/servicii/accident-rutier-cu-victime",
-  title: "Road Accident With Victims Lawyer | Bogdan Lamatic",
-  h1: "Lawyer for drivers investigated after a road accident with victims",
+  title: "Car Accident Lawyer Bucharest | Bogdan Lamatic",
+  h1: "Car Accident Lawyer Bucharest - Attorney for drivers investigated after a road accident with victims",
   description:
     "Are you a driver under criminal investigation after an accident with victims? Defence on negligent injury and negligent homicide, fault, expert reports, claims.",
-  keywords: "road accident with victims lawyer, driver criminal investigation accident, negligent homicide lawyer romania",
+  keywords: "car accident lawyer, driver criminal investigation accident, negligent homicide lawyer romania",
   breadcrumbLabel: "Road accident with victims",
   serviceName: "Road accident with victims lawyer Bucharest - Bogdan Lamatic",
   urgency: [
