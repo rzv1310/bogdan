@@ -8,11 +8,11 @@ export default function GoogleReviewStars({ lang, className = "" }: GoogleReview
     <p className={`text-sm text-foreground ${className}`}>
       {lang === "en" ? (
         <>
-          5.0 <span className="text-yellow-400" aria-hidden="true">★★★★★</span> from 43 Google reviews
+          5.0 <span className="text-yellow-400" aria-hidden="true">★★★★★</span> from 46 Google reviews
         </>
       ) : (
         <>
-          5,0 <span className="text-yellow-400" aria-hidden="true">★★★★★</span> din 43 de recenzii Google
+          5,0 <span className="text-yellow-400" aria-hidden="true">★★★★★</span> din 46 de recenzii Google
         </>
       )}
     </p>

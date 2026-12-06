@@ -512,7 +512,7 @@ const Index = () => {
               "@type": "AggregateRating",
               "ratingValue": 5,
               "bestRating": 5,
-              "reviewCount": 43
+              "reviewCount": 46
             },
             "review": googleReviews.map((review) => ({
               "@type": "Review",
