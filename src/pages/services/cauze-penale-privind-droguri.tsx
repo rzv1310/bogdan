@@ -182,6 +182,9 @@ export default function CauzeDroguri() {
               <strong>Deținere pentru consum propriu</strong> - faptă distinctă, cu pedepse mai reduse.
             </li>
           </ul>
+          <p>
+            Dacă ești cercetat pentru trafic de droguri, dar susții că substanțele erau destinate consumului propriu, poți discuta cu un <a href="/" className="text-primary underline underline-offset-2">avocat de drept penal din București</a> despre probele care susțin fiecare încadrare juridică.
+          </p>
         </CardContent>
       </Card>
 

@@ -240,6 +240,9 @@ export default function UrmarirePenala() {
           <p>
             Un avocat de urmărire penală nu înseamnă că ai ceva de ascuns - înseamnă că cineva îți verifică fiecare pas, în timp real, cât încă mai poate schimba ceva.
           </p>
+          <p>
+            Dacă ești cercetat penal și încă nu ai dat o declarație, discută cu un <a href="/" className="text-primary underline underline-offset-2">avocat penal în București</a> despre acuzațiile care ți se aduc și despre opțiunile pe care le ai.
+          </p>
         </CardContent>
       </Card>
 

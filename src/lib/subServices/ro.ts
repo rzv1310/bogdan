@@ -47,6 +47,11 @@ export const audierePolitieParchetRo: SubServicePageData = {
         "Formulez observații, cereri sau obiecții atunci când situația procesuală o impune.",
       ],
       paragraphs: [
+        [
+          { text: "Dacă ai fost chemat la poliție și nu știi în ce calitate vei fi audiat, poți discuta cu un " },
+          { text: "avocat penal din București", to: "/" },
+          { text: " înainte de a te prezenta la sediul poliției." },
+        ],
         "Codul de procedură penală prevede că suspectului sau inculpatului trebuie să îi fie comunicată calitatea procesuală, fapta și încadrarea juridică, iar acesta se poate consulta cu avocatul înainte și în timpul audierii și își poate exercita dreptul la tăcere.",
       ],
       cta: "Am primit o citație - vreau să discut",
@@ -146,6 +151,11 @@ export const perchezitieDomiciliaraRo: SubServicePageData = {
       h2: "Percheziția are loc chiar acum?",
       cardClassName: "bg-[#faf0e6]",
       paragraphs: [
+        [
+          { text: "Dacă la ușa ta se află deja polițiștii cu un mandat de percheziție, poți solicita prezența unui " },
+          { text: "avocat de drept penal", to: "/" },
+          { text: "." },
+        ],
         "Dacă este solicitat avocatul, începerea percheziției se amână până la sosirea acestuia, însă nu mai mult de 2 ore, cu excepțiile prevăzute de lege pentru situații urgente sau atunci când avocatul nu poate fi contactat.",
       ],
       callout: "Ai dreptul să contactezi un avocat !",
@@ -317,6 +327,11 @@ export const perchezitieInformaticaRo: SubServicePageData = {
       ],
       paragraphs: [
         "Această documentare este importantă atunci când analizăm ulterior ce s-a făcut efectiv și dacă operațiunile au rămas în limitele procedurale aplicabile.",
+        [
+          { text: "Dacă telefonul sau laptopul tău conține și informații personale ori profesionale confidențiale, un " },
+          { text: "avocat cu experiență în dosare penale", to: "/" },
+          { text: " te poate ajuta să înțelegi în ce limite pot fi examinate aceste date." },
+        ],
       ],
     },
     {
@@ -463,6 +478,11 @@ export const avocatDiicotRo: SubServicePageData = {
           { text: "aceleași etape ale urmăririi penale", to: "/servicii/urmarire-penala" },
           { text: ", însă cu un volum de probe mult mai mare." },
         ],
+        [
+          { text: "Într-un dosar DIICOT cu mai mulți suspecți, este important să discuți cu un " },
+          { text: "avocat specializat în materie penală", to: "/" },
+          { text: " despre rolul concret pe care procurorii ți-l atribuie." },
+        ],
         "DIICOT are o competență specializată stabilită prin OUG nr. 78/2016 și prin alte dispoziții legale.",
         "În practică, într-un astfel de dosar pot exista simultan declarații ale mai multor persoane, date informatice, supraveghere tehnică, percheziții și probe financiare. Din acest motiv, o apărare eficientă nu înseamnă doar prezența avocatului la o audiere, ci evaluarea modului în care toate aceste elemente se leagă între ele.",
         "Strategia trebuie adaptată dosarului concret, probelor existente și etapei procedurale.",
@@ -589,6 +609,11 @@ export const avocatDnaRo: SubServicePageData = {
         ],
         "Fiecare dintre aceste acte trebuie analizat separat, dar și în contextul întregii strategii de apărare.",
         "Un răspuns dat la audiere, un document predat sau o poziție exprimată la începutul dosarului poate avea relevanță și în etapele ulterioare. Din acest motiv, recomand ca strategia să fie stabilită înainte de primul act procedural la care participi, atunci când acest lucru este posibil.",
+        [
+          { text: "Dacă ai fost citat la DNA, o discuție cu un " },
+          { text: "avocat penalist", to: "/" },
+          { text: " te poate ajuta să înțelegi în ce calitate ești chemat și cum să te pregătești pentru audiere." },
+        ],
       ],
     },
     {
@@ -696,6 +721,11 @@ export const retinere24OreRo: SubServicePageData = {
       cardClassName: "bg-[#faf0e6]",
       paragraphs: [
         "Dacă persoana reținută este un membru al familiei sau o persoană apropiată, mă poți contacta și tu.",
+        [
+          { text: "Dacă nu știi unde a fost dusă persoana reținută sau ce acuzații i se aduc, un " },
+          { text: "avocat specializat în drept penal", to: "/" },
+          { text: " te poate ajuta să clarifici situația." },
+        ],
         "Spune-mi 3 lucruri:",
       ],
       bullets: [
@@ -965,6 +995,13 @@ export const arestPreventivRo: SubServicePageData = {
         "ce Parchet sau instanță are dosarul?",
         "ai încheierea, citația sau alte acte?",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă ai nevoie de un " },
+          { text: "avocat penalist în București", to: "/" },
+          { text: " pentru un termen de judecată stabilit în următoarele ore, spune-mi de la început când și unde se judecă propunerea de arestare." },
+        ],
+      ],
       calloutAfterBullets: "Nu ai toate actele?",
       calloutAfterBulletsCta: "Sună oricum.",
       ctaWhatsApp: true,
@@ -1183,6 +1220,11 @@ export const controlJudiciarRo: SubServicePageData = {
       h2: "Ce analizez în cazul controlului judiciar",
       paragraphs: [
         "Controlul judiciar nu presupune privarea de libertate, însă impune obligații care trebuie respectate pe toată durata măsurii.",
+        [
+          { text: "Dacă obligațiile impuse prin controlul judiciar îți afectează activitatea profesională sau viața de familie, poți discuta cu un " },
+          { text: "avocat penal în Capitală", to: "/" },
+          { text: " despre posibilitatea modificării acestora." },
+        ],
         "Faptul că o obligație a fost stabilită nu înseamnă că ea trebuie să rămână automat neschimbată indiferent de evoluția dosarului. Analizez dacă:",
       ],
       bullets: [
@@ -1987,7 +2029,14 @@ export const evaziuneFiscalaRo: SubServicePageData = {
     {
       h2: "Ce trebuie să-mi trimiți pentru prima evaluare",
       cardClassName: "bg-[#faf0e6]",
-      paragraphs: ["Spune-mi ce s-a întâmplat și în ce etapă este dosarul."],
+      paragraphs: [
+        [
+          { text: "Dacă în urma unui control fiscal ai aflat că a fost sesizat Parchetul, poți solicita unui " },
+          { text: "avocat penalist din București", to: "/" },
+          { text: " să analizeze constatările inspectorilor și documentele contabile relevante." },
+        ],
+        "Spune-mi ce s-a întâmplat și în ce etapă este dosarul.",
+      ],
       paragraphsAfterBullets: [[{ text: "Dacă le ai, trimite-mi:", bold: true }]],
       bulletsAfterBullets: [
         "raportul de inspecție fiscală;",
@@ -2235,6 +2284,13 @@ export const inselaciuneFraudaRo: SubServicePageData = {
         "Modul de calcul al prejudiciului și pretențiile civile formulate.",
         "Măsurile asigurătorii dispuse asupra conturilor sau bunurilor.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă un partener de afaceri te acuză de înșelăciune pentru că nu ai respectat un contract, un " },
+          { text: "avocat cu experiență în drept penal", to: "/" },
+          { text: " te poate ajuta să înțelegi dacă faptele reclamate pot atrage răspunderea penală." },
+        ],
+      ],
     },
     {
       h2: "Ce documente trebuie să-mi trimiți",
@@ -2478,6 +2534,13 @@ export const delapidareRo: SubServicePageData = {
         "Documentele justificative pentru operațiunile contestate.",
         "Calculul prejudiciului și oportunitatea unei expertize contabile.",
         "Măsurile asigurătorii dispuse și motivele de contestație.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă angajatorul îți impută o lipsă în gestiune și te acuză de delapidare, discută cu un " },
+          { text: "avocat pentru dosare penale", to: "/" },
+          { text: " înainte de a semna un angajament de plată sau de a da explicații scrise." },
+        ],
       ],
     },
     {
@@ -6908,6 +6971,11 @@ export const alcoolLaVolanRo: SubServicePageData = {
         "datele martorilor care au fost cu tine înainte de oprire.",
       ],
       paragraphsAfterBullets: [
+        [
+          { text: "Dacă ai rămas fără permis și ai primit o citație la poliție, poți discuta cu un " },
+          { text: "avocat penal din Capitală", to: "/" },
+          { text: " despre situația ta, chiar dacă nu ai primit încă rezultatele analizelor de sânge." },
+        ],
         "Dacă nu ai încă niciun act scris, îmi poți spune ora opririi, valoarea afișată de etilotest și ora recoltării probelor.",
       ],
       calloutAfterBullets: "Nu ai toate documentele?",
@@ -7116,6 +7184,13 @@ export const droguriLaVolanRo: SubServicePageData = {
         "declarațiile date la fața locului;",
         "eventuala asociere cu alte fapte rutiere;",
         "oportunitatea unei expertize toxicologice.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă rezultatul testului rapid a fost pozitiv, iar tu ai urmat un tratament medicamentos, discută cu un " },
+          { text: "avocat cu specializare penală", to: "/" },
+          { text: " și arată-i documentele medicale pe care le ai." },
+        ],
       ],
       cta: "☎ Sună-mă acum - +40 745 506 443",
       ctaIcon: false,
@@ -8721,6 +8796,11 @@ export const violentaDomesticaRo: SubServicePageData = {
       h2: "Ai fost chemat la Poliție sau Parchet?",
       cardClassName: "bg-[#faf0e6]",
       paragraphs: [
+        [
+          { text: "Indiferent dacă ai formulat plângerea sau ești persoana împotriva căreia a fost depusă, un " },
+          { text: "avocat cu experiență în penal", to: "/" },
+          { text: " îți poate explica ce drepturi ai și ce urmează în dosarul tău." },
+        ],
         "Nu încerca să rezolvi situația contactând persoana care a făcut plângerea, mai ales dacă există o interdicție de contact.",
         "Trimite-mi citația sau actele primite și spune-mi:",
       ],
@@ -8964,6 +9044,11 @@ export const santajHartuireRo: SubServicePageData = {
           { text: "Dacă dosarul privește doar o presupusă amenințare, vezi pagina despre " },
           { text: "lipsire de libertate și amenințare", to: "/servicii/lipsire-de-libertate-amenintare" },
           { text: "." },
+        ],
+        [
+          { text: "Dacă primești mesaje prin care cineva îți cere bani în schimbul păstrării confidențialității unor informații personale, poți apela la un " },
+          { text: "avocat penalist din Capitală", to: "/" },
+          { text: " pentru a analiza situația și probele disponibile." },
         ],
       ],
     },

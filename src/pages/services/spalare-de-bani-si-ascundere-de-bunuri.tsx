@@ -153,6 +153,9 @@ export default function SpalareDeBani() {
           <p className="bg-accent text-accent-foreground rounded-md px-3 py-2">
             În calitate de avocat specializat în spălare de bani și ascunderea de bunuri, vă împărtășesc câteva repere esențiale pentru a naviga prin legislația actuală și pentru a vă pregăti apărarea.
           </p>
+          <p>
+            Sunt <a href="/" className="text-primary underline underline-offset-2">avocat Bogdan Lamatic</a> și am experiență în dosare de criminalitate economică, inclusiv în cauze care implică tranzacții financiare complexe și măsuri asigurătorii.
+          </p>
         </section>
 
         {/* Ce reprezintă infracțiunea de spălare a banilor */}
