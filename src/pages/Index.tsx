@@ -867,14 +867,14 @@ const Index = () => {
         {/* Hero Section */}
         <section id="hero" className="bg-hero text-hero-foreground">
           <div className="mx-auto max-w-6xl px-4 md:px-6 pt-[30px] pb-16 md:pt-12 md:pb-[66px] grid md:grid-cols-2 gap-10 md:gap-12 items-center">
-            <div className="md:order-1">
+            <div>
               <h1 className="text-[26px] md:text-4xl font-semibold leading-tight tracking-tight mb-6 py-0 whitespace-pre-line">
                 {t.heroTitle}
               </h1>
-              <div className="flex justify-start -mt-3 mb-2 md:mb-6">
-                <div className="flex items-center gap-1.5 text-sm text-hero-foreground/90">
-                  <span className="font-semibold">{t.googleRating}</span>
-                  <span className="flex text-yellow-400">
+              <div className="flex justify-start -mt-3 mb-2">
+                <div className="flex items-center gap-1.5 text-sm font-normal text-hero-foreground/90">
+                  <span>{t.googleRating}</span>
+                  <span className="flex text-yellow-400" aria-label="5 din 5 stele">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-3.5 h-3.5 fill-current" />
                     ))}
@@ -882,57 +882,25 @@ const Index = () => {
                   <span>{t.googleReviews}</span>
                 </div>
               </div>
-              {/* Mobile-only image right after H1 */}
+              <p className="text-[14px] md:text-base font-medium text-hero-foreground/90">18+ ani de experiență în drept penal · Baroul București · Legal 500</p>
+              {/* Mobile-only image after experience and accreditations */}
               <div className="mt-4 block md:hidden relative max-w-[68%] mx-auto">
                 <Legal500BadgeStrip />
                 <img src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp" alt="Portret avocat drept penal în costum, studio" title="Avocat drept penal Bucuresti Bogdan Lamatic" fetchPriority="high" className="w-[90%] h-auto rounded-lg shadow-md mx-auto" />
               </div>
-              <div className="h-[25px] md:hidden" aria-hidden="true"></div>
-              <blockquote className="border-l-4 border-accent pl-4 md:pl-6 italic text-[17px] md:text-xl text-hero-foreground/90">
-                <div className="hidden md:block">
-                  {t.heroQuote.split("\n").slice(lang === "ro" ? 1 : 0).map((line, i) => (
-                    <p key={i} className="mb-2 last:mb-0">{lang === "ro" && i === 0 ? "„" : ""}{line}</p>
-                  ))}
-                </div>
-                <div className="md:hidden">
-                  {(() => {
-                    const parts = t.heroQuote.split("\n");
-                    return (
-                      <>
-                        {lang !== "ro" && <p className="mb-2">{parts[0]}</p>}
-                        <p className="mb-2">{lang === "ro" ? "„" : ""}{[parts[1], parts[2]].filter(Boolean).join(" ")}</p>
-                        <p className="mb-0">{parts[3]}</p>
-                      </>
-                    );
-                  })()}
-                </div>
-              </blockquote>
-              {(() => {
-                return (
-                  <>
-                    {/* Mobile: author only */}
-                    <p className="md:hidden mt-2 text-[18px] italic font-light font-signature text-right whitespace-nowrap py-[11px] px-[22px]">
-                      {t.heroAuthor}
-                    </p>
-                    {/* Tablet/Desktop: keep original two-row layout */}
-                    <div className="hidden md:block">
-                      <p className="mt-2 text-[22px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
-                    </div>
-                  </>
-                );
-              })()}
-              {lang === "ro" && <p className="mt-[19px] -mb-[10px] text-center md:text-left md:mx-[24px] font-semibold text-hero-foreground">Ești citat, cercetat sau reținut?</p>}
-              <div className={`mt-0 flex md:justify-start justify-center mx-[24px] px-0 py-[11px]`}>
-                <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună-mă acum" : "Call me now"}>
-                  <Button variant="static" size="lg" className="border border-hero-foreground w-[240px] h-[44px]">
-                    <Phone /> {t.callNow}
+              <p className="mt-4 md:mt-8 text-center md:text-left md:mx-[24px] text-[18px] md:text-[22px] font-semibold leading-snug text-hero-foreground">Ai fost chemat la poliție, ești cercetat penal sau ai pe cineva apropiat reținut?</p>
+              <p className="mt-3 text-center md:text-left md:mx-[24px] text-base md:text-lg font-normal leading-relaxed text-hero-foreground/90">Te asist la audieri, percheziții și în fața instanțelor de judecată. Îți explic ce opțiuni ai, cum te pot ajuta și cât costă asistența juridică.</p>
+              <div className="mt-3 flex md:justify-start justify-center md:mx-[24px]">
+                <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună-mă la 0745 506 443" : "Call me now"}>
+                  <Button variant="static" size="lg" className="border border-hero-foreground w-[240px] h-[44px] gap-0 px-0 text-[17px] md:text-lg font-semibold tracking-[-0.01em] whitespace-nowrap">
+                    <Phone style={{ width: 14, height: 14 }} /> {t.callNow}
                   </Button>
                 </a>
               </div>
-              {lang === "ro" && <p className="-mt-2 mb-2 text-center md:text-left md:mx-[24px] text-sm text-hero-foreground/90">Discuția este gratuită și confidențială.</p>}
+              <p className="mt-3 mb-2 text-center md:text-left md:mx-[24px] text-sm font-normal text-hero-foreground/90">Prima discuție este gratuită și confidențială.</p>
             </div>
 
-            <div className="hidden md:block relative md:max-w-[76.5%] md:ml-auto">
+            <div className="hidden md:block relative md:order-2 md:max-w-[76.5%] md:ml-auto">
               <Legal500BadgeStrip />
               <img src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp" alt="Portret avocat drept penal în costum, studio" title="Avocat drept penal Bucuresti Bogdan Lamatic" fetchPriority="high" className="w-full h-auto rounded-lg shadow-md" />
             </div>
@@ -1052,6 +1020,12 @@ const Index = () => {
                 <span className="block">Apăr persoane cercetate sau trimise în judecată în dosare de criminalitate economică, corupție, infracțiuni rutiere și trafic de droguri.</span>
                 <span className="block">De asemenea, asist și reprezint persoanele vătămate.</span>
               </p>
+              <div className="mx-auto mt-6 max-w-3xl">
+                <blockquote className="border-l-4 border-accent pl-4 md:pl-6 text-left italic text-[17px] md:text-xl text-hero-foreground/90">
+                  {t.heroQuote}
+                </blockquote>
+                <p className="mt-2 text-[18px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
+              </div>
             </div>
             <div className="h-[30px]" aria-hidden="true"></div>
             <div className="mt-10">
