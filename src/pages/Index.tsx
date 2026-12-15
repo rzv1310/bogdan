@@ -372,8 +372,8 @@ const Index = () => {
   
   useSEO({
     keywords: "avocat drept penal, avocat penalist, avocat penal bucuresti",
-    title: "Avocat Penal Bucuresti Bogdan Lamatic - Experiență 18+ Ani - Cabinet avocat specializat în Drept Penal - Sector 1 - Asistență și reprezentare în spețe penale în fața instanțelor de toate gradele",
-    description: "Avocat Penal Bucuresti Bogdan Lamatic - Apărare în dosare penale complexe de corupție, accidente rutiere, alcool, droguri, măsuri preventive, victime",
+    title: "Avocat Penal București - Bogdan Lamatic | 18+ ani experiență | Sector 1",
+    description: "Avocat penal în București, membru al Baroului București din 2007. Asistență la audieri, percheziții, rețineri și procese penale. Sună la 0745 506 443.",
     alternates: { ro: "/", en: "/en", xDefault: "/" },
     locale: "ro_RO",
     robotsDirectives: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
