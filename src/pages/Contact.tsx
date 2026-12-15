@@ -8,12 +8,16 @@ import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { useSEO } from "@/hooks/useSEO";
-import contactSchema from "@/lib/schemas/contact-ro.json";
+import contactSchemaSource from "@/lib/schemas/contact-ro.json";
+import { withBusinessIdentity } from "@/lib/schemas/businessIdentity";
 import { toast } from "@/components/ui/use-toast";
 import { submitContactToNetlify, type ContactPayload } from "@/lib/contact";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
+
+// Name and alternateName of the office and website come from the shared identity.
+const contactSchema = withBusinessIdentity(contactSchemaSource);
 const MAX_FILE_MB = 10;
 const MAX_FILE_BYTES = MAX_FILE_MB * 1024 * 1024;
 const MAX_FILES = 5;

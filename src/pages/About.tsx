@@ -7,7 +7,11 @@ import { useSEO } from "@/hooks/useSEO";
 import { useLanguage } from "@/context/language";
 import { translations } from "@/lib/translations";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
-import aboutSchema from "@/lib/schemas/about-ro.json";
+import aboutSchemaSource from "@/lib/schemas/about-ro.json";
+import { withBusinessIdentity } from "@/lib/schemas/businessIdentity";
+
+// Name and alternateName of the office and website come from the shared identity.
+const aboutSchema = withBusinessIdentity(aboutSchemaSource);
 
 export default function About() {
   const { lang } = useLanguage();

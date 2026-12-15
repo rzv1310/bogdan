@@ -343,6 +343,34 @@ function validateServiceGraph(route, html) {
   }
 }
 
+/**
+ * Romanian pages: every full LegalService / WebSite node carries exactly the
+ * shared identity from src/lib/schemas/business-identity.json.
+ */
+const BUSINESS_IDENTITY = JSON.parse(
+  await readFile(path.join(root, "src/lib/schemas/business-identity.json"), "utf8"),
+);
+const IDENTITY_IDS = new Set([`${SITE_ORIGIN}/#legalservice`, `${SITE_ORIGIN}/#website`]);
+
+function validateBusinessIdentity(route, payload) {
+  if (route === "/en" || route.startsWith("/en/")) return;
+  const walk = (node) => {
+    if (Array.isArray(node)) return node.forEach(walk);
+    if (!node || typeof node !== "object") return;
+    const isFull = Object.keys(node).some((key) => !key.startsWith("@"));
+    if (IDENTITY_IDS.has(node["@id"]) && isFull) {
+      if (node.name !== BUSINESS_IDENTITY.name) {
+        err(route, `${node["@id"]} name is "${node.name}", expected "${BUSINESS_IDENTITY.name}"`);
+      }
+      if (!isDeepStrictEqual(node.alternateName, BUSINESS_IDENTITY.alternateName)) {
+        err(route, `${node["@id"]} alternateName differs from business-identity.json`);
+      }
+    }
+    Object.values(node).forEach(walk);
+  };
+  walk(payload);
+}
+
 function collectJsonLd(route, html) {
   validateGraphShape(route, html);
 
@@ -358,6 +386,7 @@ function collectJsonLd(route, html) {
       continue;
     }
     for (const problem of checkNap(parsed, route)) err(route, `NAP mismatch: ${problem}`);
+    validateBusinessIdentity(route, parsed);
     const nodes = Array.isArray(parsed["@graph"]) ? parsed["@graph"] : [parsed];
     for (const node of nodes) {
       if (!node || !node["@type"]) {

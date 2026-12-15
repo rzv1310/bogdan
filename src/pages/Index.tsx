@@ -10,7 +10,11 @@ import { ReviewsCarousel3D, type Review as Reviews3DItem } from "@/components/ui
 import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
-import homepageSchema from "@/lib/schemas/homepage-ro.json";
+import homepageSchemaSource from "@/lib/schemas/homepage-ro.json";
+import { withBusinessIdentity } from "@/lib/schemas/businessIdentity";
+
+// Name and alternateName of the office and website come from the shared identity.
+const homepageSchema = withBusinessIdentity(homepageSchemaSource);
 const legal500Badges = [
   { src: "/lovable-uploads/EMEA_LEGAL_500_rising_star_2020_avocat_bogdan_lamatic.png", webp: "/lovable-uploads/EMEA_LEGAL_500_rising_star_2020_avocat_bogdan_lamatic.webp", alt: "Legal 500 EMEA Rising Star 2020 - avocat Bogdan Lamatic" },
   { src: "/lovable-uploads/EMEA_LEGAL_500_Next_Generation_Partner_2021_avocat_bogdan_lamatic.png", webp: "/lovable-uploads/EMEA_LEGAL_500_Next_Generation_Partner_2021_avocat_bogdan_lamatic.webp", alt: "Legal 500 EMEA Next Generation Partner 2021 - avocat Bogdan Lamatic" },

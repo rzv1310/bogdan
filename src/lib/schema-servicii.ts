@@ -1,4 +1,5 @@
 /** JSON-LD pentru rutele românești de servicii. Funcționează și la prerandare. */
+import { schemaBusinessIdentity } from "./schemas/businessIdentity";
 type Trail = [label: string, slug: string][];
 type PageData = {title: string; description: string; trail: Trail};
 const root = "https://avocatpenalbucuresti.ro/";
@@ -8,8 +9,7 @@ const site = {
   "@type": "WebSite",
   "@id": "https://avocatpenalbucuresti.ro/#website",
   "url": "https://avocatpenalbucuresti.ro/",
-  "name": "Avocat Bogdan Lamatic - Drept Penal București",
-  "alternateName": "Cabinet Avocat Bogdan Lamatic",
+  ...schemaBusinessIdentity,
   "inLanguage": [
     "ro-RO",
     "en"
@@ -21,8 +21,7 @@ const site = {
 const firm = {
   "@type": "LegalService",
   "@id": "https://avocatpenalbucuresti.ro/#legalservice",
-  "name": "Cabinet Avocat Bogdan Lamatic",
-  "alternateName": "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
+  ...schemaBusinessIdentity,
   "url": "https://avocatpenalbucuresti.ro/",
   "telephone": "+40745506443",
   "email": "contact@avocatpenalbucuresti.ro",

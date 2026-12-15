@@ -36,8 +36,11 @@
       "@type": "WebSite",
       "@id": "https://avocatpenalbucuresti.ro/#website",
       "url": "https://avocatpenalbucuresti.ro/",
-      "name": "Avocat Bogdan Lamatic - Drept Penal București",
-      "alternateName": "Cabinet Avocat Bogdan Lamatic",
+      "name": "Cabinet Avocat Bogdan Lamatic",
+      "alternateName": [
+        "Avocat Penal București - Bogdan Lamatic",
+        "Avocat Bogdan Lamatic - Drept Penal Bucuresti"
+      ],
       "inLanguage": [
         "ro-RO",
         "en"
@@ -50,7 +53,10 @@
       "@type": "LegalService",
       "@id": "https://avocatpenalbucuresti.ro/#legalservice",
       "name": "Cabinet Avocat Bogdan Lamatic",
-      "alternateName": "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
+      "alternateName": [
+        "Avocat Penal București - Bogdan Lamatic",
+        "Avocat Bogdan Lamatic - Drept Penal Bucuresti"
+      ],
       "url": "https://avocatpenalbucuresti.ro/",
       "telephone": "+40745506443",
       "email": "contact@avocatpenalbucuresti.ro",
