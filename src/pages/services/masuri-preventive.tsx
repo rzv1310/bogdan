@@ -19,7 +19,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/servicii/masuri-preventive";
 const TITLE = "Avocat Măsuri Preventive București - Intervenție Imediată | Bogdan Lamatic";
 const DESCRIPTION =
-  "Avocat măsuri preventive București - reținere, control judiciar, arest la domiciliu, arestare preventivă. 18+ ani experiență. Sună acum!";
+  "Avocat măsuri preventive București - reținere, control judiciar, arest la domiciliu, arestare preventivă. 19+ ani experiență. Sună acum!";
 
 const FAQ = [
   {
@@ -296,7 +296,7 @@ export default function MasuriPreventive() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2 pb-5">
           <p>
-            <strong>18+ ani de experiență în drept penal.</strong> Am reprezentat clienți în cauze penale și în relația cu organele judiciare relevante, iar practica mea include dosare de white-collar crime și investigații complexe.
+            <strong>19+ ani de experiență în drept penal.</strong> Am reprezentat clienți în cauze penale și în relația cu organele judiciare relevante, iar practica mea include dosare de white-collar crime și investigații complexe.
           </p>
           <p>
             <strong>Recunoaștere Legal 500 - White-Collar Crime - Next Generation Partners - România.</strong>

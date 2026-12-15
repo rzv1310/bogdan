@@ -7,7 +7,7 @@ const PARENT = {
   label: "urmărire penală",
   breadcrumbLabel: "Urmărire penală",
 };
-const BIO_INTRO = "Sunt Bogdan Lamatic, avocat în Baroul București, cu peste 18 ani de experiență în drept penal.";
+const BIO_INTRO = "Sunt Bogdan Lamatic, avocat în Baroul București, cu peste 19 ani de experiență în drept penal.";
 const LEGAL500 =
   "Sunt listat în prezent de Legal 500 în categoria Next Generation Partners - White-Collar Crime.";
 const CONTACT =
@@ -21,7 +21,7 @@ export const audierePolitieParchetRo: SubServicePageData = {
   title: "Avocat Audiere Poliție București | Bogdan Lamatic",
   h1: "Avocat pentru audiere la Poliție sau Parchet în București",
   description:
-    "Avocat pentru audiere la Poliție sau Parchet în București. Asistență pentru suspect sau inculpat și pregătirea audierii. 18+ ani experiență.",
+    "Avocat pentru audiere la Poliție sau Parchet în București. Asistență pentru suspect sau inculpat și pregătirea audierii. 19+ ani experiență.",
   keywords:
     "avocat audiere poliție bucurești, avocat audiere parchet, avocat declarație suspect, avocat audiere inculpat",
   breadcrumbLabel: "Audiere Poliție/Parchet",
@@ -407,7 +407,7 @@ export const avocatDiicotRo: SubServicePageData = {
   title: "Avocat DIICOT București | Bogdan Lamatic",
   h1: "Avocat DIICOT în București pentru dosare de criminalitate organizată",
   description:
-    "Avocat DIICOT București pentru audieri, percheziții și apărare în dosare de criminalitate organizată. Bogdan Lamatic - 18+ ani experiență penală.",
+    "Avocat DIICOT București pentru audieri, percheziții și apărare în dosare de criminalitate organizată. Bogdan Lamatic - 19+ ani experiență penală.",
   keywords: "avocat diicot bucurești, avocat dosar diicot, avocat anchetă diicot",
   breadcrumbLabel: "Avocat DIICOT",
   serviceName: "Avocat DIICOT București - Bogdan Lamatic",
@@ -549,7 +549,7 @@ export const avocatDnaRo: SubServicePageData = {
   title: "Avocat DNA București | Bogdan Lamatic",
   h1: "Avocat DNA în București pentru dosare de corupție",
   description:
-    "Avocat DNA București pentru audieri, percheziții și apărare în dosare de corupție. Bogdan Lamatic - 18+ ani experiență în drept penal.",
+    "Avocat DNA București pentru audieri, percheziții și apărare în dosare de corupție. Bogdan Lamatic - 19+ ani experiență în drept penal.",
   keywords: "avocat dna, avocat dosar dna bucurești",
   breadcrumbLabel: "Avocat DNA",
   serviceName: "Avocat DNA București - Bogdan Lamatic",
@@ -688,7 +688,7 @@ export const retinere24OreRo: SubServicePageData = {
   title: "Avocat Reținere 24 Ore București | Bogdan Lamatic",
   h1: "Avocat pentru reținere 24 de ore în București",
   description:
-    "Avocat pentru reținere 24 de ore în București. Asistență imediată la audieri și pregătirea apărării pentru măsura care urmează. 18+ ani experiență.",
+    "Avocat pentru reținere 24 de ore în București. Asistență imediată la audieri și pregătirea apărării pentru măsura care urmează. 19+ ani experiență.",
   keywords:
     "avocat retinere 24 ore, avocat retinere bucuresti, asistenta avocat retinere, avocat urgent retinere",
   breadcrumbLabel: "Reținere 24 ore",
@@ -924,7 +924,7 @@ export const arestPreventivRo: SubServicePageData = {
   title: "Avocat Arest Preventiv București | Bogdan Lamatic",
   h1: "Avocat pentru arest preventiv în București",
   description:
-    "Avocat arest preventiv București - apărare la propunerea de arestare, contestație, prelungire și înlocuirea măsurii. 18+ ani experiență.",
+    "Avocat arest preventiv București - apărare la propunerea de arestare, contestație, prelungire și înlocuirea măsurii. 19+ ani experiență.",
   keywords:
     "avocat arest preventiv, avocat arestare preventiva bucuresti, contestatie arest preventiv, inlocuire arest preventiv",
   breadcrumbLabel: "Arest preventiv",
@@ -1446,7 +1446,7 @@ export const arestLaDomiciliuRo: SubServicePageData = {
   title: "Avocat Arest la Domiciliu București | Bogdan Lamatic",
   h1: "Avocat pentru arest la domiciliu în București",
   description:
-    "Avocat arest la domiciliu București - contestație, cereri de părăsire a imobilului, revocare, înlocuire cu control judiciar. 18+ ani experiență.",
+    "Avocat arest la domiciliu București - contestație, cereri de părăsire a imobilului, revocare, înlocuire cu control judiciar. 19+ ani experiență.",
   keywords:
     "avocat arest la domiciliu, arest la domiciliu bucuresti, contestatie arest la domiciliu, inlocuire arest la domiciliu, permisiune parasesire domiciliu",
   breadcrumbLabel: "Arest la domiciliu",
@@ -1964,7 +1964,7 @@ export const evaziuneFiscalaRo: SubServicePageData = {
   title: "Avocat Evaziune Fiscală București | Bogdan Lamatic",
   h1: "Avocat evaziune fiscală în București",
   description:
-    "Avocat evaziune fiscală București. Apărare în dosare penale de evaziune fiscală, control ANAF, sechestru și prejudiciu. 18+ ani experiență. Sună acum.",
+    "Avocat evaziune fiscală București. Apărare în dosare penale de evaziune fiscală, control ANAF, sechestru și prejudiciu. 19+ ani experiență. Sună acum.",
   keywords:
     "avocat evaziune fiscală bucurești, dosar evaziune fiscală, apărare evaziune fiscală, avocat ANAF",
   breadcrumbLabel: "Evaziune fiscală",
@@ -2481,7 +2481,7 @@ export const delapidareRo: SubServicePageData = {
   title: "Avocat Delapidare București | Bogdan Lamatic",
   h1: "Avocat pentru delapidare în București",
   description:
-    "Avocat delapidare București. Apărare în dosare penale de delapidare, lipsuri în gestiune și însușire de bunuri. 18+ ani experiență. Sună acum.",
+    "Avocat delapidare București. Apărare în dosare penale de delapidare, lipsuri în gestiune și însușire de bunuri. 19+ ani experiență. Sună acum.",
   keywords: "avocat delapidare, dosar delapidare, apărare delapidare, avocat gestiune frauduloasă",
   breadcrumbLabel: "Delapidare",
   serviceName: "Avocat delapidare București - Bogdan Lamatic",
@@ -3690,7 +3690,7 @@ export const dareLuareDeMitaRo: SubServicePageData = {
   title: "Avocat Dare și Luare de Mită București | Bogdan Lamatic",
   h1: "Avocat dare de mită și luare de mită în București",
   description:
-    "Avocat dare de mită și luare de mită în București. Apărare în dosare de corupție, flagrant, audieri și măsuri preventive. 18+ ani experiență.",
+    "Avocat dare de mită și luare de mită în București. Apărare în dosare de corupție, flagrant, audieri și măsuri preventive. 19+ ani experiență.",
   keywords:
     "avocat dare de mita, avocat luare de mita, avocat mita bucuresti, dosar coruptie mita",
   breadcrumbLabel: "Dare și luare de mită",
@@ -4020,7 +4020,7 @@ export const traficDeInfluentaRo: SubServicePageData = {
   title: "Avocat Trafic de Influență București | Bogdan Lamatic",
   h1: "Avocat trafic de influență în București",
   description:
-    "Avocat trafic de influență și cumpărare de influență în București. Apărare în dosare de corupție, interceptări și denunțuri. 18+ ani experiență.",
+    "Avocat trafic de influență și cumpărare de influență în București. Apărare în dosare de corupție, interceptări și denunțuri. 19+ ani experiență.",
   keywords:
     "avocat trafic de influenta, avocat cumparare de influenta, dosar trafic de influenta bucuresti",
   breadcrumbLabel: "Trafic de influență",
@@ -4605,7 +4605,7 @@ export const neglijentaInServiciuRo: SubServicePageData = {
   title: "Avocat Neglijență în Serviciu București | Bogdan Lamatic",
   h1: "Avocat neglijență în serviciu în București",
   description:
-    "Avocat neglijență în serviciu în București. Apărare pentru funcționari acuzați de încălcarea din culpă a atribuțiilor. 18+ ani experiență.",
+    "Avocat neglijență în serviciu în București. Apărare pentru funcționari acuzați de încălcarea din culpă a atribuțiilor. 19+ ani experiență.",
   keywords:
     "avocat neglijenta in serviciu, dosar neglijenta in serviciu, aparare functionar public",
   breadcrumbLabel: "Neglijență în serviciu",
@@ -4892,7 +4892,7 @@ export const conflictDeIntereseRo: SubServicePageData = {
   title: "Avocat Conflict de Interese București | Bogdan Lamatic",
   h1: "Avocat conflict de interese în București",
   description:
-    "Avocat conflict de interese în București. Apărare în dosare privind folosirea funcției pentru favorizarea unor persoane. 18+ ani experiență.",
+    "Avocat conflict de interese în București. Apărare în dosare privind folosirea funcției pentru favorizarea unor persoane. 19+ ani experiență.",
   keywords:
     "avocat conflict de interese, folosirea functiei pentru favorizarea unor persoane, dosar ANI",
   breadcrumbLabel: "Conflict de interese",
@@ -5573,7 +5573,7 @@ export const grupInfractionalOrganizatRo: SubServicePageData = {
           paragraphs: [
             [
               { text: "În cauzele privind drogurile, art. 367 poate apărea alături de infracțiunile prevăzute de Legea nr. 143/2000. Fiecare acuzație trebuie însă probată separat. Vezi și pagina despre " },
-              { text: "cauze penale privind drogurile", to: "/servicii/cauze-penale-privind-droguri/" },
+              { text: "cauze penale privind drogurile", to: "/servicii/cauze-penale-privind-droguri" },
               { text: "." },
             ],
           ],
@@ -5756,11 +5756,11 @@ export const grupInfractionalOrganizatRo: SubServicePageData = {
       paragraphsAfterBullets: [
         [
           { text: "Am pagini dedicate pentru " },
-          { text: "traficul transfrontalier de droguri", to: "/servicii/trafic-international-de-droguri/" },
+          { text: "traficul transfrontalier de droguri", to: "/servicii/trafic-international-de-droguri" },
           { text: ", pentru " },
-          { text: "consumul propriu", to: "/servicii/detinere-droguri-consum-propriu/" },
+          { text: "consumul propriu", to: "/servicii/detinere-droguri-consum-propriu" },
           { text: " și pentru " },
-          { text: "dosarele de droguri în general", to: "/servicii/cauze-penale-privind-droguri/" },
+          { text: "dosarele de droguri în general", to: "/servicii/cauze-penale-privind-droguri" },
           { text: "." },
         ],
       ],
@@ -6002,7 +6002,7 @@ export const traficInternationalDeDroguriRo: SubServicePageData = {
           paragraphs: [
             [
               { text: "Acuzația prevăzută de art. 367 Cod penal este distinctă și trebuie analizată separat de infracțiunea privind drogurile. Vezi și pagina dedicată " },
-              { text: "grupului infracțional organizat", to: "/servicii/grup-infractional-organizat/" },
+              { text: "grupului infracțional organizat", to: "/servicii/grup-infractional-organizat" },
               { text: "." },
             ],
           ],
@@ -6061,7 +6061,7 @@ export const traficInternationalDeDroguriRo: SubServicePageData = {
       paragraphs: [
         [
           { text: "Art. 3 din Legea nr. 143/2000 incriminează introducerea sau scoaterea din țară, precum și importul ori exportul de droguri, fără drept. Este o infracțiune distinctă de formele de " },
-          { text: "trafic de droguri", to: "/servicii/cauze-penale-privind-droguri/" },
+          { text: "trafic de droguri", to: "/servicii/cauze-penale-privind-droguri" },
           { text: " reglementate de art. 2." },
         ],
         "În practică, componenta internațională poate apărea prin:",
@@ -6219,7 +6219,7 @@ export const traficInternationalDeDroguriRo: SubServicePageData = {
       paragraphs: [
         [
           { text: "În dosarele cu mai mulți participanți, procurorul poate analiza și existența unui " },
-          { text: "grup infracțional organizat", to: "/servicii/grup-infractional-organizat/" },
+          { text: "grup infracțional organizat", to: "/servicii/grup-infractional-organizat" },
           { text: ". Această infracțiune are elemente proprii și nu rezultă automat din simplul fapt că trei sau mai multe persoane sunt cercetate în aceeași cauză." },
         ],
       ],
@@ -6325,7 +6325,7 @@ export const sechestruAsiguratorRo: SubServicePageData = {
   title: "Avocat sechestru asigurător București | Bogdan Lamatic",
   h1: "Avocat sechestru asigurător în București",
   description:
-    "Ți s-au blocat conturile sau imobilele într-un dosar penal? Contestarea sechestrului asigurător, ridicarea și restrângerea măsurii. 18+ ani experiență.",
+    "Ți s-au blocat conturile sau imobilele într-un dosar penal? Contestarea sechestrului asigurător, ridicarea și restrângerea măsurii. 19+ ani experiență.",
   keywords:
     "avocat sechestru asigurator, contestare sechestru penal, ridicare sechestru, sechestru asigurator dosar penal",
   breadcrumbLabel: "Sechestru asigurător",
@@ -6880,7 +6880,7 @@ export const alcoolLaVolanRo: SubServicePageData = {
   title: "Avocat alcool la volan București | Bogdan Lamatic",
   h1: "Avocat alcool la volan în București",
   description:
-    "Dosar penal pentru alcool la volan? Analizez etilotestul, recoltarea probelor biologice și încadrarea juridică pe art. 336 Cod penal. 18+ ani experiență.",
+    "Dosar penal pentru alcool la volan? Analizez etilotestul, recoltarea probelor biologice și încadrarea juridică pe art. 336 Cod penal. 19+ ani experiență.",
   keywords:
     "avocat alcool la volan bucuresti, dosar penal alcool volan, avocat art 336 cod penal, alcoolemie peste 0,80",
   breadcrumbLabel: "Alcool la volan",
@@ -7327,7 +7327,7 @@ export const parasireaLoculuiAccidentuluiRo: SubServicePageData = {
   title: "Avocat părăsirea locului accidentului | Bogdan Lamatic",
   h1: "Avocat pentru părăsirea locului accidentului în București",
   description:
-    "Dosar de părăsire a locului accidentului? Analizez dacă fapta intră în art. 338 Cod penal, excepțiile legale și lipsa intenției. 18+ ani experiență.",
+    "Dosar de părăsire a locului accidentului? Analizez dacă fapta intră în art. 338 Cod penal, excepțiile legale și lipsa intenției. 19+ ani experiență.",
   keywords:
     "avocat parasirea locului accidentului, dosar parasire loc accident, art 338 cod penal, avocat penal rutier bucuresti",
   breadcrumbLabel: "Părăsirea locului accidentului",

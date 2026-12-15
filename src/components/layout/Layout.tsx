@@ -1,4 +1,4 @@
-import { Outlet, useLocation } from "react-router-dom";
+import { Navigate, Outlet, useLocation } from "react-router-dom";
 import { useEffect } from "react";
 import Header from "./Header";
 import Footer from "./Footer";
@@ -34,6 +34,10 @@ export default function Layout() {
   }, [location.pathname, location.hash]);
 
   const path = location.pathname;
+  // Canonical URLs have no trailing slash; normalise /servicii/ -> /servicii.
+  if (path.length > 1 && path.endsWith("/")) {
+    return <Navigate to={`${path.replace(/\/+$/, "") || "/"}${location.search}${location.hash}`} replace />;
+  }
   const isServicePage = path.startsWith("/servicii") || path.startsWith("/en/services");
   const isHomepage = path === "/" || path === "/en";
   const lang = path.startsWith("/en") ? "en" : "ro";

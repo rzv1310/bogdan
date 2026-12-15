@@ -16,7 +16,7 @@ export default function CauzeDroguri() {
   const pageUrl = `${SITE}/servicii/cauze-penale-privind-droguri`;
   const pageTitle = "Avocat Trafic Droguri București - Bogdan Lamatic";
   const pageDescription =
-    "Apărare profesionistă în dosare DIICOT de trafic de droguri. Avocat Bogdan Lamatic, București - 18 ani experiență în drept penal.";
+    "Apărare profesionistă în dosare DIICOT de trafic de droguri. Avocat Bogdan Lamatic, București - 19 ani experiență în drept penal.";
 
   const faqData = {
     "@context": "https://schema.org",

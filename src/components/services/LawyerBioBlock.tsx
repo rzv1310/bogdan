@@ -41,7 +41,7 @@ export default function LawyerBioBlock({
           </a>
         </h2>
         <span className="block text-foreground">
-          {isEn ? "Bucharest Bar · 18+ years of experience" : "Baroul București · 18+ ani experiență"}
+          {isEn ? "Bucharest Bar · 19+ years of experience" : "Baroul București · 19+ ani experiență"}
         </span>
         <span className="block text-foreground">Legal 500 · White-Collar Crime</span>
       </div>

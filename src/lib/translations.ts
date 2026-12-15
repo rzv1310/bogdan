@@ -33,12 +33,12 @@ export const translations = {
     values: ["implicare totală.", "respect.", "discreție absolută.", "disponibilitate 16 ore pe zi."],
     reasonsTitle: "De ce sa lucrezi cu un avocat specializat în drept penal:",
     reasons: [
-      "Am experiență de peste 18 ani dovedită în achitări și reduceri de pedeapsă în dosare penale complexe.",
+      "Am experiență de peste 19 ani dovedită în achitări și reduceri de pedeapsă în dosare penale complexe.",
       "Ofer apărare rapidă și eficientă, de la audieri până la instanță.",
     ],
     homeBio: {
       name: "Avocat Penal Bucuresti - Bogdan Lamatic",
-      line1: "Baroul București · 18+ ani experiență",
+      line1: "Baroul București · 19+ ani experiență",
       line2: "Legal 500 · White-Collar Crime",
     },
     ctaTitle: "Avocat Penal București Urgent",
@@ -124,12 +124,12 @@ export const translations = {
     values: ["total commitment.", "respect.", "absolute discretion.", "availability 16 hours a day."],
     reasonsTitle: "Why work with me",
     reasons: [
-      "proven track record of over 18 years in acquittals and sentence reductions in complex criminal cases.",
+      "proven track record of over 19 years in acquittals and sentence reductions in complex criminal cases.",
       "swift and effective defense, from hearings to trial.",
     ],
     homeBio: {
       name: "Criminal Defense Lawyer  Bogdan Lamatic",
-      line1: "Bucharest Bar · 18+ years of experience",
+      line1: "Bucharest Bar · 19+ years of experience",
       line2: "Legal 500 · White-Collar Crime",
     },
     ctaTitle: "Urgent Criminal Lawyer Bucharest",

@@ -395,7 +395,7 @@ const Index = () => {
   
   useSEO({
     keywords: "avocat drept penal, avocat penalist, avocat penal bucuresti",
-    title: "Avocat Penal București - Bogdan Lamatic | 18+ ani experiență | Sector 1",
+    title: "Avocat Penal București - Bogdan Lamatic | 19+ ani experiență | Sector 1",
     description: "Avocat penal în București, membru al Baroului București din 2007. Asistență la audieri, percheziții, rețineri și procese penale. Sună la 0745 506 443.",
     alternates: { ro: "/", en: "/en", xDefault: "/" },
     locale: "ro_RO",
@@ -881,7 +881,7 @@ const Index = () => {
                   <span>{t.googleReviews}</span>
                 </div>
               </div>
-              <p className="text-[14px] md:text-base font-medium text-hero-foreground/90">18+ ani experiență în drept penal · Baroul București</p>
+              <p className="text-[14px] md:text-base font-medium text-hero-foreground/90">19+ ani experiență în drept penal · Baroul București</p>
               {/* Mobile-only image after experience and accreditations */}
               <div className="mt-4 block md:hidden relative max-w-[68%] mx-auto">
                 <Legal500BadgeStrip />
@@ -993,7 +993,7 @@ const Index = () => {
             </div>
             <div className="mt-8 flex justify-center">
               <Link
-                to="/servicii/"
+                to="/servicii"
                 className="inline-flex items-center gap-2 text-base md:text-lg font-medium text-accent hover:underline underline-offset-2"
               >
                 {lang === "ro" ? "Vezi toate serviciile" : "See all services"} <ArrowRight className="h-4 w-4" />

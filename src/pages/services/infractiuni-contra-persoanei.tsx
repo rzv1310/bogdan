@@ -15,7 +15,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/servicii/infractiuni-contra-persoanei";
 const TITLE = "Avocat Infracțiuni Contra Persoanei București - Îți Apăr Libertatea și Reputația | Bogdan Lamatic";
 const DESCRIPTION =
-  "Avocat infracțiuni contra persoanei București - violență, amenințare, vătămare corporală, infracțiuni sexuale. Experiență 18+ ani. Sună acum!";
+  "Avocat infracțiuni contra persoanei București - violență, amenințare, vătămare corporală, infracțiuni sexuale. Experiență 19+ ani. Sună acum!";
 
 const FAQ = [
   {
@@ -311,7 +311,7 @@ export default function InfractiuniContraPersoanei() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-3">
           <p>
-            Am peste 18 ani de experiență în drept penal și sunt recunoscut de Legal 500 timp de cinci ani consecutivi ca Next Generation Partner. Am reprezentat clienți în cauze variate din sfera infracțiunilor contra persoanei, de la conflicte cu grad redus de gravitate, la acuzații complexe cu impact major asupra libertății.
+            Am peste 19 ani de experiență în drept penal și sunt recunoscut de Legal 500 timp de cinci ani consecutivi ca Next Generation Partner. Am reprezentat clienți în cauze variate din sfera infracțiunilor contra persoanei, de la conflicte cu grad redus de gravitate, la acuzații complexe cu impact major asupra libertății.
           </p>
           <p>
             <strong>Mă ocup personal de fiecare dosar.</strong> Nu trimit un coleg în locul meu la audieri sau la instanță - rămân avocatul tău de contact pe tot parcursul cauzei, cu discreție absolută.

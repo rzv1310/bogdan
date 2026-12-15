@@ -1,5 +1,9 @@
-# Netlify serves the no-trailing-slash form by default (pretty URLs), so no
-# explicit trailing-slash redirect is needed here.
+# Pages are emitted as route/index.html, so Netlify serves both /servicii and
+# /servicii/. Redirect rules cannot tell the two apart, so an edge function
+# 301s every trailing-slash page URL to the canonical no-slash form.
+[[edge_functions]]
+function = "strip-trailing-slash"
+path = "/*"
 
 [build.processing.html]
   pretty_urls = false

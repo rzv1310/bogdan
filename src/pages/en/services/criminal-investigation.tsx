@@ -14,7 +14,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/en/services/criminal-investigation";
 const TITLE = "Criminal Investigation Lawyer Bucharest - Defense From the First Hour | Bogdan Lamatic";
 const DESCRIPTION =
-  "Criminal investigation lawyer in Bucharest - defense from the first hour: hearings, detention, pre-trial arrest, searches. 18+ years of experience. Call now!";
+  "Criminal investigation lawyer in Bucharest - defense from the first hour: hearings, detention, pre-trial arrest, searches. 19+ years of experience. Call now!";
 
 const FAQ = [
   {
@@ -291,7 +291,7 @@ export default function CriminalInvestigation() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-3">
           <p>
-            I have over 18 years of experience in criminal law and have been recognized by Legal 500 for five consecutive years as a Next Generation Partner. I have represented clients in criminal investigation files of all types - from simple cases to complex investigations conducted by DNA, DIICOT or the European Public Prosecutor's Office.
+            I have over 19 years of experience in criminal law and have been recognized by Legal 500 for five consecutive years as a Next Generation Partner. I have represented clients in criminal investigation files of all types - from simple cases to complex investigations conducted by DNA, DIICOT or the European Public Prosecutor's Office.
           </p>
           <p>
             <strong>I handle every file personally.</strong> I do not send a colleague in my place to hearings or to court - I remain your point-of-contact lawyer throughout the case, with absolute discretion.

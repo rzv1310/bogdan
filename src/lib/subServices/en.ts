@@ -7,7 +7,7 @@ const PARENT = {
   label: "criminal investigation",
   breadcrumbLabel: "Criminal investigation",
 };
-const BIO_INTRO = "I am Bogdan Lamatic, attorney with the Bucharest Bar and more than 18 years of experience in criminal law.";
+const BIO_INTRO = "I am Bogdan Lamatic, attorney with the Bucharest Bar and more than 19 years of experience in criminal law.";
 const LEGAL500 = "I am recognised by Legal 500 as a Next Generation Partner (White-Collar Crime).";
 const CONTACT =
   "Tell me in a few sentences what happened and I will tell you concretely what the next steps are. The first assessment discussion is free.";
@@ -20,7 +20,7 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
   title: "Police Questioning Lawyer Bucharest | Bogdan Lamatic",
   h1: "Police Questioning Lawyer Bucharest - Present at Your Statement | Bogdan Lamatic",
   description:
-    "Police and prosecutor questioning lawyer in Bucharest - assistance with your statement, as suspect or defendant. 18+ years of experience. Call now!",
+    "Police and prosecutor questioning lawyer in Bucharest - assistance with your statement, as suspect or defendant. 19+ years of experience. Call now!",
   keywords:
     "police questioning lawyer bucharest, prosecutor questioning lawyer, suspect statement lawyer, defendant questioning lawyer",
   breadcrumbLabel: "Police and prosecutor questioning",
@@ -194,7 +194,7 @@ export const computerSearchEn: SubServicePageData = {
   title: "Computer Search Lawyer Bucharest | Bogdan Lamatic",
   h1: "Computer Search Lawyer Bucharest - Phone, Laptop, Seized Data | Bogdan Lamatic",
   description:
-    "Computer search lawyer Bucharest - phone, laptop or data seized in a criminal case. 18+ years of experience. Call now!",
+    "Computer search lawyer Bucharest - phone, laptop or data seized in a criminal case. 19+ years of experience. Call now!",
   keywords: "computer search lawyer, phone seizure lawyer, laptop seizure, digital data seizure",
   breadcrumbLabel: "Computer search",
   serviceName: "Computer search lawyer Bucharest - Bogdan Lamatic",
@@ -280,7 +280,7 @@ export const diicotLawyerEn: SubServicePageData = {
   title: "DIICOT Lawyer Bucharest | Bogdan Lamatic",
   h1: "DIICOT Lawyer Bucharest - Defense in Organised Crime Cases | Bogdan Lamatic",
   description:
-    "DIICOT lawyer Bucharest - defense in organised crime, terrorism and human trafficking cases. 18+ years of experience. Call now!",
+    "DIICOT lawyer Bucharest - defense in organised crime, terrorism and human trafficking cases. 19+ years of experience. Call now!",
   keywords: "diicot lawyer bucharest, diicot case lawyer, diicot investigation lawyer",
   breadcrumbLabel: "DIICOT lawyer",
   serviceName: "DIICOT lawyer Bucharest - Bogdan Lamatic",
@@ -364,7 +364,7 @@ export const dnaLawyerEn: SubServicePageData = {
   title: "DNA Lawyer Bucharest | Bogdan Lamatic",
   h1: "DNA Lawyer Bucharest - Defense in Corruption Cases | Bogdan Lamatic",
   description:
-    "DNA lawyer Bucharest - defense in corruption cases handled by the National Anticorruption Directorate. 18+ years of experience. Call now!",
+    "DNA lawyer Bucharest - defense in corruption cases handled by the National Anticorruption Directorate. 19+ years of experience. Call now!",
   keywords: "dna lawyer, dna case lawyer bucharest",
   breadcrumbLabel: "DNA lawyer",
   serviceName: "DNA lawyer Bucharest - Bogdan Lamatic",
@@ -456,7 +456,7 @@ export const policeCustody24HoursEn: SubServicePageData = {
   title: "Police Custody Lawyer Bucharest - 24 Hours | Bogdan Lamatic",
   h1: "Police Custody Lawyer Bucharest - 24 Hours Detention | Bogdan Lamatic",
   description:
-    "Police custody lawyer in Bucharest - immediate assistance during the 24-hour detention, at questioning and for the measure that follows. 18+ years of experience.",
+    "Police custody lawyer in Bucharest - immediate assistance during the 24-hour detention, at questioning and for the measure that follows. 19+ years of experience.",
   keywords: "police custody lawyer bucharest, 24 hours detention lawyer, urgent criminal lawyer bucharest",
   breadcrumbLabel: "Police custody 24 hours",
   serviceName: "Police custody lawyer Bucharest - Bogdan Lamatic",
@@ -558,7 +558,7 @@ export const preTrialDetentionEn: SubServicePageData = {
   title: "Pre-Trial Detention Lawyer Bucharest | Bogdan Lamatic",
   h1: "Pre-Trial Detention Lawyer Bucharest | Bogdan Lamatic",
   description:
-    "Pre-trial detention lawyer in Bucharest - defence against the prosecutor's request, appeals, extensions and replacement of the measure. 18+ years of experience.",
+    "Pre-trial detention lawyer in Bucharest - defence against the prosecutor's request, appeals, extensions and replacement of the measure. 19+ years of experience.",
   keywords: "pre-trial detention lawyer bucharest, arrest appeal lawyer romania, criminal detention lawyer",
   breadcrumbLabel: "Pre-trial detention",
   serviceName: "Pre-trial detention lawyer Bucharest - Bogdan Lamatic",
@@ -781,7 +781,7 @@ export const houseArrestEn: SubServicePageData = {
   title: "House Arrest Lawyer Bucharest | Bogdan Lamatic",
   h1: "House Arrest Lawyer Bucharest | Bogdan Lamatic",
   description:
-    "House arrest lawyer in Bucharest - appeals, requests to leave the premises, revocation and replacement of the measure. 18+ years of experience.",
+    "House arrest lawyer in Bucharest - appeals, requests to leave the premises, revocation and replacement of the measure. 19+ years of experience.",
   keywords: "house arrest lawyer bucharest, house arrest romania appeal, criminal lawyer house arrest",
   breadcrumbLabel: "House arrest",
   serviceName: "House arrest lawyer Bucharest - Bogdan Lamatic",
@@ -3396,7 +3396,7 @@ export const negligenceInOfficeEn: SubServicePageData = {
   title: "Negligence in Office Lawyer Bucharest | Bogdan Lamatic",
   h1: "Negligence in office lawyer in Bucharest",
   description:
-    "Negligence in office lawyer in Bucharest. Defense for officials accused of negligent breach of their duties. 18+ years of experience.",
+    "Negligence in office lawyer in Bucharest. Defense for officials accused of negligent breach of their duties. 19+ years of experience.",
   keywords: "negligence in office lawyer bucharest, negligent breach of duty romania, public official defense",
   breadcrumbLabel: "Negligence in office",
   serviceName: "Negligence in office lawyer Bucharest - Bogdan Lamatic",
@@ -3676,7 +3676,7 @@ export const conflictOfInterestEn: SubServicePageData = {
   title: "Conflict of Interest Lawyer Bucharest | Bogdan Lamatic",
   h1: "Conflict of interest lawyer in Bucharest",
   description:
-    "Conflict of interest lawyer in Bucharest. Defense in files concerning the use of office to favour certain persons. 18+ years of experience.",
+    "Conflict of interest lawyer in Bucharest. Defense in files concerning the use of office to favour certain persons. 19+ years of experience.",
   keywords: "conflict of interest lawyer bucharest, use of office to favour persons, integrity report romania",
   breadcrumbLabel: "Conflict of interest",
   serviceName: "Conflict of interest lawyer Bucharest - Bogdan Lamatic",
@@ -5086,7 +5086,7 @@ export const assetFreezingOrderEn: SubServicePageData = {
   title: "Asset Seizure Lawyer Bucharest | Bogdan Lamatic",
   h1: "Asset seizure and freezing order lawyer in Bucharest",
   description:
-    "Bank accounts or real estate frozen in a criminal case? Challenging the seizure order, lifting and limiting precautionary measures. 18+ years of experience.",
+    "Bank accounts or real estate frozen in a criminal case? Challenging the seizure order, lifting and limiting precautionary measures. 19+ years of experience.",
   keywords:
     "asset seizure lawyer romania, challenge criminal seizure, lift asset freezing order, precautionary measures criminal case",
   breadcrumbLabel: "Asset seizure",

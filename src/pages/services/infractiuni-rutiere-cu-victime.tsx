@@ -324,7 +324,7 @@ export default function InfractiuniRutiere() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2">
           <p>
-            Avocat în Baroul București de 18 ani; practică penală, inclusiv accidente rutiere cu vătămare sau deces; pledoarii la toate nivelurile de jurisdicție.
+            Avocat în Baroul București de 19 ani; practică penală, inclusiv accidente rutiere cu vătămare sau deces; pledoarii la toate nivelurile de jurisdicție.
           </p>
           <p>Recunoaștere Legal 500 (Rising Star / Next Generation Partner).</p>
         </CardContent>

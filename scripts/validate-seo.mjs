@@ -440,6 +440,15 @@ async function main() {
     }
   }
 
+  // Internal links must use the canonical no-trailing-slash form.
+  for (const [route, page] of pages) {
+    const slashed = new Set();
+    for (const match of page.html.matchAll(/<a[^>]+href="(\/[^"#?]+\/)(?:[#?][^"]*)?"/g)) {
+      slashed.add(match[1]);
+    }
+    for (const href of slashed) err(route, `internal link with trailing slash: ${href}`);
+  }
+
   // Contextual internal links: every route needs >= 2 in-content inbound links
   // from other pages (header/footer nav, /harta-site and 404 are excluded).
   const CONTEXTUAL_MIN = 2;

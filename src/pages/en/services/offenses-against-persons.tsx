@@ -15,7 +15,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/en/services/offenses-against-persons";
 const TITLE = "Violent Crime Defense Lawyer Bucharest, Romania | Bogdan Lamatic";
 const DESCRIPTION =
-  "Offenses against persons lawyer Bucharest - assault, threats, bodily harm, sexual offenses. 18+ years of experience. Call now!";
+  "Offenses against persons lawyer Bucharest - assault, threats, bodily harm, sexual offenses. 19+ years of experience. Call now!";
 
 const FAQ = [
   {
@@ -293,7 +293,7 @@ export default function OffensesAgainstPersons() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-3">
           <p>
-            I have over 18 years of experience in criminal law and have been recognized by Legal 500 for five consecutive years as a Next Generation Partner. I have represented clients in a wide range of cases involving offenses against persons, from lower-level conflicts to complex accusations with a major impact on personal freedom.
+            I have over 19 years of experience in criminal law and have been recognized by Legal 500 for five consecutive years as a Next Generation Partner. I have represented clients in a wide range of cases involving offenses against persons, from lower-level conflicts to complex accusations with a major impact on personal freedom.
           </p>
           <p>
             <strong>I handle every case personally.</strong> I do not send a colleague in my place to hearings or to court - I remain your point-of-contact lawyer throughout the case, with absolute discretion.

@@ -13,7 +13,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/servicii/urmarire-penala";
 const TITLE = "Avocat Urmărire Penală București - Apărare din Prima Oră | Bogdan Lamatic";
 const DESCRIPTION =
-  "Avocat urmărire penală București - apărare din prima oră: audieri, reținere, arestare preventivă, percheziții. 18+ ani experiență. Sună acum!";
+  "Avocat urmărire penală București - apărare din prima oră: audieri, reținere, arestare preventivă, percheziții. 19+ ani experiență. Sună acum!";
 
 const FAQ = [
   {
@@ -274,7 +274,7 @@ export default function UrmarirePenala() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-3">
           <p>
-            Am peste 18 ani de experiență în drept penal și sunt recunoscut de Legal 500 timp de cinci ani consecutivi ca Next Generation Partner. Am reprezentat clienți în dosare de urmărire penală de toate tipurile - de la cauze simple, la anchete complexe instrumentate de DNA, DIICOT sau Parchetul European.
+            Am peste 19 ani de experiență în drept penal și sunt recunoscut de Legal 500 timp de cinci ani consecutivi ca Next Generation Partner. Am reprezentat clienți în dosare de urmărire penală de toate tipurile - de la cauze simple, la anchete complexe instrumentate de DNA, DIICOT sau Parchetul European.
           </p>
           <p>
             <strong>Mă ocup personal de fiecare dosar.</strong> Nu trimit un coleg în locul meu la audieri sau la instanță - rămân avocatul tău de contact pe tot parcursul cauzei, cu discreție absolută.

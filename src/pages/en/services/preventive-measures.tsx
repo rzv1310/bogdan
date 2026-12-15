@@ -19,7 +19,7 @@ import ServiceFaq from "@/components/services/ServiceFaq";
 const PAGE_URL = "https://avocatpenalbucuresti.ro/en/services/preventive-measures";
 const TITLE = "Preventive Measures Lawyer Bucharest - Immediate Intervention | Bogdan Lamatic";
 const DESCRIPTION =
-  "Preventive measures lawyer Bucharest - police custody, judicial control, house arrest, pre-trial detention. 18+ years of experience. Call now!";
+  "Preventive measures lawyer Bucharest - police custody, judicial control, house arrest, pre-trial detention. 19+ years of experience. Call now!";
 
 const FAQ = [
   {
@@ -296,7 +296,7 @@ export default function PreventiveMeasures() {
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2 pb-5">
           <p>
-            <strong>18+ years of experience in criminal law.</strong> I have represented clients in criminal cases and in dealings with the relevant judicial authorities, and my practice includes white-collar crime files and complex investigations.
+            <strong>19+ years of experience in criminal law.</strong> I have represented clients in criminal cases and in dealings with the relevant judicial authorities, and my practice includes white-collar crime files and complex investigations.
           </p>
           <p>
             <strong>Legal 500 recognition - White-Collar Crime.</strong> Legal 500 currently lists Bogdan Lamatic in the Next Generation Partners category - White-Collar Crime, Romania. Experience in a criminal case does not only mean knowing the text of the law, but being able to identify quickly what matters procedurally and evidentially when time is limited.
