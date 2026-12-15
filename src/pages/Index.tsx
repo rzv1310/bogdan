@@ -867,7 +867,7 @@ const Index = () => {
         {/* Hero Section */}
         <section id="hero" className="bg-hero text-hero-foreground">
           <div className="mx-auto max-w-6xl px-4 md:px-6 pt-[30px] pb-16 md:pt-12 md:pb-[66px] grid md:grid-cols-2 gap-10 md:gap-12 items-center">
-            <div>
+            <div className="min-w-0">
               <h1 className="text-[26px] md:text-4xl font-semibold leading-tight tracking-tight mb-6 py-0 whitespace-pre-line">
                 {t.heroTitle}
               </h1>
@@ -888,16 +888,16 @@ const Index = () => {
                 <Legal500BadgeStrip />
                 <img src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp" alt="Portret avocat drept penal în costum, studio" title="Avocat drept penal Bucuresti Bogdan Lamatic" fetchPriority="high" className="w-[90%] h-auto rounded-lg shadow-md mx-auto" />
               </div>
-              <p className="mt-4 md:mt-8 text-center md:text-left md:mx-[24px] text-[18px] md:text-[22px] font-semibold leading-snug text-hero-foreground">Ai fost chemat la poliție, ești cercetat penal sau ai pe cineva apropiat reținut?</p>
-              <p className="mt-3 text-center md:text-left md:mx-[24px] text-base md:text-lg font-normal leading-relaxed text-hero-foreground/90">Te asist la audieri, percheziții și în fața instanțelor de judecată. Îți explic ce opțiuni ai, cum te pot ajuta și cât costă asistența juridică.</p>
-              <div className="mt-3 flex md:justify-start justify-center md:mx-[24px]">
-                <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună-mă la 0745 506 443" : "Call me now"}>
-                  <Button variant="static" size="lg" className="border border-hero-foreground w-[240px] h-[44px] gap-0 px-0 text-[17px] md:text-lg font-semibold tracking-[-0.01em] whitespace-nowrap">
+              <p className="mt-4 md:mt-8 text-center md:text-left text-[18px] md:text-[22px] font-semibold leading-snug text-hero-foreground">Ai fost chemat la poliție, ești cercetat penal sau ai pe cineva apropiat reținut?</p>
+              <p className="mt-3 text-center md:text-left text-base md:text-lg font-normal leading-relaxed text-hero-foreground/90">Te asist la audieri, percheziții și în fața instanțelor de judecată. Îți explic ce opțiuni ai, cum te pot ajuta și cât costă asistența juridică.</p>
+              <div className="mt-3 flex md:justify-start justify-center">
+                <a href="tel:+40745506443" aria-label={lang === "ro" ? "Sună-mă la 0745 506 443" : "Call me now"} className="block w-full max-w-[312px]">
+                  <Button variant="static" size="lg" className="border border-hero-foreground w-full h-[44px] justify-center gap-1.5 px-2 text-center text-[17px] md:text-lg font-semibold tracking-[-0.01em] whitespace-nowrap">
                     <Phone style={{ width: 14, height: 14 }} /> {t.callNow}
                   </Button>
                 </a>
               </div>
-              <p className="mt-3 mb-2 text-center md:text-left md:mx-[24px] text-sm font-normal text-hero-foreground/90">Prima discuție este gratuită și confidențială.</p>
+              <p className="mt-3 mb-2 text-center md:text-left text-sm font-normal text-hero-foreground/90">Prima discuție este gratuită și confidențială.</p>
             </div>
 
             <div className="hidden md:block relative md:order-2 md:max-w-[76.5%] md:ml-auto">
