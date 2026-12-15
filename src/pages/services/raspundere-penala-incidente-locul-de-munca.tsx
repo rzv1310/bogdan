@@ -2,14 +2,14 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 
 import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 export default function RaspunderePenalaMunca() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat accident de munca bucuresti, raspundere penala angajator, avocat protectia muncii, răspundere penală SSM, accident mortal de muncă",
     title: "Avocat accidente de muncă București și răspundere penală SSM | av. Bogdan Lamatic",
     description: "Asistență specializată în cauze penale privind accidentele de muncă și răspunderea penală pentru nerespectarea normelor de securitate.",
@@ -19,46 +19,6 @@ export default function RaspunderePenalaMunca() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" },
-              { "@type": "ListItem", position: 2, name: "Servicii", item: "https://avocatpenalbucuresti.ro/servicii" },
-              { "@type": "ListItem", position: 3, name: "Răspundere penală pentru incidente la locul de muncă", item: "https://avocatpenalbucuresti.ro/servicii/raspundere-penala-incidente-locul-de-munca" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Răspundere penală pentru incidente la locul de muncă",
-            description: "Asistență specializată în cauze penale privind accidentele de muncă și răspunderea penală pentru nerespectarea normelor de securitate.",
-            url: "https://avocatpenalbucuresti.ro/servicii/raspundere-penala-incidente-locul-de-munca",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["ro", "en"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">

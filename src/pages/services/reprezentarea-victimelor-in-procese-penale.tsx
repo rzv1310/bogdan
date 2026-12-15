@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone, Calculator } from "lucide-react";
@@ -11,7 +11,7 @@ import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function ReprezentareaVictimelor() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat victime infractiuni bucuresti, avocat parte civila, reprezentare victime proces penal, avocat parte vatamata, avocat despagubiri victime",
     canonical: "/servicii/reprezentarea-victimelor-in-procese-penale",
     alternates: { ro: "/servicii/reprezentarea-victimelor-in-procese-penale", en: "/en/services/victim-representation-in-criminal-cases", xDefault: "/servicii/reprezentarea-victimelor-in-procese-penale" },
@@ -23,117 +23,6 @@ export default function ReprezentareaVictimelor() {
 
   return (
     <>
-      {/* JSON-LD Structured Data */}
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Acasă",
-                    "item": "https://avocatpenalbucuresti.ro/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Servicii",
-                    "item": "https://avocatpenalbucuresti.ro/servicii"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Reprezentarea victimelor în procese penale",
-                    "item": "https://avocatpenalbucuresti.ro/servicii/reprezentarea-victimelor-in-procese-penale"
-                  }
-                ]
-              })
-            }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "LegalService",
-                "name": "Servicii avocat reprezentarea victimelor în procese penale",
-                "description": "Reprezentare victime în procese penale. Despăgubiri pentru accidente rutiere și vătămări corporale",
-                "url": "https://avocatpenalbucuresti.ro/servicii/reprezentarea-victimelor-in-procese-penale",
-                "areaServed": [
-                  {
-                    "@type": "Country",
-                    "name": "România"
-                  },
-                  {
-                    "@type": "Place",
-                    "name": "Uniunea Europeană"
-                  }
-                ],
-                "availableLanguage": ["ro", "en"],
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "Strada Colonel Stefan Stoika 22",
-                  "addressLocality": "București",
-                  "addressRegion": "Bucuresti",
-                  "postalCode": "012244",
-                  "addressCountry": "RO",
-                  "url": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-                },
-                "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-                "provider": {
-                  "@type": "Attorney",
-                  "name": "Bogdan Lamatic",
-                  "telephone": "+40745506443"
-                }
-              })
-            }}
-          />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "E obligatoriu să merg în proces penal pentru despăgubiri?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Nu neapărat. Pot cere despăgubiri în procesul penal ca parte civilă sau separat, pe civil - aleg strategia optimă pentru timp și rezultat."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Ce termen am pentru pretenții?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Termenele decurg din natura faptei (penal/civil) și din prescripțiile incidente; în accidente rutiere acționăm rapid și avizăm RCA fără întârzieri."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Ce înseamnă că „asigurătorul plătește”?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "La accidente rutiere, RCA acoperă prejudiciul dovedit al terților; asigurătorul are obligații clare de constatare și lichidare a daunelor."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Pot participa activ la urmărirea penală?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da. Ca persoană vătămată/parte civilă ai dreptul să consulți dosarul, să formulezi cereri și să pui întrebări martorilor/expertului (art. 81, 84-85 CPP)."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">

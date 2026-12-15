@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -11,7 +11,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function CoruptieSiFunctiePublica() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat coruptie bucuresti",
     canonical: "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
     alternates: { ro: "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice", en: "/en/services/corruption-and-public-office-offenses", xDefault: "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" },
@@ -23,113 +23,6 @@ export default function CoruptieSiFunctiePublica() {
 
   return (
     <>
-      {/* JSON-LD Structured Data */}
-      {(
-        <>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Acasă",
-                    "item": "https://avocatpenalbucuresti.ro/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Servicii",
-                    "item": "https://avocatpenalbucuresti.ro/servicii"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Infracțiuni de corupție și fapte legate de exercitarea funcției publice",
-                    "item": "https://avocatpenalbucuresti.ro/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice"
-                  }
-                ]
-              })
-            }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "LegalService",
-                "name": "Servicii avocat infracțiuni de corupție și fapte legate de exercitarea funcției publice",
-                "description": "Apărare în corupție și fapte de serviciu: mită, trafic de influență, abuz în serviciu, DNA",
-                "url": "https://avocatpenalbucuresti.ro/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
-                "areaServed": [
-                  {
-                    "@type": "Country",
-                    "name": "România"
-                  },
-                  {
-                    "@type": "Place",
-                    "name": "Uniunea Europeană"
-                  }
-                ],
-                "availableLanguage": ["ro", "en"],
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "Strada Colonel Stefan Stoika 22",
-                  "addressLocality": "București",
-                  "addressRegion": "Bucuresti",
-                  "postalCode": "012244",
-                  "addressCountry": "RO",
-                  "url": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-                },
-                "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-                "provider": {
-                  "@type": "Attorney",
-                  "name": "Bogdan Lamatic",
-                  "telephone": "+40745506443"
-                }
-              })
-            }}
-          />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Mi s-a propus o „atenție”. Ce fac?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Nu accepta. Dacă ai oferit bani sub presiune, discutăm imediat despre oportunitatea denunțului (art. 290 alin. 3)."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Dosarul meu e la DNA. Contează „valoarea”?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Competența poate depinde de natura faptei și criteriile din OUG 43/2002; verificăm exact situația ta."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Am o funcție de conducere într-o companie de stat. Mă afectează art. 308?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da, norma extinde aplicarea la persoane asimilate - analizăm atribuțiile concrete."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
-        </>
-      )}
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">

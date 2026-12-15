@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardHeader, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import GeminiButtonEffect from "@/components/ui/gemini-button-effect";
@@ -12,7 +12,7 @@ import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 export default function CriminalitateEconomica() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat criminalitate economica, avocat evaziune fiscala bucuresti, avocat frauda financiara",
     canonical: "/servicii/criminalitate-economica",
     alternates: { ro: "/servicii/criminalitate-economica", en: "/en/services/financial-crime", xDefault: "/servicii/criminalitate-economica" },
@@ -23,78 +23,6 @@ export default function CriminalitateEconomica() {
 
   return (
     <>
-      {/* JSON-LD Structured Data */}
-      {(
-        <>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Acasă",
-                    "item": "https://avocatpenalbucuresti.ro/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Servicii",
-                    "item": "https://avocatpenalbucuresti.ro/servicii"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Criminalitate economică",
-                    "item": "https://avocatpenalbucuresti.ro/servicii/criminalitate-economica"
-                  }
-                ]
-              })
-            }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "LegalService",
-                "name": "Servicii avocat criminalitate economică",
-                "description": "Asistență și reprezentare în cauze de criminalitate economică",
-                "url": "https://avocatpenalbucuresti.ro/servicii/criminalitate-economica",
-                "areaServed": [
-                  {
-                    "@type": "Country",
-                    "name": "România"
-                  },
-                  {
-                    "@type": "Place",
-                    "name": "Uniunea Europeană"
-                  }
-                ],
-                "availableLanguage": ["ro", "en"],
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "Strada Colonel Stefan Stoika 22",
-                  "addressLocality": "București",
-                  "addressRegion": "Bucuresti",
-                  "postalCode": "012244",
-                  "addressCountry": "RO",
-                  "url": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-                },
-                "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-                "provider": {
-                  "@type": "Attorney",
-                  "name": "Bogdan Lamatic",
-                  "telephone": "+40745506443"
-                }
-              })
-            }}
-          />
-        </>
-      )}
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">

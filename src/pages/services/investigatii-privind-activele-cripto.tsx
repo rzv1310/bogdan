@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -35,7 +35,7 @@ export default function InvestigatiiCripto() {
       setPdfLoading(false);
     }
   };
-  useSEO({
+  useServiceSEO({
     keywords: "avocat crypto, avocat criptomonede, investigatii blockchain",
     canonical: "/servicii/investigatii-privind-activele-cripto",
     alternates: { ro: "/servicii/investigatii-privind-activele-cripto", en: "/en/services/crypto-asset-investigations", xDefault: "/servicii/investigatii-privind-activele-cripto" },
@@ -47,113 +47,6 @@ export default function InvestigatiiCripto() {
 
   return (
     <>
-      {/* JSON-LD Structured Data */}
-      {(
-        <>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Acasă",
-                    "item": "https://avocatpenalbucuresti.ro/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Servicii",
-                    "item": "https://avocatpenalbucuresti.ro/servicii"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Investigații privind activele cripto",
-                    "item": "https://avocatpenalbucuresti.ro/servicii/investigatii-privind-activele-cripto"
-                  }
-                ]
-              })
-            }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "LegalService",
-                "name": "Servicii avocat investigații privind activele cripto",
-                "description": "Investigații criptoactive și blockchain: fraudă, cybercrime, AML, MiCA/TFR, fiscalitate",
-                "url": "https://avocatpenalbucuresti.ro/servicii/investigatii-privind-activele-cripto",
-                "areaServed": [
-                  {
-                    "@type": "Country",
-                    "name": "România"
-                  },
-                  {
-                    "@type": "Place",
-                    "name": "Uniunea Europeană"
-                  }
-                ],
-                "availableLanguage": ["ro", "en"],
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "Strada Colonel Stefan Stoika 22",
-                  "addressLocality": "București",
-                  "addressRegion": "Bucuresti",
-                  "postalCode": "012244",
-                  "addressCountry": "RO",
-                  "url": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-                },
-                "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-                "provider": {
-                  "@type": "Attorney",
-                  "name": "Bogdan Lamatic",
-                  "telephone": "+40745506443"
-                }
-              })
-            }}
-          />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Este „crypto” legal în România?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da, nu este mijloc legal de plată, dar deținerea/tranzacționarea sunt permise; se aplică MiCA/TFR, Legea 129/2019, Codul penal și Codul fiscal; autoritățile (BNR/ASF/ONPCSB/ANAF) au roluri distincte."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Mă poate ajuta un avocat să recuperez fonduri?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da-acționez simultan pe penal (plângere, măsuri asiguratorii) și civil (pretenții), folosesc cereri către exchange-uri, chain analytics și cooperare internațională (e-CODEX/e-EDES)."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Sunt antreprenor crypto-ce trebuie să fac „ieri”?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Faceți gap-assessment MiCA/TFR, KYC pe risc, verificare sancțiuni, proceduri incident-response, training personal, și pregătirea documentației pentru autorizații/înregistrări. ASF a indicat necesitatea cadrului național de competențe."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
-        </>
-      )}
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <header className="mb-6">
       <div className="flex flex-col">

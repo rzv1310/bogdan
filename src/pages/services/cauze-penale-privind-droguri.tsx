@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader as TableHeaderUI, TableRow } from "@/components/ui/table";
@@ -12,99 +12,11 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function CauzeDroguri() {
-  const SITE = "https://avocatpenalbucuresti.ro";
-  const pageUrl = `${SITE}/servicii/cauze-penale-privind-droguri`;
   const pageTitle = "Avocat Trafic Droguri București - Bogdan Lamatic";
   const pageDescription =
     "Apărare profesionistă în dosare DIICOT de trafic de droguri. Avocat Bogdan Lamatic, București - 19 ani experiență în drept penal.";
 
-  const faqData = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Ce pedepse există pentru traficul de droguri în România?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text:
-            "În funcție de tipul substanței, pedepsele sunt între 2 și 7 ani pentru droguri de risc și între 7 și 15 ani pentru droguri de mare risc, conform Legii nr. 143/2000.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Pot scăpa de închisoare dacă am asupra mea o cantitate mică?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text:
-            "Dacă se dovedește că este pentru consum propriu, instanța poate dispune pedepse mai mici sau măsuri alternative.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Ce trebuie să fac dacă DIICOT mă cheamă la audieri?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Contactează imediat avocatul și nu oferi declarații fără consultanță juridică.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Care sunt cele mai comune droguri în dosarele DIICOT?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text:
-            "Canabis, ecstasy și amfetamine la droguri de risc, iar cocaina, heroina și LSD la droguri de mare risc.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Cât durează un proces de trafic de droguri?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text:
-            "Durata poate varia de la câteva luni la câțiva ani, în funcție de complexitatea probelor și de etapele procedurale.",
-        },
-      },
-    ],
-  };
-
-  const legalServiceData = {
-    "@context": "https://schema.org",
-    "@type": "LegalService",
-    name: pageTitle,
-    description: pageDescription,
-    url: pageUrl,
-    areaServed: "București, România",
-    telephone: "+40745506443",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Strada Colonel Stefan Stoika 22",
-      addressLocality: "București",
-      addressRegion: "Bucuresti",
-      postalCode: "012244",
-      addressCountry: "RO",
-      url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-    },
-    hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-    founder: {
-      "@type": "Person",
-      name: "Bogdan Lamatic",
-    },
-    sameAs: ["mailto:contact@avocatpenalbucuresti.ro"],
-  };
-
-  const breadcrumbData = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Acasă", item: `${SITE}/` },
-      { "@type": "ListItem", position: 2, name: "Servicii", item: "https://avocatpenalbucuresti.ro/servicii" },
-      { "@type": "ListItem", position: 3, name: "Cauze penale privind droguri", item: pageUrl },
-    ],
-  };
-
-  useSEO({
+  useServiceSEO({
     keywords: "avocat trafic droguri bucuresti, avocat droguri bucuresti, trafic droguri DIICOT, droguri de mare risc",
     canonical: "/servicii/cauze-penale-privind-droguri",
     alternates: {
@@ -115,7 +27,6 @@ export default function CauzeDroguri() {
     locale: "ro_RO",
     title: pageTitle,
     description: pageDescription,
-    schemas: [breadcrumbData, legalServiceData, faqData],
   });
 
   return (

@@ -1,5 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
@@ -77,7 +77,7 @@ const FAQ = [
 
 
 export default function Malpraxis() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat malpraxis medical bucuresti",
     canonical: "/servicii/neglijenta-profesionala-si-malpraxis",
     alternates: { ro: "/servicii/neglijenta-profesionala-si-malpraxis", en: "/en/services/professional-negligence-and-malpractice", xDefault: "/servicii/neglijenta-profesionala-si-malpraxis" },
@@ -89,64 +89,6 @@ export default function Malpraxis() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" },
-              { "@type": "ListItem", position: 2, name: "Servicii", item: "https://avocatpenalbucuresti.ro/servicii" },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: "Neglijență profesională și malpraxis",
-                item: "https://avocatpenalbucuresti.ro/servicii/neglijenta-profesionala-si-malpraxis",
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Avocat Malpraxis Medical București - Bogdan Lamatic",
-            description: "Avocat malpraxis medical în București. Evaluare rapidă, strategie integrată civil & penal. Suna acum!",
-            url: "https://avocatpenalbucuresti.ro/servicii/neglijenta-profesionala-si-malpraxis",
-            areaServed: [{ "@type": "Country", name: "România" }, { "@type": "Place", name: "Uniunea Europeană" }],
-            availableLanguage: ["ro", "en"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Attorney", name: "Bogdan Lamatic", telephone: "+40745506443" },
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: FAQ.map((item) => ({
-              "@type": "Question",
-              name: item.q,
-              acceptedAnswer: { "@type": "Answer", text: item.a },
-            })),
-          }),
-        }}
-      />
 
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">

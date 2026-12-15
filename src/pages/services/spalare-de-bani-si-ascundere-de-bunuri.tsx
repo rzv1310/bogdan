@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { CTA_CLASS } from "@/lib/cta";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Phone, Mail } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
 
@@ -23,7 +23,7 @@ function CallCta({ label = "Sună-mă acum!" }: { label?: string }) {
 }
 
 export default function SpalareDeBani() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat spalare de bani bucuresti, dosar spalare bani, ascundere bunuri, avocat confiscare bunuri",
     title: "Infracțiune spălare de bani | Ascundere de bunuri - avocat Bogdan Lamatic, București",
     description: "Apărare în dosare de spălare de bani și ascundere de bunuri.",
@@ -36,81 +36,6 @@ export default function SpalareDeBani() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" },
-            { "@type": "ListItem", position: 2, name: "Servicii", item: "https://avocatpenalbucuresti.ro/servicii" },
-            { "@type": "ListItem", position: 3, name: "Spălare de bani și ascundere de bunuri", item: "https://avocatpenalbucuresti.ro/servicii/spalare-de-bani-si-ascundere-de-bunuri" },
-          ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Apărare în dosare de spălare de bani și ascundere de bunuri",
-            description: "Apărare în dosare de spălare de bani și ascundere de bunuri.",
-            url: "https://avocatpenalbucuresti.ro/servicii/spalare-de-bani-si-ascundere-de-bunuri",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["ro", "en"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Trebuie să existe o condamnare pentru fapta‑sursă?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Nu neapărat. E suficient să se dovedească faptul că bunurile provin dintr‑o infracțiune și că inculpatul cunoștea această proveniență. (referință)"
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Autorul faptei‑sursă poate fi acuzat și de spălare a banilor?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da. Pentru art. 49 lit. a) și b) nu se cere ca făptuitorul să fie diferit; pentru lit. c) este necesar un terț."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Se pot ridica sechestrul și poprirea dacă paralizează activitatea?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da. Instanța trebuie să respecte principiul proporționalității; potrivit modificărilor din 2025, măsurile pot fi contestate și restrânse dacă afectează disproporționat activitatea economică."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
 
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-4">

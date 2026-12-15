@@ -4,7 +4,9 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Phone } from "lucide-react";
+import { useMemo } from "react";
 import { useSEO } from "@/hooks/useSEO";
+import { serviceGraph } from "@/lib/schema-servicii";
 import { servedAreasSchema } from "@/lib/areaServed";
 import RelatedServices from "@/components/RelatedServices";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
@@ -188,6 +190,13 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
 
 
 
+  // Romanian service pages publish only the graph built by schema-servicii.
+  const roServiceSchemas = useMemo(() => {
+    if (isEn) return null;
+    const graph = serviceGraph(data.path, { title: data.title, description: data.description });
+    return graph ? [graph] : [];
+  }, [isEn, data.path, data.title, data.description]);
+
   useSEO({
     canonical: data.path,
     locale: isEn ? "en_GB" : "ro_RO",
@@ -200,7 +209,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
       xDefault: data.roPath,
     },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
-    schemas: [
+    schemas: roServiceSchemas ?? [
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",

@@ -71,6 +71,8 @@ const REQUIRED_SOCIAL = [
 
 /** Service pages must carry BreadcrumbList + LegalService (+ FAQPage where a FAQ exists). */
 const isServiceRoute = (route) => route.startsWith("/servicii/") || route.startsWith("/en/services/");
+/** /servicii and the Romanian service pages publish only the src/lib/schema-servicii.ts graph. */
+const isRoServiceGraphRoute = (route) => route === "/servicii" || route.startsWith("/servicii/");
 
 function validateBreadcrumb(route, node) {
   const items = node.itemListElement;
@@ -99,7 +101,7 @@ function validateLegalService(route, node) {
   if (keys.length === 1 && keys[0] === "@id") return;
 
   if (!node.name) err(route, "LegalService has no name");
-  if (!node.description && !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route)) {
+  if (!node.description && !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route) && !isRoServiceGraphRoute(route)) {
     err(route, "LegalService has no description");
   }
   if (!node.url) err(route, "LegalService has no url");
@@ -283,6 +285,64 @@ async function validateSuppliedSchema(route, html) {
   }
 }
 
+/**
+ * Romanian service routes: exactly one managed JSON-LD script holding the
+ * schema-servicii graph for this URL, no FAQPage, no leftovers from old schemas.
+ * On /servicii the ItemList must list exactly the prerendered /servicii/* pages,
+ * so adding or renaming a page without updating the module fails the build.
+ */
+function validateServiceGraph(route, html) {
+  if (!isRoServiceGraphRoute(route)) return;
+  const scripts = [
+    ...html.matchAll(/<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) err(route, "service JSON-LD is not the managed head script");
+  if (html.indexOf(scripts[0][0]) > html.indexOf("</head>")) err(route, "service JSON-LD is not inside <head>");
+  let graph;
+  try {
+    graph = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"))["@graph"];
+  } catch (error) {
+    err(route, `service JSON-LD does not parse (${error.message})`);
+    return;
+  }
+  if (!Array.isArray(graph)) {
+    err(route, "service JSON-LD has no @graph");
+    return;
+  }
+  const url = SITE_ORIGIN + route;
+  const isIndex = route === "/servicii";
+  const expected = [
+    [isIndex ? "CollectionPage" : "WebPage", `${url}#webpage`],
+    [isIndex ? "ItemList" : "Service", isIndex ? `${url}#lista-servicii` : `${url}#service`],
+    ["BreadcrumbList", `${url}#breadcrumb`],
+    ["WebSite", `${SITE_ORIGIN}/#website`],
+    ["LegalService", `${SITE_ORIGIN}/#legalservice`],
+    ["Person", `${SITE_ORIGIN}/despre-mine#person`],
+  ];
+  const actual = graph.map((node) => `${node?.["@type"]} ${node?.["@id"]}`);
+  const wanted = expected.map(([type, id]) => `${type} ${id}`);
+  if (actual.length !== wanted.length || wanted.some((entry, index) => actual[index] !== entry)) {
+    err(route, `service @graph must be exactly [${wanted.join(", ")}] (found [${actual.join(", ")}])`);
+    return;
+  }
+  const page = graph[0];
+  if (page.url !== url) err(route, `service WebPage url is ${page.url}, expected ${url}`);
+  if (page.mainEntity?.["@id"] !== expected[1][1]) err(route, "service WebPage mainEntity does not point at the page entity");
+  if (isIndex) {
+    const listed = (graph[1].itemListElement ?? []).map((entry) => entry?.item?.url).sort();
+    const prerendered = ROUTES.filter((r) => r.startsWith("/servicii/")).map((r) => SITE_ORIGIN + r).sort();
+    if (graph[1].numberOfItems !== listed.length) err(route, "ItemList numberOfItems differs from its entries");
+    const missing = prerendered.filter((item) => !listed.includes(item));
+    const extra = listed.filter((item) => !prerendered.includes(item));
+    if (missing.length) err(route, `schema-servicii.ts is missing service pages: ${missing.join(", ")}`);
+    if (extra.length) err(route, `schema-servicii.ts lists pages that do not exist: ${extra.join(", ")}`);
+  }
+}
+
 function collectJsonLd(route, html) {
   validateGraphShape(route, html);
 
@@ -319,7 +379,7 @@ function collectJsonLd(route, html) {
     seen.add(type);
   }
 
-  if (isServiceRoute(route)) {
+  if (isServiceRoute(route) && !isRoServiceGraphRoute(route)) {
     const flat = types.flatMap((type) => type.split(","));
     for (const required of ["BreadcrumbList", "LegalService"]) {
       if (!flat.includes(required)) err(route, `service page is missing ${required} JSON-LD`);
@@ -444,6 +504,7 @@ async function main() {
     ].map((m) => ({ hreflang: m[1], href: m[2] }));
 
     await validateSuppliedSchema(route, html);
+    validateServiceGraph(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);
     pages.set(route, { alternates, html });

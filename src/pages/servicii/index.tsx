@@ -1,17 +1,15 @@
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Button } from "@/components/ui/button";
 import { GlowCard } from "@/components/ui/spotlight-card";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Link } from "react-router-dom";
 import { Phone, ArrowRight } from "lucide-react";
-import { servedAreasSchema } from "@/lib/areaServed";
 import { roServiceGroups } from "@/lib/serviceGroups";
 import { CTA_CLASS } from "@/lib/cta";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 
-const PAGE_URL = "https://avocatpenalbucuresti.ro/servicii";
 const TITLE = "Servicii avocat penal București - av. Bogdan Lamatic";
 const DESCRIPTION =
   "Servicii de avocat penal în București: urmărire penală, măsuri preventive, criminalitate economică, corupție, spălare de bani, crypto, droguri, infracțiuni rutiere, malpraxis, accidente de muncă și reprezentarea victimelor.";
@@ -48,18 +46,7 @@ export default function ServiciiPage() {
     .map((group) => ({ ...group, cards: group.cards.filter((card) => MAIN_SERVICE_PATHS.has(card.to)) }))
     .filter((group) => group.cards.length > 0);
 
-  const allServiceItems = filteredGroups.flatMap((group, groupIndex) =>
-    group.cards.map((card, cardIndex) => ({
-      "@type": "ListItem",
-      position: groupIndex * 10 + cardIndex + 1,
-      name: card.title,
-      description: card.description,
-      url: `https://avocatpenalbucuresti.ro${card.to}`,
-      item: { "@type": "LegalService", name: card.title, url: `https://avocatpenalbucuresti.ro${card.to}` },
-    }))
-  );
-
-  useSEO({
+  useServiceSEO({
     canonical: "/servicii",
     locale: "ro_RO",
     title: TITLE,
@@ -67,52 +54,6 @@ export default function ServiciiPage() {
     keywords: "servicii avocat penal",
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
     alternates: { ro: "/servicii", en: "/en/services", xDefault: "/servicii" },
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" },
-          { "@type": "ListItem", position: 2, name: "Servicii", item: PAGE_URL },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: TITLE,
-        description: DESCRIPTION,
-        url: PAGE_URL,
-        mainEntity: {
-          "@type": "ItemList",
-          itemListElement: allServiceItems,
-        },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        name: "Avocat penal București - Bogdan Lamatic",
-        description: DESCRIPTION,
-        url: PAGE_URL,
-        areaServed: servedAreasSchema,
-        availableLanguage: ["ro", "en"],
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Strada Colonel Stefan Stoika 22",
-          addressLocality: "București",
-          addressRegion: "București",
-          postalCode: "012244",
-          addressCountry: "RO",
-        },
-        hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-        telephone: "+40745506443",
-        email: "contact@avocatpenalbucuresti.ro",
-        provider: {
-          "@type": "Attorney",
-          name: "Bogdan Lamatic",
-          telephone: "+40745506443",
-        },
-      },
-    ],
   });
 
   return (

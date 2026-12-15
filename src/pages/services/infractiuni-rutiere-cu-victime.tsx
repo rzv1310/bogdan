@@ -1,6 +1,6 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -12,7 +12,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function InfractiuniRutiere() {
-  useSEO({
+  useServiceSEO({
     keywords: "avocat infractiuni rutiere bucuresti",
     canonical: "/servicii/infractiuni-rutiere-cu-victime",
     alternates: { ro: "/servicii/infractiuni-rutiere-cu-victime", en: "/en/services/road-traffic-offenses", xDefault: "/servicii/infractiuni-rutiere-cu-victime" },
@@ -24,113 +24,6 @@ export default function InfractiuniRutiere() {
 
   return (
     <>
-      {/* JSON-LD Structured Data */}
-      {(
-        <>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                  {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Acasă",
-                    "item": "https://avocatpenalbucuresti.ro/"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Servicii",
-                    "item": "https://avocatpenalbucuresti.ro/servicii"
-                  },
-                  {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Infracțiuni rutiere cu / fără victime",
-                    "item": "https://avocatpenalbucuresti.ro/servicii/infractiuni-rutiere-cu-victime"
-                  }
-                ]
-              })
-            }}
-          />
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                "@context": "https://schema.org",
-                "@type": "LegalService",
-                "name": "Servicii avocat infracțiuni rutiere cu / fără victime",
-                "description": "Apărare în infracțiuni rutiere (alcool/droguri, fără permis, părăsire loc). Accidente cu/fără victime",
-                "url": "https://avocatpenalbucuresti.ro/servicii/infractiuni-rutiere-cu-victime",
-                "areaServed": [
-                  {
-                    "@type": "Country",
-                    "name": "România"
-                  },
-                  {
-                    "@type": "Place",
-                    "name": "Uniunea Europeană"
-                  }
-                ],
-                "availableLanguage": ["ro", "en"],
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "Strada Colonel Stefan Stoika 22",
-                  "addressLocality": "București",
-                  "addressRegion": "Bucuresti",
-                  "postalCode": "012244",
-                  "addressCountry": "RO",
-                  "url": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-                },
-                "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-                "provider": {
-                  "@type": "Attorney",
-                  "name": "Bogdan Lamatic",
-                  "telephone": "+40745506443"
-                }
-              })
-            }}
-          />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "0,80 g/l în sânge e întotdeauna penal?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Da, peste prag e art. 336 alin. (1); sub prag discutăm contravențional (Codul rutier). În cazul drogurilor, contează influența/substanța depistată. (Portal Legislativ)"
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Dacă refuz recoltarea?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "E faptă separată (art. 337), chiar dacă alcoolemia ar fi ieșit sub prag. (Portal Legislativ)"
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Când nu e infracțiune părăsirea locului?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Legea prevede situații limitate (ex. transportul răniților cu reîntoarcere imediată). (Portal Legislativ)"
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
-        </>
-      )}
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">

@@ -9,30 +9,24 @@ export const NAP = {
   addressCountry: "RO",
 };
 
-/** Supplied schema NAP, limited to the three Romanian routes replaced in this stage. */
-const ROUTE_NAP = {
-  "/": {
-    ...NAP,
-    businessName: "Cabinet Avocat Bogdan Lamatic",
-    streetAddress: "Strada Colonel Ștefan Stoika 22",
-  },
-  "/despre-mine": {
-    ...NAP,
-    businessName: "Cabinet Avocat Bogdan Lamatic",
-    streetAddress: "Strada Colonel Ștefan Stoika 22",
-  },
-  "/contact": {
-    ...NAP,
-    businessName: "Cabinet Avocat Bogdan Lamatic",
-    streetAddress: "Strada Colonel Ștefan Stoika 22",
-  },
+/**
+ * NAP of the user-supplied schemas: Romanian homepage, About, Contact, /servicii
+ * and every /servicii/* page. All other pages keep the global NAP above.
+ */
+const SUPPLIED_NAP = {
+  ...NAP,
+  businessName: "Cabinet Avocat Bogdan Lamatic",
+  streetAddress: "Strada Colonel Ștefan Stoika 22",
 };
+const SUPPLIED_ROUTES = new Set(["/", "/despre-mine", "/contact", "/servicii"]);
+const napFor = (route) =>
+  SUPPLIED_ROUTES.has(route) || String(route).startsWith("/servicii/") ? SUPPLIED_NAP : NAP;
 
 const types = (node) => (Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]]);
 
 /** Walks a parsed JSON-LD payload and returns NAP mismatch messages. */
 export function checkNap(payload, route) {
-  const nap = ROUTE_NAP[route] ?? NAP;
+  const nap = napFor(route);
   const problems = [];
   const walk = (node, where, parentKey) => {
     if (Array.isArray(node)) return node.forEach((n, i) => walk(n, `${where}[${i}]`, parentKey));
