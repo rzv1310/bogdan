@@ -189,19 +189,19 @@ const faqData = [
   },
   {
     question: "3. Aveți experiență în cauze penale legate de droguri?",
-    answer: "Da, am reprezentat clienți în cauze variate - de la infracțiuni economice, la infracțiuni contra persoanei sau trafic de droguri - cu rezultate favorabile."
+    answer: "Da, am reprezentat clienți în cauze variate, de la infracțiuni economice și infracțiuni contra persoanei până la dosare penale privind drogurile, cu rezultate favorabile."
   },
   {
     question: "4. Cât durează un proces penal?",
-    answer: "Poate varia de la câteva luni la câțiva ani, în funcție de complexitatea cazului și etapele procesuale. Voi face tot posibilul să accelerez procedura în limitele legii. Sunați-mă la +40 745 506 443 pentru o consultație gratuită."
+    answer: "Poate varia de la câteva luni la câțiva ani, în funcție de complexitatea cazului și etapele procesuale. Voi face tot posibilul să accelerez procedura în limitele legii."
   },
   {
     question: "5. Care sunt drepturile mele ca suspect sau inculpat?",
-    answer: "Aveți dreptul la avocat, la informarea corectă asupra acuzațiilor, la consultarea dosarului și la un proces echitabil. Le voi explica detaliat în raport cu cazul dvs. Telefon +40 745 506 443"
+    answer: "Aveți dreptul la avocat, la informarea corectă asupra acuzațiilor, la consultarea dosarului și la un proces echitabil. Vă explic detaliat drepturile din urmărirea penală, în raport cu cazul dvs."
   },
   {
     question: "6. Vă ocupați personal de dosarul meu, de la audieri până în instanță?",
-    answer: "Da, mă ocup personal de dosarul dumneavoastră. Vă asist la audieri în fața organelor de urmărire penală și vă reprezint în instanță. Dacă este nevoie, colaborez și cu alți avocați de încredere, dar eu rămân avocatul dumneavoastră de contact."
+    answer: "Da, mă ocup personal de dosarul dumneavoastră. Vă ofer asistență la audieri în fața organelor de urmărire penală și vă reprezint în instanță. Dacă este nevoie, colaborez și cu alți avocați de încredere, dar eu rămân avocatul dumneavoastră de contact."
   },
   {
     question: "7. Ce opțiuni am dacă hotărârea instanței nu îmi este favorabilă?",
@@ -217,11 +217,11 @@ const faqData = [
   },
   {
     question: "10. Pot evita cazierul judiciar dacă îmi recunosc vina?",
-    answer: "În anumite situații, legea permite aplicarea unor pedepse fără înscriere în cazier (ex. renunțarea la urmărirea penală, amenda administrativă, renunțarea la aplicarea pedepsei). Fiecare caz se analizează individual. Sunați-ma la +40 745 506 443"
+    answer: "În anumite situații, legea permite aplicarea unor pedepse fără înscriere în cazier (ex. renunțarea la urmărirea penală, amenda administrativă, renunțarea la aplicarea pedepsei). Fiecare caz se analizează individual."
   },
   {
     question: "11. Ce alte drepturi am în cazul reținerii de către poliție, în afara de apărare penală din oficiu ?",
-    answer: "Aveți dreptul să fiți informat asupra motivelor, să beneficiați de avocat ales sau din oficiu, să cereți un interpret dacă nu vorbiți româna și să primiți asistență medicală dacă este nevoie. Mă puteți suna începând cu ora 6 dimineața. Telefon +40 745 506 443"
+    answer: "La reținerea pentru 24 de ore, aveți dreptul să fiți informat asupra motivelor, să beneficiați de avocat ales sau din oficiu, să cereți un interpret dacă nu vorbiți româna și să primiți asistență medicală dacă este nevoie. Mă puteți suna începând cu ora 6 dimineața. Telefon +40 745 506 443"
   },
   {
     question: "12. Ce este eliberarea condiționată și pot beneficia de ea?",
@@ -229,7 +229,7 @@ const faqData = [
   },
   {
     question: "13. Cât timp poate dura o anchetă penală?",
-    answer: "Durata depinde de complexitatea cazului și de numărul probelor, însă legea nu prevede termene maxime pentru fiecare etapă. Sunați-mă la +40 745 506 443"
+    answer: "Durata depinde de complexitatea cazului și de numărul probelor, însă legea nu prevede termene maxime pentru fiecare etapă."
   },
   {
     question: "14. Pot refuza să dau declarații împotriva mea?",
@@ -241,35 +241,35 @@ const faqData = [
   },
   {
     question: "16. Am fost prins conducând sub influența alcoolului. Ce risc?",
-    answer: "În funcție de alcoolemie, fapta poate fi contravenție sau infracțiune. Pentru conducere sub influența alcoolului se poate ajunge la dosar penal, suspendarea permisului și chiar pedeapsă cu închisoarea. Apărarea corectă poate reduce sancțiunea. Sunați-mă la +40 745 506 443"
+    answer: "În funcție de alcoolemie, fapta poate fi contravenție sau infracțiune. Pentru conducerea sub efectul alcoolului se poate ajunge la dosar penal, suspendarea permisului și chiar pedeapsă cu închisoarea. Apărarea corectă poate reduce sancțiunea."
   },
   {
     question: "17. Poliția a găsit droguri asupra mea, dar erau pentru consum propriu. Ce urmează?",
-    answer: "Deținerea de droguri pentru consum este infracțiune. În anumite condiții, se poate obține renunțarea la urmărirea penală sau suspendarea pedepsei. Este important să aveți avocat încă din prima fază. Sunați-mă la +40 745 506 443"
+    answer: "Potrivit legii, deținerea drogurilor pentru consum propriu este infracțiune. În anumite condiții, se poate obține renunțarea la urmărirea penală sau suspendarea pedepsei. Este important să aveți avocat încă din prima fază."
   },
   {
     question: "18. Am fost acuzat de furt, dar nu există probe clare. Cum mă pot apăra?",
-    answer: "Lipsa probelor suficiente sau probe obținute ilegal pot duce la clasarea dosarului sau la achitare. Vom analiza actele dosarului și vom formula apărările necesare. Telefon +40 745 506 443"
+    answer: "Lipsa probelor suficiente sau probe obținute ilegal pot duce la clasarea dosarului sau la achitare. Vom analiza actele dosarului și vom formula apărările necesare."
   },
   {
     question: "19. Ce se întâmplă dacă refuz testul de alcoolemie sau de droguri?",
-    answer: "Refuzul testării este infracțiune distinctă și atrage dosar penal. Este mai grav decât un rezultat pozitiv, de aceea e important să cereți imediat asistență juridică. Sunați-mă la +40 745 506 443"
+    answer: "Potrivit legii, refuzul prelevării probelor biologice este infracțiune distinctă și atrage dosar penal. Este mai grav decât un rezultat pozitiv, de aceea e important să cereți imediat asistență juridică."
   },
   {
     question: "20. Sunt suspect de violență domestică. Care sunt consecințele?",
-    answer: "Violența domestică este infracțiune, iar pe lângă pedeapsă se pot dispune ordine de protecție. Voi construi apărarea luând în calcul declarațiile martorilor, probele și circumstanțele. Telefon +40 745 506 443"
+    answer: "Fapta de violență domestică este infracțiune, iar pe lângă pedeapsă se pot dispune ordine de protecție. Voi construi apărarea luând în calcul declarațiile martorilor, probele și circumstanțele."
   },
   {
     question: "21. Am primit citație ca martor într-un dosar penal. Pot să nu merg?",
-    answer: "Nu. Prezența este obligatorie. Refuzul poate atrage amendă sau chiar aducerea cu mandat. Totuși, aveți dreptul la a fi asistat de un avocat ales și aveți dreptul să refuzați să vă autoincriminați."
+    answer: "Nu. La audierea la poliție, prezența este obligatorie. Refuzul poate atrage amendă sau chiar aducerea cu mandat. Totuși, aveți dreptul la a fi asistat de un avocat ales și aveți dreptul să refuzați să vă autoincriminați."
   },
   {
     question: "22. Ce fac dacă sunt acuzat pe nedrept?",
-    answer: "Contactați imediat un avocat. Sunați-mă la +40 745 506 443 Vom contesta probele, vom aduce martori și expertize independente, iar în unele cazuri putem formula plângere pentru denunț calomnios."
+    answer: "Contactați imediat un avocat. Vom contesta probele, vom aduce martori și expertize independente, iar în unele cazuri putem formula plângere pentru denunț calomnios."
   },
   {
     question: "23. Pot fi reținut mai mult de 24 de ore de poliție?",
-    answer: "Reținerea nu poate depăși 24 de ore. Prelungirea se face prin arestare preventivă dispusă de judecător, pentru care se impune apărare în fața instanței."
+    answer: "Reținerea nu poate depăși 24 de ore. Prelungirea se face prin măsura arestării preventive dispusă de judecător, pentru care se impune apărare în fața instanței."
   },
   {
     question: "24. Ce înseamnă acord de recunoaștere a vinovăției?",
@@ -279,6 +279,19 @@ const faqData = [
     question: "25. De ce e importantă colaborarea cu un avocat în București, mai ales cu un avocat specializat exclusiv în materie penală?",
     answer: "Dacă dosarul dumneavoastră se desfășoară în București, un avocat local vă poate însoți la audieri și vă poate reprezenta în fața instanței. Un avocat care se ocupă exclusiv de dosare penale lucrează zi de zi cu problemele care vă preocupă încă de la prima citație. În ce calitate sunteți chemat? Ce presupune audierea? Cum vă pregătiți?\n\nVă explic ce drepturi aveți înainte de a da o declarație. Dacă sunteți acuzat, analizez probele împreună cu dumneavoastră și stabilim cum vă pregătim apărarea. Pentru o primă consultație gratuită și confidențială, sunați-mă la +40 745 506 443."
   }
+];
+
+const faqInternalLinks = [
+  { anchor: "dosare penale privind drogurile", to: "/servicii/cauze-penale-privind-droguri" },
+  { anchor: "drepturile din urmărirea penală", to: "/servicii/urmarire-penala" },
+  { anchor: "asistență la audieri", to: "/servicii/audiere-politie-parchet" },
+  { anchor: "reținerea pentru 24 de ore", to: "/servicii/retinere-24-ore" },
+  { anchor: "conducerea sub efectul alcoolului", to: "/servicii/alcool-la-volan" },
+  { anchor: "deținerea drogurilor pentru consum propriu", to: "/servicii/detinere-droguri-consum-propriu" },
+  { anchor: "refuzul prelevării probelor biologice", to: "/servicii/refuz-prelevare-probe-biologice" },
+  { anchor: "violență domestică", to: "/servicii/violenta-domestica" },
+  { anchor: "audierea la poliție", to: "/servicii/audiere-politie-parchet" },
+  { anchor: "măsura arestării preventive", to: "/servicii/arest-preventiv" },
 ];
 
 // Utility function to render text with clickable phone numbers and URLs
@@ -294,11 +307,15 @@ const renderTextWithLinks = (text: string) => {
   // Internal link to the About page
   processedText = processedText.replace(/pagina Despre mine/g, 'pagina ||ABOUT||Despre mine||ABOUT||');
 
+  faqInternalLinks.forEach(({ anchor, to }) => {
+    processedText = processedText.replace(anchor, `||INTERNAL||${to}::${anchor}||INTERNAL||`);
+  });
+
   // Handle line breaks
   processedText = processedText.replace(/\n/g, '||BR||');
   
   // Split by all markers and process
-  const parts = processedText.split(/(\|\|(?:URL|PHONE|PHONE2|ABOUT)\|\|[^|]+\|\|(?:URL|PHONE|PHONE2|ABOUT)\|\||\|\|BR\|\|)/);
+  const parts = processedText.split(/(\|\|(?:URL|PHONE|PHONE2|ABOUT|INTERNAL)\|\|[^|]+\|\|(?:URL|PHONE|PHONE2|ABOUT|INTERNAL)\|\||\|\|BR\|\|)/);
   
   return parts.map((part, index) => {
     if (part.startsWith('||URL||') && part.endsWith('||URL||')) {
@@ -335,6 +352,13 @@ const renderTextWithLinks = (text: string) => {
         >
           {phone}
         </a>
+      );
+    } else if (part.startsWith('||INTERNAL||') && part.endsWith('||INTERNAL||')) {
+      const [to, anchor] = part.slice(12, -12).split('::');
+      return (
+        <Link key={index} to={to} className="underline hover:no-underline text-primary">
+          {anchor}
+        </Link>
       );
     } else if (part.startsWith('||ABOUT||') && part.endsWith('||ABOUT||')) {
       return (
@@ -676,7 +700,7 @@ const Index = () => {
                 "name": "Aveți experiență în cauze penale legate de droguri?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Da, am reprezentat clienți în cauze variate - de la infracțiuni economice, la infracțiuni contra persoanei sau trafic de droguri - cu rezultate favorabile."
+                  "text": "Da, am reprezentat clienți în cauze variate, de la infracțiuni economice și infracțiuni contra persoanei până la dosare penale privind drogurile, cu rezultate favorabile."
                 }
               },
               {
@@ -684,7 +708,7 @@ const Index = () => {
                 "name": "Cât durează un proces penal?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Poate varia de la câteva luni la câțiva ani, în funcție de complexitatea cazului și etapele procesuale. Voi face tot posibilul să accelerez procedura în limitele legii. Sunați-mă la +40 745 506 443 pentru o consultație gratuită."
+                  "text": "Poate varia de la câteva luni la câțiva ani, în funcție de complexitatea cazului și etapele procesuale. Voi face tot posibilul să accelerez procedura în limitele legii."
                 }
               },
               {
@@ -692,7 +716,7 @@ const Index = () => {
                 "name": "Care sunt drepturile mele ca suspect sau inculpat?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Aveți dreptul la avocat, la informarea corectă asupra acuzațiilor, la consultarea dosarului și la un proces echitabil. Le voi explica detaliat în raport cu cazul dvs. Telefon +40 745 506 443"
+                  "text": "Aveți dreptul la avocat, la informarea corectă asupra acuzațiilor, la consultarea dosarului și la un proces echitabil. Vă explic detaliat drepturile din urmărirea penală, în raport cu cazul dvs."
                 }
               },
               {
@@ -700,7 +724,7 @@ const Index = () => {
                 "name": "Vă ocupați personal de dosarul meu, de la audieri până în instanță?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Da, mă ocup personal de dosarul dumneavoastră. Vă asist la audieri în fața organelor de urmărire penală și vă reprezint în instanță. Dacă este nevoie, colaborez și cu alți avocați de încredere, dar eu rămân avocatul dumneavoastră de contact."
+                  "text": "Da, mă ocup personal de dosarul dumneavoastră. Vă ofer asistență la audieri în fața organelor de urmărire penală și vă reprezint în instanță. Dacă este nevoie, colaborez și cu alți avocați de încredere, dar eu rămân avocatul dumneavoastră de contact."
                 }
               },
               {
@@ -732,7 +756,7 @@ const Index = () => {
                 "name": "Pot evita cazierul judiciar dacă îmi recunosc vina?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "În anumite situații, legea permite aplicarea unor pedepse fără înscriere în cazier (ex. renunțarea la urmărirea penală, amenda administrativă, renunțarea la aplicarea pedepsei). Fiecare caz se analizează individual. Sunați-ma la +40 745 506 443"
+                  "text": "În anumite situații, legea permite aplicarea unor pedepse fără înscriere în cazier (ex. renunțarea la urmărirea penală, amenda administrativă, renunțarea la aplicarea pedepsei). Fiecare caz se analizează individual."
                 }
               },
               {
@@ -740,7 +764,7 @@ const Index = () => {
                 "name": "Ce alte drepturi am în cazul reținerii de către poliție, în afara de apărare penală din oficiu ?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Aveți dreptul să fiți informat asupra motivelor, să beneficiați de avocat ales sau din oficiu, să cereți un interpret dacă nu vorbiți româna și să primiți asistență medicală dacă este nevoie. Mă puteți suna începând cu ora 6 dimineața. Telefon +40 745 506 443"
+                  "text": "La reținerea pentru 24 de ore, aveți dreptul să fiți informat asupra motivelor, să beneficiați de avocat ales sau din oficiu, să cereți un interpret dacă nu vorbiți româna și să primiți asistență medicală dacă este nevoie. Mă puteți suna începând cu ora 6 dimineața. Telefon +40 745 506 443"
                 }
               },
               {
@@ -756,7 +780,7 @@ const Index = () => {
                 "name": "Cât timp poate dura o anchetă penală?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Durata depinde de complexitatea cazului și de numărul probelor, însă legea nu prevede termene maxime pentru fiecare etapă. Sunați-mă la +40 745 506 443"
+                  "text": "Durata depinde de complexitatea cazului și de numărul probelor, însă legea nu prevede termene maxime pentru fiecare etapă."
                 }
               },
               {
@@ -780,7 +804,7 @@ const Index = () => {
                 "name": "Am fost prins conducând sub influența alcoolului. Ce risc?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "În funcție de alcoolemie, fapta poate fi contravenție sau infracțiune. Pentru conducere sub influența alcoolului se poate ajunge la dosar penal, suspendarea permisului și chiar pedeapsă cu închisoarea. Apărarea corectă poate reduce sancțiunea. Sunați-mă la +40 745 506 443"
+                  "text": "În funcție de alcoolemie, fapta poate fi contravenție sau infracțiune. Pentru conducerea sub efectul alcoolului se poate ajunge la dosar penal, suspendarea permisului și chiar pedeapsă cu închisoarea. Apărarea corectă poate reduce sancțiunea."
                 }
               },
               {
@@ -788,7 +812,7 @@ const Index = () => {
                 "name": "Poliția a găsit droguri asupra mea, dar erau pentru consum propriu. Ce urmează?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Deținerea de droguri pentru consum este infracțiune. În anumite condiții, se poate obține renunțarea la urmărirea penală sau suspendarea pedepsei. Este important să aveți avocat încă din prima fază. Sunați-mă la +40 745 506 443"
+                  "text": "Potrivit legii, deținerea drogurilor pentru consum propriu este infracțiune. În anumite condiții, se poate obține renunțarea la urmărirea penală sau suspendarea pedepsei. Este important să aveți avocat încă din prima fază."
                 }
               },
               {
@@ -796,7 +820,7 @@ const Index = () => {
                 "name": "Am fost acuzat de furt, dar nu există probe clare. Cum mă pot apăra?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Lipsa probelor suficiente sau probe obținute ilegal pot duce la clasarea dosarului sau la achitare. Vom analiza actele dosarului și vom formula apărările necesare. Telefon +40 745 506 443"
+                  "text": "Lipsa probelor suficiente sau probe obținute ilegal pot duce la clasarea dosarului sau la achitare. Vom analiza actele dosarului și vom formula apărările necesare."
                 }
               },
               {
@@ -804,7 +828,7 @@ const Index = () => {
                 "name": "Ce se întâmplă dacă refuz testul de alcoolemie sau de droguri?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Refuzul testării este infracțiune distinctă și atrage dosar penal. Este mai grav decât un rezultat pozitiv, de aceea e important să cereți imediat asistență juridică. Sunați-mă la +40 745 506 443"
+                  "text": "Potrivit legii, refuzul prelevării probelor biologice este infracțiune distinctă și atrage dosar penal. Este mai grav decât un rezultat pozitiv, de aceea e important să cereți imediat asistență juridică."
                 }
               },
               {
@@ -812,7 +836,7 @@ const Index = () => {
                 "name": "Sunt suspect de violență domestică. Care sunt consecințele?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Violența domestică este infracțiune, iar pe lângă pedeapsă se pot dispune ordine de protecție. Voi construi apărarea luând în calcul declarațiile martorilor, probele și circumstanțele. Telefon +40 745 506 443"
+                  "text": "Fapta de violență domestică este infracțiune, iar pe lângă pedeapsă se pot dispune ordine de protecție. Voi construi apărarea luând în calcul declarațiile martorilor, probele și circumstanțele."
                 }
               },
               {
@@ -820,7 +844,7 @@ const Index = () => {
                 "name": "Am primit citație ca martor într-un dosar penal. Pot să nu merg?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Nu. Prezența este obligatorie. Refuzul poate atrage amendă sau chiar aducerea cu mandat. Totuși, aveți dreptul la a fi asistat de un avocat ales și aveți dreptul să refuzați să vă autoincriminați."
+                  "text": "Nu. La audierea la poliție, prezența este obligatorie. Refuzul poate atrage amendă sau chiar aducerea cu mandat. Totuși, aveți dreptul la a fi asistat de un avocat ales și aveți dreptul să refuzați să vă autoincriminați."
                 }
               },
               {
@@ -828,7 +852,7 @@ const Index = () => {
                 "name": "Ce fac dacă sunt acuzat pe nedrept?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Contactați imediat un avocat. Sunați-mă la +40 745 506 443. Vom contesta probele, vom aduce martori și expertize independente, iar în unele cazuri putem formula plângere pentru denunț calomnios."
+                  "text": "Contactați imediat un avocat. Vom contesta probele, vom aduce martori și expertize independente, iar în unele cazuri putem formula plângere pentru denunț calomnios."
                 }
               },
               {
@@ -836,7 +860,7 @@ const Index = () => {
                 "name": "Pot fi reținut mai mult de 24 de ore de poliție?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Reținerea nu poate depăși 24 de ore. Prelungirea se face prin arestare preventivă dispusă de judecător, pentru care se impune apărare în fața instanței."
+                  "text": "Reținerea nu poate depăși 24 de ore. Prelungirea se face prin măsura arestării preventive dispusă de judecător, pentru care se impune apărare în fața instanței."
                 }
               },
               {
