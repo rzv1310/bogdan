@@ -8,6 +8,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 import { ROUTES, SITE_ORIGIN } from "./routes.mjs";
 import { checkNap } from "./nap.mjs";
 
@@ -90,13 +91,17 @@ function validateBreadcrumb(route, node) {
   });
 }
 
+const LEGAL_SERVICE_DESCRIPTION_OPTIONAL = new Set(["/despre-mine", "/contact"]);
+
 function validateLegalService(route, node) {
   // Reference-only stubs ({ "@type": ..., "@id": ... }) point at the full node elsewhere.
   const keys = Object.keys(node).filter((key) => key !== "@type" && key !== "@context");
   if (keys.length === 1 && keys[0] === "@id") return;
 
   if (!node.name) err(route, "LegalService has no name");
-  if (!node.description) err(route, "LegalService has no description");
+  if (!node.description && !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route)) {
+    err(route, "LegalService has no description");
+  }
   if (!node.url) err(route, "LegalService has no url");
   else if (!String(node.url).startsWith(SITE_ORIGIN)) err(route, "LegalService url is not absolute");
   if (!node.areaServed) err(route, "LegalService has no areaServed");
@@ -149,11 +154,18 @@ const LEGACY_BUSINESS_ID = "https://s3.amazonaws.com/slstacks/avocatpenalbucures
 
 const HOME_REQUIRED_NODES = {
   "/": [
+    ["WebPage", `${SITE_ORIGIN}/#webpage`],
     ["LegalService", `${SITE_ORIGIN}/#legalservice`],
     ["Person", `${SITE_ORIGIN}/despre-mine#person`],
     ["WebSite", `${SITE_ORIGIN}/#website`],
-    ["FAQPage", `${SITE_ORIGIN}/#faq`],
   ],
+};
+
+/** Exact source-of-truth schemas supplied for these Romanian routes. */
+const SUPPLIED_SCHEMA_FILES = {
+  "/": "src/lib/schemas/homepage-ro.json",
+  "/despre-mine": "src/lib/schemas/about-ro.json",
+  "/contact": "src/lib/schemas/contact-ro.json",
 };
 
 /** Accepted FAQPage @id values for the English homepage. */
@@ -243,6 +255,34 @@ function validateGraphShape(route, html) {
   }
 }
 
+async function validateSuppliedSchema(route, html) {
+  const source = SUPPLIED_SCHEMA_FILES[route];
+  if (!source) return;
+
+  const scripts = [
+    ...html.matchAll(
+      /<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g,
+    ),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) {
+    err(route, "supplied JSON-LD is not the managed head script");
+  }
+
+  try {
+    const actual = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"));
+    const expected = JSON.parse(await readFile(path.join(root, source), "utf8"));
+    if (!isDeepStrictEqual(actual, expected)) {
+      err(route, `JSON-LD differs from ${source}`);
+    }
+  } catch (error) {
+    err(route, `supplied JSON-LD comparison failed (${error.message})`);
+  }
+}
+
 function collectJsonLd(route, html) {
   validateGraphShape(route, html);
 
@@ -257,7 +297,7 @@ function collectJsonLd(route, html) {
       err(route, `JSON-LD does not parse (${error.message})`);
       continue;
     }
-    for (const problem of checkNap(parsed)) err(route, `NAP mismatch: ${problem}`);
+    for (const problem of checkNap(parsed, route)) err(route, `NAP mismatch: ${problem}`);
     const nodes = Array.isArray(parsed["@graph"]) ? parsed["@graph"] : [parsed];
     for (const node of nodes) {
       if (!node || !node["@type"]) {
@@ -403,6 +443,7 @@ async function main() {
       ...html.matchAll(/<link rel="alternate" hreflang="([^"]*)" href="([^"]*)"/g),
     ].map((m) => ({ hreflang: m[1], href: m[2] }));
 
+    await validateSuppliedSchema(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);
     pages.set(route, { alternates, html });

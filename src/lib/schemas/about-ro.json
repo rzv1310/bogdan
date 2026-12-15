@@ -1,0 +1,203 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://avocatpenalbucuresti.ro/despre-mine#webpage",
+      "url": "https://avocatpenalbucuresti.ro/despre-mine",
+      "name": "Despre mine | Avocat Bogdan Lamatic | Bucuresti",
+      "description": "Despre avocat Bogdan Lamatic - informații, experiență și prezentare profesională.",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://avocatpenalbucuresti.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      },
+      "mainEntity": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#portrait",
+        "contentUrl": "https://avocatpenalbucuresti.ro/lovable-uploads/49019fba-928b-46d2-b2b3-fedace8aacf9.png",
+        "caption": "Bogdan Lamatic"
+      },
+      "breadcrumb": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://avocatpenalbucuresti.ro/#website",
+      "url": "https://avocatpenalbucuresti.ro/",
+      "name": "Avocat Bogdan Lamatic - Drept Penal București",
+      "alternateName": "Cabinet Avocat Bogdan Lamatic",
+      "inLanguage": [
+        "ro-RO",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      }
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://avocatpenalbucuresti.ro/#legalservice",
+      "name": "Cabinet Avocat Bogdan Lamatic",
+      "alternateName": "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
+      "url": "https://avocatpenalbucuresti.ro/",
+      "telephone": "+40745506443",
+      "email": "contact@avocatpenalbucuresti.ro",
+      "image": "https://avocatpenalbucuresti.ro/lovable-uploads/cabinet_avocat_bogdan_lamatic.jpeg",
+      "address": {
+        "@id": "https://avocatpenalbucuresti.ro/#address",
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Colonel Ștefan Stoika 22",
+        "addressLocality": "București",
+        "addressRegion": "București",
+        "postalCode": "012244",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.4572663,
+        "longitude": 26.0635712
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "06:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "20:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "@id": "https://avocatpenalbucuresti.ro/#contactpoint",
+        "contactType": "Programări și solicitări de asistență juridică",
+        "telephone": "+40745506443",
+        "email": "contact@avocatpenalbucuresti.ro",
+        "url": "https://avocatpenalbucuresti.ro/contact",
+        "availableLanguage": [
+          "ro",
+          "en"
+        ]
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "București"
+      },
+      "employee": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://avocatpenalbucuresti.ro/despre-mine#person",
+      "name": "Bogdan Lamatic",
+      "alternateName": "Bogdan-Constantin Lamatic",
+      "jobTitle": "Avocat definitiv",
+      "url": "https://avocatpenalbucuresti.ro/despre-mine",
+      "image": "https://avocatpenalbucuresti.ro/lovable-uploads/49019fba-928b-46d2-b2b3-fedace8aacf9.png",
+      "worksFor": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      },
+      "sameAs": [
+        "https://www.baroul-bucuresti.ro/avocat/08624/lamatic-bogdan-constantin",
+        "https://www.linkedin.com/in/bogdan-lamatic-b36a2a1b8",
+        "https://www.legal500.com/firms/11986-wolf-theiss-rechtsanwalte-gmbh-co-kg/c-romania/lawyers/4275126-bogdan-lamatic"
+      ],
+      "knowsAbout": [
+        "Drept penal",
+        "Drept procesual penal",
+        "Criminalitate economică"
+      ],
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "Baroul București",
+          "url": "https://www.baroul-bucuresti.ro/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Uniunea Națională a Barourilor din România",
+          "url": "https://www.unbr.ro/",
+          "sameAs": [
+            "https://ro.wikipedia.org/wiki/Uniunea_Na%C8%9Bional%C4%83_a_Barourilor_din_Rom%C3%A2nia"
+          ]
+        }
+      ],
+      "award": [
+        "Legal 500 - Rising Star (White-Collar Crime) 2020",
+        "Legal 500 - Next Generation Partner (White-Collar Crime) 2021",
+        "Legal 500 - Next Generation Partner (White-Collar Crime) 2022",
+        "Legal 500 - Next Generation Partner (White-Collar Crime) 2023",
+        "Legal 500 - Next Generation Partner (White-Collar Crime) 2024"
+      ],
+      "alumniOf": [
+        {
+          "@type": "Organization",
+          "name": "Wolf Theiss"
+        },
+        {
+          "@type": "Organization",
+          "name": "Enache Pirtea & Asociații"
+        },
+        {
+          "@type": "Organization",
+          "name": "Mușat & Asociații"
+        },
+        {
+          "@type": "Organization",
+          "name": "Șerban & Asociații"
+        },
+        {
+          "@type": "Organization",
+          "name": "Cabinet de avocat Cristina Trelea"
+        },
+        {
+          "@type": "Organization",
+          "name": "Șova & Asociații"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://avocatpenalbucuresti.ro/despre-mine#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://avocatpenalbucuresti.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Despre mine",
+          "item": "https://avocatpenalbucuresti.ro/despre-mine"
+        }
+      ]
+    }
+  ]
+}

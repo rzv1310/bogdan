@@ -117,12 +117,12 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       if (alternates.xDefault) ensureLink('x-default', alternates.xDefault);
     }
 
-    // Schema.org structured data
-    if (schemas && schemas.length > 0) {
-      // Remove existing schema scripts that we manage
-      const existingSchemas = document.head.querySelectorAll('script[type="application/ld+json"][data-managed="true"]');
-      existingSchemas.forEach(el => el.remove());
+    // Schema.org structured data: always remove the previous route's managed
+    // payload, including when the destination route has no JSON-LD of its own.
+    const existingSchemas = document.head.querySelectorAll('script[type="application/ld+json"][data-managed="true"]');
+    existingSchemas.forEach(el => el.remove());
 
+    if (schemas && schemas.length > 0) {
       // Inject all schemas as a single @graph so prerender and hydration match.
       let payload: object;
       if (schemas.length === 1 && (schemas[0] as Record<string, unknown>)["@graph"]) {

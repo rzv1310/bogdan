@@ -7,6 +7,7 @@ import { useSEO } from "@/hooks/useSEO";
 import { useLanguage } from "@/context/language";
 import { translations } from "@/lib/translations";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
+import aboutSchema from "@/lib/schemas/about-ro.json";
 
 export default function About() {
   const { lang } = useLanguage();
@@ -174,7 +175,7 @@ export default function About() {
     canonical: lang === "en" ? "/en/about" : "/despre-mine",
     alternates: { ro: "/despre-mine", en: "/en/about", xDefault: "/despre-mine" },
     locale: lang === "en" ? "en_US" : "ro_RO",
-    schemas: [unifiedSchema],
+    schemas: [lang === "en" ? unifiedSchema : aboutSchema],
   });
 
 

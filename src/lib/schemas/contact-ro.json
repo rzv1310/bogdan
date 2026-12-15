@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://avocatpenalbucuresti.ro/contact#webpage",
+      "url": "https://avocatpenalbucuresti.ro/contact",
+      "name": "Contact - Cabinet Avocat Bogdan Lamatic",
+      "description": "Contactează Cabinet Avocat Bogdan Lamatic pentru consultanță juridică penală.",
+      "inLanguage": "ro-RO",
+      "isPartOf": {
+        "@id": "https://avocatpenalbucuresti.ro/#website"
+      },
+      "publisher": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      },
+      "mainEntity": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      },
+      "about": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://avocatpenalbucuresti.ro/contact#portrait",
+        "contentUrl": "https://avocatpenalbucuresti.ro/lovable-uploads/avocat_bogdan_lamatic_headshot.webp",
+        "caption": "Avocat Bogdan Lamatic"
+      },
+      "breadcrumb": {
+        "@id": "https://avocatpenalbucuresti.ro/contact#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://avocatpenalbucuresti.ro/#website",
+      "url": "https://avocatpenalbucuresti.ro/",
+      "name": "Avocat Bogdan Lamatic - Drept Penal București",
+      "alternateName": "Cabinet Avocat Bogdan Lamatic",
+      "inLanguage": [
+        "ro-RO",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      }
+    },
+    {
+      "@type": "LegalService",
+      "@id": "https://avocatpenalbucuresti.ro/#legalservice",
+      "name": "Cabinet Avocat Bogdan Lamatic",
+      "alternateName": "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
+      "url": "https://avocatpenalbucuresti.ro/",
+      "telephone": "+40745506443",
+      "email": "contact@avocatpenalbucuresti.ro",
+      "image": "https://avocatpenalbucuresti.ro/lovable-uploads/cabinet_avocat_bogdan_lamatic.jpeg",
+      "address": {
+        "@id": "https://avocatpenalbucuresti.ro/#address",
+        "@type": "PostalAddress",
+        "streetAddress": "Strada Colonel Ștefan Stoika 22",
+        "addressLocality": "București",
+        "addressRegion": "București",
+        "postalCode": "012244",
+        "addressCountry": "RO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.4572663,
+        "longitude": 26.0635712
+      },
+      "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "06:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "20:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "@id": "https://avocatpenalbucuresti.ro/#contactpoint",
+        "contactType": "Programări și solicitări de asistență juridică",
+        "telephone": "+40745506443",
+        "email": "contact@avocatpenalbucuresti.ro",
+        "url": "https://avocatpenalbucuresti.ro/contact",
+        "availableLanguage": [
+          "ro",
+          "en"
+        ]
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "București"
+      },
+      "employee": {
+        "@id": "https://avocatpenalbucuresti.ro/despre-mine#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://avocatpenalbucuresti.ro/despre-mine#person",
+      "name": "Bogdan Lamatic",
+      "alternateName": "Bogdan-Constantin Lamatic",
+      "jobTitle": "Avocat",
+      "url": "https://avocatpenalbucuresti.ro/despre-mine",
+      "image": "https://avocatpenalbucuresti.ro/lovable-uploads/49019fba-928b-46d2-b2b3-fedace8aacf9.png",
+      "worksFor": {
+        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+      },
+      "sameAs": [
+        "https://www.baroul-bucuresti.ro/avocat/08624/lamatic-bogdan-constantin",
+        "https://www.linkedin.com/in/bogdan-lamatic-b36a2a1b8",
+        "https://www.legal500.com/firms/11986-wolf-theiss-rechtsanwalte-gmbh-co-kg/c-romania/lawyers/4275126-bogdan-lamatic"
+      ],
+      "knowsAbout": [
+        "Drept penal",
+        "Drept procesual penal",
+        "Criminalitate economică"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://avocatpenalbucuresti.ro/contact#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acasă",
+          "item": "https://avocatpenalbucuresti.ro/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://avocatpenalbucuresti.ro/contact"
+        }
+      ]
+    }
+  ]
+}

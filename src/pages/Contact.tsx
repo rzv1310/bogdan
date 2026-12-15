@@ -8,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { useSEO } from "@/hooks/useSEO";
-import { servedAreasSchema } from "@/lib/areaServed";
+import contactSchema from "@/lib/schemas/contact-ro.json";
 import { toast } from "@/components/ui/use-toast";
 import { submitContactToNetlify, type ContactPayload } from "@/lib/contact";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
@@ -49,6 +49,7 @@ export default function Contact() {
     locale: "ro_RO",
     title: "Contact - Cabinet Avocat Bogdan Lamatic",
     description: "Contactează Cabinet Avocat Bogdan Lamatic pentru consultanță juridică penală.",
+    schemas: [contactSchema],
   });
 
   const [name, setName] = useState("");
@@ -179,35 +180,6 @@ export default function Contact() {
   };
   return (
     <section className="mx-auto max-w-6xl px-4 md:px-6 py-8 flex flex-col">
-      {/* SEO JSON-LD */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Attorney",
-            name: "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
-            url: "https://avocatpenalbucuresti.ro/contact",
-            areaServed: servedAreasSchema,
-            telephone: "+40745506443",
-            email: "contact@avocatpenalbucuresti.ro",
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            openingHours: ["Mo-Fr 06:00-22:00", "Sa-Su 09:00-20:00"],
-            sameAs: ["https://avocatpenalbucuresti.ro"],
-            contactPoint: [{ "@type": "ContactPoint", telephone: "+40745506443", contactType: "customer service" }],
-          }),
-        }}
-      />
-
       {/* Breadcrumb */}
 
       {/* Heading */}
