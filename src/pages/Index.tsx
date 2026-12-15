@@ -11,7 +11,6 @@ import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext
 import { Link } from "react-router-dom";
 import { useSEO } from "@/hooks/useSEO";
 import { servedAreasSchema } from "@/lib/areaServed";
-import { googleReviews } from "@/lib/reviews";
 const legal500Badges = [
   { src: "/lovable-uploads/EMEA_LEGAL_500_rising_star_2020_avocat_bogdan_lamatic.png", webp: "/lovable-uploads/EMEA_LEGAL_500_rising_star_2020_avocat_bogdan_lamatic.webp", alt: "Legal 500 EMEA Rising Star 2020 - avocat Bogdan Lamatic" },
   { src: "/lovable-uploads/EMEA_LEGAL_500_Next_Generation_Partner_2021_avocat_bogdan_lamatic.png", webp: "/lovable-uploads/EMEA_LEGAL_500_Next_Generation_Partner_2021_avocat_bogdan_lamatic.webp", alt: "Legal 500 EMEA Next Generation Partner 2021 - avocat Bogdan Lamatic" },
@@ -531,31 +530,7 @@ const Index = () => {
                   }
                 }
               ]
-            },
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": 5,
-              "bestRating": 5,
-              "reviewCount": 46
-            },
-            "review": googleReviews.map((review) => ({
-              "@type": "Review",
-              "inLanguage": "ro-RO",
-              "author": { "@type": "Person", "name": review.author },
-              "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5, "worstRating": 1 },
-              "reviewBody": review.reviewBody,
-              "itemReviewed": { "@id": "https://avocatpenalbucuresti.ro/#legalservice" },
-              "publisher": { "@type": "Organization", "name": "Google" },
-              ...(review.ownerReply
-                ? {
-                    "comment": {
-                      "@type": "Answer",
-                      "author": { "@type": "Person", "name": "Avocat Bogdan Lamatic" },
-                      "text": review.ownerReply,
-                    },
-                  }
-                : {}),
-            }))
+            }
           },
           {
             "@type": "Person",
