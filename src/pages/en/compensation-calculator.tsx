@@ -175,7 +175,7 @@ export default function CompensationCalculator() {
 
   return (
     <div className="min-h-screen bg-zinc-50">
-      <main className="mx-auto max-w-6xl px-4 py-8 md:py-12 flex flex-col">
+      <div className="mx-auto max-w-6xl px-4 py-8 md:py-12 flex flex-col">
 
         {/* Hero */}
         <section className="grid grid-cols-1 gap-6 items-start mb-10">
@@ -599,7 +599,7 @@ export default function CompensationCalculator() {
             </BreadcrumbList>
           </Breadcrumb>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

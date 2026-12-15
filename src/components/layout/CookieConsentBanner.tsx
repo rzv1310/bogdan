@@ -59,7 +59,8 @@ export default function CookieConsentBanner() {
 
   return (
     <AnimatePresence>
-      <motion.div
+      <motion.section
+        aria-labelledby="cookie-consent-title"
         initial={{ y: 100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: 100, opacity: 0 }}
@@ -74,7 +75,7 @@ export default function CookieConsentBanner() {
                 <Cookie className="h-5 w-5 text-accent" />
               </div>
               <div className="flex-1">
-                <h2 className="text-lg font-semibold text-foreground">{t.title}</h2>
+                <h2 id="cookie-consent-title" className="text-lg font-semibold text-foreground">{t.title}</h2>
                 <p className="mt-1 text-sm text-foreground">
                   {t.description}{' '}
                   <a 
@@ -205,7 +206,7 @@ export default function CookieConsentBanner() {
             </div>
           </div>
         </div>
-      </motion.div>
+      </motion.section>
     </AnimatePresence>
   );
 }

@@ -887,7 +887,7 @@ const Index = () => {
   });
   
   return <div className="min-h-screen bg-background text-foreground">
-      <main>
+      <div>
         {/* Hero Section */}
         <section id="hero" className="bg-hero text-hero-foreground">
           <div className="mx-auto max-w-6xl px-4 md:px-6 pt-[30px] pb-16 md:pt-12 md:pb-[66px] grid md:grid-cols-2 gap-10 md:gap-12 items-center">
@@ -1124,7 +1124,7 @@ const Index = () => {
             </div>
           </div>
         </section>
-      </main>
+      </div>
 
     </div>;
 };

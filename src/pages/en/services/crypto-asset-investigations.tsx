@@ -120,7 +120,7 @@ export default function CryptoInvestigationsEn() {
         }}
       />
 
-      <main className="mx-auto max-w-6xl px-4 md:px-6 py-8">
+      <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-6">
       <div className="flex flex-col">
           <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">
@@ -279,7 +279,7 @@ export default function CryptoInvestigationsEn() {
         <div className="mt-8 flex justify-center">
           <PhoneLoader />
         </div>
-      </main>
+      </div>
     </>
   );
 }

@@ -83,7 +83,7 @@ export default function FinancialCrimeEn() {
           }),
         }}
       />
-      <main className="mx-auto max-w-6xl px-4 md:px-6 py-8">
+      <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-4">
       <div className="flex flex-col">
           <Breadcrumb className="order-last mt-5 mb-5 md:order-first md:mt-0 md:mb-4">
@@ -190,7 +190,7 @@ export default function FinancialCrimeEn() {
           </Button>
         </div>
       <RelatedServices current="/en/services/financial-crime" lang="en" />
-      </main>
+      </div>
     </>
   );
 }

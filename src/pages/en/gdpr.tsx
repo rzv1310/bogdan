@@ -19,7 +19,7 @@ export default function GDPRen() {
   };
 
   return (
-    <main className="mx-auto max-w-5xl px-4 md:px-6 py-10">
+    <div className="mx-auto max-w-5xl px-4 md:px-6 py-10">
       <header className="mb-8">
         <h1 className="text-2xl font-semibold">GDPR - Data Protection</h1>
         <nav aria-label="breadcrumb" className="mt-2 text-sm opacity-80">
@@ -183,6 +183,6 @@ export default function GDPRen() {
           </ul>
         </section>
       </article>
-    </main>
+    </div>
   );
 }

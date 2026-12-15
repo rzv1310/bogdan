@@ -114,7 +114,7 @@ export default function SitemapEn() {
   ];
 
   return (
-    <main className="min-h-screen bg-hero text-hero-foreground">
+    <div className="min-h-screen bg-hero text-hero-foreground">
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-12">
         <header className="text-center mb-12">
           <h1 className="text-2xl font-semibold mb-4">Sitemap</h1>
@@ -229,6 +229,6 @@ export default function SitemapEn() {
           </p>
         </footer>
       </div>
-    </main>
+    </div>
   );
 }

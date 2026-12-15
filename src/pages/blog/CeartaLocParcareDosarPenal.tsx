@@ -65,7 +65,7 @@ export default function CeartaLocParcareDosarPenal() {
 
   return (
     <div className="min-h-screen bg-zinc-50">
-      <main className="mx-auto max-w-6xl px-4 py-8 md:py-12 flex flex-col">
+      <div className="mx-auto max-w-6xl px-4 py-8 md:py-12 flex flex-col">
         <article className="max-w-3xl text-zinc-700 leading-relaxed">
           <h1 className="text-2xl font-semibold mb-4 text-foreground">Cearta pentru un loc de parcare poate ajunge la dosar penal. Când depășești limita?</h1>
           <p className="mb-3">
@@ -199,7 +199,7 @@ export default function CeartaLocParcareDosarPenal() {
             </BreadcrumbList>
           </Breadcrumb>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

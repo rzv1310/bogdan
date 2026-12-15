@@ -114,7 +114,7 @@ export default function EnServicesPage() {
   });
 
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground">
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-10 md:py-14">
         <div className="flex flex-col">
         <Breadcrumb className="order-last mt-5 md:order-first md:mt-0 md:mb-4">
@@ -200,6 +200,6 @@ export default function EnServicesPage() {
           </div>
         </section>
       </div>
-    </main>
+    </div>
   );
 }

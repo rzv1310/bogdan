@@ -196,7 +196,7 @@ export default function About() {
 
       {/* EN: Europass CV */}
       {lang === "en" ? (
-        <main className="mt-6 space-y-8">
+        <div className="mt-6 space-y-8">
           <header>
             <p className="text-sm text-muted-foreground">Curriculum vitae</p>
             <h1 className="text-2xl font-semibold tracking-tight">About Me</h1>
@@ -340,10 +340,10 @@ export default function About() {
             </ul>
           </section>
 
-        </main>
+        </div>
       ) : (
         /* Romanian Version */
-        <main className="mt-6 space-y-8">
+        <div className="mt-6 space-y-8">
           <header>
             <p className="text-sm text-muted-foreground">Curriculum vitae</p>
             <h1 className="text-2xl font-semibold tracking-tight">Despre mine</h1>
@@ -538,7 +538,7 @@ export default function About() {
               </Button>
             </a>
           </section>
-        </main>
+        </div>
       )}
       <ServicesQuickLinks
         lang={lang === "en" ? "en" : "ro"}

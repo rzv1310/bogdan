@@ -41,7 +41,7 @@ const NotFound = () => {
   ];
 
   return (
-    <main className="mx-auto max-w-5xl px-4 md:px-6 py-12">
+    <div className="mx-auto max-w-5xl px-4 md:px-6 py-12">
       <p className="text-sm font-semibold tracking-widest text-accent uppercase">404</p>
       <h1 className="mt-2 text-2xl font-semibold">
         {en ? "Page not found" : "Pagina nu a fost găsită"}
@@ -90,7 +90,7 @@ const NotFound = () => {
           </ul>
         </section>
       </div>
-    </main>
+    </div>
   );
 };
 
