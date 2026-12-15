@@ -882,7 +882,7 @@ const Index = () => {
                   <span>{t.googleReviews}</span>
                 </div>
               </div>
-              <p className="text-[14px] md:text-base font-medium text-hero-foreground/90">18+ ani de experiență în drept penal · Baroul București · Legal 500</p>
+              <p className="text-[14px] md:text-base font-medium text-hero-foreground/90">18+ ani experiență în drept penal · Baroul București</p>
               {/* Mobile-only image after experience and accreditations */}
               <div className="mt-4 block md:hidden relative max-w-[68%] mx-auto">
                 <Legal500BadgeStrip />
