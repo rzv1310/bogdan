@@ -7022,12 +7022,42 @@ export const alcoolLaVolanRo: SubServicePageData = {
         "clasarea, atunci când alcoolemia la momentul conducerii se situează sub pragul penal;",
         "achitarea, atunci când probele nu susțin acuzarea;",
         "renunțarea la urmărirea penală, în condițiile prevăzute de lege;",
-        "amânarea aplicării pedepsei, cu termen de supraveghere;",
         "suspendarea sub supraveghere a executării pedepsei;",
         "acordul de recunoaștere a vinovăției, când aduce un rezultat mai bun decât judecata obișnuită.",
       ],
       paragraphsAfterBullets: [
         "Soluția concretă depinde de valoarea alcoolemiei, de antecedente, de existența unui accident și de conduita procesuală.",
+      ],
+    },
+    {
+      h2: "Dosar penal pentru alcool la volan: contează dacă e prima abatere?",
+      paragraphs: [
+        "Dacă e prima dată când ești cercetat pentru alcool la volan și nu ai antecedente penale, acest lucru poate conta în favoarea ta. Dosarul nu se clasează însă automat și nu îți recuperezi permisul doar pentru că e prima abatere. Contează ce arată probele, împrejurările în care ai condus și dacă a avut loc un accident.",
+      ],
+      subsections: [
+        {
+          h3: "Ce urmează după recoltarea probelor de sânge?",
+          paragraphs: [
+            "Rezultatul analizei este folosit pentru a stabili dacă sunt întrunite condițiile unei infracțiuni. Dacă ești chemat la audiere, verific în ce calitate ai fost citat, ce rezultat indică buletinul de analiză și ce acte sunt deja la dosar. Îți explic la ce să te aștepți înainte să dai o declarație.",
+          ],
+        },
+        {
+          h3: "Poți evita executarea unei pedepse în penitenciar?",
+          paragraphs: [
+            [
+              { text: "Este posibil, dar faptul că nu ai antecedente nu îți garantează o anumită soluție. Procurorul poate analiza renunțarea la urmărirea penală dacă sunt îndeplinite condițiile " },
+              { text: "art. 318 din Codul de procedură penală", href: "https://legislatie.just.ro/Public/DetaliiDocument/120611" },
+              { text: ". Dacă dosarul ajunge în instanță și se pronunță o condamnare, suspendarea executării pedepsei sub supraveghere este o soluție distinctă, care are propriile condiții. Legea actuală nu permite amânarea aplicării pedepsei pentru infracțiunea prevăzută la art. 336 Cod penal. Pentru faptele mai vechi, verific separat ce lege se aplică. " },
+              { text: "Legea nr. 172/2024, art. III", href: "https://www.senat.ro/Legis/Lista.aspx?cod=25667&utm_source=chatgpt.com" },
+              { text: "." },
+            ],
+            [
+              { text: "Dacă ai primit o citație sau încă aștepți rezultatul probelor, sună-mă la " },
+              { text: "0745 506 443", href: "tel:+40745506443" },
+              { text: ". Spune-mi data opririi, ce acte ai primit și când e programată audierea. Îți explic ce putem verifica acum și ce depinde încă de actele din dosar." },
+            ],
+          ],
+        },
       ],
     },
     {
@@ -7085,7 +7115,7 @@ export const alcoolLaVolanRo: SubServicePageData = {
     },
     {
       q: "Pot scăpa cu o pedeapsă neprivativă de libertate?",
-      a: "În funcție de alcoolemie, antecedente și circumstanțe, sunt posibile renunțarea la urmărirea penală, amânarea aplicării pedepsei sau suspendarea sub supraveghere.",
+      a: "În funcție de alcoolemie, antecedente și circumstanțe, sunt posibile renunțarea la urmărirea penală sau suspendarea sub supraveghere.",
     },
   ],
   resources: [
