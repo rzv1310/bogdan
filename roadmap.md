@@ -11,4 +11,4 @@
 - [x] Add the first-offense section to the Romanian drunk-driving page and align the solution list and FAQ answer.
 - [x] Build the Romanian "Cazuri reprezentative" page and integrate it in the menu, footer, homepage, profile, sitemap and schema.
 - [x] Request publication of the current version on the Lovable-managed URL and verify the page links in preview.
-- [ ] Update avocatpenalbucuresti.ro and verify the live page, menu, footer, homepage and sitemaps: waiting on deployment through the separate Netlify hosting account, which is not connected here.
+- [ ] Update avocatpenalbucuresti.ro and verify the live page, menu, footer, homepage and sitemaps: blocked until Netlify account authorization is granted; the secure connection request was declined.
