@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Phone, Send, Paperclip, AlertCircle, CheckCircle2, ArrowRight, Loader2 } from "lucide-react";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -36,7 +36,7 @@ type Errors = {
 };
 
 export default function ContactEn() {
-  useSEO({
+  useEnglishSEO("/en/contact", {
     keywords: "contact criminal lawyer bucharest, criminal law consultation romania, law office bucharest",
     title: "Contact - Attorney Bogdan Lamatic",
     description: "Get in touch for criminal defense and compensation evaluation.",
@@ -172,46 +172,6 @@ export default function ContactEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Contact", item: "https://avocatpenalbucuresti.ro/en/contact" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Attorney",
-            name: "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
-            url: "https://avocatpenalbucuresti.ro/en/contact",
-            areaServed: "Romania",
-            telephone: "+40745506443",
-            email: "contact@avocatpenalbucuresti.ro",
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "Bucuresti",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            openingHours: ["Mo-Fr 06:00-22:00", "Sa-Su 09:00-20:00"],
-            sameAs: ["https://avocatpenalbucuresti.ro"],
-            contactPoint: [{ "@type": "ContactPoint", telephone: "+40745506443", contactType: "customer service" }],
-          }),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8 flex flex-col">
 

@@ -9,177 +9,33 @@ import { translations } from "@/lib/translations";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import aboutSchemaSource from "@/lib/schemas/about-ro.json";
 import { withBusinessIdentity } from "@/lib/schemas/businessIdentity";
+import { englishGraph } from "@/lib/schema-en";
 
 // Name and alternateName of the office and website come from the shared identity.
 const aboutSchema = withBusinessIdentity(aboutSchemaSource);
+const EN_TITLE = "About me | Attorney Bogdan Lamatic";
+const EN_DESCRIPTION =
+  "About attorney Bogdan Lamatic: experience, recognitions, publications and professional background.";
+// /en/about publishes only the graph built by schema-en.
+const aboutEnSchema = englishGraph("/en/about", { title: EN_TITLE, description: EN_DESCRIPTION });
+const aboutSchemas = { ro: [aboutSchema], en: aboutEnSchema ? [aboutEnSchema] : [] };
 
 export default function About() {
   const { lang } = useLanguage();
   const t = translations[lang];
-
-  const unifiedSchema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://avocatpenalbucuresti.ro/despre-mine#person",
-        "name": "Bogdan Lamatic",
-        "alternateName": "Bogdan-Constantin Lamatic",
-        "givenName": "Bogdan",
-        "familyName": "Lamatic",
-        "jobTitle": "Avocat specializat în drept penal",
-        "url": "https://avocatpenalbucuresti.ro/despre-mine",
-        "image": "https://avocatpenalbucuresti.ro/lovable-uploads/49019fba-928b-46d2-b2b3-fedace8aacf9.png",
-        "email": "contact@avocatpenalbucuresti.ro",
-        "telephone": "+40745506443",
-        "worksFor": { "@id": "https://avocatpenalbucuresti.ro/#legalservice" },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Strada Colonel Stefan Stoika 22",
-          "addressLocality": "București",
-          "addressRegion": "București",
-          "postalCode": "012244",
-          "addressCountry": "RO"
-        },
-        "affiliation": [
-          { "@type": "Organization", "name": "Wolf Theiss" },
-          { "@type": "Organization", "name": "Enache Pirtea & Asociații S.p.a.r.l." },
-          { "@type": "Organization", "name": "Mușat & Asociații S.p.a.r.l." },
-          { "@type": "Organization", "name": "Șerban & Asociații - Societate de Avocați" }
-        ],
-        "memberOf": [
-          {
-            "@type": "Organization",
-            "name": "Baroul București",
-            "url": "https://www.baroul-bucuresti.ro/"
-          },
-          {
-            "@type": "Organization",
-            "name": "Uniunea Națională a Barourilor din România",
-            "url": "https://www.unbr.ro/",
-            "sameAs": [
-              "https://ro.wikipedia.org/wiki/Uniunea_Na%C8%9Bional%C4%83_a_Barourilor_din_Rom%C3%A2nia"
-            ]
-          }
-        ],
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Universitatea Nicolae Titulescu din București" }
-        ],
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "Bachelor of Laws (LL.B.)",
-            "datePublished": "2006",
-            "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universitatea Nicolae Titulescu din București" }
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "Postgraduate Diploma in Criminal Law",
-            "datePublished": "2015",
-            "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Universitatea Nicolae Titulescu din București" }
-          }
-        ],
-        "award": [
-          "Legal 500 - Rising Star (White-Collar Crime) 2020",
-          "Legal 500 - Next Generation Partner (White-Collar Crime) 2021",
-          "Legal 500 - Next Generation Partner (White-Collar Crime) 2022",
-          "Legal 500 - Next Generation Partner (White-Collar Crime) 2023",
-          "Legal 500 - Next Generation Partner (White-Collar Crime) 2024"
-        ],
-        "knowsAbout": {
-          "@type": "ItemList",
-          "itemListElement": [
-            { "@type": "Thing", "name": "criminalitate economică (white-collar)" },
-            { "@type": "Thing", "name": "investigații corporative" },
-            { "@type": "Thing", "name": "conformitate (compliance)" },
-            { "@type": "Thing", "name": "recuperarea activelor și executare internațională" },
-            { "@type": "Thing", "name": "litigii" },
-            { "@type": "Thing", "name": "drept penal" },
-            { "@type": "Thing", "name": "apărare în cauze de criminalitate financiară" },
-            { "@type": "Thing", "name": "reprezentare în infracțiuni de corupție și fapte legate de funcția publică" },
-            { "@type": "Thing", "name": "asistență juridică în investigarea activelor cripto" },
-            { "@type": "Thing", "name": "reprezentare în cauze penale privind drogurile" },
-            { "@type": "Thing", "name": "apărare în dosare de spălare de bani și disimularea provenienței bunurilor" },
-            { "@type": "Thing", "name": "gestionarea cazurilor de neglijență profesională și malpraxis" },
-            { "@type": "Thing", "name": "reprezentare în infracțiuni rutiere cu vătămări corporale sau deces" },
-            { "@type": "Thing", "name": "răspundere penală pentru incidente la locul de muncă" },
-            { "@type": "Thing", "name": "reprezentarea victimelor în proceduri penale" }
-          ]
-        },
-        "sameAs": [
-          "https://www.baroul-bucuresti.ro/avocat/08624/lamatic-bogdan-constantin",
-          "https://www.avocat365.ro/avocat/lamatic-bogdan-constantin",
-          "https://www.wolftheiss.com/lawyer/bogdan-lamatic/",
-          "https://profesionisti.juridice.ro/bogdan-lamatic",
-          "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-          "https://www.instagram.com/bogdanlamatic/",
-          "https://www.linkedin.com/in/bogdan-lamatic-b36a2a1b8",
-          "https://www.legal500.com/firms/11986-wolf-theiss-rechtsanwalte-gmbh-co-kg/c-romania/lawyers/4275126-bogdan-lamatic"
-        ],
-        "workLocation": {
-          "@type": "Place",
-          "name": "Avocat Bogdan Lamatic - Drept Penal Bucuresti",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Strada Colonel Stefan Stoika 22",
-            "addressLocality": "București",
-            "addressRegion": "București",
-            "postalCode": "012244",
-            "addressCountry": "RO"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 44.4572663,
-            "longitude": 26.0635712
-          },
-          "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://avocatpenalbucuresti.ro/despre-mine#webpage",
-        "url": "https://avocatpenalbucuresti.ro/despre-mine",
-        "name": "Despre mine - Bogdan Lamatic",
-        "inLanguage": "ro-RO",
-        "about": { "@id": "https://avocatpenalbucuresti.ro/despre-mine#person" },
-        "mainEntity": { "@id": "https://avocatpenalbucuresti.ro/despre-mine#person" },
-        "isPartOf": { "@id": "https://avocatpenalbucuresti.ro/#website" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://avocatpenalbucuresti.ro/despre-mine#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Acasă",
-            "item": "https://avocatpenalbucuresti.ro/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Despre mine",
-            "item": "https://avocatpenalbucuresti.ro/despre-mine"
-          }
-        ]
-      }
-    ]
-  } as const;
 
   // SEO
   useSEO({
     keywords: lang === "en"
       ? "criminal lawyer bucharest bogdan lamatic, attorney profile romania, criminal defense experience"
       : "avocat bogdan lamatic, experienta avocat penal, cabinet avocat penal bucuresti",
-    title: lang === "en" ? "About me | Attorney Bogdan Lamatic" : "Despre mine | Avocat Bogdan Lamatic | Bucuresti",
+    title: lang === "en" ? EN_TITLE : "Despre mine | Avocat Bogdan Lamatic | Bucuresti",
     description:
-      lang === "en"
-        ? "About attorney Bogdan Lamatic: experience, recognitions, publications and professional background."
-        : "Despre avocat Bogdan Lamatic - informații, experiență și prezentare profesională.",
+      lang === "en" ? EN_DESCRIPTION : "Despre avocat Bogdan Lamatic - informații, experiență și prezentare profesională.",
     canonical: lang === "en" ? "/en/about" : "/despre-mine",
     alternates: { ro: "/despre-mine", en: "/en/about", xDefault: "/despre-mine" },
     locale: lang === "en" ? "en_US" : "ro_RO",
-    schemas: [lang === "en" ? unifiedSchema : aboutSchema],
+    schemas: lang === "en" ? aboutSchemas.en : aboutSchemas.ro,
   });
 
 
@@ -190,7 +46,7 @@ export default function About() {
       <Breadcrumb className="order-last mt-5 md:order-first md:mt-0">
         <BreadcrumbList>
           <BreadcrumbItem>
-            <BreadcrumbLink href="/">{lang === "en" ? "Home" : "Acasă"}</BreadcrumbLink>
+            <BreadcrumbLink href={lang === "en" ? "/en" : "/"}>{lang === "en" ? "Home" : "Acasă"}</BreadcrumbLink>
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>

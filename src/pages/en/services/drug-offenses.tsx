@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import DrugPenaltiesChart from "@/components/charts/DrugPenaltiesChart";
 
@@ -11,7 +11,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function DrugOffensesEn() {
-  useSEO({
+  useEnglishSEO("/en/services/drug-offenses", {
     keywords: "drug offenses lawyer romania, drug trafficking defense attorney, narcotics lawyer bucharest",
     title: "Drug trafficking lawyer Bucharest - DIICOT defense | Bogdan Lamatic",
     description: "Defense in drug trafficking/possession cases across Romania.",
@@ -22,46 +22,6 @@ export default function DrugOffensesEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              { "@type": "ListItem", position: 3, name: "Criminal cases regarding drugs", item: "https://avocatpenalbucuresti.ro/en/services/drug-offenses" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Drug trafficking lawyer - Bucharest",
-            description: "Defense in drug trafficking/possession cases across Romania.",
-            url: "https://avocatpenalbucuresti.ro/en/services/drug-offenses",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
@@ -143,41 +103,6 @@ export default function DrugOffensesEn() {
             minLabel="Minimum"
             maxLabel="Maximum"
           />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Can I avoid prison if I had a small quantity?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "If it is proven to be for personal use, the penalty can be reduced or replaced with alternative measures."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "What should I do if DIICOT summons me for a hearing?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Contact your lawyer immediately and do not give statements without legal advice."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Can the legal qualification be changed from trafficking to possession?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes, if there is no proof of intent to commercialize."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
         </div>
 
         {/* High-risk vs risk drugs */}

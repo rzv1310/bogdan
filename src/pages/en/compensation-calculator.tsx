@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -69,18 +69,8 @@ const Card: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
 );
 
 export default function CompensationCalculator() {
-  useSEO({
+  useEnglishSEO("/en/compensation-calculator", {
     keywords: "compensation calculator romania, damages calculator criminal case",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-          { "@type": "ListItem", position: 2, name: "Compensation Calculator", item: "https://avocatpenalbucuresti.ro/en/compensation-calculator" },
-        ],
-      },
-    ],
     title: "Compensation Calculator | Attorney Bogdan Lamatic",
     description: "Estimate compensation for accidents and injuries. Informative, non-official calculator by attorney Bogdan Lamatic, representing victims in criminal cases.",
     canonical: "/en/compensation-calculator",

@@ -11,7 +11,7 @@ export const NAP = {
 
 /**
  * NAP of the user-supplied schemas: Romanian homepage, About, Contact, /servicii,
- * every /servicii/* page, the resource pages of schema-resurse.ts and the pages of schema-pagini-informative.ts. All other pages keep the global NAP above.
+ * every /servicii/* page, the resource pages of schema-resurse.ts, the pages of schema-pagini-informative.ts and every /en page (schema-en.ts). All other pages keep the global NAP above.
  */
 const SUPPLIED_NAP = {
   ...NAP,
@@ -36,8 +36,10 @@ const SUPPLIED_ROUTES = new Set([
   "/gdpr",
   "/politica-cookies",
 ]);
+// Every /en page publishes the src/lib/schema-en.ts graph, which uses the supplied NAP too.
+const isEnglish = (route) => route === "/en" || String(route).startsWith("/en/");
 const napFor = (route) =>
-  SUPPLIED_ROUTES.has(route) || String(route).startsWith("/servicii/") ? SUPPLIED_NAP : NAP;
+  SUPPLIED_ROUTES.has(route) || String(route).startsWith("/servicii/") || isEnglish(route) ? SUPPLIED_NAP : NAP;
 
 const types = (node) => (Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]]);
 

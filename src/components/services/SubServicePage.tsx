@@ -7,7 +7,7 @@ import { ArrowRight, Phone } from "lucide-react";
 import { useMemo } from "react";
 import { useSEO } from "@/hooks/useSEO";
 import { serviceGraph } from "@/lib/schema-servicii";
-import { servedAreasSchema } from "@/lib/areaServed";
+import { englishGraph } from "@/lib/schema-en";
 import RelatedServices from "@/components/RelatedServices";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
@@ -139,7 +139,6 @@ export interface SubServicePageData {
 }
 
 
-const SITE = "https://avocatpenalbucuresti.ro";
 
 const normalizePath = (path: string) => path.replace(/\/+$/, "") || "/";
 
@@ -185,15 +184,14 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
   const isEn = data.lang === "en";
   const callLabel = isEn ? "Call now" : "Sună-mă acum";
   const heroCallLabel = isEn ? "Call now!" : "Sună-mă acum!";
-  const pageUrl = SITE + data.path;
   const contextualPaths = collectContextualPaths(data);
 
 
 
-  // Romanian service pages publish only the graph built by schema-servicii.
-  const roServiceSchemas = useMemo(() => {
-    if (isEn) return null;
-    const graph = serviceGraph(data.path, { title: data.title, description: data.description });
+  // One graph per page: schema-servicii for Romanian pages, schema-en for English ones.
+  const schemas = useMemo(() => {
+    const meta = { title: data.title, description: data.description };
+    const graph = isEn ? englishGraph(data.path, meta) : serviceGraph(data.path, meta);
     return graph ? [graph] : [];
   }, [isEn, data.path, data.title, data.description]);
 
@@ -209,62 +207,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
       xDefault: data.roPath,
     },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
-    schemas: roServiceSchemas ?? [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: isEn ? "Home" : "Acasă", item: isEn ? `${SITE}/en` : `${SITE}/` },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: isEn ? "Services" : "Servicii",
-            item: isEn ? `${SITE}/en/services` : `${SITE}/servicii`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: data.parent.breadcrumbLabel,
-            item: SITE + data.parent.to,
-          },
-          { "@type": "ListItem", position: 4, name: data.breadcrumbLabel, item: pageUrl },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        name: data.serviceName,
-        description: data.description,
-        url: pageUrl,
-        areaServed: servedAreasSchema,
-        availableLanguage: ["ro", "en"],
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Strada Colonel Stefan Stoika 22",
-          addressLocality: isEn ? "Bucuresti" : "București",
-          addressRegion: "Bucuresti",
-          postalCode: "012244",
-          addressCountry: "RO",
-        },
-        hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-        telephone: "+40745506443",
-        email: "contact@avocatpenalbucuresti.ro",
-        provider: {
-          "@type": "Attorney",
-          name: "Bogdan Lamatic",
-          telephone: "+40745506443",
-        },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: data.faq.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: { "@type": "Answer", text: item.a },
-        })),
-      },
-    ],
+    schemas,
   });
 
   const CallCta = ({ label = callLabel }: { label?: string }) => (

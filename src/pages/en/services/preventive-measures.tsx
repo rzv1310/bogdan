@@ -1,12 +1,11 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { CTA_CLASS } from "@/lib/cta";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { servedAreasSchema } from "@/lib/areaServed";
 
 import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
@@ -16,7 +15,6 @@ import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import SubServiceLinkButton from "@/components/services/SubServiceLinkButton";
 import ServiceFaq from "@/components/services/ServiceFaq";
 
-const PAGE_URL = "https://avocatpenalbucuresti.ro/en/services/preventive-measures";
 const TITLE = "Preventive Measures Lawyer Bucharest - Immediate Intervention | Bogdan Lamatic";
 const DESCRIPTION =
   "Preventive measures lawyer Bucharest - police custody, judicial control, house arrest, pre-trial detention. 19+ years of experience. Call now!";
@@ -113,8 +111,15 @@ const PROBLEMS = [
   },
 ];
 
+const RELATED_LABELS = {
+  "/en/services/criminal-investigation": "Criminal investigation",
+  "/en/services/drug-offenses": "Drug offenses",
+  "/en/services/money-laundering-and-asset-concealment": "Money laundering and asset concealment",
+  "/en/services/financial-crime": "Financial crime",
+};
+
 export default function PreventiveMeasures() {
-  useSEO({
+  useEnglishSEO("/en/services/preventive-measures", {
     canonical: "/en/services/preventive-measures",
     locale: "en_US",
     alternates: { ro: "/servicii/masuri-preventive", en: "/en/services/preventive-measures", xDefault: "/servicii/masuri-preventive" },
@@ -122,51 +127,6 @@ export default function PreventiveMeasures() {
     description: DESCRIPTION,
     keywords: "preventive measures lawyer, preventive measures lawyer Bucharest",
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-          { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-          { "@type": "ListItem", position: 3, name: "Preventive measures", item: PAGE_URL },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        name: "Preventive measures lawyer Bucharest - Bogdan Lamatic",
-        description: DESCRIPTION,
-        url: PAGE_URL,
-        areaServed: servedAreasSchema,
-        availableLanguage: ["ro", "en"],
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Strada Colonel Stefan Stoika 22",
-          addressLocality: "Bucharest",
-          addressRegion: "Bucuresti",
-          postalCode: "012244",
-          addressCountry: "RO",
-        },
-        hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-        telephone: "+40745506443",
-        email: "contact@avocatpenalbucuresti.ro",
-        provider: {
-          "@type": "Attorney",
-          name: "Bogdan Lamatic",
-          telephone: "+40745506443",
-        },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: FAQ.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: { "@type": "Answer", text: item.a },
-        })),
-      },
-    ],
   });
 
   return (
@@ -456,7 +416,7 @@ export default function PreventiveMeasures() {
         </CardContent>
       </Card>
 
-      <RelatedServices current="/en/services/preventive-measures" />
+      <RelatedServices current="/en/services/preventive-measures" lang="en" labels={RELATED_LABELS} />
     </section>
   );
 }

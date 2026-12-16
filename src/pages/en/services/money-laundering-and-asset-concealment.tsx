@@ -1,7 +1,7 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Phone, Mail } from "lucide-react";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 
 import RelatedServices from "@/components/RelatedServices";
@@ -9,7 +9,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function MoneyLaunderingEn() {
-  useSEO({
+  useEnglishSEO("/en/services/money-laundering-and-asset-concealment", {
     keywords: "money laundering lawyer romania, asset concealment defense, aml defense attorney",
     title: "Money laundering & asset concealment | Defense - Bogdan Lamatic",
     description: "Defense in money laundering and asset concealment cases.",
@@ -20,81 +20,6 @@ export default function MoneyLaunderingEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              { "@type": "ListItem", position: 3, name: "Money laundering and asset concealment", item: "https://avocatpenalbucuresti.ro/en/services/money-laundering-and-asset-concealment" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Defense in money laundering and asset concealment",
-            description: "Defense in money laundering and asset concealment cases.",
-            url: "https://avocatpenalbucuresti.ro/en/services/money-laundering-and-asset-concealment",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Is a conviction for the predicate offense required?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Not necessarily. It suffices to prove assets come from a criminal offense (not a contravention) and that the defendant knew this. (reference)"
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Can the author of the predicate also be charged with laundering?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes. For art. 49 (a) and (b), the offender need not be a different person; only for (c) (acquiring/using) must it be a third party."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Can seizures and garnishments be lifted if they paralyze activity?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes. Courts must respect proportionality; under the 2025 amendments, measures can be challenged and narrowed when they disproportionately affect economic activity."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
 
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-4">

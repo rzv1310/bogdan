@@ -1,22 +1,13 @@
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 
 export default function GDPRen() {
-  useSEO({
+  useEnglishSEO("/en/gdpr", {
     keywords: "GDPR policy, personal data protection, client data privacy",
     title: "GDPR - Data Protection | Bogdan Lamatic Law Office",
     description: "Learn how we collect, use, and protect your personal data in accordance with GDPR.",
     alternates: { ro: "/gdpr", en: "/en/gdpr", xDefault: "/gdpr" },
     locale: "en_US",
   });
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-      { "@type": "ListItem", position: 2, name: "GDPR", item: "https://avocatpenalbucuresti.ro/en/gdpr" },
-    ],
-  };
 
   return (
     <div className="mx-auto max-w-5xl px-4 md:px-6 py-10">
@@ -31,7 +22,6 @@ export default function GDPRen() {
             <li aria-current="page">GDPR</li>
           </ol>
         </nav>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </header>
 
       <article className="prose prose-neutral max-w-none">

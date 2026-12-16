@@ -1,14 +1,13 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 export default function BlogEn() {
-  useSEO({
+  useEnglishSEO("/en/blog", {
     keywords: "criminal law blog, romanian criminal law articles, legal insights romania",
-    schemas: [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" }, { "@type": "ListItem", position: 2, name: "Resources", item: "https://avocatpenalbucuresti.ro/en/blog" }] }],
     title: "Resources | Attorney Bogdan Lamatic",
     description: "Legal articles and updates published by attorney Bogdan Lamatic.",
     alternates: { en: "/en/blog", ro: "/blog" , xDefault: "/blog"},
@@ -40,7 +39,7 @@ export default function BlogEn() {
               <CardDescription className="text-hero-foreground/90">Quick tool to estimate compensation.</CardDescription>
             </CardHeader>
             <CardContent>
-              <Link to="/calculator-despagubiri" aria-label="Open compensation calculator">
+              <Link to="/en/compensation-calculator" aria-label="Open compensation calculator">
                 <Button variant="hero" size="sm" className="border-hero-foreground/20 bg-hero-foreground/10 text-hero-foreground hover:bg-hero-foreground/20">Open</Button>
               </Link>
             </CardContent>

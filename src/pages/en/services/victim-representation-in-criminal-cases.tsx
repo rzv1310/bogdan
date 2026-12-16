@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 
 import RelatedServices from "@/components/RelatedServices";
@@ -10,7 +10,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function VictimRepresentationEn() {
-  useSEO({
+  useEnglishSEO("/en/services/victim-representation-in-criminal-cases", {
     keywords: "victim representation lawyer romania, civil party criminal case, injured party attorney",
     title: "Personal Injury Lawyer Bucharest, Romania | Bogdan Lamatic",
     description: "Compensation for traffic accidents and bodily harm.",
@@ -21,89 +21,6 @@ export default function VictimRepresentationEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              { "@type": "ListItem", position: 3, name: "Representation of victims in criminal proceedings", item: "https://avocatpenalbucuresti.ro/en/services/victim-representation-in-criminal-cases" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Compensation for accident victims and bodily injury",
-            description: "Compensation for traffic accidents and bodily harm.",
-            url: "https://avocatpenalbucuresti.ro/en/services/victim-representation-in-criminal-cases",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Is a criminal trial mandatory to obtain compensation?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Not necessarily. You can seek compensation as a civil party in the criminal trial or separately, in civil court - we choose the optimal strategy for time and result."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "What deadlines apply?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Deadlines depend on the nature of the act (criminal/civil) and the applicable limitation periods; in road accidents we act quickly and notify the insurer promptly."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "What does it mean that “the insurer pays”?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "In road accidents, the RCA insurer covers the proven damage of third parties; the insurer has clear obligations for ascertainment and settlement of claims."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Can I participate actively in the criminal investigation?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes. As an injured person/civil party you can consult the file, make requests and question witnesses/experts (under the law)."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">

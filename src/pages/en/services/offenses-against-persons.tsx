@@ -1,18 +1,16 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { CTA_CLASS } from "@/lib/cta";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { servedAreasSchema } from "@/lib/areaServed";
 
 import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
-const PAGE_URL = "https://avocatpenalbucuresti.ro/en/services/offenses-against-persons";
 const TITLE = "Violent Crime Defense Lawyer Bucharest, Romania | Bogdan Lamatic";
 const DESCRIPTION =
   "Offenses against persons lawyer Bucharest - assault, threats, bodily harm, sexual offenses. 19+ years of experience. Call now!";
@@ -63,7 +61,7 @@ function CallCta({ label = "Call now!" }: { label?: string }) {
 const LEGISLATIE = "https://legislatie.just.ro/Public/DetaliiDocument/223635";
 
 export default function OffensesAgainstPersons() {
-  useSEO({
+  useEnglishSEO("/en/services/offenses-against-persons", {
     canonical: "/en/services/offenses-against-persons",
     locale: "en_GB",
     title: TITLE,
@@ -75,51 +73,6 @@ export default function OffensesAgainstPersons() {
       xDefault: "/servicii/infractiuni-contra-persoanei",
     },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-          { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-          { "@type": "ListItem", position: 3, name: "Offenses Against Persons", item: PAGE_URL },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        name: "Offenses against persons lawyer Bucharest - Bogdan Lamatic",
-        description: DESCRIPTION,
-        url: PAGE_URL,
-        areaServed: servedAreasSchema,
-        availableLanguage: ["ro", "en"],
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Strada Colonel Stefan Stoika 22",
-          addressLocality: "Bucuresti",
-          addressRegion: "Bucuresti",
-          postalCode: "012244",
-          addressCountry: "RO",
-        },
-        hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-        telephone: "+40745506443",
-        email: "contact@avocatpenalbucuresti.ro",
-        provider: {
-          "@type": "Attorney",
-          name: "Bogdan Lamatic",
-          telephone: "+40745506443",
-        },
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: FAQ.map((item) => ({
-          "@type": "Question",
-          name: item.q,
-          acceptedAnswer: { "@type": "Answer", text: item.a },
-        })),
-      },
-    ],
   });
 
   return (

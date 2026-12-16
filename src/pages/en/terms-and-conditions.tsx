@@ -1,8 +1,8 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 
 export default function TermsAndConditionsEn() {
-  useSEO({
+  useEnglishSEO("/en/terms-and-conditions", {
     keywords: "terms and conditions, website terms of use, legal services terms",
     title: "Terms and Conditions - Attorney Bogdan Lamatic",
     description: "Website terms of use and rules for the legal services offered.",
@@ -13,19 +13,6 @@ export default function TermsAndConditionsEn() {
 
   return (
     <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Terms and Conditions", item: "https://avocatpenalbucuresti.ro/en/terms-and-conditions" },
-            ],
-          }),
-        }}
-      />
 
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 md:order-first md:mt-0 md:mb-4">

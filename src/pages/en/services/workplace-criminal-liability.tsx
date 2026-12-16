@@ -2,14 +2,14 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 
 import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 export default function WorkplaceLiabilityEn() {
-  useSEO({
+  useEnglishSEO("/en/services/workplace-criminal-liability", {
     keywords: "workplace accident lawyer romania, employer criminal liability, occupational safety defense",
     title: "Criminal liability for incidents at the workplace | Criminal lawyer Bogdan Lamatic | Bucharest",
     description: "Specialized assistance in criminal cases regarding workplace accidents and criminal liability for violating safety regulations.",
@@ -20,46 +20,6 @@ export default function WorkplaceLiabilityEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              { "@type": "ListItem", position: 3, name: "Criminal liability for incidents at the workplace", item: "https://avocatpenalbucuresti.ro/en/services/workplace-criminal-liability" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Criminal liability for incidents at the workplace",
-            description: "Specialized assistance in criminal cases regarding workplace accidents and criminal liability for violating safety regulations.",
-            url: "https://avocatpenalbucuresti.ro/en/services/workplace-criminal-liability",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">

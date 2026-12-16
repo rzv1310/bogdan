@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import EconomicCrimesChart from "@/components/charts/EconomicCrimesChart";
 
@@ -10,7 +10,7 @@ import RelatedServices from "@/components/RelatedServices";
 import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 export default function FinancialCrimeEn() {
-  useSEO({
+  useEnglishSEO("/en/services/financial-crime", {
     keywords: "financial crime lawyer romania, tax evasion defense attorney, fraud lawyer bucharest",
     title: "Economic crime lawyer | White-collar specialist | Bogdan Lamatic, Bucharest",
     description: "Defense in fraud, embezzlement, tax evasion, AML cases.",
@@ -21,68 +21,6 @@ export default function FinancialCrimeEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              {
-                "@type": "ListItem",
-                position: 1,
-                name: "Home",
-                item:
-                  "https://avocatpenalbucuresti.ro/en",
-              },
-              {
-                "@type": "ListItem",
-                position: 2,
-                name: "Services",
-                item: "https://avocatpenalbucuresti.ro/en/services",
-              },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: "Economic crime",
-                item:
-                  "https://avocatpenalbucuresti.ro/en/services/financial-crime",
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Economic crime lawyer | White-collar specialist",
-            description: "Defense in fraud, embezzlement, tax evasion, AML cases.",
-            url:
-              "https://avocatpenalbucuresti.ro/en/services/financial-crime",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: {
-              "@type": "Person",
-              name: "Bogdan Lamatic",
-              telephone: "+40745506443",
-            },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-4">
       <div className="flex flex-col">

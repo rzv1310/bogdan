@@ -9,10 +9,15 @@ interface RelatedServicesProps {
   lang?: "ro" | "en";
   /** Paths already linked contextually on the page; they are not repeated here. */
   exclude?: string[];
+  /** Anchor text overrides for this page only, keyed by target path. */
+  labels?: Record<string, string>;
 }
 
-const RelatedServices = ({ current, lang = "ro", exclude }: RelatedServicesProps) => {
-  const links = getRelatedServices(current, lang, exclude);
+const RelatedServices = ({ current, lang = "ro", exclude, labels }: RelatedServicesProps) => {
+  const links = getRelatedServices(current, lang, exclude).map((link) => ({
+    ...link,
+    label: labels?.[link.to] ?? link.label,
+  }));
   if (links.length === 0) return null;
 
 

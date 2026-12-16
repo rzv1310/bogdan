@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import EthereumCard from "@/components/crypto/EthereumCard";
 import PhoneLoader from "@/components/crypto/PhoneLoader";
@@ -12,7 +12,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function CryptoInvestigationsEn() {
-  useSEO({
+  useEnglishSEO("/en/services/crypto-asset-investigations", {
     keywords: "crypto lawyer romania, cryptocurrency investigations, blockchain forensics attorney",
     title: "Crypto lawyer | Investigations into cryptocurrencies and blockchain | Bogdan Lamatic, Bucharest | NFT | Smart contracts",
     description: "Blockchain, fraud, cybercrime, AML, MiCA/TFR compliance.",
@@ -23,102 +23,6 @@ export default function CryptoInvestigationsEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              {
-                "@type": "ListItem",
-                position: 1,
-                name: "Home",
-                item: "https://avocatpenalbucuresti.ro/en",
-              },
-              {
-                "@type": "ListItem",
-                position: 2,
-                name: "Services",
-                item: "https://avocatpenalbucuresti.ro/en/services",
-              },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: "Investigations regarding crypto assets",
-                item:
-                  "https://avocatpenalbucuresti.ro/en/services/crypto-asset-investigations",
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Investigations regarding crypto assets",
-            description: "Blockchain, fraud, cybercrime, AML, MiCA/TFR compliance.",
-            url:
-              "https://avocatpenalbucuresti.ro/en/services/crypto-asset-investigations",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: {
-              "@type": "Person",
-              name: "Bogdan Lamatic",
-              telephone: "+40745506443",
-            },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Is “crypto” legal in Romania?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes. It is not legal tender, but holding/trading is allowed; MiCA/TFR, Law 129/2019, the Criminal Code and the Tax Code apply; authorities (NBR/ASF/FIU/ANAF) have distinct roles."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "Can a lawyer help me recover funds?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes - I act both criminally (complaint, precautionary measures) and civilly (claims), use requests to exchanges, chain analytics and international cooperation (e-CODEX/e-EDES)."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "I’m a crypto entrepreneur - what should I have done “yesterday”?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Do a MiCA/TFR gap assessment, risk-based KYC, sanctions screening, incident-response procedures, staff training, and prepare documentation for authorizations/registrations. The ASF has signaled the need for a national competence framework."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
 
       <div className="mx-auto max-w-6xl px-4 md:px-6 py-8">
         <header className="mb-6">

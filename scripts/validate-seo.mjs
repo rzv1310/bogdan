@@ -91,6 +91,9 @@ for (const file of await readdir(path.join(root, "src/pages/blog"))) {
 }
 const RESOURCE_ROUTES = new Set([RESOURCE_INDEX, RESOURCE_APP, ...ARTICLE_ROUTES]);
 
+/** Every English page publishes only the src/lib/schema-en.ts graph. */
+const isEnglishRoute = (route) => route === "/en" || route.startsWith("/en/");
+
 /** Informative pages: they publish only the src/lib/schema-pagini-informative.ts graph. */
 const INFO_SITEMAP = "/harta-site";
 const INFO_ROUTES = new Set([INFO_SITEMAP, "/termeni-si-conditii", "/gdpr", "/politica-cookies"]);
@@ -127,7 +130,8 @@ function validateLegalService(route, node) {
     !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route) &&
     !isRoServiceGraphRoute(route) &&
     !RESOURCE_ROUTES.has(route) &&
-    !INFO_ROUTES.has(route)
+    !INFO_ROUTES.has(route) &&
+    !isEnglishRoute(route)
   ) {
     err(route, "LegalService has no description");
   }
@@ -198,9 +202,6 @@ const SUPPLIED_SCHEMA_FILES = {
   "/contact": "src/lib/schemas/contact-ro.json",
 };
 
-/** Accepted FAQPage @id values for the English homepage. */
-const EN_FAQ_IDS = new Set([`${SITE_ORIGIN}/en#faq`, `${SITE_ORIGIN}/en/#faq`]);
-
 /**
  * Guards the single-script @graph shape: one data-managed script per page, a
  * payload of @context + @graph, and exactly one top-level definition per @id.
@@ -249,25 +250,6 @@ function validateGraphShape(route, html) {
       else {
         const typeList = Array.isArray(node["@type"]) ? node["@type"] : [node["@type"]];
         if (!typeList.includes(type)) err(route, `node ${id} is not a ${type}`);
-      }
-    }
-  }
-
-  if (route === "/en") {
-    const faq = parsed["@graph"].find((n) => {
-      const typeList = Array.isArray(n?.["@type"]) ? n["@type"] : [n?.["@type"]];
-      return typeList.includes("FAQPage");
-    });
-    if (!faq) err(route, "English homepage @graph is missing the FAQPage node");
-    else if (!EN_FAQ_IDS.has(faq["@id"])) {
-      err(route, `English FAQPage @id must be ${SITE_ORIGIN}/en/#faq (found ${faq["@id"]})`);
-    }
-    for (const [type, id] of [
-      ["LegalService", `${SITE_ORIGIN}/#legalservice`],
-      ["Person", `${SITE_ORIGIN}/despre-mine#person`],
-    ]) {
-      if (!parsed["@graph"].some((n) => n?.["@id"] === id)) {
-        err(route, `English homepage @graph is missing the global ${type} node (${id})`);
       }
     }
   }
@@ -524,7 +506,176 @@ function validateInfoGraph(route, html) {
 }
 
 /**
- * Romanian pages: every full LegalService / WebSite node carries exactly the
+ * English pages: exactly the schema-en graph in one managed head script. The
+ * lists (homepage catalog, /en/services, /en/blog, /en/sitemap) must match the
+ * links each page shows and the published routes, so adding or renaming an
+ * English page without updating schema-en.ts fails the build.
+ */
+const EN_COLLECTIONS = new Set(["/en/services", "/en/blog", "/en/sitemap"]);
+const EN_CALCULATOR = "/en/compensation-calculator";
+
+function validateEnglishGraph(route, html) {
+  if (!isEnglishRoute(route)) return;
+  const scripts = [
+    ...html.matchAll(/<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) err(route, "English JSON-LD is not the managed head script");
+  if (html.indexOf(scripts[0][0]) > html.indexOf("</head>")) err(route, "English JSON-LD is not inside <head>");
+  let graph;
+  try {
+    graph = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"))["@graph"];
+  } catch (error) {
+    err(route, `English JSON-LD does not parse (${error.message})`);
+    return;
+  }
+  if (!Array.isArray(graph)) {
+    err(route, "English JSON-LD has no @graph");
+    return;
+  }
+  const url = SITE_ORIGIN + route;
+  const firmId = `${SITE_ORIGIN}/#legalservice`;
+  const siteId = `${SITE_ORIGIN}/#website`;
+  const personId = `${SITE_ORIGIN}/despre-mine#person`;
+  const isService = route.startsWith("/en/services/");
+  const pageType =
+    route === "/en/about" ? "ProfilePage" : route === "/en/contact" ? "ContactPage" : EN_COLLECTIONS.has(route) ? "CollectionPage" : "WebPage";
+  const expected = [
+    [pageType, `${url}#webpage`],
+    ["WebSite", siteId],
+    ["LegalService", firmId],
+    ["Person", personId],
+    ...(route === "/en" ? [] : [["BreadcrumbList", `${url}#breadcrumb`]]),
+    ...(isService ? [["Service", `${url}#service`]] : []),
+    ...(EN_COLLECTIONS.has(route) ? [["ItemList", `${url}#list`]] : []),
+    ...(route === EN_CALCULATOR ? [["WebApplication", `${url}#app`]] : []),
+  ];
+  const actual = graph.map((node) => `${node?.["@type"]} ${node?.["@id"]}`);
+  const wanted = expected.map(([type, id]) => `${type} ${id}`);
+  if (actual.length !== wanted.length || wanted.some((entry, index) => actual[index] !== entry)) {
+    err(route, `English @graph must be exactly [${wanted.join(", ")}] (found [${actual.join(", ")}])`);
+    return;
+  }
+  const raw = scripts[0][2];
+  if (/"(aggregateRating|review)"\s*:/.test(raw)) err(route, "English JSON-LD must not carry ratings or reviews");
+  if (/"@type"\s*:\s*"(Attorney|FAQPage)"/.test(raw)) err(route, "English JSON-LD must not use Attorney or FAQPage");
+
+  const [page, site, firm, person] = graph;
+  if (page.url !== url) err(route, `English page url is ${page.url}, expected ${url}`);
+  if (page.inLanguage !== "en") err(route, `English page inLanguage is ${page.inLanguage}`);
+  if (page.isPartOf?.["@id"] !== siteId) err(route, "English page isPartOf does not point at the WebSite");
+  if (page.publisher?.["@id"] !== firmId) err(route, "English page publisher does not point at the law office");
+  if (!isDeepStrictEqual(site.inLanguage, ["ro-RO", "en"])) err(route, "WebSite must keep both languages");
+  if (person.worksFor?.["@id"] !== firmId) err(route, "Person.worksFor does not point at the law office");
+  const title = decode(html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "");
+  if (page.name !== title) err(route, `English page name "${page.name}" differs from <title> "${title}"`);
+  const metaDescription = decode(metaContent(html, "name", "description")[0] ?? "");
+  if (page.description !== metaDescription) err(route, "English page description differs from the meta description");
+
+  // Links of the page content (the menu and footer sit outside <main>).
+  const body = html.slice(html.indexOf("<main"), html.lastIndexOf("</main>")).replace(/<!--.*?-->/g, "");
+  const visible = new Map();
+  for (const [, href, inner] of body.matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const text = decode(inner.replace(/<[^>]+>/g, "")).trim();
+    if (!visible.has(href)) visible.set(href, text);
+  }
+  const toPath = (value) => String(value).slice(SITE_ORIGIN.length) || "/";
+  // The homepage catalog covers all 12 categories; four of them are linked only from the page footer.
+  const anywhere = new Set([...html.matchAll(/<a\b[^>]*\bhref="([^"]*)"/g)].map((m) => m[1]));
+  const checkTargets = (label, paths, shown = visible) => {
+    const duplicates = paths.filter((pathName, index) => paths.indexOf(pathName) !== index);
+    if (duplicates.length) err(route, `${label} repeats: ${duplicates.join(", ")}`);
+    for (const pathName of paths) {
+      if (!ROUTES.includes(pathName)) err(route, `${label} lists ${pathName}, which is not a published page`);
+      if (!shown.has(pathName)) err(route, `${label} lists ${pathName}, which the page does not show`);
+    }
+  };
+
+  if (route !== "/en") {
+    const trail = graph[4].itemListElement ?? [];
+    page.breadcrumb?.["@id"] === graph[4]["@id"] || err(route, "English page breadcrumb reference is wrong");
+    if (trail[0]?.item !== `${SITE_ORIGIN}/en`) err(route, "English breadcrumb must start at /en");
+    if (trail.at(-1)?.item !== url) err(route, "English breadcrumb must end at the page itself");
+    for (const item of trail) {
+      if (!ROUTES.includes(toPath(item.item))) err(route, `English breadcrumb links ${item.item}, which is not a published page`);
+    }
+  }
+
+  const enServices = ROUTES.filter((r) => r.startsWith("/en/services/"));
+  if (route === "/en") {
+    const catalog = firm.hasOfferCatalog;
+    const offers = catalog?.itemListElement ?? [];
+    if (page.mainEntity?.["@id"] !== firmId) err(route, "English homepage mainEntity must be the law office");
+    if (catalog?.numberOfItems !== offers.length) err(route, "OfferCatalog numberOfItems differs from its entries");
+    for (const offer of offers) {
+      if (offer.itemOffered?.provider?.["@id"] !== firmId) err(route, `catalog Service ${offer.url} has no provider link`);
+      if (offer.itemOffered?.url !== offer.url) err(route, `catalog Offer ${offer.url} differs from its Service url`);
+    }
+    checkTargets("OfferCatalog", offers.map((offer) => toPath(offer.url)), anywhere);
+  } else if (route === "/en/about") {
+    if (page.mainEntity?.["@id"] !== personId) err(route, "ProfilePage mainEntity must be the lawyer");
+  } else if (route === "/en/contact") {
+    if (page.mainEntity?.["@id"] !== firmId) err(route, "ContactPage mainEntity must be the law office");
+  } else if (isService) {
+    const service = graph[5];
+    if (page.mainEntity?.["@id"] !== service["@id"]) err(route, "English service page mainEntity is wrong");
+    if (service.url !== url) err(route, "English Service url differs from the page url");
+    if (service.provider?.["@id"] !== firmId) err(route, "English Service provider does not point at the law office");
+    if (!service.name) err(route, "English Service has no name");
+  } else if (EN_COLLECTIONS.has(route)) {
+    const list = graph[5];
+    const items = list.itemListElement ?? [];
+    if (page.mainEntity?.["@id"] !== list["@id"]) err(route, "CollectionPage mainEntity must be its ItemList");
+    if (list.numberOfItems !== items.length) err(route, "ItemList numberOfItems differs from its entries");
+    items.forEach((item, index) => {
+      if (item.position !== index + 1) err(route, `ItemList entry ${index + 1} has wrong position`);
+    });
+    const listed = items.map((item) => toPath(item.item?.url ?? item.url));
+    if (route === "/en/sitemap") {
+      // The page deliberately links Romanian pages too: compare with what it shows, not with ROUTES.
+      const duplicates = listed.filter((pathName, index) => listed.indexOf(pathName) !== index);
+      if (duplicates.length) err(route, `ItemList repeats: ${duplicates.join(", ")}`);
+      const shown = [...visible.keys()];
+      if (shown.join("\n") !== listed.join("\n")) err(route, "ItemList differs from the visible links or their order");
+      items.forEach((item) => {
+        const pathName = toPath(item.url);
+        if (!ROUTES.includes(pathName)) err(route, `ItemList lists ${pathName}, which is not a published page`);
+        if (visible.has(pathName) && visible.get(pathName) !== item.name) {
+          err(route, `ItemList name for ${pathName} is "${item.name}", the page shows "${visible.get(pathName)}"`);
+        }
+      });
+      const total = Number(body.match(/Total pages:\s*(\d+)/)?.[1]);
+      if (total !== items.length) err(route, `"Total pages" shows ${total}, ItemList has ${items.length} entries`);
+      const missing = ROUTES.filter((r) => isEnglishRoute(r) && r !== route && !listed.includes(r));
+      if (missing.length) err(route, `ItemList misses published English pages: ${missing.join(", ")}`);
+    } else {
+      checkTargets("ItemList", listed);
+      if (route === "/en/services") {
+        for (const item of items) {
+          if (item.item?.provider?.["@id"] !== firmId) err(route, `listed Service ${item.item?.url} has no provider link`);
+        }
+        const missing = enServices.filter((r) => !listed.includes(r));
+        if (missing.length) err(route, `schema-en.ts is missing service pages: ${missing.join(", ")}`);
+        const shownOrder = [...visible.keys()].filter((href) => listed.includes(href));
+        if (shownOrder.join("\n") !== listed.join("\n")) err(route, "ItemList order differs from the visible link order");
+      } else if (listed.join() !== EN_CALCULATOR) {
+        err(route, "the English resources list must hold only the calculator");
+      }
+    }
+  } else if (route === EN_CALCULATOR) {
+    const app = graph[5];
+    if (page.mainEntity?.["@id"] !== app["@id"]) err(route, "calculator page mainEntity must be the WebApplication");
+    if (!isDeepStrictEqual(app.offers, { "@type": "Offer", price: 0, priceCurrency: "RON", url })) {
+      err(route, "English WebApplication must carry the free offer");
+    }
+  }
+}
+
+/**
+ * Every page: each full LegalService / WebSite node carries exactly the
  * shared identity from src/lib/schemas/business-identity.json.
  */
 const BUSINESS_IDENTITY = JSON.parse(
@@ -533,7 +684,6 @@ const BUSINESS_IDENTITY = JSON.parse(
 const IDENTITY_IDS = new Set([`${SITE_ORIGIN}/#legalservice`, `${SITE_ORIGIN}/#website`]);
 
 function validateBusinessIdentity(route, payload) {
-  if (route === "/en" || route.startsWith("/en/")) return;
   const walk = (node) => {
     if (Array.isArray(node)) return node.forEach(walk);
     if (!node || typeof node !== "object") return;
@@ -588,7 +738,7 @@ function collectJsonLd(route, html) {
     seen.add(type);
   }
 
-  if (isServiceRoute(route) && !isRoServiceGraphRoute(route)) {
+  if (isServiceRoute(route) && !isRoServiceGraphRoute(route) && !isEnglishRoute(route)) {
     const flat = types.flatMap((type) => type.split(","));
     for (const required of ["BreadcrumbList", "LegalService"]) {
       if (!flat.includes(required)) err(route, `service page is missing ${required} JSON-LD`);
@@ -716,6 +866,7 @@ async function main() {
     validateServiceGraph(route, html);
     validateResourceGraph(route, html);
     validateInfoGraph(route, html);
+    validateEnglishGraph(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);
     pages.set(route, { alternates, html });

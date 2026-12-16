@@ -2,7 +2,7 @@ import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbP
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import RoadAccidentsChart from "@/components/charts/RoadAccidentsChart";
 
@@ -11,7 +11,7 @@ import ServiceSubServices from "@/components/services/ServiceSubServices";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 export default function RoadTrafficEn() {
-  useSEO({
+  useEnglishSEO("/en/services/road-traffic-offenses", {
     keywords: "road traffic offenses lawyer romania, car accident criminal defense, negligent homicide attorney",
     title: "Road traffic offenses with/without victims | Bogdan Lamatic, Bucharest",
     description: "DUIs, no license, leaving the scene; accidents with/without victims.",
@@ -22,46 +22,6 @@ export default function RoadTrafficEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              { "@type": "ListItem", position: 3, name: "Road traffic offenses with victims", item: "https://avocatpenalbucuresti.ro/en/services/road-traffic-offenses" },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Road traffic offenses with victims",
-            description: "DUIs, no license, leaving the scene; accidents with/without victims.",
-            url: "https://avocatpenalbucuresti.ro/en/services/road-traffic-offenses",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc"
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
       <div className="flex flex-col">
@@ -194,41 +154,6 @@ export default function RoadTrafficEn() {
               { categorie: "Slightly injured", an2022: 2076, an2023: 2172 },
             ]}
           />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                        {
-                                    "@type": "Question",
-                                    "name": "Is 0.80 g/l alcohol in blood always a crime?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "Yes, above the threshold it falls under art. 336(1); under the threshold we discuss contravention (Road Code). For drugs, the biologically/toxicologically confirmed influence matters."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "What if I refuse to provide biological samples?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "It is a separate offense (art. 337), even if the BAC would have been below the threshold."
-                                    }
-                        },
-                        {
-                                    "@type": "Question",
-                                    "name": "When is leaving the scene not an offense?",
-                                    "acceptedAnswer": {
-                                                "@type": "Answer",
-                                                "text": "The law provides limited situations (e.g., transporting the injured with immediate return)."
-                                    }
-                        }
-            ]
-}),
-        }}
-      />
         </div>
         <RelatedServices current="/en/services/road-traffic-offenses" lang="en" />
 

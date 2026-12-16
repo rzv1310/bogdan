@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
 import { HERO_CTA_CLASS } from "@/lib/cta";
-import { useSEO } from "@/hooks/useSEO";
+import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent } from "@/components/ui/card";
 
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
@@ -76,7 +76,7 @@ const FAQ = [
 
 
 export default function MalpracticeEn() {
-  useSEO({
+  useEnglishSEO("/en/services/professional-negligence-and-malpractice", {
     keywords: "medical malpractice lawyer romania, professional negligence attorney, malpractice defense",
     title: "Medical malpractice lawyer | Bogdan Lamatic | Bucharest | Negligence in service",
     description: "Defense and representation in medical malpractice cases.",
@@ -91,65 +91,6 @@ export default function MalpracticeEn() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://avocatpenalbucuresti.ro/en" },
-              { "@type": "ListItem", position: 2, name: "Services", item: "https://avocatpenalbucuresti.ro/en/services" },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: "Professional negligence and malpractice",
-                item: "https://avocatpenalbucuresti.ro/en/services/professional-negligence-and-malpractice",
-              },
-            ],
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LegalService",
-            name: "Medical malpractice lawyer | Bogdan Lamatic | Bucharest | Negligence in service",
-            description: "Defense and representation in medical malpractice cases.",
-            url: "https://avocatpenalbucuresti.ro/en/services/professional-negligence-and-malpractice",
-            areaServed: ["RO", "EU"],
-            availableLanguage: ["en", "ro"],
-            address: {
-              "@type": "PostalAddress",
-              streetAddress: "Strada Colonel Stefan Stoika 22",
-              addressLocality: "București",
-              addressRegion: "Bucuresti",
-              postalCode: "012244",
-              addressCountry: "RO",
-              url: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            },
-            hasMap: "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
-            provider: { "@type": "Person", name: "Bogdan Lamatic", telephone: "+40745506443" },
-            telephone: "+40745506443",
-          }),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: FAQ.map((item) => ({
-              "@type": "Question",
-              name: item.q,
-              acceptedAnswer: { "@type": "Answer", text: item.a },
-            })),
-          }),
-        }}
-      />
 
 
       <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
