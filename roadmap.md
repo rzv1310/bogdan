@@ -5,6 +5,8 @@
 
 # Current request
 
+- [x] Adjust and verify the inner spacing and rounded corners of the five beige representative cases on desktop and mobile; text, links and schema unchanged.
+
 - [x] Add and verify direct PDF download for the Romanian compensation calculator.
 - [x] Integrate schema-pagini-informative.ts on the sitemap, terms, GDPR and cookie pages; fix the sitemap page counter.
 - [x] Integrate schema-en.ts on the 69 English pages and apply the three English link corrections.
@@ -12,4 +14,4 @@
 - [x] Build the Romanian "Cazuri reprezentative" page and integrate it in the menu, footer, homepage, profile, sitemap and schema.
 - [x] Request publication of the current version on the Lovable-managed URL and verify the page links in preview.
 - [x] Remove the npm peer-dependency conflict (jest-dom 8 vs vitest 2) that made a clean npm install fail since the Cazuri reprezentative commit; clean npm and bun builds both produce the page.
-- [ ] Verify avocatpenalbucuresti.ro serves /cazuri-reprezentative (200), menu, footer, homepage, sitemap.xml and /harta-site: waits on the next Netlify deploy; no Netlify access from here, so the owner checks Deploys or triggers one.
+- [x] Verify avocatpenalbucuresti.ro serves /cazuri-reprezentative (200), menu, footer, homepage, sitemap.xml and /harta-site.

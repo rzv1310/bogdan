@@ -93,8 +93,8 @@ export default function CazuriReprezentative() {
                   id={item.id}
                   aria-labelledby={`${item.id}-titlu`}
                   className="scroll-mt-24 py-8 first:pt-0"
-                  style={allCases.findIndex((caseItem) => caseItem.id === item.id) % 2 === 1 ? { backgroundColor: "#faf0e6" } : undefined}
                 >
+                  <div className={allCases.findIndex((caseItem) => caseItem.id === item.id) % 2 === 1 ? "rounded-lg bg-[#faf0e6] px-5 py-8 md:px-8" : undefined}>
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">
                     Caz reprezentativ {caseNumber(item.id)}
                   </p>
@@ -108,6 +108,7 @@ export default function CazuriReprezentative() {
                         <p className="mt-1.5 leading-relaxed">{renderSegments(section.text)}</p>
                       </div>
                     ))}
+                  </div>
                   </div>
                 </article>
               ))}
