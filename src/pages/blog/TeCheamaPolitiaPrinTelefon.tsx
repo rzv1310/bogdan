@@ -1,5 +1,5 @@
 import { Phone } from "lucide-react";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -10,51 +10,18 @@ import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 
 const VIDEO_URL = "/media/te-suna-politia.mp4";
 const POSTER_URL = "/media/te-suna-politia-poster.jpg";
-const ORIGIN = "https://avocatpenalbucuresti.ro";
 const PATH = "/te-cheama-politia-prin-telefon";
 const TITLE = "Te cheamă poliția prin telefon? Ce întrebi și ce drepturi ai";
 const DESC =
   "Te-a sunat poliția să mergi la secție? Află când este valabilă citarea telefonică și ce drepturi ai la audiere ca martor, suspect sau persoană vătămată.";
 
 export default function TeCheamaPolitiaPrinTelefon() {
-  useSEO({
+  useResourceSEO({
     title: TITLE,
     description: DESC,
     keywords: "te cheamă poliția prin telefon, citare telefonică, drepturi la audiere, chemat la poliție",
     canonical: PATH,
     locale: "ro_RO",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Acasă", item: `${ORIGIN}/` },
-          { "@type": "ListItem", position: 2, name: "Resurse", item: `${ORIGIN}/blog` },
-          { "@type": "ListItem", position: 3, name: "Te cheamă poliția prin telefon", item: `${ORIGIN}${PATH}` },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BlogPosting",
-        headline: TITLE,
-        description: DESC,
-        inLanguage: "ro-RO",
-        datePublished: "2026-11-03",
-        dateModified: "2026-11-03",
-        mainEntityOfPage: `${ORIGIN}${PATH}`,
-        author: { "@type": "Person", name: "Bogdan Lamatic", url: `${ORIGIN}/despre-mine` },
-        publisher: { "@id": `${ORIGIN}/#legalservice` },
-        video: {
-          "@type": "VideoObject",
-          name: "Te sună poliția? Pune întrebarea asta înainte să spui „Da, vin”",
-          description: "Ce întrebi când te cheamă poliția prin telefon și ce drepturi ai la audiere.",
-          thumbnailUrl: `${ORIGIN}${POSTER_URL}`,
-          contentUrl: `${ORIGIN}${VIDEO_URL}`,
-          uploadDate: "2026-11-03",
-          duration: "PT58S",
-        },
-      },
-    ],
   });
 
   return (

@@ -1,6 +1,6 @@
 import { Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -8,7 +8,6 @@ import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
 
-const ORIGIN = "https://avocatpenalbucuresti.ro";
 const PATH = "/delapidare-universitatea-bucuresti-arestare";
 const TITLE = "Dosar de delapidare la Universitatea din București | Avocat Bogdan Lamatic";
 const H1 = "Dosarul taxelor de la Universitatea din București: de ce o acuzație de delapidare nu înseamnă automat arestare";
@@ -29,39 +28,12 @@ const H2 = ({ children }: { children: React.ReactNode }) => (
 );
 
 export default function DelapidareUniversitateaBucuresti() {
-  useSEO({
+  useResourceSEO({
     title: TITLE,
     description: DESC,
     keywords: "delapidare Universitatea din București, dosar delapidare, arestare preventivă, control judiciar, art. 295 Cod penal, avocat delapidare",
     canonical: PATH,
     locale: "ro_RO",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Acasă", item: `${ORIGIN}/` },
-          { "@type": "ListItem", position: 2, name: "Resurse", item: `${ORIGIN}/blog` },
-          { "@type": "ListItem", position: 3, name: CRUMB, item: `${ORIGIN}${PATH}` },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BlogPosting",
-        headline: H1,
-        description: DESC,
-        inLanguage: "ro-RO",
-        datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
-        mainEntityOfPage: `${ORIGIN}${PATH}`,
-        author: { "@type": "Person", name: "Bogdan Lamatic", url: `${ORIGIN}/despre-mine` },
-        publisher: { "@id": `${ORIGIN}/#legalservice` },
-        citation: [
-          { "@type": "Legislation", name: "Codul penal", url: CP },
-          { "@type": "Legislation", name: "Codul de procedură penală", url: CPP },
-        ],
-      },
-    ],
   });
 
   return (

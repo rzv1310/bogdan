@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -69,11 +69,10 @@ const Card: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
 );
 
 export default function CalculatorDespagubiri() {
-  useSEO({
+  useResourceSEO({
     keywords: "calculator despagubiri, despagubiri accident rutier, daune morale si materiale",
-    schemas: [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" }, { "@type": "ListItem", position: 2, name: "Calculator despăgubiri", item: "https://avocatpenalbucuresti.ro/calculator-despagubiri" }] }],
     title: "Calculator despăgubiri | Avocat Bogdan Lamatic",
-    description: "Pagină calcul despăgubiri - în curând.",
+    description: "Estimează orientativ despăgubirile pentru accidente sau agresiuni. Calculează daunele materiale și morale în lei și descarcă estimarea în PDF.",
     canonical: "/calculator-despagubiri",
     locale: "ro_RO",
     alternates: { ro: "/calculator-despagubiri", en: "/en/compensation-calculator", xDefault: "/calculator-despagubiri" },

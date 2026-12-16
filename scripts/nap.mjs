@@ -10,15 +10,27 @@ export const NAP = {
 };
 
 /**
- * NAP of the user-supplied schemas: Romanian homepage, About, Contact, /servicii
- * and every /servicii/* page. All other pages keep the global NAP above.
+ * NAP of the user-supplied schemas: Romanian homepage, About, Contact, /servicii,
+ * every /servicii/* page and the resource pages of schema-resurse.ts. All other pages keep the global NAP above.
  */
 const SUPPLIED_NAP = {
   ...NAP,
   businessName: "Cabinet Avocat Bogdan Lamatic",
   streetAddress: "Strada Colonel Ștefan Stoika 22",
 };
-const SUPPLIED_ROUTES = new Set(["/", "/despre-mine", "/contact", "/servicii"]);
+const SUPPLIED_ROUTES = new Set([
+  "/",
+  "/despre-mine",
+  "/contact",
+  "/servicii",
+  // src/lib/schema-resurse.ts
+  "/blog",
+  "/calculator-despagubiri",
+  "/te-cheama-politia-prin-telefon",
+  "/cearta-loc-parcare-dosar-penal",
+  "/protest-bucuresti-amenda-sau-dosar-penal",
+  "/delapidare-universitatea-bucuresti-arestare",
+]);
 const napFor = (route) =>
   SUPPLIED_ROUTES.has(route) || String(route).startsWith("/servicii/") ? SUPPLIED_NAP : NAP;
 

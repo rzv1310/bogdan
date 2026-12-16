@@ -1,14 +1,13 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 export default function Blog() {
-  useSEO({
+  useResourceSEO({
     keywords: "blog drept penal, articole juridice penale, noutati drept penal",
-    schemas: [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" }, { "@type": "ListItem", position: 2, name: "Resurse", item: "https://avocatpenalbucuresti.ro/blog" }] }],
     canonical: "/blog",
     alternates: { ro: "/blog", en: "/en/blog", xDefault: "/blog" },
     locale: "ro_RO",

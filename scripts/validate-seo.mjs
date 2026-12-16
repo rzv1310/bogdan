@@ -74,6 +74,23 @@ const isServiceRoute = (route) => route.startsWith("/servicii/") || route.starts
 /** /servicii and the Romanian service pages publish only the src/lib/schema-servicii.ts graph. */
 const isRoServiceGraphRoute = (route) => route === "/servicii" || route.startsWith("/servicii/");
 
+/**
+ * Romanian resource pages: /blog, the calculator and every article in
+ * src/pages/blog (read from each file's PATH constant). They publish only the
+ * src/lib/schema-resurse.ts graph.
+ */
+const RESOURCE_INDEX = "/blog";
+const RESOURCE_APP = "/calculator-despagubiri";
+const ARTICLE_ROUTES = [];
+for (const file of await readdir(path.join(root, "src/pages/blog"))) {
+  if (!file.endsWith(".tsx")) continue;
+  const source = await readFile(path.join(root, "src/pages/blog", file), "utf8");
+  const match = source.match(/^const PATH = "([^"]+)";/m);
+  if (!match) throw new Error(`src/pages/blog/${file} has no PATH constant`);
+  ARTICLE_ROUTES.push(match[1]);
+}
+const RESOURCE_ROUTES = new Set([RESOURCE_INDEX, RESOURCE_APP, ...ARTICLE_ROUTES]);
+
 function validateBreadcrumb(route, node) {
   const items = node.itemListElement;
   if (!Array.isArray(items) || items.length < 2) {
@@ -101,7 +118,12 @@ function validateLegalService(route, node) {
   if (keys.length === 1 && keys[0] === "@id") return;
 
   if (!node.name) err(route, "LegalService has no name");
-  if (!node.description && !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route) && !isRoServiceGraphRoute(route)) {
+  if (
+    !node.description &&
+    !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route) &&
+    !isRoServiceGraphRoute(route) &&
+    !RESOURCE_ROUTES.has(route)
+  ) {
     err(route, "LegalService has no description");
   }
   if (!node.url) err(route, "LegalService has no url");
@@ -344,6 +366,72 @@ function validateServiceGraph(route, html) {
 }
 
 /**
+ * Resource routes: exactly one managed JSON-LD script in <head> holding the
+ * schema-resurse graph for this URL. The /blog ItemList must list the
+ * calculator plus exactly the articles in src/pages/blog, so adding or renaming
+ * an article without updating the module fails the build.
+ */
+function validateResourceGraph(route, html) {
+  if (!RESOURCE_ROUTES.has(route)) return;
+  const scripts = [
+    ...html.matchAll(/<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) err(route, "resource JSON-LD is not the managed head script");
+  if (html.indexOf(scripts[0][0]) > html.indexOf("</head>")) err(route, "resource JSON-LD is not inside <head>");
+  let graph;
+  try {
+    graph = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"))["@graph"];
+  } catch (error) {
+    err(route, `resource JSON-LD does not parse (${error.message})`);
+    return;
+  }
+  if (!Array.isArray(graph)) {
+    err(route, "resource JSON-LD has no @graph");
+    return;
+  }
+  const url = SITE_ORIGIN + route;
+  const blog = ["Blog", `${SITE_ORIGIN}${RESOURCE_INDEX}#blog`];
+  const app = ["WebApplication", `${SITE_ORIGIN}${RESOURCE_APP}#app`];
+  const pageNodes =
+    route === RESOURCE_INDEX
+      ? [["CollectionPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["ItemList", `${url}#lista-resurse`], blog, app]
+      : route === RESOURCE_APP
+        ? [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], app]
+        : [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["BlogPosting", `${url}#article`], blog];
+  const expected = [
+    ...pageNodes,
+    ["WebSite", `${SITE_ORIGIN}/#website`],
+    ["LegalService", `${SITE_ORIGIN}/#legalservice`],
+    ["Person", `${SITE_ORIGIN}/despre-mine#person`],
+  ];
+  const actual = graph.map((node) => `${node?.["@type"]} ${node?.["@id"]}`);
+  const wanted = expected.map(([type, id]) => `${type} ${id}`);
+  if (actual.length !== wanted.length || wanted.some((entry, index) => actual[index] !== entry)) {
+    err(route, `resource @graph must be exactly [${wanted.join(", ")}] (found [${actual.join(", ")}])`);
+    return;
+  }
+  if (graph[0].url !== url) err(route, `resource page url is ${graph[0].url}, expected ${url}`);
+  if (/"(aggregateRating|review)"\s*:/.test(scripts[0][2])) err(route, "resource JSON-LD must not carry ratings or reviews");
+  if (route === RESOURCE_INDEX) {
+    const listed = (graph[2].itemListElement ?? []).map((entry) => entry?.item?.["@id"]);
+    const posts = (graph[3].blogPost ?? []).map((post) => post?.["@id"]);
+    const articles = ARTICLE_ROUTES.map((r) => `${SITE_ORIGIN}${r}#article`);
+    if (graph[2].numberOfItems !== listed.length) err(route, "ItemList numberOfItems differs from its entries");
+    if (listed[0] !== app[1]) err(route, "ItemList must start with the calculator WebApplication");
+    for (const [label, ids] of [["ItemList", listed.slice(1)], ["Blog.blogPost", posts]]) {
+      const missing = articles.filter((id) => !ids.includes(id));
+      const extra = ids.filter((id) => !articles.includes(id));
+      if (missing.length) err(route, `schema-resurse.ts ${label} is missing articles: ${missing.join(", ")}`);
+      if (extra.length) err(route, `schema-resurse.ts ${label} lists articles that do not exist: ${extra.join(", ")}`);
+    }
+  }
+}
+
+/**
  * Romanian pages: every full LegalService / WebSite node carries exactly the
  * shared identity from src/lib/schemas/business-identity.json.
  */
@@ -534,6 +622,7 @@ async function main() {
 
     await validateSuppliedSchema(route, html);
     validateServiceGraph(route, html);
+    validateResourceGraph(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);
     pages.set(route, { alternates, html });

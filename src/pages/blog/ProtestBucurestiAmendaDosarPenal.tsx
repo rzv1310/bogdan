@@ -1,7 +1,7 @@
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import { MessageCircle, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -9,7 +9,6 @@ import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
 
-const ORIGIN = "https://avocatpenalbucuresti.ro";
 const PATH = "/protest-bucuresti-amenda-sau-dosar-penal";
 const TITLE = "Protest București: amendă sau dosar penal? | Avocat Bogdan Lamatic";
 const H1 = "Doi participanți imobilizați la protestul din București: care este diferența dintre amendă și dosar penal?";
@@ -30,42 +29,12 @@ const Ext = ({ href, children }: { href: string; children: React.ReactNode }) =>
 );
 
 export default function ProtestBucurestiAmendaDosarPenal() {
-  useSEO({
+  useResourceSEO({
     title: TITLE,
     description: DESC,
     keywords: "protest București amendă, imobilizat la protest, contestare amendă protest, reținere 24 ore, dosar penal protest, Parcul Izvor",
     canonical: PATH,
     locale: "ro_RO",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Acasă", item: `${ORIGIN}/` },
-          { "@type": "ListItem", position: 2, name: "Resurse", item: `${ORIGIN}/blog` },
-          { "@type": "ListItem", position: 3, name: CRUMB, item: `${ORIGIN}${PATH}` },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BlogPosting",
-        headline: H1,
-        description: DESC,
-        inLanguage: "ro-RO",
-        datePublished: "2026-11-16",
-        dateModified: "2026-11-16",
-        mainEntityOfPage: `${ORIGIN}${PATH}`,
-        author: { "@type": "Person", name: "Bogdan Lamatic", url: `${ORIGIN}/despre-mine` },
-        publisher: { "@id": `${ORIGIN}/#legalservice` },
-        citation: [
-          { "@type": "Legislation", name: "Constituția României", url: CONSTITUTIE },
-          { "@type": "Legislation", name: "OG nr. 2/2001 privind regimul juridic al contravențiilor", url: OG2 },
-          { "@type": "Legislation", name: "Legea nr. 61/1991", url: L61 },
-          { "@type": "Legislation", name: "Legea nr. 218/2002 privind organizarea și funcționarea Poliției Române", url: L218 },
-          { "@type": "Legislation", name: "Codul de procedură penală", url: CPP },
-        ],
-      },
-    ],
   });
 
   return (

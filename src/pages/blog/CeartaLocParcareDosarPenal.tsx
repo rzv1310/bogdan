@@ -1,6 +1,6 @@
 import { Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useSEO } from "@/hooks/useSEO";
+import { useResourceSEO } from "@/hooks/useResourceSEO";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -10,7 +10,6 @@ import GoogleReviewStars from "@/components/services/GoogleReviewStars";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 
 const YT_ID = "2wDfRSde0PA";
-const ORIGIN = "https://avocatpenalbucuresti.ro";
 const PATH = "/cearta-loc-parcare-dosar-penal";
 const TITLE = "Ceartă pentru un loc de parcare - când riști dosar penal";
 const DESC =
@@ -18,49 +17,12 @@ const DESC =
 const LAW_URL = "https://lege5.ro/Gratuit/gezdmnrzgi/codul-penal-din-2009";
 
 export default function CeartaLocParcareDosarPenal() {
-  useSEO({
+  useResourceSEO({
     title: TITLE,
     description: DESC,
     keywords: "ceartă pentru un loc de parcare, conflict parcare dosar penal, amenințare, lovire, distrugere mașină",
     canonical: PATH,
     locale: "ro_RO",
-    schemas: [
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Acasă", item: `${ORIGIN}/` },
-          { "@type": "ListItem", position: 2, name: "Resurse", item: `${ORIGIN}/blog` },
-          { "@type": "ListItem", position: 3, name: "Ceartă pentru un loc de parcare", item: `${ORIGIN}${PATH}` },
-        ],
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "BlogPosting",
-        headline: TITLE,
-        description: DESC,
-        inLanguage: "ro-RO",
-        datePublished: "2026-11-06",
-        dateModified: "2026-11-06",
-        mainEntityOfPage: `${ORIGIN}${PATH}`,
-        author: { "@type": "Person", name: "Bogdan Lamatic", url: `${ORIGIN}/despre-mine` },
-        publisher: { "@id": `${ORIGIN}/#legalservice` },
-        citation: {
-          "@type": "Legislation",
-          name: "Legea nr. 286/2009 privind Codul penal",
-          url: LAW_URL,
-        },
-        video: {
-          "@type": "VideoObject",
-          name: "Un loc de parcare. O reacție. Un posibil dosar penal.",
-          description: "Când o ceartă pentru un loc de parcare poate ajunge la dosar penal.",
-          thumbnailUrl: `https://i.ytimg.com/vi/${YT_ID}/hqdefault.jpg`,
-          embedUrl: `https://www.youtube.com/embed/${YT_ID}`,
-          contentUrl: `https://www.youtube.com/shorts/${YT_ID}`,
-          uploadDate: "2026-11-06",
-        },
-      },
-    ],
   });
 
   return (
