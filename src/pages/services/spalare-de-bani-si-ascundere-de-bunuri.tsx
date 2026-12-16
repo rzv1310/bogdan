@@ -230,6 +230,7 @@ export default function SpalareDeBani() {
           <CardContent className="space-y-4 text-base leading-relaxed">
             <h3 className="text-xl font-semibold">1. Evaluarea faptelor și cartografierea fluxurilor</h3>
             <p>Identific faptele‑sursă (fraudă, evaziune, corupție etc.) și analizez fluxurile financiare, inclusiv tranzacții pe blockchain/cripto. Un simplu transfer sau o schimbare formală nu înseamnă automat „spălare".</p>
+            <p>Într-un <a href="/cazuri-reprezentative#transferuri-bancare" className="text-primary underline underline-offset-2">dosar cu transferuri prin mai multe conturi bancare</a>, am analizat ce rol a avut clientul în efectuarea plăților și ce știa despre proveniența banilor.</p>
             <h3 className="text-xl font-semibold">2. Strategia de apărare diferențiată</h3>
             <p>În funcție de încadrare: pentru spălare - standardul probator al cunoașterii originii ilicite și legătura cu fapta‑sursă; pentru tăinuire - lipsa disimulării; pentru bancrută/abuz - existența reală a insolvenței și a scopului fraudulos.</p>
             <h3 className="text-xl font-semibold">3. Gestionarea măsurilor asigurătorii</h3>
@@ -238,6 +239,7 @@ export default function SpalareDeBani() {
             <p>Exclud probele obținute ilegal, verific lanțul de custodie și legalitatea interceptărilor; contest interpretările excesive privind „beneficiarul real" și KYC.</p>
             <h3 className="text-xl font-semibold">5. Remedii și conformare</h3>
             <p>Pentru sectoare reglementate (finanțe, imobiliare, cripto), implementez conformarea cu Legea 129/2019 și normele ONPCSB: politici KYC, procese interne pentru beneficiarii reali, instruirea angajaților, auditul tranzacțiilor suspecte; negocieri cu autoritățile când este util.</p>
+            <p>Un exemplu de <a href="/cazuri-reprezentative#conformitate" className="text-primary underline underline-offset-2">coordonare a măsurilor de conformitate în mai multe țări</a> arată cum am lucrat cu echipele locale pentru a adapta verificările la regulile privind datele personale și drepturile angajaților.</p>
 
             <CallCta label="Vreau avocat!" />
           </CardContent>

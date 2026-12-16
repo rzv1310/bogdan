@@ -118,6 +118,7 @@ export default function ReprezentareaVictimelor() {
             <p>
               <strong>D) Reprezentare în instanță.</strong> Pledez pentru reparația integrală și susțin probele tehnice/medico-legale. Practica mea include spețe tehnice, cu acte voluminoase și multiple părți, la toate nivelurile de jurisdicție.
             </p>
+            <p className="mt-3">În cazul unei <a href="/cazuri-reprezentative#parte-civila" className="text-primary underline underline-offset-2">companii care s-a constituit parte civilă</a>, am cerut administrarea de probe și am susținut necesitatea unor măsuri asigurătorii pentru recuperarea prejudiciului.</p>
           </div>
         </CardContent>
       </Card>

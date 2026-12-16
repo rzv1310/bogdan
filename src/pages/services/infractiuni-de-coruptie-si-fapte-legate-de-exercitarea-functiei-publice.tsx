@@ -117,6 +117,7 @@ export default function CoruptieSiFunctiePublica() {
               <strong>Gestionare expunere reputațională și măsuri preventive:</strong> pentru persoane publice, companii și instituții - investigăm intern, corectăm proceduri, pregătim comunicare și cooperare instituțională (DNA/ANI).
             </li>
           </ul>
+          <p>Într-o <a href="/cazuri-reprezentative#plati-neobisnuite" className="text-primary underline underline-offset-2">investigație internă privind plăți neobișnuite</a>, am coordonat analiza documentelor și a fluxurilor financiare înainte ca societatea să decidă dacă sesizează autoritățile.</p>
         </CardContent>
       </Card>
 

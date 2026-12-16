@@ -142,6 +142,7 @@ export default function UrmarirePenala() {
               <strong>Negociere cu procurorul și soluții alternative.</strong> Analizez, în funcție de caz, posibilitatea unei renunțări la urmărirea penală (art. 318 CPP), a unei clasări (art. 314-315 CPP) sau a unui acord de recunoaștere a vinovăției (art. 478-488 CPP), atunci când servesc interesul tău.
             </li>
           </ol>
+          <p>Am reprezentat și societăți care au sesizat parchetul. Într-un <a href="/cazuri-reprezentative#delapidare" className="text-primary underline underline-offset-2">dosar de delapidare și înșelăciune</a>, am redactat plângerea penală și am reprezentat compania inclusiv la audierea martorilor.</p>
           <CallCta />
         </CardContent>
       </Card>

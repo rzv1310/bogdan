@@ -434,6 +434,9 @@ export const avocatDiicotRo: SubServicePageData = {
         "Coordonez strategia de apărare în dosarele cu mai mulți inculpați sau acuzații conexe.",
         "Te reprezint în camera preliminară și în instanță, dacă dosarul ajunge în faza de judecată.",
       ],
+      paragraphsAfterBullets: [
+        [{ text: "Într-un " }, { text: "dosar privind droguri", to: "/cazuri-reprezentative#perchezitie" }, { text: ", am asistat clientul de la prima audiere la DIICOT și am contestat legalitatea percheziției și a probelor obținute." }],
+      ],
       cta: "Discută cu avocatul",
     },
     {
@@ -2394,6 +2397,7 @@ export const inselaciuneFraudaRo: SubServicePageData = {
           h3: "Folosirea unor documente sau informații nereale",
           paragraphs: [
             "Documente, calități sau date financiare prezentate pentru a obține încrederea partenerului. În aceste cazuri poate apărea și o acuzație de fals.",
+            [{ text: "Într-un " }, { text: "dosar de înșelăciune și spălare a banilor", to: "/cazuri-reprezentative#transferuri-bancare" }, { text: ", apărarea a urmărit să clarifice în ce măsură clientul participase la transferul sumelor despre care acuzarea susținea că proveneau din inducerea în eroare a unor persoane." }],
           ],
         },
       ],
@@ -2635,7 +2639,9 @@ export const delapidareRo: SubServicePageData = {
         },
         {
           h3: "Contestarea calculului prejudiciului",
-          paragraphs: ["Prejudiciul poate fi redus sau înlăturat prin documente justificative găsite ulterior, prin corectarea perioadei analizate ori prin identificarea altor persoane cu acces la gestiune."],
+          paragraphs: ["Prejudiciul poate fi redus sau înlăturat prin documente justificative găsite ulterior, prin corectarea perioadei analizate ori prin identificarea altor persoane cu acces la gestiune.",
+            [{ text: "Într-o " }, { text: "investigație privind o posibilă delapidare în departamentul financiar", to: "/cazuri-reprezentative#delapidare" }, { text: ", am asistat compania în timpul verificărilor interne și am urmărit recuperarea prejudiciului după sesizarea parchetului." }],
+          ],
         },
       ],
     },
@@ -3330,7 +3336,9 @@ export const fraudaInformaticaRo: SubServicePageData = {
         },
         {
           h3: "Date din platforme și servicii online",
-          paragraphs: ["Datele furnizate de platforme trebuie obținute în condițiile legii și interpretate în raport cu contextul tehnic concret."],
+          paragraphs: ["Datele furnizate de platforme trebuie obținute în condițiile legii și interpretate în raport cu contextul tehnic concret.",
+            [{ text: "Într-o " }, { text: "investigație internă privind accesul neautorizat la sisteme informatice", to: "/cazuri-reprezentative#frauda-informatica" }, { text: ", am coordonat expertiza digitală și urmărirea traseului activelor." }],
+          ],
         },
       ],
     },
@@ -3882,6 +3890,9 @@ export const dareLuareDeMitaRo: SubServicePageData = {
         { bold: "Contextul conversației:", rest: "o frază izolată poate schimba complet sensul discuției; cer redarea integrală a conversației, nu doar fragmentul selectat." },
         { bold: "Transcrieri incomplete:", rest: "compar redarea scrisă cu suportul audio, pentru a identifica pasajele omise, cuvintele înțelese greșit sau atribuirile eronate de replici." },
         { bold: "Interpretarea expresiilor ambigue:", rest: "termeni generici precum „rezolvăm”, „vedem ce facem” sau „ne înțelegem” nu dovedesc singuri o promisiune de mită." },
+      ],
+      paragraphsAfterBullets: [
+        [{ text: "Într-un " }, { text: "dosar de luare de mită pornit de la un denunț", to: "/cazuri-reprezentative#luare-de-mita" }, { text: ", am analizat dacă declarațiile și interceptările dovedeau că persoana acuzată primise efectiv foloasele invocate." }],
       ],
       calloutAfterBullets: "În dosar există interceptări și nu știi exact ce conțin?",
       calloutAfterBulletsCta: "Sună oricum",
@@ -4449,6 +4460,7 @@ export const abuzInServiciuRo: SubServicePageData = {
           h3: "Cum poate fi contestat prejudiciul",
           paragraphs: [
             "Contest atât existența, cât și întinderea pagubei: prin cereri în probațiune, obiecțiuni la expertiză, documente care arată contraprestația reală și, dacă este necesar, prin contestarea măsurilor asigurătorii dispuse pe baza unei valori supraevaluate.",
+            [{ text: "Într-un " }, { text: "dosar privind prejudicierea bugetului local", to: "/cazuri-reprezentative#abuz-in-serviciu" }, { text: ", am solicitat o expertiză contabilă pentru a verifica paguba pe care acuzarea o atribuia deciziilor unui funcționar." }],
           ],
         },
       ],
@@ -6486,6 +6498,7 @@ export const sechestruAsiguratorRo: SubServicePageData = {
       h2: "Ridicarea sau restrângerea sechestrului",
       paragraphs: [
         "Chiar dacă măsura a fost luată legal, ea nu este definitivă. Dacă temeiurile care au justificat sechestrul se schimbă, se poate cere ridicarea totală sau parțială a măsurii.",
+        [{ text: "Într-un dosar de înșelăciune și spălare a banilor, am " }, { text: "contestat întinderea măsurilor asigurătorii", to: "/cazuri-reprezentative#transferuri-bancare" }, { text: " asupra bunurilor clientului în timp ce judecata continua." }],
         "Situații întâlnite frecvent:",
       ],
       bullets: [

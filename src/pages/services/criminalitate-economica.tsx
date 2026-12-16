@@ -143,6 +143,7 @@ export default function CriminalitateEconomica() {
               <p>
                 Scopul meu este să îți ofer o apărare solidă, documentată și discretă, menită să protejeze atât libertatea ta, cât și interesele financiare pe termen lung!
               </p>
+              <p>Când autoritățile din mai multe țări verifică aceleași proiecte, răspunsurile companiei trebuie coordonate. Într-un <a href="/cazuri-reprezentative#investigatii-paralele" className="text-primary underline underline-offset-2">caz cu investigații paralele în mai multe state</a>, am lucrat cu avocații locali la pregătirea răspunsurilor și am asistat clientul la audieri.</p>
             </div>
           </section>
           <div className="flex justify-center animate-fade-in">
