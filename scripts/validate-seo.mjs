@@ -371,6 +371,8 @@ function validateServiceGraph(route, html) {
  * calculator plus exactly the articles in src/pages/blog, so adding or renaming
  * an article without updating the module fails the build.
  */
+const resourceApplications = new Map();
+
 function validateResourceGraph(route, html) {
   if (!RESOURCE_ROUTES.has(route)) return;
   const scripts = [
@@ -416,6 +418,9 @@ function validateResourceGraph(route, html) {
   }
   if (graph[0].url !== url) err(route, `resource page url is ${graph[0].url}, expected ${url}`);
   if (/"(aggregateRating|review)"\s*:/.test(scripts[0][2])) err(route, "resource JSON-LD must not carry ratings or reviews");
+  if (route === RESOURCE_INDEX || route === RESOURCE_APP) {
+    resourceApplications.set(route, graph[route === RESOURCE_INDEX ? 4 : 2]);
+  }
   if (route === RESOURCE_INDEX) {
     const listed = (graph[2].itemListElement ?? []).map((entry) => entry?.item?.["@id"]);
     const posts = (graph[3].blogPost ?? []).map((post) => post?.["@id"]);
@@ -630,6 +635,32 @@ async function main() {
     if (alternates.length === 0) {
       if (RO_ONLY.has(route)) warn(route, "no hreflang (Romanian-only page)");
       else err(route, "no hreflang alternates");
+    }
+  }
+
+  const blogApplication = resourceApplications.get(RESOURCE_INDEX);
+  const calculatorApplication = resourceApplications.get(RESOURCE_APP);
+  if (!isDeepStrictEqual(blogApplication, calculatorApplication)) {
+    err(RESOURCE_INDEX, "WebApplication definition differs from /calculator-despagubiri");
+  }
+  const requiredApplicationProperties = {
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    browserRequirements: "JavaScript",
+    inLanguage: "ro-RO",
+    isAccessibleForFree: true,
+    offers: {
+      "@type": "Offer",
+      price: 0,
+      priceCurrency: "RON",
+      url: `${SITE_ORIGIN}${RESOURCE_APP}`,
+    },
+  };
+  for (const [route, application] of resourceApplications) {
+    for (const [property, value] of Object.entries(requiredApplicationProperties)) {
+      if (!isDeepStrictEqual(application?.[property], value)) {
+        err(route, `WebApplication ${property} is missing or incorrect`);
+      }
     }
   }
 

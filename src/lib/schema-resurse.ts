@@ -104,6 +104,38 @@ const shared: Entity[] = [
     ]
   }
 ];
+const calculatorApplication: Entity = {
+  "@type": "WebApplication",
+  "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#app",
+  "name": "Calculator despăgubiri",
+  "alternateName": "Calculator despăgubiri victime accidente",
+  "url": "https://avocatpenalbucuresti.ro/calculator-despagubiri",
+  "description": "Estimează orientativ despăgubirile pentru accidente sau agresiuni. Calculează daunele materiale și morale în lei și descarcă estimarea în PDF.",
+  "mainEntityOfPage": {
+    "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#webpage"
+  },
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "JavaScript",
+  "inLanguage": "ro-RO",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@id": "https://avocatpenalbucuresti.ro/#legalservice"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "RON",
+    "url": "https://avocatpenalbucuresti.ro/calculator-despagubiri"
+  },
+  "featureList": [
+    "Estimarea daunelor materiale și morale",
+    "Ajustare în funcție de cota de vinovăție și plafonul poliței",
+    "Afișarea unui interval estimativ în lei",
+    "Descărcarea estimării în PDF"
+  ]
+};
+
 const pages: Record<string, Entity[]> = {
   "/blog": [
     {
@@ -258,15 +290,7 @@ const pages: Record<string, Entity[]> = {
         "@id": "https://avocatpenalbucuresti.ro/#website"
       }
     },
-    {
-      "@type": "WebApplication",
-      "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#app",
-      "name": "Calculator despăgubiri",
-      "url": "https://avocatpenalbucuresti.ro/calculator-despagubiri",
-      "publisher": {
-        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
-      }
-    }
+    calculatorApplication
   ],
   "/calculator-despagubiri": [
     {
@@ -307,37 +331,7 @@ const pages: Record<string, Entity[]> = {
       ],
       "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#breadcrumb"
     },
-    {
-      "@type": "WebApplication",
-      "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#app",
-      "name": "Calculator despăgubiri",
-      "alternateName": "Calculator despăgubiri victime accidente",
-      "url": "https://avocatpenalbucuresti.ro/calculator-despagubiri",
-      "description": "Estimează orientativ despăgubirile pentru accidente sau agresiuni. Calculează daunele materiale și morale în lei și descarcă estimarea în PDF.",
-      "mainEntityOfPage": {
-        "@id": "https://avocatpenalbucuresti.ro/calculator-despagubiri#webpage"
-      },
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "Any",
-      "browserRequirements": "JavaScript",
-      "inLanguage": "ro-RO",
-      "isAccessibleForFree": true,
-      "publisher": {
-        "@id": "https://avocatpenalbucuresti.ro/#legalservice"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": 0,
-        "priceCurrency": "RON",
-        "url": "https://avocatpenalbucuresti.ro/calculator-despagubiri"
-      },
-      "featureList": [
-        "Estimarea daunelor materiale și morale",
-        "Ajustare în funcție de cota de vinovăție și plafonul poliței",
-        "Afișarea unui interval estimativ în lei",
-        "Descărcarea estimării în PDF"
-      ]
-    }
+    calculatorApplication
   ],
   "/te-cheama-politia-prin-telefon": [
     {
