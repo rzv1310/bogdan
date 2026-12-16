@@ -1,4 +1,4 @@
-import { useSEO } from "@/hooks/useSEO";
+import { useInfoSEO } from "@/hooks/useInfoSEO";
 import { Button } from "@/components/ui/button";
 import { useCookieConsent } from "@/context/cookie-consent";
 import { Settings } from "lucide-react";
@@ -6,22 +6,13 @@ import { Settings } from "lucide-react";
 export default function PoliticaCookies() {
   const { openPreferences, consent } = useCookieConsent();
   
-  useSEO({
+  useInfoSEO("/politica-cookies", {
     keywords: "politica cookies, cookie-uri site avocat, gestionare cookie-uri",
     title: "Politica de Cookie-uri | Cabinet Avocat Bogdan Lamatic",
     description: "Informații despre cookie-urile utilizate, scopurile lor și cum îți poți gestiona preferințele.",
     alternates: { ro: "/politica-cookies", en: "/en/cookie-policy", xDefault: "/politica-cookies" },
     locale: "ro_RO",
   });
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Acasă", item: "https://avocatpenalbucuresti.ro/" },
-      { "@type": "ListItem", position: 2, name: "Politica cookie-uri", item: "https://avocatpenalbucuresti.ro/politica-cookies" },
-    ],
-  };
 
   return (
     <div className="mx-auto max-w-5xl px-4 md:px-6 py-10">
@@ -36,7 +27,6 @@ export default function PoliticaCookies() {
             <li aria-current="page">Politica de Cookie-uri</li>
           </ol>
         </nav>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </header>
 
       <article className="prose prose-neutral max-w-none">

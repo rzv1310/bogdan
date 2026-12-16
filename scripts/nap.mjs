@@ -11,7 +11,7 @@ export const NAP = {
 
 /**
  * NAP of the user-supplied schemas: Romanian homepage, About, Contact, /servicii,
- * every /servicii/* page and the resource pages of schema-resurse.ts. All other pages keep the global NAP above.
+ * every /servicii/* page, the resource pages of schema-resurse.ts and the pages of schema-pagini-informative.ts. All other pages keep the global NAP above.
  */
 const SUPPLIED_NAP = {
   ...NAP,
@@ -30,6 +30,11 @@ const SUPPLIED_ROUTES = new Set([
   "/cearta-loc-parcare-dosar-penal",
   "/protest-bucuresti-amenda-sau-dosar-penal",
   "/delapidare-universitatea-bucuresti-arestare",
+  // src/lib/schema-pagini-informative.ts
+  "/harta-site",
+  "/termeni-si-conditii",
+  "/gdpr",
+  "/politica-cookies",
 ]);
 const napFor = (route) =>
   SUPPLIED_ROUTES.has(route) || String(route).startsWith("/servicii/") ? SUPPLIED_NAP : NAP;

@@ -1,7 +1,7 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
-import { useSEO } from "@/hooks/useSEO";
+import { useInfoSEO } from "@/hooks/useInfoSEO";
 export default function TermeniSiConditii() {
-  useSEO({
+  useInfoSEO("/termeni-si-conditii", {
     keywords: "termeni si conditii, conditii utilizare site avocat, reguli servicii juridice",
     title: "Termeni și Condiții - Cabinet Avocat Bogdan Lamatic",
     description: "Termenii și condițiile de utilizare ale site‑ului și regulile serviciilor juridice oferite.",
@@ -13,24 +13,6 @@ export default function TermeniSiConditii() {
     canonical: "/termeni-si-conditii"
   });
   return <section className="mx-auto max-w-6xl px-4 md:px-6 py-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-      __html: JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        itemListElement: [{
-          "@type": "ListItem",
-          position: 1,
-          name: "Acasă",
-          item: "https://avocatpenalbucuresti.ro/"
-        }, {
-          "@type": "ListItem",
-          position: 2,
-          name: "Termeni și Condiții",
-          item: "https://avocatpenalbucuresti.ro/termeni-si-conditii"
-        }]
-      })
-    }} />
-
       <div className="flex flex-col">
       <Breadcrumb className="order-last mt-5 md:order-first md:mt-0 md:mb-4">
         <BreadcrumbList>

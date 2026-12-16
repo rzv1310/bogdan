@@ -6,3 +6,4 @@
 # Current request
 
 - [x] Add and verify direct PDF download for the Romanian compensation calculator.
+- [x] Integrate schema-pagini-informative.ts on the sitemap, terms, GDPR and cookie pages; fix the sitemap page counter.

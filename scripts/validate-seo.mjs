@@ -91,6 +91,10 @@ for (const file of await readdir(path.join(root, "src/pages/blog"))) {
 }
 const RESOURCE_ROUTES = new Set([RESOURCE_INDEX, RESOURCE_APP, ...ARTICLE_ROUTES]);
 
+/** Informative pages: they publish only the src/lib/schema-pagini-informative.ts graph. */
+const INFO_SITEMAP = "/harta-site";
+const INFO_ROUTES = new Set([INFO_SITEMAP, "/termeni-si-conditii", "/gdpr", "/politica-cookies"]);
+
 function validateBreadcrumb(route, node) {
   const items = node.itemListElement;
   if (!Array.isArray(items) || items.length < 2) {
@@ -122,7 +126,8 @@ function validateLegalService(route, node) {
     !node.description &&
     !LEGAL_SERVICE_DESCRIPTION_OPTIONAL.has(route) &&
     !isRoServiceGraphRoute(route) &&
-    !RESOURCE_ROUTES.has(route)
+    !RESOURCE_ROUTES.has(route) &&
+    !INFO_ROUTES.has(route)
   ) {
     err(route, "LegalService has no description");
   }
@@ -130,7 +135,8 @@ function validateLegalService(route, node) {
   else if (!String(node.url).startsWith(SITE_ORIGIN)) err(route, "LegalService url is not absolute");
   if (!node.areaServed) err(route, "LegalService has no areaServed");
   const person = node.provider ?? node.founder ?? node.employee;
-  if (!person) err(route, "LegalService has no provider/founder reference");
+  // The supplied graph of the informative pages has no Person (no personal author there).
+  if (!person && !INFO_ROUTES.has(route)) err(route, "LegalService has no provider/founder reference");
   if (!node.telephone && !person?.telephone) err(route, "LegalService has no telephone");
 }
 
@@ -437,6 +443,78 @@ function validateResourceGraph(route, html) {
 }
 
 /**
+ * /harta-site, /termeni-si-conditii, /gdpr, /politica-cookies: exactly the
+ * schema-pagini-informative graph in one head script. On the sitemap page the
+ * ItemList must match the links the page shows and its "Total pagini" counter.
+ */
+function validateInfoGraph(route, html) {
+  if (!INFO_ROUTES.has(route)) return;
+  const scripts = [
+    ...html.matchAll(/<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) err(route, "info JSON-LD is not the managed head script");
+  if (html.indexOf(scripts[0][0]) > html.indexOf("</head>")) err(route, "info JSON-LD is not inside <head>");
+  let graph;
+  try {
+    graph = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"))["@graph"];
+  } catch (error) {
+    err(route, `info JSON-LD does not parse (${error.message})`);
+    return;
+  }
+  if (!Array.isArray(graph)) {
+    err(route, "info JSON-LD has no @graph");
+    return;
+  }
+  const url = SITE_ORIGIN + route;
+  const isSitemap = route === INFO_SITEMAP;
+  const expected = [
+    [isSitemap ? "CollectionPage" : "WebPage", `${url}#webpage`],
+    ["BreadcrumbList", `${url}#breadcrumb`],
+    ["WebSite", `${SITE_ORIGIN}/#website`],
+    ["LegalService", `${SITE_ORIGIN}/#legalservice`],
+    ...(isSitemap ? [["ItemList", `${url}#lista-pagini`]] : []),
+  ];
+  const actual = graph.map((node) => `${node?.["@type"]} ${node?.["@id"]}`);
+  const wanted = expected.map(([type, id]) => `${type} ${id}`);
+  if (actual.length !== wanted.length || wanted.some((entry, index) => actual[index] !== entry)) {
+    err(route, `info @graph must be exactly [${wanted.join(", ")}] (found [${actual.join(", ")}])`);
+    return;
+  }
+  if (graph[0].url !== url) err(route, `info page url is ${graph[0].url}, expected ${url}`);
+  if (/"(aggregateRating|review|author|dateModified|datePublished)"\s*:/.test(scripts[0][2])) {
+    err(route, "info JSON-LD must not carry ratings, reviews, authors or dates");
+  }
+  if (!isSitemap) return;
+
+  const items = graph[4].itemListElement ?? [];
+  if (graph[4].numberOfItems !== items.length) err(route, "ItemList numberOfItems differs from its entries");
+  const body = html.slice(html.indexOf("<main"), html.lastIndexOf("</main>")).replace(/<!--.*?-->/g, "");
+  const shown = Number(body.match(/Total pagini:\s*(\d+)/)?.[1]);
+  if (shown !== items.length) {
+    err(route, `"Total pagini" shows ${shown}, ItemList has ${items.length} entries`);
+  }
+  // Visible links of the page content (the menu and footer sit outside <main>).
+  const visible = new Map();
+  for (const [, href, inner] of body.matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    const text = decode(inner.replace(/<[^>]+>/g, "")).trim();
+    if (!visible.has(href)) visible.set(href, text);
+  }
+  items.forEach((item, index) => {
+    const pathName = String(item.url).slice(SITE_ORIGIN.length) || "/";
+    if (item.position !== index + 1) err(route, `ItemList entry ${index + 1} has wrong position`);
+    if (!ROUTES.includes(pathName)) err(route, `ItemList lists ${pathName}, which is not a published page`);
+    if (!visible.has(pathName)) err(route, `ItemList lists ${pathName}, which the page does not show`);
+    else if (visible.get(pathName) !== item.name) {
+      err(route, `ItemList name for ${pathName} is "${item.name}", the page shows "${visible.get(pathName)}"`);
+    }
+  });
+}
+
+/**
  * Romanian pages: every full LegalService / WebSite node carries exactly the
  * shared identity from src/lib/schemas/business-identity.json.
  */
@@ -628,6 +706,7 @@ async function main() {
     await validateSuppliedSchema(route, html);
     validateServiceGraph(route, html);
     validateResourceGraph(route, html);
+    validateInfoGraph(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);
     pages.set(route, { alternates, html });
