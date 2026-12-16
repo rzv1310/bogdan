@@ -26,6 +26,7 @@ import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger, TooltipProvider } from "@/components/ui/tooltip";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import type { CompensationEstimateData } from "@/components/pdf/CompensationEstimatePDF";
 
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
@@ -42,6 +43,30 @@ const clampNum = (v: number | string, min = 0, max = 1e12) => {
   const n = Number(v);
   if (Number.isNaN(n)) return 0;
   return Math.min(Math.max(n, min), max);
+};
+
+const deliverPdf = async (blob: Blob) => {
+  const filename = "estimare-despagubiri.pdf";
+  const file = new File([blob], filename, { type: "application/pdf" });
+  const touch = window.matchMedia("(pointer: coarse)").matches;
+
+  if (touch && navigator.canShare?.({ files: [file] })) {
+    try {
+      await navigator.share({ files: [file], title: "Estimare orientativă despăgubiri" });
+      return;
+    } catch (error) {
+      if ((error as DOMException).name === "AbortError") return;
+    }
+  }
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 30_000);
 };
 
 type InputRowProps = {
@@ -92,6 +117,8 @@ export default function CalculatorDespagubiri() {
   const [victimFault, setVictimFault] = useState(0); // %
   const [cap, setCap] = useState(0); // opțional, plafon poliță (RON)
   const [showResults, setShowResults] = useState(false); // control results visibility
+  const [pdfLoading, setPdfLoading] = useState(false);
+  const [pdfError, setPdfError] = useState(false);
   const isMobile = useIsMobile();
 
   const reset = () => {
@@ -113,9 +140,56 @@ export default function CalculatorDespagubiri() {
 
   const calculate = () => {
     setShowResults(true); // show results when calculate is clicked
+    setPdfError(false);
   };
 
-  const { material, lostWages, morale, gross, net, low, high } = useMemo(() => {
+  const downloadEstimate = async () => {
+    if (!showResults || pdfLoading) return;
+
+    const snapshot: CompensationEstimateData = {
+      generatedAt: new Date().toISOString(),
+      eventType,
+      ittDays,
+      hospDays,
+      disability,
+      age,
+      psych,
+      netIncome,
+      monthsOff,
+      medCosts,
+      travelCare,
+      otherCosts,
+      victimFault,
+      cap,
+      material,
+      lostWages,
+      morale,
+      gross,
+      net,
+      low,
+      high,
+      typeFactor,
+      ageFactor,
+    };
+
+    setPdfLoading(true);
+    setPdfError(false);
+
+    try {
+      const [{ pdf }, { default: CompensationEstimatePDF }] = await Promise.all([
+        import("@react-pdf/renderer"),
+        import("@/components/pdf/CompensationEstimatePDF"),
+      ]);
+      const blob = await pdf(<CompensationEstimatePDF data={snapshot} />).toBlob();
+      await deliverPdf(blob);
+    } catch {
+      setPdfError(true);
+    } finally {
+      setPdfLoading(false);
+    }
+  };
+
+  const { material, lostWages, morale, gross, net, low, high, typeFactor, ageFactor } = useMemo(() => {
     const _med = clampNum(medCosts);
     const _travel = clampNum(travelCare);
     const _other = clampNum(otherCosts);
@@ -146,6 +220,8 @@ export default function CalculatorDespagubiri() {
       net,
       low: net * 0.8,
       high: net * 1.2,
+      typeFactor,
+      ageFactor,
     };
   }, [
     medCosts,
@@ -359,20 +435,37 @@ export default function CalculatorDespagubiri() {
                 </Card>
               </div>
 
-              <div className="mt-4 flex flex-wrap gap-2">
+              <div className="mt-4 flex flex-wrap items-center gap-2">
                 <button
+                  type="button"
                   onClick={reset}
                   className="inline-flex items-center gap-2 rounded-2xl px-4 py-2 border"
                 >
                   <RefreshCw className="w-4 h-4" /> Resetează
                 </button>
                 <button
+                  type="button"
                   onClick={calculate}
                   className="inline-flex items-center gap-2 rounded-2xl px-4 py-2 bg-accent text-accent-foreground hover:bg-accent/90"
                 >
                   Calculează <ArrowRight className="w-4 h-4" />
                 </button>
+                <button
+                  type="button"
+                  onClick={downloadEstimate}
+                  disabled={!showResults || pdfLoading}
+                  title={!showResults ? "Apasă mai întâi Calculează" : undefined}
+                  className="inline-flex items-center gap-2 rounded-2xl px-4 py-2 border md:ml-auto disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  {pdfLoading ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Download className="w-4 h-4" />}
+                  {pdfLoading ? "Se generează PDF-ul..." : "Descarcă estimarea (PDF)"}
+                </button>
               </div>
+              {pdfError && (
+                <p className="mt-2 text-sm text-destructive" role="alert">
+                  PDF-ul nu a putut fi generat. Încearcă din nou.
+                </p>
+              )}
             </Card>
           </div>
         </section>
@@ -461,12 +554,6 @@ export default function CalculatorDespagubiri() {
               </div>
 
               <div className="mt-4 flex flex-wrap gap-2">
-                <button
-                  onClick={() => window.print()}
-                  className="inline-flex items-center gap-2 rounded-2xl px-4 py-2 border"
-                >
-                  <Download className="w-4 h-4" /> Descarcă estimarea (PDF)
-                </button>
                 <a
                   href="mailto:contact@avocatpenalbucuresti.ro"
                   className="inline-flex items-center gap-2 rounded-2xl px-4 py-2 bg-accent text-accent-foreground hover:bg-accent/90"
