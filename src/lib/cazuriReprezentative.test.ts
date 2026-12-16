@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { allCases, cazuri, cazuriGraph } from "./cazuriReprezentative";
+import { caseCtas } from "./cazuriCta";
 
 describe("cazuri reprezentative", () => {
   it("has ten cases in three groups, each with six rubrics", () => {
@@ -25,5 +26,30 @@ describe("cazuri reprezentative", () => {
         `https://avocatpenalbucuresti.ro/cazuri-reprezentative#${item.id}`,
       ]),
     );
+  });
+
+  it("gives every case one CTA and alternates call, WhatsApp and contact", () => {
+    expect(caseCtas.map((cta) => cta.caseId)).toEqual(allCases.map((item) => item.id));
+    expect(caseCtas.map((cta) => cta.kind)).toEqual([
+      "call",
+      "whatsapp",
+      "contact",
+      "call",
+      "whatsapp",
+      "contact",
+      "call",
+      "whatsapp",
+      "contact",
+      "call",
+    ]);
+  });
+
+  it("uses the production destination for each CTA type", () => {
+    const expectedHrefs = {
+      call: "tel:+40745506443",
+      whatsapp: "https://wa.me/40745506443",
+      contact: "/contact",
+    };
+    for (const cta of caseCtas) expect(cta.href).toBe(expectedHrefs[cta.kind]);
   });
 });

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Phone } from "lucide-react";
+import { CalendarDays, MessageCircle, Phone } from "lucide-react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { useSEO } from "@/hooks/useSEO";
@@ -12,6 +12,7 @@ import {
   cazuriGraph,
   type CaseSegment,
 } from "@/lib/cazuriReprezentative";
+import { caseCtaById } from "@/lib/cazuriCta";
 
 // Stable reference: the head effect must not re-run on every render.
 const schemas = [cazuriGraph()];
@@ -31,6 +32,36 @@ const renderSegments = (segments: CaseSegment[]) =>
   );
 
 const caseNumber = (id: string) => String(allCases.findIndex((item) => item.id === id) + 1).padStart(2, "0");
+
+function CaseCtaBlock({ caseId }: { caseId: string }) {
+  const cta = caseCtaById.get(caseId)!;
+  const Icon = cta.kind === "call" ? Phone : cta.kind === "whatsapp" ? MessageCircle : CalendarDays;
+  const content = (
+    <>
+      <Icon className="h-4 w-4" aria-hidden="true" />
+      {cta.label}
+    </>
+  );
+
+  return (
+    <div className="mt-6 border-t border-border/70 pt-5">
+      <p className="text-sm leading-relaxed text-muted-foreground">{cta.text}</p>
+      <Button asChild variant="premium" size="sm" className="mt-4 w-full sm:w-auto">
+        {cta.kind === "contact" ? (
+          <Link to={cta.href}>{content}</Link>
+        ) : (
+          <a
+            href={cta.href}
+            target={cta.kind === "whatsapp" ? "_blank" : undefined}
+            rel={cta.kind === "whatsapp" ? "noopener noreferrer" : undefined}
+          >
+            {content}
+          </a>
+        )}
+      </Button>
+    </div>
+  );
+}
 
 export default function CazuriReprezentative() {
   useSEO({
@@ -95,20 +126,21 @@ export default function CazuriReprezentative() {
                   className="scroll-mt-24 py-8 first:pt-0"
                 >
                   <div className={allCases.findIndex((caseItem) => caseItem.id === item.id) % 2 === 1 ? "rounded-lg bg-[#faf0e6] px-5 py-8 md:px-8" : undefined}>
-                  <p className="text-xs uppercase tracking-wide text-muted-foreground">
-                    Caz reprezentativ {caseNumber(item.id)}
-                  </p>
-                  <h3 id={`${item.id}-titlu`} className="mt-1 text-lg font-semibold">
-                    {item.title}
-                  </h3>
-                  <div className="mt-5 space-y-5">
-                    {item.sections.map((section) => (
-                      <div key={section.heading}>
-                        <h4 className="text-sm font-semibold">{section.heading}</h4>
-                        <p className="mt-1.5 leading-relaxed">{renderSegments(section.text)}</p>
-                      </div>
-                    ))}
-                  </div>
+                    <p className="text-xs uppercase tracking-wide text-muted-foreground">
+                      Caz reprezentativ {caseNumber(item.id)}
+                    </p>
+                    <h3 id={`${item.id}-titlu`} className="mt-1 text-lg font-semibold">
+                      {item.title}
+                    </h3>
+                    <div className="mt-5 space-y-5">
+                      {item.sections.map((section) => (
+                        <div key={section.heading}>
+                          <h4 className="text-sm font-semibold">{section.heading}</h4>
+                          <p className="mt-1.5 leading-relaxed">{renderSegments(section.text)}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <CaseCtaBlock caseId={item.id} />
                   </div>
                 </article>
               ))}

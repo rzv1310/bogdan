@@ -5,7 +5,7 @@
 
 # Current request
 
-- [x] Adjust and verify the inner spacing and rounded corners of the five beige representative cases on desktop and mobile; text, links and schema unchanged.
+- [x] Add a calm, case-specific CTA to all ten representative cases, alternating phone, WhatsApp and contact form, and verify desktop, mobile, tests and build.
 
 - [x] Add and verify direct PDF download for the Romanian compensation calculator.
 - [x] Integrate schema-pagini-informative.ts on the sitemap, terms, GDPR and cookie pages; fix the sitemap page counter.
