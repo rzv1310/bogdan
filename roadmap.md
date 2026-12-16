@@ -11,4 +11,5 @@
 - [x] Add the first-offense section to the Romanian drunk-driving page and align the solution list and FAQ answer.
 - [x] Build the Romanian "Cazuri reprezentative" page and integrate it in the menu, footer, homepage, profile, sitemap and schema.
 - [x] Request publication of the current version on the Lovable-managed URL and verify the page links in preview.
-- [ ] Update avocatpenalbucuresti.ro and verify the live page, menu, footer, homepage and sitemaps: blocked until Netlify account authorization is granted; the secure connection request was declined.
+- [x] Remove the npm peer-dependency conflict (jest-dom 8 vs vitest 2) that made a clean npm install fail since the Cazuri reprezentative commit; clean npm and bun builds both produce the page.
+- [ ] Verify avocatpenalbucuresti.ro serves /cazuri-reprezentative (200), menu, footer, homepage, sitemap.xml and /harta-site: waits on the next Netlify deploy; no Netlify access from here, so the owner checks Deploys or triggers one.
