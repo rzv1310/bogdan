@@ -512,6 +512,15 @@ function validateInfoGraph(route, html) {
       err(route, `ItemList name for ${pathName} is "${item.name}", the page shows "${visible.get(pathName)}"`);
     }
   });
+  // The list is the XML sitemap minus this page: no duplicates, nothing missing, in visible order.
+  const listed = items.map((item) => String(item.url).slice(SITE_ORIGIN.length) || "/");
+  const duplicates = listed.filter((pathName, index) => listed.indexOf(pathName) !== index);
+  if (duplicates.length) err(route, `ItemList repeats: ${duplicates.join(", ")}`);
+  if (listed.includes(route)) err(route, "ItemList must not list the sitemap page itself");
+  const missing = ROUTES.filter((r) => r !== route && !listed.includes(r));
+  if (missing.length) err(route, `ItemList misses published pages: ${missing.join(", ")}`);
+  const shownOrder = [...visible.keys()].filter((href) => listed.includes(href));
+  if (shownOrder.join("\n") !== listed.join("\n")) err(route, "ItemList order differs from the visible link order");
 }
 
 /**

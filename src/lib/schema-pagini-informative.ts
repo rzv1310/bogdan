@@ -516,6 +516,10 @@ const snapshot: SitemapLink[] = [
     "name": "Homepage - Criminal Lawyer Bucharest"
   },
   {
+    "href": "/en/about",
+    "name": "About - Attorney Bogdan Lamatic"
+  },
+  {
     "href": "/en/services",
     "name": "All services"
   },
@@ -544,8 +548,48 @@ const snapshot: SitemapLink[] = [
     "name": "Preventive Measures - Immediate Intervention"
   },
   {
+    "href": "/en/services/police-custody-24-hours",
+    "name": "Police Custody 24 Hours"
+  },
+  {
+    "href": "/en/services/pre-trial-detention",
+    "name": "Pre-trial Detention"
+  },
+  {
+    "href": "/en/services/judicial-control",
+    "name": "Judicial Control"
+  },
+  {
+    "href": "/en/services/house-arrest",
+    "name": "House Arrest"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
+  },
+  {
+    "href": "/en/services/assault-and-bodily-injury",
+    "name": "Assault and bodily harm"
+  },
+  {
+    "href": "/en/services/domestic-violence",
+    "name": "Domestic violence"
+  },
+  {
+    "href": "/en/services/unlawful-detention-and-threats",
+    "name": "Unlawful detention and threats"
+  },
+  {
+    "href": "/en/services/blackmail-and-harassment",
+    "name": "Blackmail and harassment"
+  },
+  {
+    "href": "/en/services/rape-and-sexual-assault",
+    "name": "Rape and sexual assault"
+  },
+  {
+    "href": "/en/services/homicide-and-manslaughter",
+    "name": "Homicide and manslaughter"
   },
   {
     "href": "/en/services/police-prosecutor-questioning",
@@ -632,8 +676,28 @@ const snapshot: SitemapLink[] = [
     "name": "Drug Offenses - Legal Defense"
   },
   {
+    "href": "/en/services/drug-possession-personal-use",
+    "name": "Drug Possession for Personal Use"
+  },
+  {
+    "href": "/en/services/organized-crime-group",
+    "name": "Organized Crime Group"
+  },
+  {
+    "href": "/en/services/international-drug-trafficking",
+    "name": "International Drug Trafficking"
+  },
+  {
     "href": "/en/services/money-laundering-and-asset-concealment",
     "name": "Money Laundering and Asset Concealment"
+  },
+  {
+    "href": "/en/services/asset-freezing-order",
+    "name": "Asset Seizure"
+  },
+  {
+    "href": "/en/services/confiscation",
+    "name": "Confiscation"
   },
   {
     "href": "/en/services/professional-negligence-and-malpractice",
@@ -672,12 +736,44 @@ const snapshot: SitemapLink[] = [
     "name": "Road Traffic Offenses"
   },
   {
+    "href": "/en/services/drunk-driving",
+    "name": "Drunk driving"
+  },
+  {
+    "href": "/en/services/drug-driving",
+    "name": "Drug driving"
+  },
+  {
+    "href": "/en/services/leaving-the-accident-scene",
+    "name": "Leaving the accident scene"
+  },
+  {
+    "href": "/en/services/refusal-to-provide-biological-samples",
+    "name": "Refusal to provide biological samples"
+  },
+  {
+    "href": "/en/services/driving-without-a-licence",
+    "name": "Driving without a licence"
+  },
+  {
+    "href": "/en/services/road-accident-with-victims",
+    "name": "Road accident with victims"
+  },
+  {
     "href": "/en/services/workplace-criminal-liability",
     "name": "Workplace Criminal Liability"
   },
   {
     "href": "/en/services/victim-representation-in-criminal-cases",
     "name": "Victim Representation in Criminal Cases"
+  },
+  {
+    "href": "/en/services/road-accident-compensation",
+    "name": "Road accident compensation"
+  },
+  {
+    "href": "/en/services/bodily-injury-compensation",
+    "name": "Bodily injury compensation"
   },
   {
     "href": "/termeni-si-conditii",
@@ -704,6 +800,12 @@ const snapshot: SitemapLink[] = [
     "name": "Cookie Policy"
   }
 ];
+
+// Folosește această listă doar în secțiunea English Pages din /harta-site.
+const legalEn = new Set(['/en/terms-and-conditions','/en/gdpr','/en/cookie-policy']);
+export const englishPagesRo = snapshot.filter(({href}) =>
+  (href === '/en' || href.startsWith('/en/')) && !legalEn.has(href)
+);
 
 export function sitemapItems(links: readonly SitemapLink[] = snapshot) {
   const unique = new Map<string,string>();
