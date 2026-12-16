@@ -147,6 +147,11 @@ export default function Footer() {
               <li>
                 <Link to={mapPathToLang("/despre-mine", lang)} className="hover:underline">{t.nav.about}</Link>
               </li>
+              {lang !== "en" && (
+                <li>
+                  <Link to="/cazuri-reprezentative" className="hover:underline">Cazuri reprezentative</Link>
+                </li>
+              )}
               <li>
                 <Link to={mapPathToLang("/contact", lang)} className="hover:underline">{t.nav.contact}</Link>
               </li>

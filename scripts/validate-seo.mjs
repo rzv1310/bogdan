@@ -17,6 +17,7 @@ const distDir = path.join(root, "dist");
 
 /** Routes that intentionally exist only in Romanian (no hreflang pair). */
 const RO_ONLY = new Set([
+  "/cazuri-reprezentative",
   "/calculator-despagubiri",
   "/te-cheama-politia-prin-telefon",
   "/cearta-loc-parcare-dosar-penal",
@@ -117,7 +118,7 @@ function validateBreadcrumb(route, node) {
   });
 }
 
-const LEGAL_SERVICE_DESCRIPTION_OPTIONAL = new Set(["/despre-mine", "/contact"]);
+const LEGAL_SERVICE_DESCRIPTION_OPTIONAL = new Set(["/despre-mine", "/cazuri-reprezentative", "/contact"]);
 
 function validateLegalService(route, node) {
   // Reference-only stubs ({ "@type": ..., "@id": ... }) point at the full node elsewhere.
@@ -421,6 +422,98 @@ function validateResourceGraph(route, html) {
       if (missing.length) err(route, `schema-resurse.ts ${label} is missing articles: ${missing.join(", ")}`);
       if (extra.length) err(route, `schema-resurse.ts ${label} lists articles that do not exist: ${extra.join(", ")}`);
     }
+  }
+}
+
+/**
+ * /cazuri-reprezentative: exactly one managed head script, equal to the graph
+ * built from src/lib/schemas/cazuri-reprezentative.json (page nodes + ItemList)
+ * and the WebSite, LegalService and Person nodes of about-ro.json. The ItemList
+ * must match the articles the page shows.
+ */
+const CASES_ROUTE = "/cazuri-reprezentative";
+async function validateCasesGraph(route, html) {
+  if (route !== CASES_ROUTE) return;
+  const scripts = [
+    ...html.matchAll(/<script\s+type="application\/ld\+json"([^>]*)>([\s\S]*?)<\/script>/g),
+  ];
+  if (scripts.length !== 1) {
+    err(route, `expected exactly one JSON-LD script, found ${scripts.length}`);
+    return;
+  }
+  if (!scripts[0][1].includes('data-managed="true"')) err(route, "cases JSON-LD is not the managed head script");
+  if (html.indexOf(scripts[0][0]) > html.indexOf("</head>")) err(route, "cases JSON-LD is not inside <head>");
+  if (/"(FAQPage|Attorney|aggregateRating|review)"/.test(scripts[0][2])) {
+    err(route, "cases JSON-LD must not carry FAQPage, Attorney, ratings or reviews");
+  }
+  let actual;
+  try {
+    actual = JSON.parse(scripts[0][2].replace(/\\u003c/g, "<"));
+  } catch (error) {
+    err(route, `cases JSON-LD does not parse (${error.message})`);
+    return;
+  }
+  const read = async (file) => JSON.parse(await readFile(path.join(root, file), "utf8"));
+  const data = await read("src/lib/schemas/cazuri-reprezentative.json");
+  const identity = await read("src/lib/schemas/business-identity.json");
+  const about = (await read("src/lib/schemas/about-ro.json"))["@graph"];
+  const url = SITE_ORIGIN + route;
+  const ids = [`${SITE_ORIGIN}/#website`, `${SITE_ORIGIN}/#legalservice`, `${SITE_ORIGIN}/despre-mine#person`];
+  const cases = data.groups.flatMap((group) => group.cases);
+  const title = metaContent(html, "property", "og:title")[0];
+  const description = metaContent(html, "name", "description")[0];
+  const expected = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: decode(title ?? ""),
+        description: decode(description ?? ""),
+        inLanguage: "ro-RO",
+        isPartOf: { "@id": ids[0] },
+        publisher: { "@id": ids[1] },
+        author: { "@id": ids[2] },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+        mainEntity: { "@id": `${url}#lista` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Acasă", item: `${SITE_ORIGIN}/` },
+          { "@type": "ListItem", position: 2, name: data.title, item: url },
+        ],
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${url}#lista`,
+        name: data.title,
+        numberOfItems: cases.length,
+        itemListElement: cases.map((item, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: item.title,
+          url: `${url}#${item.id}`,
+        })),
+      },
+      ...ids.map((id) => {
+        const node = about.find((entry) => entry["@id"] === id);
+        return id.endsWith("#person") ? node : { ...node, ...identity };
+      }),
+    ],
+  };
+  if (!isDeepStrictEqual(actual, expected)) err(route, "JSON-LD differs from the cases graph");
+
+  // The visible articles (id + H3) must be exactly the ItemList entries.
+  const body = html.slice(html.indexOf("<main"), html.lastIndexOf("</main>"));
+  const shown = [...body.matchAll(/<article\b[^>]*\bid="([^"]+)"[\s\S]*?<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(
+    ([, id, inner]) => `${id}|${decode(inner.replace(/<[^>]+>/g, "")).trim()}`,
+  );
+  const listed = cases.map((item) => `${item.id}|${item.title}`);
+  if (!isDeepStrictEqual(shown, listed)) {
+    err(route, `visible articles (${shown.length}) differ from the ItemList (${listed.length})`);
   }
 }
 
@@ -866,6 +959,7 @@ async function main() {
     validateServiceGraph(route, html);
     validateResourceGraph(route, html);
     validateInfoGraph(route, html);
+    await validateCasesGraph(route, html);
     validateEnglishGraph(route, html);
     collectJsonLd(route, html);
     validateFaqHeadings(route, html);

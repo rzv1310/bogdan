@@ -6,6 +6,7 @@ import { Home, Briefcase, Phone, User, FileText, Globe, Shield, Cookie } from "l
 const mainPages = [
   { url: "/", title: "Pagina Principală - Avocat Penal București", icon: Home },
   { url: "/despre-mine", title: "Despre Mine - Avocat Bogdan Lamatic", icon: User },
+  { url: "/cazuri-reprezentative", title: "Cazuri reprezentative", icon: FileText },
   { url: "/contact", title: "Contact - Consultații Juridice", icon: Phone },
 ];
 

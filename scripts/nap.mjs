@@ -21,6 +21,7 @@ const SUPPLIED_NAP = {
 const SUPPLIED_ROUTES = new Set([
   "/",
   "/despre-mine",
+  "/cazuri-reprezentative",
   "/contact",
   "/servicii",
   // src/lib/schema-resurse.ts

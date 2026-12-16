@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import { SocialLinks } from "@/components/layout/SocialLinks";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
@@ -313,36 +314,10 @@ export default function About() {
 
           <section aria-labelledby="relevant-record-ro" className="grid gap-4 rounded-lg p-6" style={{ backgroundColor: "#faf0e6" }}>
             <h2 id="relevant-record-ro" className="text-xl font-medium scroll-mt-24">Cazuri reprezentative</h2>
-            <ul className="list-disc list-inside space-y-2 text-sm leading-relaxed [&>li]:px-3 [&>li]:py-2 [&>li:nth-child(odd)]:bg-background [&>li:nth-child(odd)]:rounded-md">
-              <li>Asistență unui fond global de private equity într-o investigație internă sensibilă privind o fraudă în una dintre subsidiarele din România și acțiuni conexe de limitare a expunerii potențiale a mai multor companii și acționari, împreună cu asistență complexă în recuperarea de active, infracțiuni economice și procese de conformitate.</li>
-              <li>Asistență unui mare fond de investiții european în legătură cu achiziția propusă a unui proiect de energie regenerabilă de peste 100 MW și evaluarea dimensiunilor de asset recovery și criminalitate economică relevante pentru achiziție și structurarea tranzacției.</li>
-              <li>Asistență unui important grup energetic european în legătură cu o analiză internă și cu aspecte de recuperare de active și alte dimensiuni de criminalitate economică referitoare la posibile fraude și alte nereguli.</li>
-              <li>Asistență și consiliere pentru un grup internațional de logistică de top în diverse investigații interne, conformitate și măsuri de remediere privind subsidiare din România și regiunea CEE, inclusiv proiectarea și implementarea cu succes a pașilor pentru protejarea grupului de riscuri materiale în mai multe jurisdicții.</li>
-              <li>Asistență Health Tech Media GmbH într-o investigație privind o fraudă internă, cu evaluarea unghiurilor de recuperare de active și alte aspecte de criminalitate economică; cauza combină elemente locale complexe cu dimensiuni juridice transfrontaliere, coordonând totodată pentru client expertize non-juridice (fiscalitate, contabilitate, IT).</li>
-              <li>Asistență unui grup internațional de inginerie, tehnologie și infrastructură într-o investigație corporativă internă sensibilă și în investigații derulate de autorități în mai multe jurisdicții, incluzând conformitate, infracțiuni economice, reglementare, operațional și cooperare transfrontalieră.</li>
-              <li>Asistență unui jucător listat din energie într-o investigație internă foarte sensibilă privind fraude și măsuri de limitare a expunerii companiilor și acționarilor, inclusiv asistență complexă în recuperarea de active, criminalitate economică și procese de conformitate (accesare și prelucrare date, criminalitate informatică, urmărire active, chestiuni contractuale).</li>
-              <li>Asistență unui grup internațional de shipping într-o analiză internă complexă și pași de investigație corporativă pe potențiale probleme de conformitate și infracțiuni economice, necesitând structurarea rapidă a investigației și asistență imediată multidisciplinară (Compliance, Investigations, White-Collar Crime, Protecția Datelor, Corporate M&A, Muncă etc.).</li>
-              <li>Asistență unui grup european de life science în etape ale unei investigații interne privind subsidiarele sale, adresând cu succes aspecte de conformitate și criminalitate economică și implementând măsuri de remediere pentru protejarea grupului în România și alte jurisdicții, cu interacțiune cu autorități multiple.</li>
-              <li>Asistență liderului din energie electrică în fața organelor de urmărire penală în legătură cu diverse tipuri de infracțiuni comise împotriva companiei sau, presupus, de către angajați (inclusiv recuperarea prejudiciilor aferente).</li>
-              <li>Reprezentarea unei autorități din aviație în dosarul penal instrumentat de Parchetul de pe lângă Înalta Curte de Casație și Justiție, privind un accident aviatic produs în ianuarie 2014, în România.</li>
-              <li>Asistență și reprezentare pentru liderul pieței de energie și gaze din România în diverse dosare penale complexe, atât în fața organelor de urmărire penală, cât și a instanțelor penale, incluzând soluționarea pretențiilor civile.</li>
-              <li>Reprezentarea unei corporații globale (Spania), lider în producția și furnizarea de material rulant și soluții feroviare, în legătură cu acuzații de corupție aduse unor funcționari publici privind achiziții publice de peste 300 milioane EUR.</li>
-              <li>Reprezentarea unuia dintre principalii furnizori mondiali de servicii financiare într-un proiect multidisciplinar de recuperare creanțe, incluzând insolvență și investigații privind infracțiuni economice.</li>
-              <li>Asistență unuia dintre giganții industriali din România, specializat în consultanță și comerț pentru obiective industriale (în special industria metalurgică), în fața organelor de urmărire penală, privind o presupusă fraudă fiscală de peste 2.500.000 EUR.</li>
-              <li>Asistență și reprezentare pentru una dintre cele mai mari companii de asigurări din România, în fața organelor de urmărire penală și a instanțelor, pentru recuperarea sau diminuarea valorii despăgubirilor de plătit.</li>
-              <li>Reprezentarea unui fond de pensii în legătură cu plângeri penale formulate de foști parteneri de afaceri.</li>
-              <li>Asistență companiei lider în distribuția de energie în investigații interne privind angajați, activități și proceduri referitoare la statutul datelor și informațiilor confidențiale sau secrete.</li>
-              <li>Asistență și reprezentare a unei companii românești private, specializată în importul și distribuția de produse metalice pentru construcții, în fața organelor de urmărire penală.</li>
-              <li>Asistență unui furnizor de servicii medicale specializate în investigații interne privind potențiale fapte de corupție sau practici ilicite.</li>
-              <li>Asistență membrilor Consiliului unei companii media de stat în legătură cu acuzații de abuz în serviciu privind achiziția Radio Chișinău (Rep. Moldova), constând în supraevaluarea prețului acțiunilor și un prejudiciu de peste 650.000 EUR fonduri publice.</li>
-              <li>Asistență și reprezentare a unui fost Secretar de Stat în Ministerul Transporturilor, în legătură cu acuzații de dare de mită în cuantum de 2 milioane EUR.</li>
-              <li>Asistență și reprezentare a unui politician de prim rang (fost deputat, fost vice-ministru și fost viceprimar) cercetat pentru fapte de corupție (trafic de influență) în legătură cu candidatura la Primăria Municipiului București.</li>
-              <li>Asistență și reprezentare a unui primar de municipiu în legătură cu acuzații de abuz în serviciu care au generat un prejudiciu semnificativ bugetului local.</li>
-              <li>Asistență și reprezentare a unui fost primar de municipiu, cercetat și judecat pentru abuz în serviciu privind alocarea de subvenții și finanțări locale ce depășesc 400.000 EUR.</li>
-              <li>Asistență și reprezentare a unui om de afaceri român în fața organelor de urmărire penală și a instanței într-o cauză privind constituirea unui grup infracțional organizat de circa 30 de persoane și funcționari publici de rang înalt pentru comiterea de infracțiuni economice în legătură cu producția și comercializarea de produse petroliere, prejudiciul depășind 50.000.000 EUR.</li>
-              <li>Asistență și reprezentare a Directorului General al unui lanț național de farmacii într-o investigație penală privind posibila deturnare de fonduri publice și subvenții pentru medicamente, precum și fals în înscrisuri, cu un prejudiciu de peste 4.000.000 EUR.</li>
-              <li>Asistență și reprezentare a unui fost reprezentant al Statului Român într-o organizație financiară internațională, cu privire la acuzații de corupție activă în raport cu magistrați, pentru obținerea unei hotărâri favorabile.</li>
-            </ul>
+            <p className="leading-relaxed">Am asistat persoane cercetate pentru infracțiuni de corupție, infracțiuni economice și fapte legate de droguri. Am reprezentat și companii prejudiciate, de la formularea plângerii penale până la susținerea pretențiilor civile. În investigațiile interne am lucrat cu echipe din mai multe țări pentru a clarifica tranzacții suspecte și a proteja probele digitale.</p>
+            <p>
+              <Link to="/cazuri-reprezentative" className="text-primary underline hover:no-underline">Vezi cazurile reprezentative și intervenția mea în fiecare etapă</Link>
+            </p>
           </section>
           <div>
             <WhatsAppDocsCta label="Scrie-mi in WhatsApp" />

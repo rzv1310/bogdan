@@ -7,6 +7,7 @@ export const SITE_ORIGIN = "https://avocatpenalbucuresti.ro";
 export const ROUTES = [
   "/",
   "/despre-mine",
+  "/cazuri-reprezentative",
   "/blog",
   "/calculator-despagubiri",
   "/te-cheama-politia-prin-telefon",
@@ -269,7 +270,7 @@ export function priorityFor(route) {
   if (route === "/servicii" || route === "/en/services") return "0.8";
   if (SUB_SERVICE_ROUTES.has(route)) return "0.8";
   if (route.startsWith("/servicii/") || route.startsWith("/en/services/")) return "0.9";
-  if (["/despre-mine", "/contact", "/en/about", "/en/contact"].includes(route)) return "0.8";
+  if (["/despre-mine", "/cazuri-reprezentative", "/contact", "/en/about", "/en/contact"].includes(route)) return "0.8";
   if (["/termeni-si-conditii", "/gdpr", "/politica-cookies", "/en/terms-and-conditions", "/en/gdpr", "/en/cookie-policy", "/harta-site", "/en/sitemap"].includes(route))
     return "0.3";
   return "0.6";

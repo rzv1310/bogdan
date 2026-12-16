@@ -99,6 +99,9 @@ export default function Header() {
             </NavigationMenuList>
           </NavigationMenu>
           <NavLink to={mapPathToLang("/despre-mine", lang)} className={({ isActive }) => `px-3 py-2 rounded-md transition-colors ${isActive ? 'bg-primary/10 text-primary' : 'hover:bg-muted'}`}>{t.nav.about}</NavLink>
+          {lang !== "en" && (
+            <NavLink to="/cazuri-reprezentative" className={({ isActive }) => `px-3 py-2 rounded-md transition-colors ${isActive ? 'bg-primary/10 text-primary' : 'hover:bg-muted'}`}>Cazuri reprezentative</NavLink>
+          )}
           <NavLink to={mapPathToLang("/contact", lang)} className={({ isActive }) => `px-3 py-2 rounded-md transition-colors ${isActive ? 'bg-primary/10 text-primary' : 'hover:bg-muted'}`}>{t.nav.contact}</NavLink>
 
           {/* Language selector (desktop) */}
@@ -179,6 +182,20 @@ export default function Header() {
                     </Button>
                   </DrawerClose>
                 </li>
+                {lang !== "en" && (
+                  <li>
+                    <DrawerClose asChild>
+                      <Button
+                        asChild
+                        variant="ghost"
+                        className="w-full justify-start text-base h-12 px-2"
+                        onClick={() => handleMobileNavigation(() => navigate("/cazuri-reprezentative"))}
+                      >
+                        <span>Cazuri reprezentative</span>
+                      </Button>
+                    </DrawerClose>
+                  </li>
+                )}
                 <li>
                   <Collapsible>
                     <CollapsibleTrigger asChild>

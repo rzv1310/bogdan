@@ -11,6 +11,7 @@ import { lazyRoute } from "./lib/lazyRoute";
 // carries the code needed for the landing page.
 const NotFound = lazyRoute(() => import("./pages/NotFound"));
 const About = lazyRoute(() => import("./pages/About"));
+const CazuriReprezentative = lazyRoute(() => import("./pages/CazuriReprezentative"));
 const Blog = lazyRoute(() => import("./pages/Blog"));
 const Contact = lazyRoute(() => import("./pages/Contact"));
 const CriminalitateEconomica = lazyRoute(() => import("./pages/services/criminalitate-economica"));
@@ -195,6 +196,7 @@ export default function AppRoutes() {
         <Route element={<Layout />}>
           <Route path="/" element={<Index />} />
           <Route path="/despre-mine" element={<About />} />
+          <Route path="/cazuri-reprezentative" element={<CazuriReprezentative />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/calculator-despagubiri" element={<CalculatorDespagubiri />} />
           <Route path="/te-cheama-politia-prin-telefon" element={<TeCheamaPolitia />} />

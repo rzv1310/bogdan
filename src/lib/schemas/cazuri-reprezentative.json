@@ -1,0 +1,501 @@
+{
+  "title": "Cazuri reprezentative",
+  "author": [
+    {
+      "text": "Avocat Bogdan Lamatic",
+      "to": "/despre-mine"
+    },
+    " · Drept penal · București"
+  ],
+  "intro": [
+    "Într-un dosar de corupție, întrebarea centrală a fost dacă declarațiile și interceptările dovedeau primirea unor foloase. Într-un alt dosar, apărarea a urmărit atât rolul clientului în transferurile bancare, cât și întinderea măsurilor luate asupra bunurilor sale.",
+    "Mai jos prezint cum am abordat aceste cauze, cum am reprezentat companii prejudiciate și ce am urmărit în investigațiile interne. Am omis numele clienților și am generalizat detaliile de identificare.",
+    "Fiecare prezentare reflectă stadiul cauzei la momentul descris. Argumentele apărării sunt distincte de motivele reținute de instanță. Rezultatele depind de faptele și probele fiecărui dosar."
+  ],
+  "groups": [
+    {
+      "id": "persoane",
+      "title": "Apărarea persoanelor fizice în dosare penale",
+      "cases": [
+        {
+          "id": "luare-de-mita",
+          "title": "Luare de mită și abuz în serviciu în urma unui denunț",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "O persoană cu atribuții de conducere într-o instituție publică a fost cercetată în urma unui denunț. Acuzarea s-a bazat în principal pe declarații și interceptări telefonice."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "Acuzațiile au fost de ",
+                {
+                  "text": "luare de mită",
+                  "to": "/servicii/dare-luare-de-mita"
+                },
+                " și abuz în serviciu. Potrivit denunțului, clientul ar fi primit foloase necuvenite în legătură cu îndeplinirea atribuțiilor sale."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "Dosarul a parcurs urmărirea penală, camera preliminară, judecata în primă instanță și apelul. Cauza a fost soluționată definitiv."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am reprezentat clientul în fața organelor de urmărire penală și a instanțelor. Am contestat modul în care au fost administrate unele probe și am cerut audierea martorilor. Am formulat concluzii scrise în camera preliminară, la fond și în apel."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Am semnalat contradicțiile dintre declarațiile denunțătorului și am contestat legalitatea unor mijloace de probă. În privința acuzației de luare de mită, am susținut că declarațiile și interceptările telefonice nu dovedeau cu certitudine că persoana acuzată primise efectiv foloasele invocate."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "Dosarul s-a încheiat cu o soluție definitivă de achitare."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "abuz-in-serviciu",
+          "title": "Abuz în serviciu și stabilirea prejudiciului adus bugetului local",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "Un funcționar din administrația locală a fost acuzat că, prin deciziile luate în exercitarea funcției, ar fi produs o pagubă bugetului autorității."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "Procurorii au încadrat fapta imputată clientului ca ",
+                {
+                  "text": "abuz în serviciu",
+                  "to": "/servicii/abuz-in-serviciu"
+                },
+                "."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "După încheierea urmăririi penale, clientul a fost trimis în judecată. Cauza a fost judecată în primă instanță și în apel."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am asistat clientul în cursul urmăririi penale. În camera preliminară am formulat cereri și excepții privind legalitatea rechizitoriului și a administrării probelor. În cursul judecății am solicitat o expertiză contabilă pentru verificarea prejudiciului pretins. Am susținut apărarea la fond și în apel."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Am cerut să fie identificată obligația concretă, prevăzută de o lege sau de o ordonanță, pe care clientul ar fi încălcat-o. Am susținut că o asemenea încălcare nu fusese demonstrată. Am contestat separat existența unui prejudiciu dovedit și am argumentat că lipsea intenția imputată clientului."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "Prima instanță a dispus achitarea clientului. Instanța de apel a menținut soluția de achitare."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transferuri-bancare",
+          "title": "Înșelăciune, spălarea banilor și contestarea măsurilor asigurătorii",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "Potrivit acuzării, sume provenite din inducerea în eroare a unor persoane ar fi fost transferate prin mai multe conturi bancare pentru a le ascunde originea. Clientului i se imputa participarea la aceste operațiuni."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "Clientul a fost acuzat de ",
+                {
+                  "text": "înșelăciune",
+                  "to": "/servicii/inselaciune-frauda"
+                },
+                " și ",
+                {
+                  "text": "spălarea banilor",
+                  "to": "/servicii/spalare-de-bani-si-ascundere-de-bunuri"
+                },
+                "."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "Urmărirea penală era încheiată. La momentul descris, instanța administra probe în cadrul cercetării judecătorești."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am asistat clientul în timpul urmăririi penale, inclusiv la audieri. În instanță am solicitat administrarea de probe și am contestat măsurile asigurătorii instituite asupra bunurilor sale."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Am susținut că rolul clientului în transferurile bancare a fost limitat și că acesta nu cunoștea proveniența ilicită a sumelor. În privința bunurilor, am argumentat separat că întinderea măsurilor asigurătorii era disproporționată."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "La solicitarea apărării, o parte dintre măsurile asigurătorii au fost ridicate sau restrânse. Instanța nu pronunțase încă o soluție asupra acuzațiilor."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "perchezitie",
+          "title": "Contestarea legalității percheziției într-un dosar privind droguri",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "Am asistat o persoană fără antecedente penale într-un ",
+                {
+                  "text": "dosar privind droguri",
+                  "to": "/servicii/cauze-penale-privind-droguri"
+                },
+                ", după ce, în timpul unei verificări, asupra sa au fost găsite substanțe interzise."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "În centrul acuzației se aflau substanțele găsite asupra clientului și presupusa lor destinație pentru consum propriu."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "Cauza a parcurs urmărirea penală, camera preliminară, judecata în fond și apelul."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am asistat clientul de la prima audiere la DIICOT. Am contestat legalitatea percheziției și a probelor obținute cu această ocazie, am formulat cereri de probe și am susținut apărarea în instanță."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Am invocat nulitatea unor acte de procedură. Am susținut și că probele nu demonstrau consumul efectiv. În privința situației personale, am arătat că persoana cercetată nu avea antecedente penale și că se angajase să urmeze un program de consiliere."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "La încheierea judecății, clientul a fost achitat."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "companii",
+      "title": "Reprezentarea companiilor prejudiciate",
+      "cases": [
+        {
+          "id": "delapidare",
+          "title": "Suspiciuni de delapidare în departamentul financiar",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "O investigație internă a scos la iveală indicii că un angajat cu atribuții financiare ar fi folosit în interes personal sume de bani ale societății."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "Cercetările au vizat suspiciuni de ",
+                {
+                  "text": "delapidare",
+                  "to": "/servicii/delapidare"
+                },
+                " și înșelăciune. Clientul a solicitat asistență pentru protejarea intereselor patrimoniale afectate."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "Dosarul se afla în faza de urmărire penală. Organele de cercetare penală efectuau verificări pentru a identifica toate persoanele care ar fi putut participa la operațiunile investigate."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am sprijinit clientul în evaluarea riscurilor pentru societățile implicate și pentru acționari. Am redactat plângerea penală și am reprezentat clientul în relația cu procurorul și poliția, inclusiv la audierea martorilor. Am depus cereri pentru urgentarea cercetărilor."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Am urmărit încadrarea juridică a operațiunilor prin care angajatul ar fi folosit banii societății în interes propriu. Am solicitat ca, în paralel cu identificarea persoanelor implicate, organele de urmărire penală să întreprindă demersurile necesare pentru recuperarea prejudiciului."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "La etapa prezentată, cercetările continuau. Procurorul nu dispusese încă o soluție în dosar."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "parte-civila",
+          "title": "Reprezentarea unei companii prejudiciate în mai multe dosare penale",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "O societate a sesizat, în mai multe cauze, pierderi pe care le atribuia unor persoane din afara companiei sau, în anumite situații, propriilor angajați."
+              ]
+            },
+            {
+              "heading": "Acuzația formulată",
+              "text": [
+                "În funcție de împrejurările fiecărei cauze, sesizările au vizat posibile fapte de furt, înșelăciune sau abuz în serviciu."
+              ]
+            },
+            {
+              "heading": "Stadiul dosarului",
+              "text": [
+                "Dosarele se aflau în faza de urmărire penală la parchetele competente. Se administrau probe pentru stabilirea faptelor și a prejudiciilor."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am redactat sesizarea penală și am reprezentat societatea în fața organelor de urmărire penală. Am solicitat administrarea de probe și am formulat cererea de constituire ca parte civilă pentru recuperarea prejudiciului."
+              ]
+            },
+            {
+              "heading": "Argumentele importante ale apărării",
+              "text": [
+                "Din perspectiva companiei prejudiciate, am urmărit încadrarea juridică a fiecărei fapte și administrarea probelor relevante pentru pretențiile civile. Am susținut necesitatea instituirii unor măsuri asigurătorii pentru a proteja posibilitatea recuperării sumelor solicitate."
+              ]
+            },
+            {
+              "heading": "Soluția obținută",
+              "text": [
+                "Societatea s-a constituit parte civilă pentru a solicita repararea prejudiciului în cadrul procesului penal. La momentul descris, urmărirea penală continua."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "investigatii",
+      "title": "Investigații interne și conformitate",
+      "cases": [
+        {
+          "id": "frauda-informatica",
+          "title": "Suspiciuni de fraudă informatică și urmărirea activelor",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "O societate a identificat indicii de fraudă care ridicau inclusiv problema accesării fără drept a unor date și sisteme informatice."
+              ]
+            },
+            {
+              "heading": "Obiectul investigației",
+              "text": [
+                "Analiza internă a vizat posibile fapte de ",
+                {
+                  "text": "fraudă informatică",
+                  "to": "/servicii/frauda-informatica"
+                },
+                ", acces ilegal la un sistem informatic și înșelăciune. Compania evalua dacă datele strânse justificau o sesizare penală."
+              ]
+            },
+            {
+              "heading": "Stadiul investigației",
+              "text": [
+                "Investigația internă era în desfășurare. În paralel, societatea analiza posibilitatea unor acțiuni civile pentru recuperarea prejudiciului."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am coordonat colectarea și prelucrarea datelor, expertiza digitală și urmărirea traseului activelor. Am consiliat conducerea cu privire la contractele afectate și la comunicarea informațiilor către acționari."
+              ]
+            },
+            {
+              "heading": "Strategia juridică adoptată",
+              "text": [
+                "Am urmărit ca datele să fie colectate cu respectarea regulilor privind protecția datelor personale și ca probele digitale să își păstreze integritatea. În paralel, am acordat prioritate identificării rapide a traseului activelor pentru a putea evalua posibilitățile de recuperare."
+              ]
+            },
+            {
+              "heading": "Rezultatul intervenției",
+              "text": [
+                "La finalul etapei descrise, compania dispunea de probe digitale și de măsuri pentru limitarea riscurilor. Demersurile de recuperare a activelor continuau."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plati-neobisnuite",
+          "title": "Plăți neobișnuite identificate în cadrul unui grup de societăți",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "Verificările interne au evidențiat tranzacții și plăți neobișnuite la mai multe societăți din același grup. Conducerea avea nevoie să clarifice operațiunile și să evalueze posibilitățile de recuperare a activelor."
+              ]
+            },
+            {
+              "heading": "Obiectul investigației",
+              "text": [
+                "Verificările interne au vizat posibile fapte de abuz în serviciu, spălare a banilor și fapte conexe de corupție. Analiza a urmărit și clarificarea rolului unor angajați în operațiunile respective."
+              ]
+            },
+            {
+              "heading": "Stadiul investigației",
+              "text": [
+                "La momentul evaluării interne, nu fusese constituit un dosar penal. Conducerea pregătea informațiile necesare pentru a decide dacă va sesiza autoritățile."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am stabilit cadrul juridic al investigației și am coordonat analiza documentelor și a fluxurilor financiare. Am consiliat conducerea cu privire la conservarea probelor și la modul de prezentare a constatărilor în raportul intern."
+              ]
+            },
+            {
+              "heading": "Strategia juridică adoptată",
+              "text": [
+                "Am urmărit protejarea confidențialității verificărilor și a comunicărilor dintre avocat și client. Am acordat prioritate identificării activelor care puteau fi recuperate, astfel încât conducerea să poată evalua opțiunile disponibile pe baza tranzacțiilor examinate."
+              ]
+            },
+            {
+              "heading": "Rezultatul intervenției",
+              "text": [
+                "Clientul a primit un raport de constatări și o strategie de recuperare a prejudiciului. Decizia privind sesizarea autorităților urma să fie luată după evaluarea raportului."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "investigatii-paralele",
+          "title": "Investigație internă desfășurată în paralel cu cercetări ale autorităților din mai multe state",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "În timp ce un grup de societăți verifica intern derularea unor proiecte, autoritățile din mai multe țări desfășurau propriile cercetări. Procedurile se aflau în etape diferite."
+              ]
+            },
+            {
+              "heading": "Obiectul investigației",
+              "text": [
+                "Autoritățile verificau posibile ",
+                {
+                  "text": "infracțiuni economice",
+                  "to": "/servicii/criminalitate-economica"
+                },
+                " și încălcări ale reglementărilor aplicabile proiectelor respective."
+              ]
+            },
+            {
+              "heading": "Stadiul investigației",
+              "text": [
+                "Investigația companiei și procedurile deschise de autorități în mai multe state se desfășurau în paralel. Cooperarea cu autoritățile continua."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am coordonat comunicarea cu autoritățile și cu avocații locali. Am asistat clientul la audieri și la pregătirea răspunsurilor la solicitările de documente. Am gestionat și aspectele practice ale investigației interne."
+              ]
+            },
+            {
+              "heading": "Strategia juridică adoptată",
+              "text": [
+                "Am urmărit protejarea drepturilor procesuale ale societăților și angajaților. În pregătirea răspunsurilor, am avut în vedere efectele pe care informațiile furnizate într-un stat le puteau avea asupra poziției grupului în celelalte proceduri."
+              ]
+            },
+            {
+              "heading": "Rezultatul intervenției",
+              "text": [
+                "Coordonarea demersurilor a permis grupului să mențină o poziție consecventă în relația cu autoritățile din statele implicate. Procedurile erau încă în curs, fără o soluție finală."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conformitate",
+          "title": "Verificarea neregulilor semnalate la filiale din mai multe țări",
+          "sections": [
+            {
+              "heading": "Situația clientului",
+              "text": [
+                "Un grup de companii a identificat nereguli la mai multe filiale. Conducerea trebuia să stabilească ce reguli interne fuseseră încălcate și ce consecințe puteau exista pentru societățile implicate."
+              ]
+            },
+            {
+              "heading": "Obiectul investigației",
+              "text": [
+                "Nu a fost formulată o acuzație penală. Verificările au vizat posibile încălcări ale politicilor interne, obligațiile contractuale și cerințele autorităților de reglementare."
+              ]
+            },
+            {
+              "heading": "Stadiul investigației",
+              "text": [
+                "Verificările continuau în mai multe țări, iar unele filiale începuseră să aplice măsurile de remediere. Grupul nu sesizase autoritățile din România și încă analiza această posibilitate."
+              ]
+            },
+            {
+              "heading": "Intervenția avocatului",
+              "text": [
+                "Am coordonat împreună cu echipele locale planul de verificare pentru fiecare țară. Am consiliat conducerea grupului și am elaborat măsuri pentru corectarea neregulilor și prevenirea repetării lor."
+              ]
+            },
+            {
+              "heading": "Strategia juridică adoptată",
+              "text": [
+                "Am urmărit ca verificările să fie coordonate la nivelul grupului, iar măsurile propuse fiecărei filiale să respecte legislația locală privind protecția datelor și drepturile angajaților. Am evaluat și riscurile pe care neregulile de la nivelul filialelor le puteau crea pentru întregul grup."
+              ]
+            },
+            {
+              "heading": "Rezultatul intervenției",
+              "text": [
+                "Grupul a pus în aplicare măsuri corective și a consolidat procedurile interne de conformitate pentru a reduce riscurile identificate la nivelul filialelor."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Ai nevoie de asistență într-un dosar penal?",
+    "text": "Spune-mi în ce etapă se află dosarul și dacă ai primit o citație sau un alt document de la autorități. Îți explic ce pot face pentru tine și cât costă asistența juridică.",
+    "phoneLabel": "Sună-mă la 0745 506 443",
+    "phoneHref": "tel:+40745506443"
+  }
+}

@@ -98,7 +98,16 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       setMeta('meta[name="googlebot"]', 'name', 'googlebot', robotsDirectives);
     }
 
-    // hreflang alternates
+    // hreflang alternates: drop the ones the previous route left behind and
+    // this route does not declare (a Romanian-only page has none).
+    const declared: Record<string, string | undefined> = {
+      ro: alternates?.ro,
+      en: alternates?.en,
+      "x-default": alternates?.xDefault,
+    };
+    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => {
+      if (!declared[el.getAttribute("hreflang") ?? ""]) el.remove();
+    });
     if (alternates) {
       const ensureLink = (hreflang: string, href?: string) => {
         if (!href) return;

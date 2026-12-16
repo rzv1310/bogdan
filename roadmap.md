@@ -9,3 +9,4 @@
 - [x] Integrate schema-pagini-informative.ts on the sitemap, terms, GDPR and cookie pages; fix the sitemap page counter.
 - [x] Integrate schema-en.ts on the 69 English pages and apply the three English link corrections.
 - [x] Add the first-offense section to the Romanian drunk-driving page and align the solution list and FAQ answer.
+- [x] Build the Romanian "Cazuri reprezentative" page and integrate it in the menu, footer, homepage, profile, sitemap and schema.

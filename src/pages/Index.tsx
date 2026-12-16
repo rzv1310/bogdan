@@ -284,6 +284,24 @@ const faqData = [
   }
 ];
 
+const homeCases = [
+  {
+    to: "/cazuri-reprezentative#luare-de-mita",
+    title: "Luare de mită și abuz în serviciu",
+    text: "Cum am analizat contradicțiile din declarațiile denunțătorului și probele privind presupusa primire a unor foloase.",
+  },
+  {
+    to: "/cazuri-reprezentative#transferuri-bancare",
+    title: "Transferuri bancare și măsuri asigurătorii",
+    text: "Cum am abordat rolul clientului în transferuri și măsurile dispuse asupra bunurilor sale.",
+  },
+  {
+    to: "/cazuri-reprezentative#delapidare",
+    title: "Suspiciuni de delapidare",
+    text: "De la verificările interne ale companiei la plângerea penală și demersurile de recuperare a prejudiciului.",
+  },
+];
+
 const faqInternalLinks = [
   { anchor: "dosare penale privind drogurile", to: "/servicii/cauze-penale-privind-droguri" },
   { anchor: "drepturile din urmărirea penală", to: "/servicii/urmarire-penala" },
@@ -609,6 +627,27 @@ const Index = () => {
           </h2>
           <ReviewsCarousel3D reviews={lang === "ro" ? reviewsRO : reviewsEN} cardClassName="bg-[#faf0e6]" arrowClassName="bg-[#faf0e6] hover:bg-[#faf0e6]/90 text-foreground" />
         </section>
+
+        {lang !== "en" && (
+          <section aria-labelledby="cazuri-reprezentative-home" className="py-16 px-4 border-t border-accent">
+            <div className="max-w-6xl mx-auto">
+              <h2 id="cazuri-reprezentative-home" className="text-3xl font-bold text-center mb-10">Cazuri reprezentative</h2>
+              <div className="grid gap-6 md:grid-cols-3">
+                {homeCases.map((item) => (
+                  <div key={item.to} className="rounded-lg bg-[#faf0e6] p-6">
+                    <h3 className="text-lg font-semibold">
+                      <Link to={item.to} className="underline underline-offset-2 hover:no-underline">{item.title}</Link>
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed">{item.text}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-8 text-center">
+                <Link to="/cazuri-reprezentative" className="font-medium text-primary underline hover:no-underline">Vezi toate cazurile reprezentative</Link>
+              </p>
+            </div>
+          </section>
+        )}
 
         {/* FAQ Section */}
         <section className="py-20 px-4 border-t border-accent">
