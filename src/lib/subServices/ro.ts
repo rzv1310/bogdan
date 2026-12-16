@@ -7031,6 +7031,7 @@ export const alcoolLaVolanRo: SubServicePageData = {
     },
     {
       h2: "Dosar penal pentru alcool la volan: contează dacă e prima abatere?",
+      cardClassName: "bg-[#faf0e6]",
       paragraphs: [
         "Dacă e prima dată când ești cercetat pentru alcool la volan și nu ai antecedente penale, acest lucru poate conta în favoarea ta. Dosarul nu se clasează însă automat și nu îți recuperezi permisul doar pentru că e prima abatere. Contează ce arată probele, împrejurările în care ai condus și dacă a avut loc un accident.",
       ],
