@@ -88,7 +88,13 @@ export default function CazuriReprezentative() {
             </h2>
             <div className="mt-6 divide-y divide-border">
               {group.cases.map((item) => (
-                <article key={item.id} id={item.id} aria-labelledby={`${item.id}-titlu`} className="scroll-mt-24 py-8 first:pt-0">
+                <article
+                  key={item.id}
+                  id={item.id}
+                  aria-labelledby={`${item.id}-titlu`}
+                  className="scroll-mt-24 py-8 first:pt-0"
+                  style={allCases.findIndex((caseItem) => caseItem.id === item.id) % 2 === 1 ? { backgroundColor: "#faf0e6" } : undefined}
+                >
                   <p className="text-xs uppercase tracking-wide text-muted-foreground">
                     Caz reprezentativ {caseNumber(item.id)}
                   </p>
