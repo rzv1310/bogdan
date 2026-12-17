@@ -37,6 +37,20 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+# SEO tool crawlers (backlink indexes and site audits)
+User-agent: AhrefsBot
+User-agent: AhrefsSiteAudit
+User-agent: SemrushBot
+User-agent: SemrushBot-BA
+User-agent: SiteAuditBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: serpstatbot
+User-agent: Barkrowler
+Disallow: /
+
 # All other bots
 User-agent: *
 Allow: /
