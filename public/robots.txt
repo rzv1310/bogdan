@@ -37,7 +37,7 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-# SEO tool crawlers (backlink indexes and site audits)
+# SEO Tool Crawlers
 User-agent: AhrefsBot
 User-agent: AhrefsSiteAudit
 User-agent: SemrushBot
