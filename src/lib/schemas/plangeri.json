@@ -2298,8 +2298,38 @@
     "type": "p",
     "text": [
      {
-      "t": "Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă. Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice. De asemenea, semnalează zilele de punte stabilite de Guvern pentru personalul bugetar."
+      "t": "Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă."
      }
+    ]
+   },
+   {
+    "type": "ul",
+    "items": [
+     [
+      {
+       "t": "Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice."
+      }
+     ],
+     [
+      {
+       "t": "Zilele libere suplimentare (punțile) acordate de Guvern personalului bugetar sunt semnalate separat, deoarece aplicabilitatea lor asupra termenelor procedurale poate varia."
+      }
+     ],
+     [
+      {
+       "t": "Data de la care începe să curgă termenul și data expirării acestuia pot depinde de circumstanțele concrete ale cazului și de dispozițiile legale aplicabile."
+      }
+     ],
+     [
+      {
+       "t": "Îți recomand să nu aștepți ultima zi pentru depunerea plângerii și să consulți un avocat dacă ai nelămuriri privind termenul legal."
+      }
+     ],
+     [
+      {
+       "t": "Temei legal: art. 269 și art. 296 din Codul de procedură penală, art. 139 din Codul muncii."
+      }
+     ]
     ]
    },
    {

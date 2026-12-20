@@ -95,7 +95,13 @@ Dacă mergi la registratură, ține cont de programul ei. Pentru scrisoarea reco
 
 ## Calculator termen plângere prealabilă {#calculator}
 
-Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă. Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice. De asemenea, semnalează zilele de punte stabilite de Guvern pentru personalul bugetar.
+Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă.
+
+- Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice.
+- Zilele libere suplimentare (punțile) acordate de Guvern personalului bugetar sunt semnalate separat, deoarece aplicabilitatea lor asupra termenelor procedurale poate varia.
+- Data de la care începe să curgă termenul și data expirării acestuia pot depinde de circumstanțele concrete ale cazului și de dispozițiile legale aplicabile.
+- Îți recomand să nu aștepți ultima zi pentru depunerea plângerii și să consulți un avocat dacă ai nelămuriri privind termenul legal.
+- Temei legal: art. 269 și art. 296 din Codul de procedură penală, art. 139 din Codul muncii.
 
 <!-- CALCULATOR -->
 
