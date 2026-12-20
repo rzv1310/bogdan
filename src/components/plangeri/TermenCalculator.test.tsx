@@ -18,20 +18,15 @@ function calculate(today: string, start: string, simple = true) {
 afterEach(() => vi.useRealTimers());
 
 describe("calculatorul de termen", () => {
-  it("shows the full disclaimer, the legal basis and the calendar date before any calculation", () => {
+  it("shows only the disclaimer and calendar date as two permanent notes before any calculation", () => {
     const { container } = render(<TermenCalculator />);
     const block = container.querySelector("[data-termen-disclaimer]")!;
-    expect(squash(block.textContent ?? "")).toBe(
-      `${DISCLAIMER}Temei legal: art. 269 și art. 296 din Codul de procedură penală, art. 139 din Codul muncii.Calendarul zilelor nelucrătoare a fost actualizat ultima dată la 20 decembrie 2026.`,
-    );
-    expect(DISCLAIMER.startsWith("Acest calculator are caracter orientativ")).toBe(true);
-    expect(DISCLAIMER.endsWith("privind termenul legal.")).toBe(true);
-    const links = [...block.querySelectorAll("a")];
-    expect(links.map((link) => link.textContent)).toEqual(["art. 269", "art. 296", "art. 139"]);
-    for (const link of links) {
-      expect(link.getAttribute("target")).toBe("_blank");
-      expect(link.getAttribute("rel")).toBe("noopener noreferrer nofollow");
-    }
+    const items = [...block.querySelectorAll("li")];
+    expect(items.map((item) => squash(item.textContent ?? ""))).toEqual([
+      DISCLAIMER,
+      "Calendarul zilelor nelucrătoare a fost actualizat ultima dată la 20 decembrie 2026.",
+    ]);
+    expect(block.querySelectorAll("a")).toHaveLength(0);
     expect(container.querySelector("details, [role=tooltip]")).toBeNull();
     expect(container.innerHTML).not.toMatch(/[\u2013\u2014]/);
   });

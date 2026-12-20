@@ -8,17 +8,7 @@ import { setFormActive } from "@/lib/plangeri/ui";
 
 const INDIVIDUAL = "Pentru această situație, punctul de plecare trebuie verificat individual.";
 
-export const DISCLAIMER =
-  "Acest calculator are caracter orientativ și nu înlocuiește consultanța juridică individuală. Calculul ține cont de weekenduri și de sărbătorile legale din România. Zilele libere suplimentare acordate personalului bugetar sunt semnalate separat, deoarece aplicabilitatea lor asupra termenelor procedurale poate varia. Data de la care începe să curgă termenul și data expirării acestuia pot depinde de circumstanțele concrete ale cazului și de dispozițiile legale aplicabile. Îți recomand să nu aștepți ultima zi pentru depunerea plângerii și să consulți un avocat dacă ai nelămuriri privind termenul legal.";
-
-const LEGAL = [
-  ["art. 269", "https://penal.ro/codul-de-procedura-penala/articolul/269"],
-  ["art. 296", "https://penal.ro/codul-de-procedura-penala/articolul/296"],
-  ["art. 139", "https://legislatie.just.ro/Public/DetaliiDocument/128647"],
-] as const;
-
-const linkClass =
-  "text-primary underline underline-offset-2 hover:no-underline rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2";
+export const DISCLAIMER = "Acest calculator are caracter orientativ și nu înlocuiește consultanța juridică individuală.";
 
 // Text and background pairs with a contrast of at least 7:1.
 const NIVEL: Record<NivelUrgenta, string> = {
@@ -208,24 +198,11 @@ export default function TermenCalculator() {
 
       <div className="flex gap-3 rounded-lg border border-border bg-muted/40 p-4 text-sm leading-relaxed text-foreground" data-termen-disclaimer>
         <Info aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-primary" />
-        <div className="space-y-3">
-          <p>{DISCLAIMER}</p>
-          <p>
-            Temei legal: <LegalLink index={0} /> și <LegalLink index={1} /> din Codul de procedură penală,{" "}
-            <LegalLink index={2} /> din Codul muncii.
-          </p>
-          <p>Calendarul zilelor nelucrătoare a fost actualizat ultima dată la {dataRo(CALENDAR_ACTUALIZAT)}.</p>
-        </div>
+        <ul className="list-disc space-y-2 pl-5">
+          <li>{DISCLAIMER}</li>
+          <li>Calendarul zilelor nelucrătoare a fost actualizat ultima dată la {dataRo(CALENDAR_ACTUALIZAT)}.</li>
+        </ul>
       </div>
     </div>
-  );
-}
-
-function LegalLink({ index }: { index: number }) {
-  const [label, href] = LEGAL[index];
-  return (
-    <a href={href} target="_blank" rel="noopener noreferrer nofollow" className={linkClass}>
-      {label}
-    </a>
   );
 }
