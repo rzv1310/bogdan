@@ -42,3 +42,5 @@
 - [ ] After the hero photo link commit reaches Netlify: verify on avocatpenalbucuresti.ro that the portrait in both heroes links to the homepage and opens it in the same tab. Waits on the deploy that starts after this turn ends.
 - [x] Hide the author line below the title only on mobile on both complaint articles; keep it and its /despre-mine link unchanged from md upward. 126 tests and browser checks at 390/1280 px pass.
 - [ ] After this mobile author-line commit reaches Netlify: verify on avocatpenalbucuresti.ro that it is hidden on mobile and remains visible with its link on desktop. Waits on the deploy that starts after this turn ends.
+- [x] Add the owner's exact author line immediately below the hero photo on mobile on both complaint articles, linking only the name to /despre-mine; desktop, photo link and all other content unchanged. 126 tests and browser checks at 390/1280 px pass.
+- [ ] After the mobile photo-caption commit reaches Netlify: verify on avocatpenalbucuresti.ro the exact text, both links and unchanged desktop layout on both complaint articles. Waits on the deploy that starts after this turn ends.

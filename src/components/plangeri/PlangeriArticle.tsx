@@ -512,19 +512,27 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
                 intro.map((block) => heroRender(block))
               )}
             </div>
-            <Link
-              to="/"
-              className="block rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
-            >
-              <img
-                src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp"
-                alt="Avocat Bogdan Lamatic, drept penal București"
-                width={644}
-                height={799}
-                decoding="async"
-                className="mx-auto h-auto w-full max-w-[240px] rounded-lg md:max-w-none"
-              />
-            </Link>
+            <div>
+              <Link
+                to="/"
+                className="block rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+              >
+                <img
+                  src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp"
+                  alt="Avocat Bogdan Lamatic, drept penal București"
+                  width={644}
+                  height={799}
+                  decoding="async"
+                  className="mx-auto h-auto w-full max-w-[240px] rounded-lg md:max-w-none"
+                />
+              </Link>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground md:hidden">
+                <Link to="/despre-mine" className={linkClass}>
+                  Avocat Bogdan Lamatic
+                </Link>{" "}
+                · Baroul București · 19+ ani de experiență în drept penal
+              </p>
+            </div>
           </header>
 
           <div className="mt-12 max-w-[760px] space-y-12">

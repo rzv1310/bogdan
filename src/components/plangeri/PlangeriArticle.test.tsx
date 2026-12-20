@@ -244,15 +244,23 @@ describe.each(PLANGERI_PATHS)("poza avocatului din hero: %s", (route) => {
 });
 
 describe.each(PLANGERI_PATHS)("textul autorului din hero: %s", (route) => {
-  it("is hidden below md and keeps the About link for larger screens", () => {
+  it("hides the title author below md and adds the exact requested line immediately after the photo", () => {
     const { container } = renderArticle(route);
     const hero = container.querySelector("#plangeri-hero")!;
     const links = [...hero.querySelectorAll('a[href="/despre-mine"]')];
-    expect(links).toHaveLength(1);
+    expect(links).toHaveLength(2);
     expect(links[0].textContent).toBe("Avocat Bogdan Lamatic");
-    const paragraph = links[0].closest("p")!;
-    expect(paragraph.className).toContain("hidden");
-    expect(paragraph.className).toContain("md:block");
+    const titleParagraph = links[0].closest("p")!;
+    expect(titleParagraph.className).toContain("hidden");
+    expect(titleParagraph.className).toContain("md:block");
+
+    const photoLink = hero.querySelector("img")!.closest("a")!;
+    const mobileParagraph = photoLink.nextElementSibling!;
+    expect(mobileParagraph.tagName).toBe("P");
+    expect(squash(mobileParagraph.textContent ?? "")).toBe("Avocat Bogdan Lamatic · Baroul București · 19+ ani de experiență în drept penal");
+    expect(mobileParagraph.className).toContain("md:hidden");
+    expect(mobileParagraph.querySelector('a[href="/despre-mine"]')).toBe(links[1]);
+    expect(links[1].textContent).toBe("Avocat Bogdan Lamatic");
   });
 });
 
