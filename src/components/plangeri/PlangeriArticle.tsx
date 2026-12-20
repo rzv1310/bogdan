@@ -496,7 +496,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
             <div className="space-y-4">
               <h1 className="text-2xl font-semibold tracking-tight text-foreground md:text-3xl">{h1.type === "h" ? plain(h1.text) : null}</h1>
               {author.type === "p" && (
-                <p className="text-sm text-muted-foreground">
+                <p className="hidden text-sm text-muted-foreground md:block">
                   <InlineText nodes={author.text} group="hero-author" />
                 </p>
               )}

@@ -243,6 +243,19 @@ describe.each(PLANGERI_PATHS)("poza avocatului din hero: %s", (route) => {
   });
 });
 
+describe.each(PLANGERI_PATHS)("textul autorului din hero: %s", (route) => {
+  it("is hidden below md and keeps the About link for larger screens", () => {
+    const { container } = renderArticle(route);
+    const hero = container.querySelector("#plangeri-hero")!;
+    const links = [...hero.querySelectorAll('a[href="/despre-mine"]')];
+    expect(links).toHaveLength(1);
+    expect(links[0].textContent).toBe("Avocat Bogdan Lamatic");
+    const paragraph = links[0].closest("p")!;
+    expect(paragraph.className).toContain("hidden");
+    expect(paragraph.className).toContain("md:block");
+  });
+});
+
 describe("butoanele din zona de sus: /blog/plangere-prealabila", () => {
   it("groups Word and PDF under one button and keeps the calculator action separate", () => {
     const { container } = renderArticle("/blog/plangere-prealabila");
