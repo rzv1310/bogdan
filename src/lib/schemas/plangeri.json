@@ -130,7 +130,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Poți face plângerea și oral. Organul care o primește o consemnează într-un proces-verbal. Citește-l atent înainte să îl semnezi, mai ales dacă ai indicat date, sume sau numere de telefon."
+      "t": "Poți face plângerea și verbal. Organul care o primește o consemnează într-un proces-verbal. Citește-l atent înainte să îl semnezi, mai ales dacă ai indicat date, sume sau numere de telefon."
      }
     ]
    },
@@ -353,7 +353,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între două modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală."
+      "t": "Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între 2 modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală."
      }
     ]
    },
@@ -799,6 +799,7 @@
    {
     "type": "h",
     "level": 3,
+    "id": "mandatar",
     "text": [
      {
       "t": "Poate un avocat să depună plângerea în numele meu?"
@@ -1029,7 +1030,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Nu există un termen general de trei luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului."
+      "t": "Nu există un termen general de 3 luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului."
      }
     ]
    },
@@ -1040,7 +1041,7 @@
       "t": "Pentru faptele care cer plângere prealabilă, regula este "
      },
      {
-      "t": "trei luni din ziua în care ai aflat despre săvârșirea faptei",
+      "t": "3 luni din ziua în care ai aflat despre săvârșirea faptei",
       "b": true
      },
      {
@@ -1106,7 +1107,7 @@
      [
       [
        {
-        "t": "Se aplică termenul de trei luni din art. 296 CPP?"
+        "t": "Se aplică termenul de 3 luni din art. 296 CPP?"
        }
       ],
       [
@@ -1372,7 +1373,7 @@
     "id": "greseli",
     "text": [
      {
-      "t": "Șapte greșeli de evitat când formulezi o plângere penală"
+      "t": "7 greșeli de evitat când formulezi o plângere penală"
      }
     ]
    },
@@ -1559,7 +1560,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Putem începe cu trei lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm."
+      "t": "Putem începe cu 3 lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm."
      }
     ]
    },
@@ -1697,7 +1698,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ai primit un mesaj de amenințare de la un număr necunoscut. După două luni afli cine l-a trimis. De când curge termenul pentru plângere?"
+      "t": "Ai primit un mesaj de amenințare de la un număr necunoscut. După 2 luni afli cine l-a trimis. De când curge termenul pentru plângere?"
      }
     ]
    },
@@ -1709,7 +1710,7 @@
       "b": true
      },
      {
-      "t": " Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului două luni mai târziu nu îți dă un nou termen de trei luni."
+      "t": " Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului 2 luni mai târziu nu îți dă un nou termen de 3 luni."
      }
     ]
    },
@@ -1822,7 +1823,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat două documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală."
+      "t": "Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat 2 documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală."
      }
     ]
    },
@@ -2059,7 +2060,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Când este necesară plângerea prealabilă, se aplică regula celor trei luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului."
+      "t": "Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului."
      }
     ]
    },
@@ -2121,7 +2122,7 @@
       "t": ", termenul este de "
      },
      {
-      "t": "trei luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei",
+      "t": "3 luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei",
       "b": true
      },
      {
@@ -2159,7 +2160,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Aici apar două perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de trei luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat șase luni la prima scadență ratată."
+      "t": "Aici apar 2 perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat 6 luni la prima scadență ratată."
      }
     ]
    },
@@ -2181,7 +2182,7 @@
     "id": "calcul",
     "text": [
      {
-      "t": "Cum calculezi termenul de trei luni?"
+      "t": "Cum calculezi termenul de 3 luni?"
      }
     ]
    },
@@ -2300,7 +2301,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Calculatorul arată reperul calendaristic de trei luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
+      "t": "Calculatorul arată reperul calendaristic de 3 luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
      }
     ]
    },
@@ -2308,7 +2309,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ai două date posibile sau crezi că termenul a trecut?",
+      "t": "Ai 2 date posibile sau crezi că termenul a trecut?",
       "b": true
      },
      {
@@ -2337,7 +2338,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea oral, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. "
+      "t": "Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea verbal, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. "
      },
      {
       "t": "Vezi pașii pentru depunerea online",
@@ -2807,7 +2808,7 @@
     "level": 3,
     "text": [
      {
-      "t": "Trei luni înseamnă 90 de zile?"
+      "t": "3 luni înseamnă 90 de zile?"
      }
     ]
    },

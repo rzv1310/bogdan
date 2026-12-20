@@ -11,6 +11,7 @@ export default function PlangerePenala() {
   useResourceSEO({
     title: article.title,
     description: article.description,
+    keywords: "plangere penala, model plangere penala, plangere penala online",
     canonical: PATH,
     locale: "ro_RO",
     ogType: "article",

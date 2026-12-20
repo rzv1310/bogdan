@@ -5,6 +5,7 @@ import { getUi, setFormActive, subscribeUi } from "@/lib/plangeri/ui";
 export const GENERATOR_SRC = "/instrumente/generator-plangere.html";
 /** Anchors of this page the form may ask the page to scroll to. Nothing else is accepted. */
 const ALLOWED_TARGETS = new Set(["depunere-online", "model", "modele"]);
+const anchorBehavior = (): ScrollBehavior => window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
 
 /**
  * Hosts the online form in a sandboxed frame with its own self-contained file:
@@ -33,7 +34,7 @@ export default function GeneratorFrame() {
     } else {
       frame.current?.contentWindow?.postMessage({ type: "plg-select", key: request.key }, "*");
     }
-    document.getElementById("completeaza-online")?.scrollIntoView({ block: "start" });
+    document.getElementById("completeaza-online")?.scrollIntoView({ block: "start", behavior: anchorBehavior() });
     frame.current?.focus();
   }, [request, started]);
 
@@ -46,7 +47,7 @@ export default function GeneratorFrame() {
         setHeight(Math.min(Math.max(Math.ceil(data.value), 320), 20000));
       else if (data?.type === "plg-active" && typeof data.value === "boolean") setFormActive(data.value);
       else if (data?.type === "plg-goto" && typeof data.value === "string" && ALLOWED_TARGETS.has(data.value))
-        document.getElementById(data.value)?.scrollIntoView({ block: "start" });
+        document.getElementById(data.value)?.scrollIntoView({ block: "start", behavior: anchorBehavior() });
     };
     // A page restored from the back/forward cache starts with a fresh, empty form.
     const onPageShow = (event: PageTransitionEvent) => {
@@ -70,7 +71,7 @@ export default function GeneratorFrame() {
         cere îndrumare înainte de semnare.
       </p>
       {!started ? (
-        <Button type="button" variant="premium" className="mt-4 min-h-11" onClick={() => setStarted(true)}>
+        <Button type="button" variant="outline" className="mt-4 min-h-11 border-[#e8d9c5] bg-[#faf0e6] text-foreground hover:bg-[#f3e4d0]" onClick={() => setStarted(true)}>
           Începe completarea
         </Button>
       ) : (

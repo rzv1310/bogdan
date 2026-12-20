@@ -85,7 +85,7 @@ export default function TermenCalculator() {
         {outcome?.kind === "result" && (
           <div className="rounded-md bg-background p-4">
             <p>
-              Reperul de trei luni este <strong>{dataRo(outcome.value.iso)}</strong>. Dacă această zi este nelucrătoare,
+              Reperul de 3 luni este <strong>{dataRo(outcome.value.iso)}</strong>. Dacă această zi este nelucrătoare,
               termenul se împlinește la sfârșitul primei zile lucrătoare următoare. Verifică sărbătorile legale și
               programul registraturii.
             </p>

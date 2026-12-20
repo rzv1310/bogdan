@@ -86,6 +86,16 @@ describe.each(PLANGERI_PATHS)("%s", (route) => {
     }
   });
 
+  it("adds nofollow while preserving safe new-tab behavior on every external link", () => {
+    const { container } = renderArticle(route);
+    const external = [...container.querySelectorAll('a[href^="https://"]')];
+    expect(external.length).toBeGreaterThan(0);
+    for (const link of external) {
+      expect(link.getAttribute("target")).toBe("_blank");
+      expect(link.getAttribute("rel")?.split(/\s+/)).toEqual(expect.arrayContaining(["noopener", "noreferrer", "nofollow"]));
+    }
+  });
+
   it("lists every H2 in the table of contents", () => {
     const { container } = renderArticle(route);
     const toc = container.querySelector('nav[aria-labelledby="cuprins-titlu"]')!;

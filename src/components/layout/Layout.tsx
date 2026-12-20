@@ -21,8 +21,9 @@ export default function Layout() {
       const id = setInterval(() => {
         const el = document.getElementById(hash);
         if (el) {
-          el.scrollIntoView({ behavior: "instant" as ScrollBehavior, block: "start" });
-          if (++tries > 3) clearInterval(id);
+          const behavior: ScrollBehavior = isPlangeriPath(location.pathname) && !window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "smooth" : "instant";
+          el.scrollIntoView({ behavior, block: "start" });
+          if (behavior === "smooth" || ++tries > 3) clearInterval(id);
         } else if (++tries > 30) clearInterval(id);
       }, 100);
       return () => clearInterval(id);

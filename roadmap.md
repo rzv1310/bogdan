@@ -5,6 +5,7 @@
 
 # Current request
 
+- [x] Apply the approved refinements to the two complaint articles: external nofollow, verbal and numeric wording, page keywords, beige actions and highlights, smooth same-page anchors; regenerate and verify the form, tests, build and browsers.
 - [x] Add a calm, case-specific CTA to all ten representative cases, alternating phone, WhatsApp and contact form, and verify desktop, mobile, tests and build.
 
 - [x] Add and verify direct PDF download for the Romanian compensation calculator.
@@ -17,4 +18,5 @@
 - [x] Verify avocatpenalbucuresti.ro serves /cazuri-reprezentative (200), menu, footer, homepage, sitemap.xml and /harta-site.
 - [x] Make the three WhatsApp case CTAs green with the WhatsApp glyph, matching the rest of the site; verified in browser on desktop and mobile.
 - [x] Build /blog/plangere-penala and /blog/plangere-prealabila from the Plangeri package: verbatim texts, 32 downloads, sandboxed online complaint form (DOCX + PDF), three-month calculator, schema, sitemap, hub and 9 internal links; build, unit tests and browser tests (Chromium + WebKit, 360-1440 px) pass.
-- [ ] After this commit reaches Netlify: verify on avocatpenalbucuresti.ro both URLs (200, canonical, index), /blog, /harta-site, sitemap.xml, the 32 downloads against SHA256SUMS (status, MIME), the X-Robots-Tag on /documente/plangeri/*, then Rich Results Test and Schema.org Validator. Waits on the Netlify deploy, which only starts after the turn ends.
+- [x] Verify on avocatpenalbucuresti.ro both URLs (200, canonical, index), /blog, /harta-site, sitemap.xml, homepage link, current generator fixes and all 32 downloads (status, SHA256, MIME, noindex). Rich Results Test and Schema.org Validator remained blocked by CAPTCHA.
+- [ ] After this refinement commit reaches Netlify: verify the new nofollow attributes, page keywords, beige styling, smooth anchors and regenerated form on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.

@@ -21,6 +21,8 @@ button,.btn{display:inline-flex;align-items:center;justify-content:center;min-he
 button:hover,.btn:hover{background:#faf0e6}
 button.primary{background:#f5b50a;border-color:#f5b50a;color:#0f172a}
 button.primary:hover{background:#e0a609}
+button.download{background:#faf0e6;border-color:#e8d9c5;color:#0f172a}
+button.download:hover{background:#f3e4d0}
 button:disabled{opacity:.55;cursor:default}
 .note{background:#faf0e6;border-radius:6px;padding:12px 14px;font-size:.875rem;margin:0 0 16px}
 .warn{background:#fff7ed;border:1px solid #fdba74;border-radius:6px;padding:12px 14px;font-size:.875rem;margin:0 0 16px}

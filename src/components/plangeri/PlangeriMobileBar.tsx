@@ -50,7 +50,7 @@ export default function PlangeriMobileBar() {
         <Phone className="h-5 w-5" aria-hidden="true" />
         Sună avocatul
       </a>
-      <a href="#model" className="flex min-h-14 basis-1/2 items-center justify-center gap-2 px-3 text-sm font-semibold text-foreground">
+      <a href="#model" className="flex min-h-14 basis-1/2 items-center justify-center gap-2 bg-[#faf0e6] px-3 text-sm font-semibold text-foreground transition-colors hover:bg-[#f3e4d0]">
         <Download className="h-5 w-5" aria-hidden="true" />
         Descarcă model
       </a>

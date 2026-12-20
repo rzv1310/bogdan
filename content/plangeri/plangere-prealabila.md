@@ -8,9 +8,9 @@ description: Află când ai nevoie de plângere prealabilă, cum calculezi terme
 
 [Avocat Bogdan Lamatic](/despre-mine) · Baroul București · 19+ ani de experiență în drept penal
 
-Ai primit un mesaj de amenințare de la un număr necunoscut. După două luni afli cine l-a trimis. De când curge termenul pentru plângere?
+Ai primit un mesaj de amenințare de la un număr necunoscut. După 2 luni afli cine l-a trimis. De când curge termenul pentru plângere?
 
-**De regulă, din ziua în care ai aflat despre faptă.** Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului două luni mai târziu nu îți dă un nou termen de trei luni.
+**De regulă, din ziua în care ai aflat despre faptă.** Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului 2 luni mai târziu nu îți dă un nou termen de 3 luni.
 
 [Descarcă model Word](/documente/plangeri/prealabila.docx) · [Descarcă PDF](/documente/plangeri/prealabila.pdf) · [Calculează orientativ termenul](#calculator)
 
@@ -30,7 +30,7 @@ Acest ghid privește procedura penală. Dacă vrei să contești un act al unei 
 
 Prin ambele anunți o faptă care te-a vătămat. La o infracțiune urmărită din oficiu, autoritățile pot afla despre faptă și din alte surse. La o infracțiune pentru care legea cere plângere prealabilă, voința persoanei vătămate are un rol decisiv, cu excepțiile prevăzute de lege.
 
-Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat două documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală.
+Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat 2 documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală.
 
 Pentru exemple de redactare, probe și verificarea dosarului, vezi [ghidul despre plângerea penală și modelele pentru Poliție sau Parchet](/blog/plangere-penala).
 
@@ -57,7 +57,7 @@ Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în 
 
 ### Ce termen ai pentru vătămare corporală din culpă?
 
-Când este necesară plângerea prealabilă, se aplică regula celor trei luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului.
+Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului.
 
 ## Cine poate depune plângerea prealabilă? {#cine}
 
@@ -69,7 +69,7 @@ Nu te baza pe faptul că soțul, soția ori copilul major a anunțat deja Poliț
 
 ## În cât timp trebuie depusă plângerea prealabilă? {#termen}
 
-Potrivit [art. 296 CPP](https://penal.ro/codul-de-procedura-penala/articolul/296), termenul este de **trei luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei**. De aceea, în plângere merită să precizezi separat data evenimentului și data aflării lui.
+Potrivit [art. 296 CPP](https://penal.ro/codul-de-procedura-penala/articolul/296), termenul este de **3 luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei**. De aceea, în plângere merită să precizezi separat data evenimentului și data aflării lui.
 
 Pentru un minor sau un major care beneficiază de consiliere judiciară ori tutelă specială, termenul curge de când ocrotitorul ori reprezentantul legal a aflat despre faptă. Dacă făptuitorul este reprezentantul legal, termenul curge de la numirea unui nou reprezentant legal. În situații de conflict de interese, sesizează autoritățile fără să aștepți rezolvarea reprezentării.
 
@@ -77,11 +77,11 @@ Pentru un minor sau un major care beneficiază de consiliere judiciară ori tute
 
 O poți adresa organului de cercetare penală sau procurorului. Pentru neplata pensiei de întreținere, pregătește actul care o stabilește și un tabel cu scadențele, sumele datorate și cele primite.
 
-Aici apar două perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de trei luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat șase luni la prima scadență ratată.
+Aici apar 2 perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat 6 luni la prima scadență ratată.
 
 [Descarcă modelul pentru abandon de familie](/blog/plangere-penala#model-abandon-familie).
 
-## Cum calculezi termenul de trei luni? {#calcul}
+## Cum calculezi termenul de 3 luni? {#calcul}
 
 Termenul se calculează în luni calendaristice. În ultima lună, cauți ziua cu același număr. Dacă acea zi lipsește, iei ultima zi a lunii. Dacă rezultatul cade într-o zi nelucrătoare, termenul se împlinește la sfârșitul primei zile lucrătoare următoare, potrivit art. 269 CPP.
 
@@ -99,13 +99,13 @@ Folosește calculatorul dacă ești adult, acționezi în nume propriu și știi
 
 <!-- CALCULATOR -->
 
-Calculatorul arată reperul calendaristic de trei luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
+Calculatorul arată reperul calendaristic de 3 luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
 
-**Ai două date posibile sau crezi că termenul a trecut?** Păstrează documentele care arată când ai aflat despre faptă și [sună-mă la 0745 506 443](tel:+40745506443). Evită să amâni sesizarea până la clarificarea tuturor detaliilor.
+**Ai 2 date posibile sau crezi că termenul a trecut?** Păstrează documentele care arată când ai aflat despre faptă și [sună-mă la 0745 506 443](tel:+40745506443). Evită să amâni sesizarea până la clarificarea tuturor detaliilor.
 
 ## Unde și cum depui plângerea prealabilă? {#depunere}
 
-Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea oral, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. [Vezi pașii pentru depunerea online](/blog/plangere-penala#depunere-online).
+Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea verbal, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. [Vezi pașii pentru depunerea online](/blog/plangere-penala#depunere-online).
 
 Dacă ai depus plângerea în termen la un organ judiciar necompetent, art. 296 alin. (4) și (5) CPP îi păstrează valabilitatea și prevede trimiterea către organul competent. O sesizare trimisă unei firme, administratorului blocului sau unei platforme online nu beneficiază automat de această regulă.
 
@@ -181,7 +181,7 @@ Dacă ai ajuns la o înțelegere scrisă, citește atent clauzele despre bani ș
 
 ## Întrebări frecvente despre plângerea prealabilă {#intrebari}
 
-### Trei luni înseamnă 90 de zile?
+### 3 luni înseamnă 90 de zile?
 
 Nu. Calculezi pe luni calendaristice. În funcție de lunile traversate, numărul de zile poate varia.
 

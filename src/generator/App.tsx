@@ -230,7 +230,7 @@ export default function App() {
         fișiere: probele le anexezi tu, la depunere.
       </p>
       <p className="note">
-        Pentru unele fapte legea cere plângere prealabilă, cu termen de trei luni.{" "}
+        Pentru unele fapte legea cere plângere prealabilă, cu termen de 3 luni.{" "}
         <a href="/blog/plangere-prealabila" target="_blank" rel="noopener">
           Vezi ghidul despre plângerea prealabilă (se deschide într-o filă nouă)
         </a>
@@ -411,10 +411,10 @@ export default function App() {
             <button type="button" onClick={() => (editing ? setEditing(false) : (setManual(text), setEditing(true)))}>
               {editing ? "Închide editarea" : "Modifică"}
             </button>
-            <button type="button" className="primary" disabled={busy} onClick={() => run("docx")}>
+            <button type="button" className="download" disabled={busy} onClick={() => run("docx")}>
               Descarcă Word
             </button>
-            <button type="button" className="primary" disabled={busy} onClick={() => run("pdf")}>
+            <button type="button" className="download" disabled={busy} onClick={() => run("pdf")}>
               Descarcă PDF
             </button>
           </>

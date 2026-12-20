@@ -1,4 +1,4 @@
-import { createContext, Fragment, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Download, FileText, PenLine, Phone } from "lucide-react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
@@ -25,6 +25,7 @@ const actionBase =
   "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 [&_svg]:size-4 [&_svg]:shrink-0";
 const actionPrimary = `${actionBase} bg-accent text-accent-foreground hover:bg-accent/90`;
 const actionOutline = `${actionBase} border border-input bg-background hover:bg-[#faf0e6]`;
+const actionBeige = `${actionBase} border border-[#e8d9c5] bg-[#faf0e6] text-foreground hover:bg-[#f3e4d0]`;
 
 type NudgeKind = "plangere" | "retragere";
 const nudgeKindOf = (key?: string): NudgeKind | null =>
@@ -90,7 +91,7 @@ function InlineLink({ node, group, className, children }: { node: Inline; group:
       </Link>
     );
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={className ?? linkClass}>
+    <a href={href} target="_blank" rel="noopener noreferrer nofollow" className={className ?? linkClass}>
       {content}
     </a>
   );
@@ -122,7 +123,7 @@ function ActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
             const tel = href.startsWith("tel:");
             const doc = docKeyOf(href);
             return (
-              <InlineLink key={href + node.t} node={node} group={group} className={tel ? actionPrimary : actionOutline}>
+              <InlineLink key={href + node.t} node={node} group={group} className={tel ? actionPrimary : doc || href === "#completeaza-online" ? actionBeige : actionOutline}>
                 {tel ? <Phone aria-hidden="true" /> : doc ? <Download aria-hidden="true" /> : null}
                 {node.t}
               </InlineLink>
@@ -140,15 +141,15 @@ function FileActions({ modelKey, name, group }: { modelKey: string; name: string
   return (
     <div>
       <div className="flex flex-wrap gap-3">
-        <a href={docxHref(modelKey)} download className={actionOutline} aria-label={`Descarcă Word: ${name}`} onClick={() => onDownload(modelKey)}>
+        <a href={docxHref(modelKey)} download className={actionBeige} aria-label={`Descarcă Word: ${name}`} onClick={() => onDownload(modelKey)}>
           <FileText aria-hidden="true" />
           Descarcă Word
         </a>
-        <a href={pdfHref(modelKey)} download className={actionOutline} aria-label={`Descarcă PDF: ${name}`} onClick={() => onDownload(modelKey)}>
+        <a href={pdfHref(modelKey)} download className={actionBeige} aria-label={`Descarcă PDF: ${name}`} onClick={() => onDownload(modelKey)}>
           <Download aria-hidden="true" />
           Descarcă PDF
         </a>
-        <button type="button" className={actionOutline} aria-label={`Completează online: ${name}`} onClick={() => requestGenerator(modelKey)}>
+        <button type="button" className={actionBeige} aria-label={`Completează online: ${name}`} onClick={() => requestGenerator(modelKey)}>
           <PenLine aria-hidden="true" />
           Completează online
         </button>
@@ -291,6 +292,28 @@ interface Section {
   blocks: Block[];
 }
 
+/** The mandate answer is one highlighted question-and-answer block, not an accordion. */
+function SectionBlocks({ section, render }: { section: Section; render: (block: Block) => ReactNode }) {
+  const output: ReactNode[] = [];
+  for (let index = 0; index < section.blocks.length; index++) {
+    const block = section.blocks[index];
+    if (block.type !== "h" || block.id !== "mandatar") {
+      output.push(render(block));
+      continue;
+    }
+    const grouped: Block[] = [block];
+    let next = index + 1;
+    while (next < section.blocks.length && section.blocks[next].type !== "h") grouped.push(section.blocks[next++]);
+    output.push(
+      <div key={`mandatar-${index}`} className="space-y-3 rounded-lg bg-[#faf0e6] p-5 md:p-6">
+        {grouped.map(render)}
+      </div>,
+    );
+    index = next - 1;
+  }
+  return <>{output}</>;
+}
+
 function splitSections(blocks: Block[]) {
   const hero: Block[] = [];
   const sections: Section[] = [];
@@ -331,6 +354,11 @@ function FaqSection({ section, render }: { section: Section; render: (block: Blo
 }
 
 export default function PlangeriArticle({ article, slots = {} }: { article: Article; slots?: ArticleSlots }) {
+  useEffect(() => {
+    document.documentElement.classList.add("plangeri-smooth-scroll");
+    return () => document.documentElement.classList.remove("plangeri-smooth-scroll");
+  }, []);
+
   const { hero, sections } = useMemo(() => splitSections(article.blocks), [article]);
   const [shown, setShown] = useState<Partial<Record<NudgeKind, string>>>({});
   const note = useCallback((kind: NudgeKind, group: string) => setShown((current) => (current[kind] ? current : { ...current, [kind]: group })), []);
@@ -403,8 +431,13 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
             {sections.map((section, sectionIndex) => {
               const render = renderer(`s${sectionIndex}`, section.title, section.blocks);
               return (
-                <section key={sectionIndex} aria-labelledby={section.id} data-plangeri-section={section.id} className="space-y-4">
-                  {section.id === "intrebari" ? <FaqSection section={section} render={render} /> : section.blocks.map((block) => render(block))}
+                <section
+                  key={sectionIndex}
+                  aria-labelledby={section.id}
+                  data-plangeri-section={section.id}
+                  className={section.id === "cost" ? "space-y-4 rounded-lg bg-[#faf0e6] p-5 md:p-6" : "space-y-4"}
+                >
+                  {section.id === "intrebari" ? <FaqSection section={section} render={render} /> : <SectionBlocks section={section} render={render} />}
                 </section>
               );
             })}

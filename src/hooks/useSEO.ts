@@ -163,5 +163,5 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       script.textContent = JSON.stringify(payload);
       document.head.appendChild(script);
     }
-  }, [title, description, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime]);
+  }, [title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime]);
 }

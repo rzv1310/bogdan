@@ -24,7 +24,7 @@ Dacă ești în pericol imediat, sună la **112**. Poți completa documentul dup
 
 Prin plângerea penală anunți Poliția sau Parchetul că ai suferit o vătămare în urma unei fapte pe care o consideri infracțiune. Poate fi vorba despre o pagubă, o leziune sau o suferință morală. [Art. 289 din Codul de procedură penală](https://penal.ro/codul-de-procedura-penala/articolul/289) stabilește ce informații trebuie să comunici.
 
-Poți face plângerea și oral. Organul care o primește o consemnează într-un proces-verbal. Citește-l atent înainte să îl semnezi, mai ales dacă ai indicat date, sume sau numere de telefon.
+Poți face plângerea și verbal. Organul care o primește o consemnează într-un proces-verbal. Citește-l atent înainte să îl semnezi, mai ales dacă ai indicat date, sume sau numere de telefon.
 
 <!-- CUPRINS -->
 
@@ -78,7 +78,7 @@ Exemplul este fictiv. Am omis datele personale reale. Observă diferența dintre
 
 ## Modele de plângeri penale în funcție de infracțiune {#modele}
 
-Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între două modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală.
+Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între 2 modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală.
 
 ### Model de plângere penală pentru înșelăciune {#model-inselaciune}
 
@@ -165,7 +165,7 @@ Explică ce ți s-a cerut, ce consecințe ți-au fost anunțate dacă refuzi și
 | Probele | Ce anexezi și unde pot fi găsite alte dovezi, dacă știi. |
 | Solicitarea | Cere cercetarea faptei și tragerea la răspundere penală. Adaugă data și semnează. |
 
-### Poate un avocat să depună plângerea în numele meu?
+### Poate un avocat să depună plângerea în numele meu? {#mandatar}
 
 Da. Pentru depunerea prin mandatar, mandatul trebuie să fie special, iar procura se atașează plângerii. Dacă reprezinți o firmă, include denumirea, sediul, codul unic de înregistrare, codul de identificare fiscală, numărul de înregistrare în registrul relevant, contul bancar, reprezentantul și calitatea ta. Modelele de pe această pagină sunt pentru persoane fizice.
 
@@ -208,9 +208,9 @@ O fotografie a semnăturii, un simplu e-mail sau confirmarea automată de la un 
 
 ## În cât timp poți depune o plângere penală? {#termen}
 
-Nu există un termen general de trei luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului.
+Nu există un termen general de 3 luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului.
 
-Pentru faptele care cer plângere prealabilă, regula este **trei luni din ziua în care ai aflat despre săvârșirea faptei**. Nu aștepta să afli numele autorului sau să primești toate documentele.
+Pentru faptele care cer plângere prealabilă, regula este **3 luni din ziua în care ai aflat despre săvârșirea faptei**. Nu aștepta să afli numele autorului sau să primești toate documentele.
 
 ## Care este diferența dintre plângerea penală și plângerea prealabilă? {#diferenta}
 
@@ -219,7 +219,7 @@ Ambele aduc fapta la cunoștința autorităților. Diferența devine importantă
 | Întrebare | Faptă urmărită din oficiu | Faptă pentru care legea cere plângere prealabilă |
 |---|---|---|
 | Poate porni procedura fără plângerea victimei? | Da, în condițiile legii. | De regulă, este necesară plângerea victimei. Există excepții. |
-| Se aplică termenul de trei luni din art. 296 CPP? | Nu. | Da, cu reguli speciale pentru anumite situații. |
+| Se aplică termenul de 3 luni din art. 296 CPP? | Nu. | Da, cu reguli speciale pentru anumite situații. |
 | Retragerea oprește dosarul? | Simpla retragere nu oprește urmărirea din oficiu. | Efectele depind de art. 158 Cod penal. |
 
 De exemplu, dacă o persoană necunoscută ți-a furat telefonul în metrou, situația este diferită de cea în care reclami un furt comis de cineva care locuiește cu tine. În al doilea caz, relația cu autorul poate face obligatorie plângerea prealabilă.
@@ -264,7 +264,7 @@ Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, 
 
 [Citește când produce efecte retragerea plângerii prealabile](/blog/plangere-prealabila#retragere).
 
-## Șapte greșeli de evitat când formulezi o plângere penală {#greseli}
+## 7 greșeli de evitat când formulezi o plângere penală {#greseli}
 
 1. Scrii doar „am fost înșelat”, fără să spui ce ți s-a promis înainte de plată.
 2. Prezinți o presupunere despre autor ca pe o certitudine.
@@ -306,7 +306,7 @@ Da, dacă fapta ți-a produs un prejudiciu moral. Explică efectele concrete, su
 
 ## Cum te pot ajuta să formulezi plângerea? {#ajutor}
 
-Putem începe cu trei lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm.
+Putem începe cu 3 lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm.
 
 Pot analiza documentele, redacta plângerea, formula cereri de probe și te pot asista la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
 
