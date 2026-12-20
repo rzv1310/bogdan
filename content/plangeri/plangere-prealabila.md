@@ -12,7 +12,7 @@ Ai primit un mesaj de amenințare de la un număr necunoscut. După două luni, 
 
 **De regulă, din ziua în care ai aflat despre faptă.** Dacă ai citit amenințarea în ziua primirii, faptul că afli identitatea expeditorului două luni mai târziu nu înseamnă că termenul de 3 luni începe să curgă din nou.
 
-[Descarcă model Word](/documente/plangeri/prealabila.docx) · [Descarcă PDF](/documente/plangeri/prealabila.pdf) · [Calculează orientativ termenul](#calculator)
+[Descarcă Word](/documente/plangeri/prealabila.docx) · [Descarcă PDF](/documente/plangeri/prealabila.pdf) · [Calculează termenul](#calculator)
 
 **Nu ești sigur de când curge termenul?** [Sună-mă la 0745 506 443](tel:+40745506443). Prima discuție telefonică și analiza preliminară a actelor sunt gratuite și confidențiale.
 

@@ -15,7 +15,7 @@ import {
   type Block,
   type Inline,
 } from "@/lib/plangeri/articles";
-import { HERO_CTA_AFTER_DOWNLOAD, requestGenerator } from "@/lib/plangeri/ui";
+import { HERO_ACTIONS, HERO_CTA_AFTER_DOWNLOAD, requestGenerator } from "@/lib/plangeri/ui";
 import TemplateBlock from "./TemplateBlock";
 import HeroActions from "./HeroActions";
 import WhatsAppCta from "./WhatsAppCta";
@@ -202,10 +202,10 @@ function Toc({ article }: { article: Article }) {
   );
 }
 
-/** The download list and the online button in the hero of /blog/plangere-penala. */
-function HeroActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
+/** The download list and secondary action in a complaint article hero. */
+function HeroActionGroup({ path, nodes, group }: { path: string; nodes: Inline[]; group: string }) {
   const onDownload = useDownloadClick(group);
-  return <HeroActions nodes={nodes} onDownload={onDownload} />;
+  return <HeroActions path={path} nodes={nodes} onDownload={onDownload} />;
 }
 
 export interface ArticleSlots {
@@ -227,12 +227,20 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, he
       );
     case "p":
       return isActionGroup(block.text) && heroActions && block.text.some((node) => docKeyOf(node.href)) ? (
-        <HeroActionGroup nodes={block.text} group={group} />
+        <HeroActionGroup path={article.path} nodes={block.text} group={group} />
       ) : isActionGroup(block.text) ? (
         <ActionGroup nodes={block.text} group={group} />
       ) : (
         <>
-          <p className="leading-relaxed">
+          <p
+            className={`leading-relaxed ${
+              article.path === "/blog/plangere-prealabila" &&
+              sectionTitle === "Calculator termen plângere prealabilă" &&
+              plain(block.text).startsWith("Nu ești sigur de la ce dată se calculează termenul sau crezi că acesta a expirat?")
+                ? "rounded-lg bg-[#faf0e6] p-5 md:p-6"
+                : ""
+            }`}
+          >
             <InlineText nodes={block.text} group={group} />
           </p>
           {lastHeading === "Despre autor" && (
@@ -450,7 +458,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
       );
     };
   };
-  const heroRender = renderer("hero", shortTitle, intro, article.path === "/blog/plangere-penala");
+  const heroRender = renderer("hero", shortTitle, intro, Boolean(HERO_ACTIONS[article.path]));
   const ctaRange = useMemo(() => heroCtaRange(intro), [intro]);
 
   return (

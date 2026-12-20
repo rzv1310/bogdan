@@ -229,9 +229,41 @@ describe("butoanele din zona de sus: /blog/plangere-penala", () => {
     expect(button.getAttribute("aria-expanded")).toBe("false");
   });
 
-  it("leaves the hero actions of the other article as they were", () => {
+});
+
+describe("butoanele din zona de sus: /blog/plangere-prealabila", () => {
+  it("groups Word and PDF under one button and keeps the calculator action separate", () => {
     const { container } = renderArticle("/blog/plangere-prealabila");
-    expect(container.querySelector("[data-plangeri-hero-actions]")).toBeNull();
+    const hero = container.querySelector("#plangeri-hero")!;
+    const buttons = hero.querySelectorAll("button[aria-controls]");
+    expect(buttons).toHaveLength(1);
+    const button = buttons[0];
+    expect(squash(button.textContent ?? "")).toBe("Descarcă model");
+    expect(button.getAttribute("aria-expanded")).toBe("false");
+
+    const panel = hero.querySelector(`[id="${button.getAttribute("aria-controls")}"]`)!;
+    const links = [...panel.querySelectorAll("a")];
+    expect(links.map((link) => [link.getAttribute("href"), link.hasAttribute("download")])).toEqual([
+      ["/documente/plangeri/prealabila.docx", true],
+      ["/documente/plangeri/prealabila.pdf", true],
+    ]);
+    expect(links.map((link) => squash(link.textContent ?? ""))).toEqual(["Descarcă WordModel editabil", "Descarcă PDFGata de tipărit"]);
+    expect(panel.querySelector('a[href="#calculator"]')).toBeNull();
+
+    const calculator = hero.querySelector('a[href="#calculator"]')!;
+    expect(squash(calculator.textContent ?? "")).toBe("Calculează termenul");
+    expect(hero.textContent).not.toContain("Calculează orientativ termenul");
+    expect(hero.textContent).not.toContain("Gratuit · Fără cont · Direct în browser");
+  });
+
+  it("highlights only the requested deadline guidance paragraph", () => {
+    const { container } = renderArticle("/blog/plangere-prealabila");
+    const section = container.querySelector('[data-plangeri-section="calculator"]')!;
+    const paragraphs = [...section.querySelectorAll("p")];
+    const target = paragraphs.find((paragraph) => paragraph.textContent?.startsWith("Nu ești sigur de la ce dată se calculează termenul"));
+    expect(target).toBeDefined();
+    expect(target!.className).toContain("bg-[#faf0e6]");
+    for (const paragraph of paragraphs.filter((item) => item !== target)) expect(paragraph.className).not.toContain("bg-[#faf0e6]");
   });
 });
 

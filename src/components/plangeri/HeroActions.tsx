@@ -9,16 +9,16 @@ const buttonBase =
 const iconOf = (href: string): LucideIcon => (href.endsWith(".docx") ? FileText : href.endsWith(".pdf") ? FileDown : FolderOpen);
 
 /**
- * Hero actions of /blog/plangere-penala: one download button that opens a list
- * (Word, PDF, all models) and the separate "complete online" button.
+ * Hero download list and secondary action for either complaint article.
  * The list is always in the HTML; when closed it is only hidden, so the links
  * are prerendered, but they cannot be reached with Tab. Visibility switches at
  * once on opening, so an option can take focus, and after the fade on closing.
  */
-export default function HeroActions({ nodes, onDownload }: { nodes: Inline[]; onDownload: (key: string) => void }) {
+export default function HeroActions({ path, nodes, onDownload }: { path: string; nodes: Inline[]; onDownload: (key: string) => void }) {
+  const config = HERO_ACTIONS[path];
   const links = nodes.filter((node) => node.href);
-  const online = links.find((node) => node.href === "#completeaza-online");
-  const options = links.filter((node) => node !== online);
+  const secondary = links.find((node) => node.href === config.secondaryHref);
+  const options = links.filter((node) => node !== secondary);
   const [open, setOpen] = useState(false);
   const focusFirst = useRef(false);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -78,7 +78,7 @@ export default function HeroActions({ nodes, onDownload }: { nodes: Inline[]; on
           onClick={() => setOpen((value) => !value)}
         >
           <Download aria-hidden="true" />
-          {HERO_ACTIONS.download}
+          {config.download}
           <ChevronDown aria-hidden="true" className={`transition-transform duration-150 motion-reduce:transition-none ${open ? "rotate-180" : ""}`} />
         </button>
         <div
@@ -107,20 +107,20 @@ export default function HeroActions({ nodes, onDownload }: { nodes: Inline[]; on
                 <Icon aria-hidden="true" className="size-5 shrink-0 text-primary" />
                 <span className="flex flex-col">
                   <span className="text-sm font-semibold text-foreground">{node.t}</span>
-                  <span className="text-xs text-muted-foreground">{HERO_ACTIONS.subtitles[href]}</span>
+                  <span className="text-xs text-muted-foreground">{config.subtitles[href]}</span>
                 </span>
               </a>
             );
           })}
         </div>
       </div>
-      {online && (
+      {secondary && (
         <div className="w-full lg:w-auto">
-          <a href={online.href} className={`${buttonBase} border border-primary bg-transparent text-primary hover:bg-primary/5`}>
-            {online.t}
+          <a href={secondary.href} className={`${buttonBase} border border-primary bg-transparent text-primary hover:bg-primary/5`}>
+            {secondary.t}
             <ArrowRight aria-hidden="true" />
           </a>
-          <p className="mt-1.5 text-center text-[13px] font-normal leading-snug text-muted-foreground">{HERO_ACTIONS.onlineNote}</p>
+          {config.onlineNote && <p className="mt-1.5 text-center text-[13px] font-normal leading-snug text-muted-foreground">{config.onlineNote}</p>}
         </div>
       )}
     </div>

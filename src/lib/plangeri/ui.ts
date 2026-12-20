@@ -49,15 +49,29 @@ export const HERO_CTA_AFTER_DOWNLOAD: Record<string, { title: string; text: stri
   },
 };
 
-/** Interface text of the hero actions on /blog/plangere-penala (supplied by the owner); the option titles come from the article text. */
-export const HERO_ACTIONS = {
-  download: "Descarcă modelul gratuit",
-  subtitles: {
-    "/documente/plangeri/penala.docx": "Model editabil",
-    "/documente/plangeri/penala.pdf": "Gata de tipărit",
-    "#modele": "În funcție de infracțiune",
-  } as Record<string, string>,
-  onlineNote: "Gratuit · Fără cont · Direct în browser",
+/** Hero action wording for each complaint article; option titles come from the article text. */
+export const HERO_ACTIONS: Record<
+  string,
+  { download: string; secondaryHref: string; subtitles: Record<string, string>; onlineNote?: string }
+> = {
+  "/blog/plangere-penala": {
+    download: "Descarcă modelul gratuit",
+    secondaryHref: "#completeaza-online",
+    subtitles: {
+      "/documente/plangeri/penala.docx": "Model editabil",
+      "/documente/plangeri/penala.pdf": "Gata de tipărit",
+      "#modele": "În funcție de infracțiune",
+    },
+    onlineNote: "Gratuit · Fără cont · Direct în browser",
+  },
+  "/blog/plangere-prealabila": {
+    download: "Descarcă model",
+    secondaryHref: "#calculator",
+    subtitles: {
+      "/documente/plangeri/prealabila.docx": "Model editabil",
+      "/documente/plangeri/prealabila.pdf": "Gata de tipărit",
+    },
+  },
 };
 
 /** WhatsApp block at the end of "Cum depui o plângere penală online?" (text and address supplied by the owner). */
