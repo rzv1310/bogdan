@@ -93,13 +93,13 @@ Termenul se calculează în luni calendaristice. Termenul se împlinește în zi
 
 Dacă mergi la registratură, ține cont de programul ei. Pentru scrisoarea recomandată, păstrează recipisa cu data depunerii la poștă.
 
-## Calculator orientativ pentru termenul plângerii prealabile {#calculator}
+## Calculator termen plângere prealabilă {#calculator}
 
-Folosește calculatorul dacă ești adult, acționezi în nume propriu și știi când ai aflat despre o faptă punctuală. Selectează data aflării, chiar dacă incidentul a avut loc mai devreme.
+Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă. Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice. De asemenea, semnalează zilele de punte stabilite de Guvern pentru personalul bugetar.
 
 <!-- CALCULATOR -->
 
-Calculatorul îți indică data la care se împlinesc cele 3 luni, înainte de eventualele ajustări pentru zilele nelucrătoare. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
+Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
 
 **Nu ești sigur de la ce dată se calculează termenul sau crezi că acesta a expirat?** Păstrează documentele care arată când ai aflat despre faptă și [sună-mă la 0745 506 443](tel:+40745506443). Evită să amâni sesizarea până la clarificarea tuturor detaliilor.
 

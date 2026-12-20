@@ -2290,7 +2290,7 @@
     "id": "calculator",
     "text": [
      {
-      "t": "Calculator orientativ pentru termenul plângerii prealabile"
+      "t": "Calculator termen plângere prealabilă"
      }
     ]
    },
@@ -2298,7 +2298,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Folosește calculatorul dacă ești adult, acționezi în nume propriu și știi când ai aflat despre o faptă punctuală. Selectează data aflării, chiar dacă incidentul a avut loc mai devreme."
+      "t": "Introdu data la care ai aflat despre săvârșirea faptei și află până când poți depune plângerea prealabilă. Calculatorul ține cont de weekenduri, sărbătorile legale din România și durata lunilor calendaristice. De asemenea, semnalează zilele de punte stabilite de Guvern pentru personalul bugetar."
      }
     ]
    },
@@ -2310,7 +2310,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Calculatorul îți indică data la care se împlinesc cele 3 luni, înainte de eventualele ajustări pentru zilele nelucrătoare. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
+      "t": "Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
      }
     ]
    },

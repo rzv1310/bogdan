@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { aziBucuresti, dataRo, reper } from "./termen";
+import { aziBucuresti, dataRo, mesajUrgenta, reper } from "./termen";
 
 // Same cases as content/plangeri/termen.test.mjs from the implementation package.
 describe("reperul de trei luni", () => {
@@ -32,5 +32,29 @@ describe("reperul de trei luni", () => {
 
   it("formats the date in Romanian from the ISO parts", () => {
     expect(dataRo("2026-09-12")).toBe("12 septembrie 2026");
+  });
+});
+
+describe("mesajul de urgență al calculatorului", () => {
+  it.each([
+    [45, "verde", "Mai ai aproximativ 45 de zile pentru depunerea plângerii."],
+    [31, "verde", "Mai ai aproximativ 31 de zile pentru depunerea plângerii."],
+    [30, "galben", "Mai sunt 30 de zile până la expirarea termenului estimat."],
+    [15, "galben", "Mai sunt 15 zile până la expirarea termenului estimat."],
+    [14, "portocaliu", "Termenul estimat se apropie. Pregătește documentele necesare."],
+    [8, "portocaliu", "Termenul estimat se apropie. Pregătește documentele necesare."],
+    [7, "rosu", "Mai sunt doar 7 zile până la expirarea termenului estimat."],
+    [2, "rosu", "Mai sunt doar 2 zile până la expirarea termenului estimat."],
+    [1, "rosu", "Mai este o singură zi până la expirarea termenului estimat."],
+    [0, "rosu", "Astăzi este ultima zi estimată pentru depunerea plângerii."],
+    [-1, "rosu", "Termenul estimat a fost depășit cu o zi. Verifică dacă situației tale i se aplică reguli speciale."],
+    [-12, "rosu", "Termenul estimat a fost depășit cu 12 zile. Verifică dacă situației tale i se aplică reguli speciale."],
+    [-40, "rosu", "Termenul estimat a fost depășit cu 40 de zile. Verifică dacă situației tale i se aplică reguli speciale."],
+  ])("%i zile", (zile, nivel, mesaj) => {
+    expect(mesajUrgenta(zile)).toEqual({ nivel, mesaj });
+  });
+
+  it("never states that the term is lost", () => {
+    for (let zile = -400; zile <= 120; zile++) expect(mesajUrgenta(zile).mesaj).not.toMatch(/ai pierdut|nu mai poți|ești în termen/i);
   });
 });
