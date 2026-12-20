@@ -231,6 +231,18 @@ describe("butoanele din zona de sus: /blog/plangere-penala", () => {
 
 });
 
+describe.each(PLANGERI_PATHS)("poza avocatului din hero: %s", (route) => {
+  it("is a link to the homepage", () => {
+    const { container } = renderArticle(route);
+    const hero = container.querySelector("#plangeri-hero")!;
+    const photos = hero.querySelectorAll("img");
+    expect(photos).toHaveLength(1);
+    const link = photos[0].closest("a")!;
+    expect(link.getAttribute("href")).toBe("/");
+    expect(photos[0].getAttribute("alt")).toBe("Avocat Bogdan Lamatic, drept penal București");
+  });
+});
+
 describe("butoanele din zona de sus: /blog/plangere-prealabila", () => {
   it("groups Word and PDF under one button and keeps the calculator action separate", () => {
     const { container } = renderArticle("/blog/plangere-prealabila");

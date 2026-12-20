@@ -38,3 +38,5 @@
 - [ ] After the calculator commit reaches Netlify: repeat the five owner scenarios, the disclaimer in the served HTML and the section title on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
 - [x] Hero on /blog/plangere-prealabila: one download button with Word/PDF list, separate Calculează termenul action, full-width mobile actions and a beige deadline guidance paragraph; 121 tests, browser checks at 390/1440 px and the full build pass.
 - [ ] After this hero commit reaches Netlify: verify on avocatpenalbucuresti.ro the Descarcă model list, both downloads, Calculează termenul, full-width mobile actions and the beige guidance paragraph. Waits on the deploy that starts after this turn ends.
+- [x] Hero photo on both complaint articles: the lawyer portrait links to the homepage; 124 tests, browser checks at 390/1280 px (click reaches /, keyboard focus, no horizontal overflow) and the full build pass.
+- [ ] After the hero photo link commit reaches Netlify: verify on avocatpenalbucuresti.ro that the portrait in both heroes links to the homepage and opens it in the same tab. Waits on the deploy that starts after this turn ends.

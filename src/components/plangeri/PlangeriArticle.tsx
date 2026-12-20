@@ -512,14 +512,19 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
                 intro.map((block) => heroRender(block))
               )}
             </div>
-            <img
-              src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp"
-              alt="Avocat Bogdan Lamatic, drept penal București"
-              width={644}
-              height={799}
-              decoding="async"
-              className="mx-auto h-auto w-full max-w-[240px] rounded-lg md:max-w-none"
-            />
+            <Link
+              to="/"
+              className="block rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            >
+              <img
+                src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp"
+                alt="Avocat Bogdan Lamatic, drept penal București"
+                width={644}
+                height={799}
+                decoding="async"
+                className="mx-auto h-auto w-full max-w-[240px] rounded-lg md:max-w-none"
+              />
+            </Link>
           </header>
 
           <div className="mt-12 max-w-[760px] space-y-12">
