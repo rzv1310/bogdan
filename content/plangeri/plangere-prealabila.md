@@ -101,7 +101,7 @@ Introdu data la care ai aflat despre săvârșirea faptei și află până când
 - Zilele libere suplimentare (punțile) acordate de Guvern personalului bugetar sunt semnalate separat, deoarece aplicabilitatea lor asupra termenelor procedurale poate varia.
 - Data de la care începe să curgă termenul și data expirării acestuia pot depinde de circumstanțele concrete ale cazului și de dispozițiile legale aplicabile.
 - Îți recomand să nu aștepți ultima zi pentru depunerea plângerii și să consulți un avocat dacă ai nelămuriri privind termenul legal.
-- Temei legal: art. 269 și art. 296 din Codul de procedură penală, art. 139 din Codul muncii.
+- Temei legal: [art. 269](https://penal.ro/codul-de-procedura-penala/articolul/269) și [art. 296](https://penal.ro/codul-de-procedura-penala/articolul/296) din Codul de procedură penală, [art. 139](https://legislatie.just.ro/Public/DetaliiDocument/128647) din Codul muncii.
 
 <!-- CALCULATOR -->
 
