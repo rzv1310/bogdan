@@ -29,7 +29,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau ți s-a furat un bun? Alege modelul potrivit și descrie ce s-a întâmplat, chiar dacă încă nu știi cine este autorul."
+      "t": "Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau ți s-a furat un bun? Alege modelul potrivit și descrie ce s-a întâmplat, chiar dacă nu cunoști identitatea autorului."
      }
     ]
    },
@@ -223,7 +223,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Alege situația, răspunde la întrebări și verifică documentul înainte să îl descarci. Poți lăsa datele personale pentru completare pe hârtie."
+      "t": "Alege situația, răspunde la întrebări și verifică documentul înainte să îl descarci. Dacă preferi, poți completa datele personale de mână, după ce tipărești documentul."
      }
     ]
    },
@@ -272,7 +272,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Exemplul este fictiv. Am omis datele personale reale. Observă diferența dintre ceea ce cumpărătorul a văzut, ce i-a spus vânzătorul și ce a putut verifica ulterior."
+      "t": "Exemplul de mai jos este fictiv și are rol orientativ. Observă cum sunt prezentate separat promisiunile vânzătorului, faptele constatate de cumpărător și informațiile verificate ulterior."
      }
     ]
    },
@@ -351,7 +351,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între 2 modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală."
+      "t": "Alege modelul care corespunde cel mai bine situației tale. Dacă nu știi care dintre cele două modele ți se potrivește, descrie faptele în formularul general. Pentru anumite infracțiuni, trebuie să soliciți în mod expres, în termenul prevăzut de lege, tragerea la răspundere penală a făptuitorului."
      }
     ]
    },
@@ -399,7 +399,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Contactează imediat banca printr-un canal oficial și cere securizarea contului. Separă transferurile inițiate de tine sub un pretext fals de operațiunile pe care nu le recunoști. Notează referința sesizării bancare. Nu include parole, PIN-uri sau coduri de autentificare. "
+      "t": "Contactează imediat banca printr-un canal oficial și cere securizarea contului. Separă transferurile inițiate de tine sub un pretext fals de operațiunile pe care nu le recunoști. Păstrează numărul de înregistrare al sesizării făcute la bancă. Nu include parole, PIN-uri sau coduri de autentificare. "
      },
      {
       "t": "Mai multe despre frauda informatică",
@@ -482,7 +482,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Fă un tabel cu data, ora, locul și descrierea fiecărui incident. Pentru apeluri ori mesaje, păstrează istoricul care arată frecvența și conținutul lor. Explică ce ai schimbat în rutina ta din cauza temerii. "
+      "t": "Fă un tabel cu data, ora, locul și descrierea fiecărui incident. Pentru apeluri ori mesaje, păstrează istoricul care arată frecvența și conținutul lor. Explică în ce fel teama provocată de aceste incidente ți-a afectat viața de zi cu zi. "
      },
      {
       "t": "Ce poți face în caz de hărțuire",
@@ -595,7 +595,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Explică ce știi despre motivele neplății. "
+      "t": "Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Menționează, dacă le cunoști, motivele pentru care pensia de întreținere nu a fost plătită. "
      },
      {
       "t": "Vezi cum se analizează termenul",
@@ -921,7 +921,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Trimite documentul semnat prin scrisoare recomandată. Păstrează o copie a întregului plic de acte, recipisa și, dacă ai cerut-o, confirmarea de primire. Recipisa dovedește data depunerii la poștă în condițiile art. 270 CPP."
+      "t": "Trimite documentul semnat prin scrisoare recomandată. Păstrează o copie a tuturor documentelor expediate, recipisa și, dacă ai cerut-o, confirmarea de primire. Recipisa dovedește data depunerii la poștă în condițiile art. 270 CPP."
      }
     ]
    },
@@ -1040,7 +1040,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Pentru faptele care cer plângere prealabilă, regula este "
+      "t": "Pentru infracțiunile care necesită o plângere prealabilă, termenul de depunere este, de regulă, de "
      },
      {
       "t": "3 luni din ziua în care ai aflat despre săvârșirea faptei",
@@ -1191,7 +1191,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Dacă îmi ceri să redactez plângerea, discutăm mai întâi despre volumul actelor, probele care trebuie analizate și urgență. Poți solicita doar redactarea sau și asistență la audieri. Îți explic ce include onorariul înainte să decizi."
+      "t": "Dacă îmi ceri să redactez plângerea, discutăm mai întâi despre volumul actelor, probele care trebuie analizate și urgență. Poți solicita doar redactarea plângerii sau, în plus, asistență juridică la audieri. Îți explic ce include onorariul înainte să decizi."
      }
     ]
    },
@@ -1269,7 +1269,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Folosește numărul de înregistrare pentru a întreba unde a ajuns plângerea și ce număr de dosar a primit. Numărul inițial al sesizării poate fi diferit de cel al dosarului penal. O cauză aflată la urmărire penală nu apare, de regulă, pe portalul instanțelor."
+      "t": "Folosește numărul de înregistrare pentru a întreba unde a ajuns plângerea și ce număr de dosar a primit. Numărul inițial al sesizării poate fi diferit de cel al dosarului penal. Un dosar aflat în faza de urmărire penală nu apare, de regulă, pe portalul instanțelor."
      }
     ]
    },
@@ -1277,7 +1277,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ca persoană vătămată, poți cere expres să fii informat într-un termen rezonabil despre stadiul urmăririi penale. Indică o adresă în România sau un e-mail la care poți primi răspunsul în siguranță."
+      "t": "Ca persoană vătămată, poți cere expres să fii informat într-un termen rezonabil despre stadiul urmăririi penale. Indică o adresă poștală din România sau o adresă de e-mail la care poți primi răspunsul în siguranță."
      }
     ]
    },
@@ -1353,7 +1353,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, verifică mai întâi regimul infracțiunii. Restituirea banilor, împăcarea și retragerea plângerii au efecte diferite. Pentru unele fapte, chiar și o declarație semnată de retragere poate lăsa dosarul să continue."
+      "t": "Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, verifică mai întâi regimul infracțiunii. Restituirea banilor, împăcarea și retragerea plângerii au efecte diferite. În anumite situații, cercetările pot continua chiar dacă ai semnat o declarație de retragere a plângerii."
      }
     ]
    },
@@ -1562,7 +1562,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Putem începe cu 3 lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm."
+      "t": "Pentru o primă discuție, nu este nevoie să ai deja toate documentele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm."
      }
     ]
    },
@@ -1570,7 +1570,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Pot analiza documentele, redacta plângerea, formula cereri de probe și te pot asista la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre "
+      "t": "Pot să analizez documentele, să redactez plângerea, să formulez cereri de administrare a probelor și să te asist la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre "
      },
      {
       "t": "reprezentarea ta ca persoană vătămată",
@@ -1700,7 +1700,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ai primit un mesaj de amenințare de la un număr necunoscut. După 2 luni afli cine l-a trimis. De când curge termenul pentru plângere?"
+      "t": "Ai primit un mesaj de amenințare de la un număr necunoscut. După două luni, afli cine l-a trimis. De când curge termenul pentru plângere?"
      }
     ]
    },
@@ -1712,7 +1712,7 @@
       "b": true
      },
      {
-      "t": " Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului 2 luni mai târziu nu îți dă un nou termen de 3 luni."
+      "t": " Dacă ai citit amenințarea în ziua primirii, faptul că afli identitatea expeditorului două luni mai târziu nu înseamnă că termenul de 3 luni începe să curgă din nou."
      }
     ]
    },
@@ -1787,7 +1787,7 @@
     "type": "p",
     "text": [
      {
-      "t": "În practică, întrebarea importantă este dacă ai spus clar că dorești cercetarea faptei și tragerea autorului la răspundere. O relatare făcută într-un alt scop poate lăsa loc de îndoială. Verifică ce s-a consemnat, cui i-ai comunicat și la ce dată."
+      "t": "În practică, întrebarea importantă este dacă ai spus clar că dorești cercetarea faptei și tragerea autorului la răspundere. O relatare făcută într-un alt scop poate lăsa loc de îndoială. Verifică ce s-a consemnat în declarația ta, cărei autorități i-ai adresat-o și la ce dată."
      }
     ]
    },
@@ -1825,7 +1825,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat 2 documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală."
+      "t": "Dacă ți s-a cerut o plângere prealabilă, nu este obligatoriu să depui două documente separate. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală."
      }
     ]
    },
@@ -1858,7 +1858,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Caută în textul care descrie infracțiunea condiția privind plângerea persoanei vătămate. Verifică apoi dacă există reguli speciale privind autorul, victima sau împrejurările faptei. Tabelul cuprinde exemple frecvente."
+      "t": "Verifică dacă articolul din Codul penal care reglementează infracțiunea prevede obligativitatea plângerii prealabile. Verifică apoi dacă există reguli speciale privind autorul, victima sau împrejurările faptei. Tabelul cuprinde exemple frecvente."
      }
     ]
    },
@@ -2045,7 +2045,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în ce condiții. Simplul fapt că autorul este o cunoștință nu rezolvă problema încadrării."
+      "t": "Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în ce condiții. Faptul că îl cunoști pe autor nu înseamnă, în sine, că este necesară o plângere prealabilă."
      }
     ]
    },
@@ -2062,7 +2062,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului."
+      "t": "Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și descrie leziunile pe care le-ai suferit, în măsura în care le cunoști la momentul depunerii plângerii. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului."
      }
     ]
    },
@@ -2162,7 +2162,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Aici apar 2 perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat 6 luni la prima scadență ratată."
+      "t": "În cazul abandonului de familie, trebuie să faci distincția între două termene. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu presupune că termenul pentru depunerea plângerii expiră automat la șase luni de la prima plată restantă."
      }
     ]
    },
@@ -2192,7 +2192,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Termenul se calculează în luni calendaristice. În ultima lună, cauți ziua cu același număr. Dacă acea zi lipsește, iei ultima zi a lunii. Dacă rezultatul cade într-o zi nelucrătoare, termenul se împlinește la sfârșitul primei zile lucrătoare următoare, potrivit art. 269 CPP."
+      "t": "Termenul se calculează în luni calendaristice. Termenul se împlinește în ziua corespunzătoare din cea de-a treia lună. Dacă luna respectivă nu are o zi corespunzătoare, termenul se împlinește în ultima zi a lunii. Dacă rezultatul cade într-o zi nelucrătoare, termenul se împlinește la sfârșitul primei zile lucrătoare următoare, potrivit art. 269 CPP."
      }
     ]
    },
@@ -2229,7 +2229,7 @@
       ],
       [
        {
-        "t": "Ziua există în luna de destinație."
+        "t": "Luna septembrie are o zi corespunzătoare datei de 15 iunie."
        }
       ]
      ],
@@ -2303,7 +2303,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Calculatorul arată reperul calendaristic de 3 luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
+      "t": "Calculatorul îți indică data la care se împlinesc cele 3 luni, înainte de eventualele ajustări pentru zilele nelucrătoare. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual."
      }
     ]
    },
@@ -2311,7 +2311,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Ai 2 date posibile sau crezi că termenul a trecut?",
+      "t": "Nu ești sigur de la ce dată se calculează termenul sau crezi că acesta a expirat?",
       "b": true
      },
      {
@@ -2570,7 +2570,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Cum pornește acțiunea penală este o întrebare separată. În forma art. 199 aplicabilă din 26 aprilie 2026, există următoarea distincție."
+      "t": "Trebuie să ai în vedere și modul în care se pune în mișcare acțiunea penală. Art. 199 din Codul penal, în forma aplicabilă din 26 aprilie 2026, face următoarea distincție."
      }
     ]
    },
@@ -2818,7 +2818,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Nu. Calculezi pe luni calendaristice. În funcție de lunile traversate, numărul de zile poate varia."
+      "t": "Nu. Calculezi pe luni calendaristice. Numărul de zile poate varia în funcție de lunile calendaristice cuprinse în acest interval."
      }
     ]
    },
@@ -2886,7 +2886,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Nu automat. Verifică infracțiunea cercetată, dacă legea permite împăcarea ori retragerea și ce declarații au fost făcute. Păstrează dovada plății."
+      "t": "Nu automat. Verifică pentru ce infracțiune se efectuează cercetările, dacă legea permite împăcarea sau retragerea plângerii și ce declarații au fost date. Păstrează dovada plății."
      }
     ]
    },

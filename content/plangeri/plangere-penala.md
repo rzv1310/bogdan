@@ -8,7 +8,7 @@ description: Descarcă gratuit un model de plângere penală Word sau PDF ori co
 
 [Avocat Bogdan Lamatic](/despre-mine) · 19+ ani de experiență în drept penal · Baroul București
 
-Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau ți s-a furat un bun? Alege modelul potrivit și descrie ce s-a întâmplat, chiar dacă încă nu știi cine este autorul.
+Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau ți s-a furat un bun? Alege modelul potrivit și descrie ce s-a întâmplat, chiar dacă nu cunoști identitatea autorului.
 
 [Descarcă Word](/documente/plangeri/penala.docx) · [Descarcă PDF](/documente/plangeri/penala.pdf) · [Vezi toate cele 12 modele](#modele) · [Completează plângerea online](#completeaza-online)
 
@@ -44,7 +44,7 @@ Scrie „Către Parchetul de pe lângă …” și completează denumirea instan
 
 ## Completează gratuit plângerea penală online {#completeaza-online}
 
-Alege situația, răspunde la întrebări și verifică documentul înainte să îl descarci. Poți lăsa datele personale pentru completare pe hârtie.
+Alege situația, răspunde la întrebări și verifică documentul înainte să îl descarci. Dacă preferi, poți completa datele personale de mână, după ce tipărești documentul.
 
 **Datele din formular rămân în browser cât timp completezi.** Salvează documentul înainte să închizi pagina. Dacă folosești un dispozitiv comun, ai grijă unde rămâne fișierul descărcat.
 
@@ -54,7 +54,7 @@ Instrumentul pregătește un document orientativ. Depunerea la Poliție sau la P
 
 ## Exemplu de plângere penală completată pentru înșelăciune {#exemplu}
 
-Exemplul este fictiv. Am omis datele personale reale. Observă diferența dintre ceea ce cumpărătorul a văzut, ce i-a spus vânzătorul și ce a putut verifica ulterior.
+Exemplul de mai jos este fictiv și are rol orientativ. Observă cum sunt prezentate separat promisiunile vânzătorului, faptele constatate de cumpărător și informațiile verificate ulterior.
 
 > **Către Secția [număr] Poliție București**
 >
@@ -76,7 +76,7 @@ Exemplul este fictiv. Am omis datele personale reale. Observă diferența dintre
 
 ## Modele de plângeri penale în funcție de infracțiune {#modele}
 
-Alege situația cea mai apropiată de ce ai trăit. Dacă ai dubii între 2 modele, descrie faptele în formularul general. Pentru unele infracțiuni trebuie să îți exprimi în termen voința de a cere tragerea la răspundere penală.
+Alege modelul care corespunde cel mai bine situației tale. Dacă nu știi care dintre cele două modele ți se potrivește, descrie faptele în formularul general. Pentru anumite infracțiuni, trebuie să soliciți în mod expres, în termenul prevăzut de lege, tragerea la răspundere penală a făptuitorului.
 
 ### Model de plângere penală pentru înșelăciune {#model-inselaciune}
 
@@ -86,7 +86,7 @@ Ce ți-a spus persoana înainte să trimiți banii? Păstrează anunțul, conver
 
 ### Model de plângere penală pentru fraudă bancară {#model-frauda-bancara}
 
-Contactează imediat banca printr-un canal oficial și cere securizarea contului. Separă transferurile inițiate de tine sub un pretext fals de operațiunile pe care nu le recunoști. Notează referința sesizării bancare. Nu include parole, PIN-uri sau coduri de autentificare. [Mai multe despre frauda informatică](/servicii/frauda-informatica).
+Contactează imediat banca printr-un canal oficial și cere securizarea contului. Separă transferurile inițiate de tine sub un pretext fals de operațiunile pe care nu le recunoști. Păstrează numărul de înregistrare al sesizării făcute la bancă. Nu include parole, PIN-uri sau coduri de autentificare. [Mai multe despre frauda informatică](/servicii/frauda-informatica).
 
 <!-- FILE:frauda-bancara -->
 
@@ -104,7 +104,7 @@ Redă cât mai exact ce ți s-a spus, prin ce mijloc și în ce context. Explic�
 
 ### Model de plângere penală pentru hărțuire {#model-hartuire}
 
-Fă un tabel cu data, ora, locul și descrierea fiecărui incident. Pentru apeluri ori mesaje, păstrează istoricul care arată frecvența și conținutul lor. Explică ce ai schimbat în rutina ta din cauza temerii. [Ce poți face în caz de hărțuire](/servicii/santaj-hartuire).
+Fă un tabel cu data, ora, locul și descrierea fiecărui incident. Pentru apeluri ori mesaje, păstrează istoricul care arată frecvența și conținutul lor. Explică în ce fel teama provocată de aceste incidente ți-a afectat viața de zi cu zi. [Ce poți face în caz de hărțuire](/servicii/santaj-hartuire).
 
 <!-- FILE:hartuire -->
 
@@ -128,7 +128,7 @@ Identifică documentul și arată exact ce contești. Poate fi o semnătură, o 
 
 ### Model de plângere penală pentru abandon de familie {#model-abandon-familie}
 
-Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Explică ce știi despre motivele neplății. [Vezi cum se analizează termenul](/blog/plangere-prealabila).
+Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Menționează, dacă le cunoști, motivele pentru care pensia de întreținere nu a fost plătită. [Vezi cum se analizează termenul](/blog/plangere-prealabila).
 
 <!-- FILE:abandon-familie -->
 
@@ -187,7 +187,7 @@ Poți merge la organul de cercetare penală ori la procuror. Un punct de plecare
 
 ### Prin poștă
 
-Trimite documentul semnat prin scrisoare recomandată. Păstrează o copie a întregului plic de acte, recipisa și, dacă ai cerut-o, confirmarea de primire. Recipisa dovedește data depunerii la poștă în condițiile art. 270 CPP.
+Trimite documentul semnat prin scrisoare recomandată. Păstrează o copie a tuturor documentelor expediate, recipisa și, dacă ai cerut-o, confirmarea de primire. Recipisa dovedește data depunerii la poștă în condițiile art. 270 CPP.
 
 ### Unde depui plângerea în București?
 
@@ -210,7 +210,7 @@ O fotografie a semnăturii, un simplu e-mail sau confirmarea automată de la un 
 
 Nu există un termen general de 3 luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului.
 
-Pentru faptele care cer plângere prealabilă, regula este **3 luni din ziua în care ai aflat despre săvârșirea faptei**. Nu aștepta să afli numele autorului sau să primești toate documentele.
+Pentru infracțiunile care necesită o plângere prealabilă, termenul de depunere este, de regulă, de **3 luni din ziua în care ai aflat despre săvârșirea faptei**. Nu aștepta să afli numele autorului sau să primești toate documentele.
 
 ## Care este diferența dintre plângerea penală și plângerea prealabilă? {#diferenta}
 
@@ -230,7 +230,7 @@ Vezi [pentru ce infracțiuni este necesară plângerea prealabilă și cum calcu
 
 **Depunerea plângerii la Poliție sau la Parchet este gratuită.** Poți redacta și depune personal documentul. Dacă îl trimiți prin poștă, vei suporta costul expedierii.
 
-Dacă îmi ceri să redactez plângerea, discutăm mai întâi despre volumul actelor, probele care trebuie analizate și urgență. Poți solicita doar redactarea sau și asistență la audieri. Îți explic ce include onorariul înainte să decizi.
+Dacă îmi ceri să redactez plângerea, discutăm mai întâi despre volumul actelor, probele care trebuie analizate și urgență. Poți solicita doar redactarea plângerii sau, în plus, asistență juridică la audieri. Îți explic ce include onorariul înainte să decizi.
 
 **Vrei să afli cât costă redactarea în cazul tău?** [Sună-mă la 0745 506 443](tel:+40745506443). Prima discuție telefonică și analiza preliminară a actelor sunt gratuite și confidențiale.
 
@@ -244,9 +244,9 @@ Poliția judiciară poate face cercetări sub supravegherea procurorului. În an
 
 ## Cum verifici stadiul unei plângeri penale? {#stadiu}
 
-Folosește numărul de înregistrare pentru a întreba unde a ajuns plângerea și ce număr de dosar a primit. Numărul inițial al sesizării poate fi diferit de cel al dosarului penal. O cauză aflată la urmărire penală nu apare, de regulă, pe portalul instanțelor.
+Folosește numărul de înregistrare pentru a întreba unde a ajuns plângerea și ce număr de dosar a primit. Numărul inițial al sesizării poate fi diferit de cel al dosarului penal. Un dosar aflat în faza de urmărire penală nu apare, de regulă, pe portalul instanțelor.
 
-Ca persoană vătămată, poți cere expres să fii informat într-un termen rezonabil despre stadiul urmăririi penale. Indică o adresă în România sau un e-mail la care poți primi răspunsul în siguranță.
+Ca persoană vătămată, poți cere expres să fii informat într-un termen rezonabil despre stadiul urmăririi penale. Indică o adresă poștală din România sau o adresă de e-mail la care poți primi răspunsul în siguranță.
 
 [Descarcă cererea de informare Word](/documente/plangeri/stadiu.docx) · [Descarcă PDF](/documente/plangeri/stadiu.pdf)
 
@@ -260,7 +260,7 @@ Păstrează plicul sau mesajul prin care ai primit actul. În principiu, ai **20
 
 ## Poți retrage o plângere penală? {#retragere}
 
-Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, verifică mai întâi regimul infracțiunii. Restituirea banilor, împăcarea și retragerea plângerii au efecte diferite. Pentru unele fapte, chiar și o declarație semnată de retragere poate lăsa dosarul să continue.
+Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, verifică mai întâi regimul infracțiunii. Restituirea banilor, împăcarea și retragerea plângerii au efecte diferite. În anumite situații, cercetările pot continua chiar dacă ai semnat o declarație de retragere a plângerii.
 
 [Citește când produce efecte retragerea plângerii prealabile](/blog/plangere-prealabila).
 
@@ -306,9 +306,9 @@ Da, dacă fapta ți-a produs un prejudiciu moral. Explică efectele concrete, su
 
 ## Cum te pot ajuta să formulezi plângerea? {#ajutor}
 
-Putem începe cu 3 lucruri, chiar dacă nu ai încă toate actele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm.
+Pentru o primă discuție, nu este nevoie să ai deja toate documentele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm.
 
-Pot analiza documentele, redacta plângerea, formula cereri de probe și te pot asista la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
+Pot să analizez documentele, să redactez plângerea, să formulez cereri de administrare a probelor și să te asist la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
 
 [Sună-mă la 0745 506 443](tel:+40745506443) · [Date de contact](/contact)
 

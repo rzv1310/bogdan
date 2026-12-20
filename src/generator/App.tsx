@@ -241,7 +241,7 @@ export default function App() {
     <>
       {textField("destinatar", "Unitatea de poliție sau parchetul", { hint: "De exemplu: Secția 5 Poliție București sau Parchetul de pe lângă Judecătoria Sectorului 1." })}
       {flag("destinatarUlterior", "Completez ulterior destinatarul")}
-      {flag("personalOffline", "Las datele personale pentru completare pe hârtie")}
+      {flag("personalOffline", "Voi completa datele personale de mână, după tipărire")}
       {form.personalOffline ? (
         <p className="note">
           Numele, CNP-ul, domiciliul și datele de contact rămân în document ca rubrici libere. Un câmp lăsat liber în proiect nu
@@ -254,7 +254,7 @@ export default function App() {
             completat, iar actul final trebuie să le cuprindă.
           </p>
           {textField("nume", "Nume și prenume")}
-          {textField("cnp", "CNP (opțional)", { numeric: true, hint: "13 cifre. Nu este verificat nicăieri." })}
+          {textField("cnp", "CNP (opțional)", { numeric: true, hint: "CNP-ul trebuie să conțină 13 cifre. Acesta nu este verificat în baze de date externe." })}
           {textField("domiciliu", "Domiciliu")}
           {textField("adresaRaspuns", "Adresă pentru răspuns")}
           {textField("contact", "Telefon sau e-mail (opțional)")}
@@ -280,16 +280,16 @@ export default function App() {
       {textField("descriere", "Descrierea faptelor", { area: true, rows: 9, hint: situation.facts })}
       {textField("urmari", "Urmări", { area: true, hint: situation.consequences })}
       {textField("prejudiciu", "Prejudiciu, dacă îl cunoști (opțional)")}
-      <p className="note">Reperele de mai sus sunt doar explicații. În document ajunge numai textul scris de tine.</p>
+      <p className="note">Indicațiile de mai sus te ajută să completezi formularul. În document va fi inclus doar textul introdus de tine în această rubrică.</p>
     </>,
     // 5
     <>
-      {flag("faraProbe", "Nu cunosc încă probe")}
+      {flag("faraProbe", "Nu cunosc momentan probe pe care să le pot indica")}
       {!form.faraProbe && (
         <>
           {textField("probe", "Probe pe care le ai", { area: true, rows: 4, hint: "Înscrisuri, mesaje, fotografii. Nu se încarcă fișiere aici." })}
           {textField("martori", "Martori și date de contact cunoscute", { area: true, rows: 3 })}
-          {textField("inregistrari", "Unde pot fi găsite înregistrări", { area: true, rows: 3, hint: "Adresa camerei, direcția și intervalul de verificat." })}
+          {textField("inregistrari", "Unde pot fi găsite înregistrări", { area: true, rows: 3, hint: "Adresa la care se află camera de supraveghere, direcția în care este orientată și intervalul orar relevant." })}
           {textField("anexe", "Anexele pe care le vei depune", { area: true, rows: 3, hint: "Sunt trecute în document doar anexele pe care le enumeri." })}
         </>
       )}
@@ -350,8 +350,8 @@ export default function App() {
       </p>
       {exportError && (
         <div className="warn" role="alert">
-          Documentul nu a putut fi generat pe acest dispozitiv. Datele tale au rămas în pagină și poți încerca din nou. Poți folosi și
-          modelul gol:{" "}
+          Documentul nu a putut fi generat pe acest dispozitiv. Datele tale au rămas în pagină și poți încerca din nou. Poți descărca și
+          modelul necompletat:{" "}
           <a href={`/documente/plangeri/${kind}.docx`} target="_blank" rel="noopener">
             model Word
           </a>{" "}

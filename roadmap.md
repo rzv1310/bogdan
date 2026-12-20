@@ -33,3 +33,4 @@
 - [ ] Complaint-article event tracking (models list, downloads, online start, phone clicks): discussed, not implemented; waits on the user asking to resume it.
 - [x] WhatsApp contact block at the end of the online filing section on /blog/plangere-penala (owner's text, exact wa.me link, rel without nofollow, AA green); tests, browser checks at 360/390/768/1440 px and build.
 - [ ] After the WhatsApp block commit reaches Netlify: verify on avocatpenalbucuresti.ro its position, photo, link and presence in the served HTML. Waits on the deploy that starts after this turn ends.
+- [ ] Verify live on avocatpenalbucuresti.ro the 43 wording corrections (36 in the two complaint articles, 7 in the online form) from /tmp/pairs.json-style old/new check, plus form export. Waits on the Netlify deploy that starts after this turn ends.

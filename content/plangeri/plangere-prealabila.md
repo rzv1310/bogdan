@@ -8,9 +8,9 @@ description: Află când ai nevoie de plângere prealabilă, cum calculezi terme
 
 [Avocat Bogdan Lamatic](/despre-mine) · Baroul București · 19+ ani de experiență în drept penal
 
-Ai primit un mesaj de amenințare de la un număr necunoscut. După 2 luni afli cine l-a trimis. De când curge termenul pentru plângere?
+Ai primit un mesaj de amenințare de la un număr necunoscut. După două luni, afli cine l-a trimis. De când curge termenul pentru plângere?
 
-**De regulă, din ziua în care ai aflat despre faptă.** Dacă ai citit amenințarea în ziua primirii, aflarea numelui expeditorului 2 luni mai târziu nu îți dă un nou termen de 3 luni.
+**De regulă, din ziua în care ai aflat despre faptă.** Dacă ai citit amenințarea în ziua primirii, faptul că afli identitatea expeditorului două luni mai târziu nu înseamnă că termenul de 3 luni începe să curgă din nou.
 
 [Descarcă model Word](/documente/plangeri/prealabila.docx) · [Descarcă PDF](/documente/plangeri/prealabila.pdf) · [Calculează orientativ termenul](#calculator)
 
@@ -20,7 +20,7 @@ Ai primit un mesaj de amenințare de la un număr necunoscut. După 2 luni afli 
 
 Plângerea prealabilă este actul prin care persoana vătămată cere tragerea la răspundere penală pentru o faptă pentru care legea condiționează punerea în mișcare a acțiunii penale de această manifestare de voință. Regula este prevăzută de [art. 295 din Codul de procedură penală](https://penal.ro/codul-de-procedura-penala/articolul/295).
 
-În practică, întrebarea importantă este dacă ai spus clar că dorești cercetarea faptei și tragerea autorului la răspundere. O relatare făcută într-un alt scop poate lăsa loc de îndoială. Verifică ce s-a consemnat, cui i-ai comunicat și la ce dată.
+În practică, întrebarea importantă este dacă ai spus clar că dorești cercetarea faptei și tragerea autorului la răspundere. O relatare făcută într-un alt scop poate lăsa loc de îndoială. Verifică ce s-a consemnat în declarația ta, cărei autorități i-ai adresat-o și la ce dată.
 
 Acest ghid privește procedura penală. Dacă vrei să contești un act al unei autorități publice în contencios administrativ, se aplică alte reguli.
 
@@ -30,13 +30,13 @@ Acest ghid privește procedura penală. Dacă vrei să contești un act al unei 
 
 Prin ambele anunți o faptă care te-a vătămat. La o infracțiune urmărită din oficiu, autoritățile pot afla despre faptă și din alte surse. La o infracțiune pentru care legea cere plângere prealabilă, voința persoanei vătămate are un rol decisiv, cu excepțiile prevăzute de lege.
 
-Dacă ți s-a cerut o plângere prealabilă, nu trebuie să depui automat 2 documente. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală.
+Dacă ți s-a cerut o plângere prealabilă, nu este obligatoriu să depui două documente separate. Un singur înscris poate cuprinde atât descrierea faptei, cât și cererea expresă de tragere la răspundere penală.
 
 Pentru exemple de redactare, probe și verificarea dosarului, vezi [ghidul despre plângerea penală și modelele pentru Poliție sau Parchet](/blog/plangere-penala).
 
 ## Pentru ce infracțiuni este necesară plângerea prealabilă? {#infractiuni}
 
-Caută în textul care descrie infracțiunea condiția privind plângerea persoanei vătămate. Verifică apoi dacă există reguli speciale privind autorul, victima sau împrejurările faptei. Tabelul cuprinde exemple frecvente.
+Verifică dacă articolul din Codul penal care reglementează infracțiunea prevede obligativitatea plângerii prealabile. Verifică apoi dacă există reguli speciale privind autorul, victima sau împrejurările faptei. Tabelul cuprinde exemple frecvente.
 
 | Faptă | Cod penal | Ce merită verificat |
 |---|---|---|
@@ -53,11 +53,11 @@ Caută în textul care descrie infracțiunea condiția privind plângerea persoa
 
 Art. 231 alin. (1) privește faptele din capitolul despre furt săvârșite între membrii de familie, de un minor în paguba tutorelui sau de o persoană care locuiește împreună cu victima ori este găzduită de aceasta.
 
-Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în ce condiții. Simplul fapt că autorul este o cunoștință nu rezolvă problema încadrării.
+Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în ce condiții. Faptul că îl cunoști pe autor nu înseamnă, în sine, că este necesară o plângere prealabilă.
 
 ### Ce termen ai pentru vătămare corporală din culpă?
 
-Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și precizează ce leziuni cunoști. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului.
+Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și descrie leziunile pe care le-ai suferit, în măsura în care le cunoști la momentul depunerii plângerii. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului.
 
 ## Cine poate depune plângerea prealabilă? {#cine}
 
@@ -77,17 +77,17 @@ Pentru un minor sau un major care beneficiază de consiliere judiciară ori tute
 
 O poți adresa organului de cercetare penală sau procurorului. Pentru neplata pensiei de întreținere, pregătește actul care o stabilește și un tabel cu scadențele, sumele datorate și cele primite.
 
-Aici apar 2 perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat 6 luni la prima scadență ratată.
+În cazul abandonului de familie, trebuie să faci distincția între două termene. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu presupune că termenul pentru depunerea plângerii expiră automat la șase luni de la prima plată restantă.
 
 [Descarcă modelul pentru abandon de familie](/blog/plangere-penala).
 
 ## Cum calculezi termenul de 3 luni? {#calcul}
 
-Termenul se calculează în luni calendaristice. În ultima lună, cauți ziua cu același număr. Dacă acea zi lipsește, iei ultima zi a lunii. Dacă rezultatul cade într-o zi nelucrătoare, termenul se împlinește la sfârșitul primei zile lucrătoare următoare, potrivit art. 269 CPP.
+Termenul se calculează în luni calendaristice. Termenul se împlinește în ziua corespunzătoare din cea de-a treia lună. Dacă luna respectivă nu are o zi corespunzătoare, termenul se împlinește în ultima zi a lunii. Dacă rezultatul cade într-o zi nelucrătoare, termenul se împlinește la sfârșitul primei zile lucrătoare următoare, potrivit art. 269 CPP.
 
 | Ai aflat despre faptă | Data rezultată | Explicația |
 |---|---|---|
-| 15 iunie 2026 | 15 septembrie 2026 | Ziua există în luna de destinație. |
+| 15 iunie 2026 | 15 septembrie 2026 | Luna septembrie are o zi corespunzătoare datei de 15 iunie. |
 | 31 ianuarie 2026 | 30 aprilie 2026 | Luna aprilie are 30 de zile. |
 | 12 iunie 2026 | 14 septembrie 2026 | 12 septembrie este sâmbătă, iar luni, 14 septembrie, este zi lucrătoare. |
 
@@ -99,9 +99,9 @@ Folosește calculatorul dacă ești adult, acționezi în nume propriu și știi
 
 <!-- CALCULATOR -->
 
-Calculatorul arată reperul calendaristic de 3 luni. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
+Calculatorul îți indică data la care se împlinesc cele 3 luni, înainte de eventualele ajustări pentru zilele nelucrătoare. Verifică zilele nelucrătoare și eventualele reguli speciale înainte de a te baza pe rezultat. Pentru fapte repetate, obligații de întreținere, reprezentare legală sau date incerte, termenul trebuie analizat individual.
 
-**Ai 2 date posibile sau crezi că termenul a trecut?** Păstrează documentele care arată când ai aflat despre faptă și [sună-mă la 0745 506 443](tel:+40745506443). Evită să amâni sesizarea până la clarificarea tuturor detaliilor.
+**Nu ești sigur de la ce dată se calculează termenul sau crezi că acesta a expirat?** Păstrează documentele care arată când ai aflat despre faptă și [sună-mă la 0745 506 443](tel:+40745506443). Evită să amâni sesizarea până la clarificarea tuturor detaliilor.
 
 ## Unde și cum depui plângerea prealabilă? {#depunere}
 
@@ -149,7 +149,7 @@ Dacă fapta este anterioară modificărilor, trebuie analizată legea penală ap
 
 Pentru lovire sau alte violențe și pentru vătămare corporală din culpă săvârșite asupra unui membru de familie, **art. 158 alin. (5) prevede că retragerea nu produce efecte**. Regula a fost introdusă la 19 decembrie 2025.
 
-Cum pornește acțiunea penală este o întrebare separată. În forma art. 199 aplicabilă din 26 aprilie 2026, există următoarea distincție.
+Trebuie să ai în vedere și modul în care se pune în mișcare acțiunea penală. Art. 199 din Codul penal, în forma aplicabilă din 26 aprilie 2026, face următoarea distincție.
 
 | Situație | Regula din art. 199 Cod penal |
 |---|---|
@@ -183,7 +183,7 @@ Dacă ai ajuns la o înțelegere scrisă, citește atent clauzele despre bani ș
 
 ### 3 luni înseamnă 90 de zile?
 
-Nu. Calculezi pe luni calendaristice. În funcție de lunile traversate, numărul de zile poate varia.
+Nu. Calculezi pe luni calendaristice. Numărul de zile poate varia în funcție de lunile calendaristice cuprinse în acest interval.
 
 ### Trebuie să depun o plângere pentru fiecare participant?
 
@@ -199,7 +199,7 @@ Pentru aceeași faptă care a vătămat mai multe persoane, plângerea uneia poa
 
 ### Dacă persoana reclamată mi-a restituit banii, dosarul se închide?
 
-Nu automat. Verifică infracțiunea cercetată, dacă legea permite împăcarea ori retragerea și ce declarații au fost făcute. Păstrează dovada plății.
+Nu automat. Verifică pentru ce infracțiune se efectuează cercetările, dacă legea permite împăcarea sau retragerea plângerii și ce declarații au fost date. Păstrează dovada plății.
 
 ## Vrei să verificăm termenul sau efectele unei retrageri? {#ajutor}
 
