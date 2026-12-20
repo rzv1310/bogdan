@@ -237,7 +237,8 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, he
               (article.path === "/blog/plangere-prealabila" &&
                 sectionTitle === "Calculator termen plângere prealabilă" &&
                 plain(block.text).startsWith("Nu ești sigur de la ce dată se calculează termenul sau crezi că acesta a expirat?")) ||
-              (article.path === "/blog/plangere-penala" && plain(block.text).startsWith("Ai nevoie de ajutor înainte să depui plângerea?"))
+              (article.path === "/blog/plangere-penala" && plain(block.text).startsWith("Ai nevoie de ajutor înainte să depui plângerea?")) ||
+              (article.path === "/blog/plangere-prealabila" && plain(block.text).startsWith("Nu ești sigur de când curge termenul?"))
                 ? "rounded-lg bg-[#faf0e6] p-5 md:p-6"
                 : ""
             }`}
