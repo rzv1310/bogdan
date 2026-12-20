@@ -173,6 +173,21 @@ describe.each([
   });
 });
 
+describe("primul buton galben de telefon pe mobil", () => {
+  it("is centered only in the penal complaint hero and aligned left again from md", () => {
+    const { container } = renderArticle("/blog/plangere-penala");
+    const phone = container.querySelector('#plangeri-hero a[href="tel:+40745506443"]')!;
+    expect(squash(phone.textContent ?? "")).toBe("Sună-mă la 0745 506 443");
+    const group = phone.parentElement!;
+    expect(group.className).toContain("justify-center");
+    expect(group.className).toContain("md:justify-start");
+
+    const other = renderArticle("/blog/plangere-prealabila").container;
+    const otherPhone = other.querySelector('#plangeri-hero a[href="tel:+40745506443"]')!;
+    expect(otherPhone.parentElement!.className).not.toContain("justify-center");
+  });
+});
+
 describe("butoanele din zona de sus: /blog/plangere-penala", () => {
   const setup = () => {
     const { container } = renderArticle("/blog/plangere-penala");

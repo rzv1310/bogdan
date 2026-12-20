@@ -118,10 +118,10 @@ function InlineText({ nodes, group }: { nodes: Inline[]; group: string }) {
 const isActionGroup = (nodes: Inline[]) =>
   nodes.some((node) => node.href) && nodes.every((node) => node.href || /^[\s·]*$/.test(node.t));
 
-function ActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
+function ActionGroup({ nodes, group, centerMobile = false }: { nodes: Inline[]; group: string; centerMobile?: boolean }) {
   return (
     <div>
-      <div className="flex flex-wrap gap-3">
+      <div className={`flex flex-wrap gap-3${centerMobile ? " justify-center md:justify-start" : ""}`}>
         {nodes
           .filter((node) => node.href)
           .map((node) => {
@@ -229,7 +229,15 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, he
       return isActionGroup(block.text) && heroActions && block.text.some((node) => docKeyOf(node.href)) ? (
         <HeroActionGroup path={article.path} nodes={block.text} group={group} />
       ) : isActionGroup(block.text) ? (
-        <ActionGroup nodes={block.text} group={group} />
+        <ActionGroup
+          nodes={block.text}
+          group={group}
+          centerMobile={
+            heroActions &&
+            article.path === "/blog/plangere-penala" &&
+            block.text.filter((node) => node.href).every((node) => node.href!.startsWith("tel:"))
+          }
+        />
       ) : (
         <>
           <p

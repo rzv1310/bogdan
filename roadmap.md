@@ -44,3 +44,5 @@
 - [ ] After this mobile author-line commit reaches Netlify: verify on avocatpenalbucuresti.ro that it is hidden on mobile and remains visible with its link on desktop. Waits on the deploy that starts after this turn ends.
 - [x] Add the owner's exact author line immediately below the hero photo on mobile on both complaint articles, linking only the name to /despre-mine; desktop, photo link and all other content unchanged. 126 tests and browser checks at 390/1280 px pass.
 - [ ] After the mobile photo-caption commit reaches Netlify: verify on avocatpenalbucuresti.ro the exact text, both links and unchanged desktop layout on both complaint articles. Waits on the deploy that starts after this turn ends.
+- [x] Center only the first yellow phone button in the /blog/plangere-penala hero on mobile; preserve its size, icon, link, vertical position and desktop alignment. 127 tests and browser measurements at 390/1280 px pass; the other complaint page is unaffected.
+- [ ] After this phone-button commit reaches Netlify: verify on avocatpenalbucuresti.ro its mobile centering and unchanged desktop alignment. Waits on the deploy that starts after this turn ends.
