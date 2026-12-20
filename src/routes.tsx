@@ -70,6 +70,8 @@ const TeCheamaPolitia = lazyRoute(() => import("./pages/blog/TeCheamaPolitiaPrin
 const CeartaLocParcare = lazyRoute(() => import("./pages/blog/CeartaLocParcareDosarPenal"));
 const DelapidareUB = lazyRoute(() => import("./pages/blog/DelapidareUniversitateaBucuresti"));
 const ProtestBucuresti = lazyRoute(() => import("./pages/blog/ProtestBucurestiAmendaDosarPenal"));
+const PlangerePenala = lazyRoute(() => import("./pages/blog/PlangerePenala"));
+const PlangerePrealabila = lazyRoute(() => import("./pages/blog/PlangerePrealabila"));
 const ServiciiPage = lazyRoute(() => import("./pages/servicii"));
 const TermeniSiConditii = lazyRoute(() => import("./pages/termeni-si-conditii"));
 const GDPR = lazyRoute(() => import("./pages/gdpr"));
@@ -198,6 +200,8 @@ export default function AppRoutes() {
           <Route path="/despre-mine" element={<About />} />
           <Route path="/cazuri-reprezentative" element={<CazuriReprezentative />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/plangere-penala" element={<PlangerePenala />} />
+          <Route path="/blog/plangere-prealabila" element={<PlangerePrealabila />} />
           <Route path="/calculator-despagubiri" element={<CalculatorDespagubiri />} />
           <Route path="/te-cheama-politia-prin-telefon" element={<TeCheamaPolitia />} />
           <Route path="/cearta-loc-parcare-dosar-penal" element={<CeartaLocParcare />} />

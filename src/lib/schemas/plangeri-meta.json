@@ -1,0 +1,114 @@
+{
+ "/blog/plangere-penala": {
+  "path": "/blog/plangere-penala",
+  "title": "Plângere penală - Model Word gratuit și completare online",
+  "description": "Descarcă gratuit un model de plângere penală Word sau PDF ori completează-l online. Află unde îl depui, ce probe anexezi și cum verifici stadiul dosarului.",
+  "h1": "Plângere penală - Model Word și PDF gratuit",
+  "documents": [
+   {
+    "key": "penala",
+    "name": "Model de plângere penală pentru Poliție sau Parchet"
+   },
+   {
+    "key": "inselaciune",
+    "name": "Model de plângere penală pentru înșelăciune"
+   },
+   {
+    "key": "frauda-bancara",
+    "name": "Model de plângere penală pentru fraudă bancară"
+   },
+   {
+    "key": "furt",
+    "name": "Model de plângere penală pentru furt"
+   },
+   {
+    "key": "amenintare",
+    "name": "Model de plângere penală pentru amenințare"
+   },
+   {
+    "key": "hartuire",
+    "name": "Model de plângere penală pentru hărțuire"
+   },
+   {
+    "key": "lovire",
+    "name": "Model de plângere penală pentru lovire sau alte violențe"
+   },
+   {
+    "key": "distrugere",
+    "name": "Model de plângere penală pentru distrugere"
+   },
+   {
+    "key": "fals",
+    "name": "Model de plângere penală pentru fals și uz de fals"
+   },
+   {
+    "key": "abandon-familie",
+    "name": "Model de plângere penală pentru abandon de familie"
+   },
+   {
+    "key": "abuz-incredere",
+    "name": "Model de plângere penală pentru abuz de încredere"
+   },
+   {
+    "key": "vatamare-culpa",
+    "name": "Model de plângere penală pentru vătămare corporală din culpă"
+   },
+   {
+    "key": "santaj",
+    "name": "Model de plângere penală pentru șantaj"
+   },
+   {
+    "key": "stadiu",
+    "name": "Cerere de informare privind stadiul urmăririi penale"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Codul de procedură penală",
+    "url": "https://penal.ro/codul-de-procedura-penala"
+   },
+   {
+    "name": "Codul penal",
+    "url": "https://penal.ro/codul-penal"
+   },
+   {
+    "name": "Portalul Legislativ al Ministerului Justiției",
+    "url": "https://legislatie.just.ro/"
+   }
+  ]
+ },
+ "/blog/plangere-prealabila": {
+  "path": "/blog/plangere-prealabila",
+  "title": "Plângerea prealabilă - Termen, infracțiuni și retragere",
+  "description": "Află când ai nevoie de plângere prealabilă, cum calculezi termenul de 3 luni și când retragerea produce efecte. Descarcă gratuit modelul Word sau PDF.",
+  "h1": "Plângerea prealabilă în dreptul penal - Termenul de 3 luni și condițiile de retragere",
+  "documents": [
+   {
+    "key": "prealabila",
+    "name": "Model de plângere prealabilă"
+   },
+   {
+    "key": "retragere",
+    "name": "Declarație de retragere a plângerii prealabile"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Codul de procedură penală",
+    "url": "https://penal.ro/codul-de-procedura-penala"
+   },
+   {
+    "name": "Codul penal",
+    "url": "https://penal.ro/codul-penal"
+   },
+   {
+    "name": "Art. 296 CPP și Decizia ÎCCJ nr. 2/2020",
+    "url": "https://penal.ro/codul-de-procedura-penala/articolul/296"
+   },
+   {
+    "name": "Portalul Legislativ",
+    "url": "https://legislatie.just.ro/"
+   }
+  ]
+ }
+}

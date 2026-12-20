@@ -26,13 +26,18 @@ interface SEOOptions {
   robotsDirectives?: string;
   // Schema.org structured data to inject into <head>
   schemas?: object[];
+  // Open Graph type; articles pass "article" together with their ISO dates.
+  ogType?: string;
+  ogImageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
 }
 
-export function useSEO({ title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas }: SEOOptions) {
+export function useSEO({ title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime }: SEOOptions) {
   // Build-time prerender: report the metadata so it can be written into the
   // static HTML head. No-op in the browser.
   if (isPrerender) {
-    collectHead({ title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas });
+    collectHead({ title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime });
   }
 
   useEffect(() => {
@@ -83,7 +88,16 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
 
     if (title) setMeta('meta[property="og:title"]', 'property', 'og:title', title);
     if (description) setMeta('meta[property="og:description"]', 'property', 'og:description', description);
-    setMeta('meta[property="og:type"]', 'property', 'og:type', 'website');
+    setMeta('meta[property="og:type"]', 'property', 'og:type', ogType || 'website');
+    // Article-only tags: set them for this route, drop the previous route's.
+    for (const [name, content] of [
+      ['og:image:alt', ogImageAlt],
+      ['article:published_time', publishedTime],
+      ['article:modified_time', modifiedTime],
+    ] as const) {
+      if (content) setMeta(`meta[property="${name}"]`, 'property', name, content);
+      else document.head.querySelector(`meta[property="${name}"]`)?.remove();
+    }
     setMeta('meta[property="og:url"]', 'property', 'og:url', url);
     if (locale) setMeta('meta[property="og:locale"]', 'property', 'og:locale', locale);
 
@@ -149,5 +163,5 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       script.textContent = JSON.stringify(payload);
       document.head.appendChild(script);
     }
-  }, [title, description, canonical, alternates, locale, robotsDirectives, schemas]);
+  }, [title, description, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime]);
 }

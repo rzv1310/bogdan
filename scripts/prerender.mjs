@@ -71,7 +71,10 @@ function buildHead(route, head) {
 
   if (title) tags.push(`<meta property="og:title" content="${escapeHtml(title)}" />`);
   if (description) tags.push(`<meta property="og:description" content="${escapeHtml(description)}" />`);
-  tags.push(`<meta property="og:type" content="website" />`);
+  tags.push(`<meta property="og:type" content="${escapeHtml(head?.ogType || "website")}" />`);
+  if (head?.ogImageAlt) tags.push(`<meta property="og:image:alt" content="${escapeHtml(head.ogImageAlt)}" />`);
+  if (head?.publishedTime) tags.push(`<meta property="article:published_time" content="${escapeHtml(head.publishedTime)}" />`);
+  if (head?.modifiedTime) tags.push(`<meta property="article:modified_time" content="${escapeHtml(head.modifiedTime)}" />`);
   tags.push(`<meta property="og:url" content="${escapeHtml(canonical)}" />`);
   tags.push(`<meta property="og:locale" content="${escapeHtml(locale)}" />`);
   tags.push(

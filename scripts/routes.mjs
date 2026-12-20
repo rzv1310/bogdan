@@ -14,6 +14,8 @@ export const ROUTES = [
   "/cearta-loc-parcare-dosar-penal",
   "/protest-bucuresti-amenda-sau-dosar-penal",
   "/delapidare-universitatea-bucuresti-arestare",
+  "/blog/plangere-penala",
+  "/blog/plangere-prealabila",
   "/contact",
   "/servicii",
   "/servicii/urmarire-penala",
@@ -261,6 +263,8 @@ export const BLOG_ROUTES = new Set([
   "/cearta-loc-parcare-dosar-penal",
   "/protest-bucuresti-amenda-sau-dosar-penal",
   "/delapidare-universitatea-bucuresti-arestare",
+  "/blog/plangere-penala",
+  "/blog/plangere-prealabila",
 ]);
 
 /** Priority hints for the sitemap. */

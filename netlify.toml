@@ -30,3 +30,19 @@ status = 301
 for = "/feed.xml"
   [headers.values]
   Content-Type = "application/rss+xml; charset=utf-8"
+
+# Downloadable complaint models: reachable by crawlers (not blocked in
+# robots.txt) but kept out of the index, and never listed in sitemap.xml.
+[[headers]]
+for = "/documente/plangeri/*"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+
+# Self-contained online complaint form, loaded only in a sandboxed iframe by
+# /blog/plangere-penala. It is not a page of its own: no index, no connections.
+[[headers]]
+for = "/instrumente/*"
+  [headers.values]
+  X-Robots-Tag = "noindex, nofollow"
+  Referrer-Policy = "no-referrer"
+  Cache-Control = "public, max-age=0, must-revalidate"

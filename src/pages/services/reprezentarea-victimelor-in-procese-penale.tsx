@@ -102,7 +102,7 @@ export default function ReprezentareaVictimelor() {
             </p>
             <ul className="list-disc pl-6 mt-2 space-y-2">
               <li>
-                <strong>Penal:</strong> plângere/completări probatorii, solicitare expertize (medico-legală, accidentologică), valorificarea drepturilor procesuale (art. 81 CPP).
+                <strong>Penal:</strong> plângere/completări probatorii, solicitare expertize (medico-legală, accidentologică), valorificarea drepturilor procesuale (art. 81 CPP). Vezi <Link to="/blog/plangere-penala" className="text-primary underline underline-offset-2">cum redactezi și depui o plângere penală</Link> și ce acte poți anexa.
               </li>
               <li>
                 <strong>Civil:</strong> constituire parte civilă în procesul penal sau acțiune separată; cuantific daune materiale (cheltuieli, venituri pierdute, îngrijiri) și morale, cu suport probator complet. (<a href="https://legislatie.just.ro/Public/DetaliiDocument/185907" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Portal Legislativ</a>)

@@ -98,6 +98,34 @@ export default function Blog() {
             </CardContent>
           </Card>
         </article>
+        <article className="h-full">
+          <Card className="h-full flex flex-col transition-all hover:shadow-lg border border-[#e8d9c5] bg-[#faf0e6] text-foreground hover-scale">
+            <CardHeader>
+              <CardTitle as="h2">Plângere penală - Model Word și PDF gratuit</CardTitle>
+              <CardDescription className="text-muted-foreground">Descarcă gratuit un model de plângere penală Word sau PDF ori completează-l online. Află unde îl depui, ce probe anexezi și cum verifici stadiul dosarului.</CardDescription>
+              <p className="text-xs text-muted-foreground">Publicat la <time dateTime="2026-12-20">20 decembrie 2026</time></p>
+            </CardHeader>
+            <CardContent className="mt-auto">
+              <Link to="/blog/plangere-penala" aria-label="Citește articolul despre plângerea penală">
+                <Button variant="outline" size="sm">Citește articolul</Button>
+              </Link>
+            </CardContent>
+          </Card>
+        </article>
+        <article className="h-full">
+          <Card className="h-full flex flex-col transition-all hover:shadow-lg border border-[#e8d9c5] bg-[#faf0e6] text-foreground hover-scale">
+            <CardHeader>
+              <CardTitle as="h2">Plângerea prealabilă în dreptul penal - Termenul de 3 luni și condițiile de retragere</CardTitle>
+              <CardDescription className="text-muted-foreground">Află când ai nevoie de plângere prealabilă, cum calculezi termenul de 3 luni și când retragerea produce efecte. Descarcă gratuit modelul Word sau PDF.</CardDescription>
+              <p className="text-xs text-muted-foreground">Publicat la <time dateTime="2026-12-20">20 decembrie 2026</time></p>
+            </CardHeader>
+            <CardContent className="mt-auto">
+              <Link to="/blog/plangere-prealabila" aria-label="Citește articolul despre plângerea prealabilă">
+                <Button variant="outline" size="sm">Citește articolul</Button>
+              </Link>
+            </CardContent>
+          </Card>
+        </article>
       </div>
       </div>
           <ServicesQuickLinks />

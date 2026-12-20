@@ -2343,6 +2343,11 @@ export const inselaciuneFraudaRo: SubServicePageData = {
           h3: "Existența unei pagube",
           paragraphs: [
             "Paguba trebuie să fie efectivă și dovedită prin documente, nu doar afirmată de persoana vătămată.",
+            [
+              { text: "Dacă ai fost păgubit, descarcă " },
+              { text: "modelul de plângere penală pentru înșelăciune", to: "/blog/plangere-penala#model-inselaciune" },
+              { text: "." },
+            ],
           ],
         },
         {
@@ -3241,7 +3246,14 @@ export const fraudaInformaticaRo: SubServicePageData = {
         },
         {
           h3: "Extrase și tranzacții bancare",
-          paragraphs: ["Extrasele de cont pentru perioada relevantă și documentele privind transferurile contestate."],
+          paragraphs: [
+            "Extrasele de cont pentru perioada relevantă și documentele privind transferurile contestate.",
+            [
+              { text: "Pentru operațiuni bancare suspecte, consultă " },
+              { text: "modelul de plângere pentru fraudă bancară", to: "/blog/plangere-penala#model-frauda-bancara" },
+              { text: "." },
+            ],
+          ],
         },
         {
           h3: "Mesaje, emailuri și conturi relevante",
@@ -8023,6 +8035,11 @@ export const accidentRutierCuVictimeRo: SubServicePageData = {
           paragraphs: [
             "Încadrarea juridică se poate schimba în funcție de concluziile medico-legale privind numărul de zile de îngrijiri medicale sau cauza decesului.",
             "Aceste concluzii pot fi analizate critic și, dacă este cazul, contestate.",
+            [
+              { text: "Vezi " },
+              { text: "modelul pentru vătămare corporală din culpă", to: "/blog/plangere-penala#model-vatamare-culpa" },
+              { text: "." },
+            ],
           ],
         },
         {
@@ -8668,6 +8685,11 @@ export const loviriVatamareCorporalaRo: SubServicePageData = {
       paragraphs: [
         "Verific cum a început conflictul, cine a exercitat primul act de violență, declarațiile martorilor, imaginile video, mesajele existente și documentele medico-legale.",
         "Un punct important este dacă fapta descrisă de persoana vătămată corespunde probelor și dacă încadrarea juridică este corectă.",
+        [
+          { text: "Verifică " },
+          { text: "termenul pentru plângerea prealabilă", to: "/blog/plangere-prealabila#termen" },
+          { text: " înainte să aștepți alte documente." },
+        ],
         "Lovirea sau alte violențe și vătămarea corporală sunt reglementate distinct de Codul penal, iar gravitatea leziunilor și consecințele acestora pot schimba încadrarea juridică.",
         [
           { text: "Pentru celelalte acuzații din aceeași categorie, vezi și pagina despre " },
@@ -8822,6 +8844,11 @@ export const violentaDomesticaRo: SubServicePageData = {
         "Nu trata ordinul de protecție ca pe un simplu document din dosarul penal.",
         "Spune-mi exact ce obligații și interdicții conține și când ți-a fost comunicat. Dacă există restricții privind apropierea sau contactarea unei persoane, acestea trebuie respectate cât timp produc efecte.",
         "Legea nr. 217/2003 și legislația privind ordinul de protecție au fost modificate inclusiv în ultimii ani, motiv pentru care situația trebuie verificată după actul concret primit.",
+        [
+          { text: "Află " },
+          { text: "ce efect are retragerea plângerii în caz de violență în familie", to: "/blog/plangere-prealabila#familie" },
+          { text: "." },
+        ],
       ],
     },
     {
@@ -8962,6 +8989,11 @@ export const lipsireDeLibertateAmenintareRo: SubServicePageData = {
       paragraphs: [
         "Într-un conflict pot exista expresii agresive sau afirmații spuse sub impulsul momentului.",
         "Întrebarea juridică este dacă fapta concretă întrunește elementele prevăzute de lege. De aceea este important să vedem conversația integrală, nu doar un screenshot sau o frază izolată.",
+        [
+          { text: "Vezi ce informații poți include într-o " },
+          { text: "plângere penală pentru amenințare", to: "/blog/plangere-penala#model-amenintare" },
+          { text: "." },
+        ],
       ],
     },
     {
@@ -9102,6 +9134,11 @@ export const santajHartuireRo: SubServicePageData = {
         "Faptul că două persoane au avut multe conversații sau că una dintre ele a insistat să comunice nu rezolvă singur problema juridică.",
         "Trebuie analizate frecvența, conținutul, reacțiile celeilalte persoane și contextul complet.",
         "Nu șterge mesajele care par nefavorabile. Uneori exact conversația completă explică sensul unei fraze prezentate separat în plângere.",
+        [
+          { text: "Poți folosi acest " },
+          { text: "model de plângere pentru hărțuire", to: "/blog/plangere-penala#model-hartuire" },
+          { text: " ca să descrii incidentele în ordine." },
+        ],
       ],
     },
     {

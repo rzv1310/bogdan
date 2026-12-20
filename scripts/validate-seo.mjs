@@ -5,6 +5,7 @@
  * canonical, hreflang reciprocity, JSON-LD validity and the Open Graph /
  * Twitter Card set. Any error fails the build.
  */
+import { existsSync } from "node:fs";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,6 +24,8 @@ const RO_ONLY = new Set([
   "/cearta-loc-parcare-dosar-penal",
   "/protest-bucuresti-amenda-sau-dosar-penal",
   "/delapidare-universitatea-bucuresti-arestare",
+  "/blog/plangere-penala",
+  "/blog/plangere-prealabila",
   "/harta-site",
   "/servicii/urmarire-penala",
   "/servicii/masuri-preventive",
@@ -91,6 +94,11 @@ for (const file of await readdir(path.join(root, "src/pages/blog"))) {
   ARTICLE_ROUTES.push(match[1]);
 }
 const RESOURCE_ROUTES = new Set([RESOURCE_INDEX, RESOURCE_APP, ...ARTICLE_ROUTES]);
+/** Articles with downloadable models: their graph also carries the ItemList of documents. */
+const DOCUMENT_ARTICLES = new Map([
+  ["/blog/plangere-penala", 14],
+  ["/blog/plangere-prealabila", 2],
+]);
 
 /** Every English page publishes only the src/lib/schema-en.ts graph. */
 const isEnglishRoute = (route) => route === "/en" || route.startsWith("/en/");
@@ -362,6 +370,38 @@ function validateServiceGraph(route, html) {
  */
 const resourceApplications = new Map();
 
+/**
+ * The two complaint articles: the headline is the visible H1, the ItemList
+ * names each downloadable model once, every listed file exists in the build
+ * and every download link on the page points to a listed file.
+ */
+function validateDocumentArticle(route, html, graph) {
+  const [, , article, list] = graph;
+  const h1 = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => decode(m[1].replace(/<[^>]+>/g, "")));
+  if (h1.length !== 1) err(route, `expected exactly one <h1>, found ${h1.length}`);
+  else if (h1[0] !== article.headline) err(route, "BlogPosting headline differs from the visible H1");
+  const items = list.itemListElement ?? [];
+  if (items.length !== DOCUMENT_ARTICLES.get(route) || list.numberOfItems !== items.length)
+    err(route, `document ItemList must have ${DOCUMENT_ARTICLES.get(route)} entries (found ${items.length})`);
+  const listed = new Set();
+  items.forEach((entry, index) => {
+    if (entry.position !== index + 1) err(route, `document ${index + 1} has wrong position`);
+    const encodings = entry.item?.encoding ?? [];
+    if (entry.item?.["@type"] !== "DigitalDocument" || encodings.length !== 2) err(route, `document ${index + 1} is not a DigitalDocument with two encodings`);
+    for (const { contentUrl } of encodings) {
+      const file = String(contentUrl).replace(SITE_ORIGIN, "");
+      if (listed.has(file)) err(route, `document file listed twice: ${file}`);
+      listed.add(file);
+      if (!existsSync(path.join(distDir, file))) err(route, `document file is missing from the build: ${file}`);
+    }
+  });
+  const linked = new Set([...html.matchAll(/href="(\/documente\/plangeri\/[^"]+)"/g)].map((m) => m[1]));
+  for (const file of linked) if (!listed.has(file)) err(route, `download link is not in the document ItemList: ${file}`);
+  for (const file of listed) if (!linked.has(file)) err(route, `listed document has no download link on the page: ${file}`);
+  if (/<!--\s*(CUPRINS|FORMULAR|GENERATOR|CALCULATOR|FILE)/.test(html) || /\{#[a-z-]+\}/.test(html))
+    err(route, "an unexpanded content marker is visible in the HTML");
+}
+
 function validateResourceGraph(route, html) {
   if (!RESOURCE_ROUTES.has(route)) return;
   const scripts = [
@@ -392,7 +432,9 @@ function validateResourceGraph(route, html) {
       ? [["CollectionPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["ItemList", `${url}#lista-resurse`], blog, app]
       : route === RESOURCE_APP
         ? [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], app]
-        : [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["BlogPosting", `${url}#article`], blog];
+        : DOCUMENT_ARTICLES.has(route)
+          ? [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["BlogPosting", `${url}#article`], ["ItemList", `${url}#modele`], blog]
+          : [["WebPage", `${url}#webpage`], ["BreadcrumbList", `${url}#breadcrumb`], ["BlogPosting", `${url}#article`], blog];
   const expected = [
     ...pageNodes,
     ["WebSite", `${SITE_ORIGIN}/#website`],
@@ -407,6 +449,7 @@ function validateResourceGraph(route, html) {
   }
   if (graph[0].url !== url) err(route, `resource page url is ${graph[0].url}, expected ${url}`);
   if (/"(aggregateRating|review)"\s*:/.test(scripts[0][2])) err(route, "resource JSON-LD must not carry ratings or reviews");
+  if (DOCUMENT_ARTICLES.has(route)) validateDocumentArticle(route, html, graph);
   if (route === RESOURCE_INDEX || route === RESOURCE_APP) {
     resourceApplications.set(route, graph[route === RESOURCE_INDEX ? 4 : 2]);
   }

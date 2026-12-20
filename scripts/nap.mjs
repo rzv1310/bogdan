@@ -31,6 +31,8 @@ const SUPPLIED_ROUTES = new Set([
   "/cearta-loc-parcare-dosar-penal",
   "/protest-bucuresti-amenda-sau-dosar-penal",
   "/delapidare-universitatea-bucuresti-arestare",
+  "/blog/plangere-penala",
+  "/blog/plangere-prealabila",
   // src/lib/schema-pagini-informative.ts
   "/harta-site",
   "/termeni-si-conditii",

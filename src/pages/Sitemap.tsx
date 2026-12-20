@@ -17,6 +17,8 @@ const resourcePages = [
   { url: "/cearta-loc-parcare-dosar-penal", title: "Ceartă pentru un loc de parcare" },
   { url: "/protest-bucuresti-amenda-sau-dosar-penal", title: "Protest București: amendă sau dosar penal" },
   { url: "/delapidare-universitatea-bucuresti-arestare", title: "Delapidare la Universitatea din București" },
+  { url: "/blog/plangere-penala", title: "Plângere penală - Model Word și PDF" },
+  { url: "/blog/plangere-prealabila", title: "Plângerea prealabilă - Termen și retragere" },
 ];
 
 const services = [

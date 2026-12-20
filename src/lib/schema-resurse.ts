@@ -1,5 +1,6 @@
-// Domeniu de aplicare: doar cele șase rute românești de mai jos.
+// Domeniu de aplicare: /blog, calculatorul și articolele românești de mai jos.
 import { schemaBusinessIdentity } from "./schemas/businessIdentity";
+import plangeriMeta from "./schemas/plangeri-meta.json";
 type Entity = Record<string, unknown>;
 const shared: Entity[] = [
   {
@@ -729,6 +730,126 @@ const pages: Record<string, Entity[]> = {
     }
   ]
 };
+
+/**
+ * /blog/plangere-penala și /blog/plangere-prealabila: graful se construiește
+ * din src/lib/schemas/plangeri-meta.json (generat de scripts/build-plangeri.mjs
+ * din textul articolelor), deci titlurile, documentele și sursele urmează pagina.
+ */
+const ORIGIN = "https://avocatpenalbucuresti.ro";
+const PLANGERI_PUBLISHED = "2026-12-20T00:00:00+02:00";
+const PLANGERI_SHORT: Record<string, string> = {
+  "/blog/plangere-penala": "Plângere penală",
+  "/blog/plangere-prealabila": "Plângere prealabilă",
+};
+const PLANGERI_LIST_NAMES: Record<string, string> = {
+  "/blog/plangere-penala": "Modele de plângeri penale în Word și PDF",
+  "/blog/plangere-prealabila": "Modele pentru plângerea prealabilă în Word și PDF",
+};
+const DOCX_MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
+type PlangeriMeta = {
+  path: string;
+  title: string;
+  description: string;
+  h1: string;
+  documents: { key: string; name: string }[];
+  sources: { name: string; url: string }[];
+};
+const blogStub: Entity = {
+  "@type": "Blog",
+  "@id": `${ORIGIN}/blog#blog`,
+  "url": `${ORIGIN}/blog`,
+  "name": "Resurse",
+  "publisher": { "@id": `${ORIGIN}/#legalservice` },
+  "isPartOf": { "@id": `${ORIGIN}/#website` },
+};
+function plangeriNodes(meta: PlangeriMeta): Entity[] {
+  const url = ORIGIN + meta.path;
+  return [
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      "name": meta.title,
+      "url": url,
+      "inLanguage": "ro-RO",
+      "description": meta.description,
+      "publisher": { "@id": `${ORIGIN}/#legalservice` },
+      "isPartOf": { "@id": `${ORIGIN}/#website` },
+      "breadcrumb": { "@id": `${url}#breadcrumb` },
+      "mainEntity": { "@id": `${url}#article` },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${url}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Acasă", "item": `${ORIGIN}/` },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${ORIGIN}/blog` },
+        { "@type": "ListItem", "position": 3, "name": PLANGERI_SHORT[meta.path], "item": url },
+      ],
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": `${url}#article`,
+      "url": url,
+      "headline": meta.h1,
+      "description": meta.description,
+      "inLanguage": "ro-RO",
+      "datePublished": PLANGERI_PUBLISHED,
+      "dateModified": PLANGERI_PUBLISHED,
+      "mainEntityOfPage": { "@id": `${url}#webpage` },
+      "author": { "@id": `${ORIGIN}/despre-mine#person` },
+      "publisher": { "@id": `${ORIGIN}/#legalservice` },
+      "image": `${ORIGIN}/lovable-uploads/49019fba-928b-46d2-b2b3-fedace8aacf9.png`,
+      "isPartOf": { "@id": `${ORIGIN}/blog#blog` },
+      "citation": meta.sources.map(({ name, url: source }) => ({ "@type": "CreativeWork", "name": name, "url": source })),
+      "mentions": { "@id": `${url}#modele` },
+    },
+    {
+      "@type": "ItemList",
+      "@id": `${url}#modele`,
+      "name": PLANGERI_LIST_NAMES[meta.path],
+      "numberOfItems": meta.documents.length,
+      "itemListElement": meta.documents.map(({ key, name }, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "item": {
+          "@type": "DigitalDocument",
+          "@id": `${url}#document-${key}`,
+          "name": name,
+          "inLanguage": "ro-RO",
+          "isAccessibleForFree": true,
+          "encoding": [
+            { "@type": "MediaObject", "contentUrl": `${ORIGIN}/documente/plangeri/${key}.docx`, "encodingFormat": DOCX_MIME },
+            { "@type": "MediaObject", "contentUrl": `${ORIGIN}/documente/plangeri/${key}.pdf`, "encodingFormat": "application/pdf" },
+          ],
+        },
+      })),
+    },
+    blogStub,
+  ];
+}
+const plangeri = Object.values(plangeriMeta as Record<string, PlangeriMeta>);
+for (const meta of plangeri) pages[meta.path] = plangeriNodes(meta);
+
+// The /blog hub lists the new articles too (ItemList + Blog.blogPost).
+{
+  const hub = pages["/blog"];
+  const list = hub[2] as { numberOfItems: number; itemListElement: Entity[] };
+  const blog = hub[3] as { blogPost: Entity[] };
+  for (const meta of plangeri) {
+    const url = ORIGIN + meta.path;
+    list.itemListElement.push({ "@type": "ListItem", "position": list.itemListElement.length + 1, "item": { "@id": `${url}#article` } });
+    blog.blogPost.push({
+      "@type": "BlogPosting",
+      "@id": `${url}#article`,
+      "url": url,
+      "headline": meta.h1,
+      "author": { "@id": `${ORIGIN}/despre-mine#person` },
+      "publisher": { "@id": `${ORIGIN}/#legalservice` },
+    });
+  }
+  list.numberOfItems = list.itemListElement.length;
+}
 
 /** Rutele acoperite de acest modul, în ordinea din sursă. */
 export const resourcePaths = Object.keys(pages);

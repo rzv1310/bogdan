@@ -22,6 +22,10 @@ export interface CollectedHead {
   alternates?: { ro?: string; en?: string; xDefault?: string };
   locale?: string;
   robotsDirectives?: string;
+  ogType?: string;
+  ogImageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
   schemas: object[];
 }
 
@@ -33,6 +37,10 @@ export interface CollectHeadInput {
   alternates?: { ro?: string; en?: string; xDefault?: string };
   locale?: string;
   robotsDirectives?: string;
+  ogType?: string;
+  ogImageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
   schemas?: object[];
 }
 
@@ -65,6 +73,9 @@ export function collectHead(input: CollectHeadInput): void {
   if (current.locale === undefined && input.locale) current.locale = input.locale;
   if (current.robotsDirectives === undefined && input.robotsDirectives) {
     current.robotsDirectives = input.robotsDirectives;
+  }
+  for (const key of ["ogType", "ogImageAlt", "publishedTime", "modifiedTime"] as const) {
+    if (current[key] === undefined && input[key]) current[key] = input[key];
   }
   if (input.schemas?.length) current.schemas.push(...input.schemas);
 }

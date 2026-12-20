@@ -5,6 +5,7 @@ import Footer from "./Footer";
 import WhatsAppButton from "./WhatsAppButton";
 import MobileConversionBar from "./MobileConversionBar";
 import { useSyncLangWithPath } from "@/context/language";
+import { isPlangeriPath } from "@/lib/plangeri/paths";
 
 export default function Layout() {
   const location = useLocation();
@@ -41,17 +42,27 @@ export default function Layout() {
   const isServicePage = path.startsWith("/servicii") || path.startsWith("/en/services");
   const isHomepage = path === "/" || path === "/en";
   const lang = path.startsWith("/en") ? "en" : "ro";
+  // The complaint articles bring their own mobile bar (call + download model).
+  const hasOwnMobileBar = isPlangeriPath(path);
 
   return (
     <div
-      className={`min-h-screen bg-background text-foreground${isServicePage ? " pb-16 md:pb-0" : ""}`}
+      className={`min-h-screen bg-background text-foreground${isServicePage || hasOwnMobileBar ? " pb-16 md:pb-0" : ""}`}
     >
       <Header />
       <main className={isHomepage ? undefined : "pt-16"}>
         <Outlet />
       </main>
       <Footer />
-      {isServicePage ? <MobileConversionBar lang={lang} /> : <WhatsAppButton />}
+      {isServicePage ? (
+        <MobileConversionBar lang={lang} />
+      ) : hasOwnMobileBar ? (
+        <div className="hidden md:block">
+          <WhatsAppButton />
+        </div>
+      ) : (
+        <WhatsAppButton />
+      )}
     </div>
   );
 }
