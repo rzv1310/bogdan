@@ -265,6 +265,19 @@ describe("butoanele din zona de sus: /blog/plangere-prealabila", () => {
     expect(target!.className).toContain("bg-[#faf0e6]");
     for (const paragraph of paragraphs.filter((item) => item !== target)) expect(paragraph.className).not.toContain("bg-[#faf0e6]");
   });
+
+  it("reads the five notes above the calculator at 14 px", () => {
+    const { container } = renderArticle("/blog/plangere-prealabila");
+    const section = container.querySelector('[data-plangeri-section="calculator"]')!;
+    const list = section.querySelector("ul");
+    expect(list).not.toBeNull();
+    expect(list!.children).toHaveLength(5);
+    expect(list!.className).toContain("text-sm");
+    expect(list!.className).toContain("leading-relaxed");
+    for (const other of container.querySelectorAll("ul")) {
+      if (other !== list) expect(other.className).not.toContain("text-sm");
+    }
+  });
 });
 
 describe("numărul de modele", () => {

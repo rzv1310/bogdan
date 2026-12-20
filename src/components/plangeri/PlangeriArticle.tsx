@@ -256,8 +256,13 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, he
     case "ul":
     case "ol": {
       const List = block.type;
+      // The five notes above the term calculator read at 14 px, like the note below it.
+      const compact =
+        article.path === "/blog/plangere-prealabila" &&
+        sectionTitle === "Calculator termen plângere prealabilă" &&
+        block.type === "ul";
       return (
-        <List className={`${block.type === "ul" ? "list-disc" : "list-decimal"} space-y-2 pl-5 leading-relaxed`}>
+        <List className={`${block.type === "ul" ? "list-disc" : "list-decimal"} space-y-2 pl-5 leading-relaxed${compact ? " text-sm" : ""}`}>
           {block.items.map((item, index) => (
             <li key={index}>
               <InlineText nodes={item} group={group} />
