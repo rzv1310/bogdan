@@ -1,28 +1,22 @@
-# Mutarea textului despre avocat sub fotografie, pe mobil
+# Ascunderea textului despre avocat de sub titlu, doar pe mobil
 
 ## Schimbarea vizibilă
 
-Pe ambele pagini, `/blog/plangere-penala` și `/blog/plangere-prealabila`, doar pe ecranele mobile, zona de sus va avea această ordine:
+Pe ambele pagini, `/blog/plangere-penala` și `/blog/plangere-prealabila`, textul despre avocat aflat imediat sub titlu nu va mai fi afișat pe ecranele mobile.
 
-1. Titlul articolului.
-2. Fotografia dreptunghiulară a avocatului.
-3. Textul despre avocat, imediat sub fotografie.
-4. Introducerea, butoanele și blocul de contact.
+Nu se mută textul sub fotografie și nu se schimbă poziția fotografiei, introducerea, butoanele sau blocul de contact. Conținutul textului rămâne neschimbat.
 
-Textul rămâne exact cel existent pe fiecare pagină, inclusiv ordinea informațiilor despre experiență și Baroul București. „Avocat Bogdan Lamatic” rămâne link către `/despre-mine`, iar fotografia rămâne link către homepage.
-
-Pe desktop și tablete, de la pragul actual `md`, poziția și aspectul rămân neschimbate: textul despre avocat stă sub titlu, în coloana din stânga, iar fotografia în dreapta.
+Pe desktop și tablete, de la pragul actual `md`, textul rămâne vizibil exact unde este acum. Linkul „Avocat Bogdan Lamatic” către `/despre-mine` și linkul fotografiei către homepage rămân funcționale în varianta în care sunt afișate.
 
 ## Modificări tehnice
 
-- În `src/components/plangeri/PlangeriArticle.tsx`, titlul, fotografia, textul despre avocat și introducerea devin elemente de grid poziționate responsive, fără duplicarea textului sau a linkurilor.
-- Pe mobil se folosește ordinea vizuală și DOM cerută; pe desktop, aceleași elemente sunt așezate în cele două coloane existente.
-- Nu se modifică fișierele Markdown, metadatele, schema JSON-LD, butoanele, calculatorul sau formularul.
-- Se păstrează spațierea interioară existentă, dimensiunea și centrarea fotografiei, focusul vizibil și stilurile actuale ale textului.
+- În `src/components/plangeri/PlangeriArticle.tsx`, paragraful existent cu autorul primește clase responsive care îl ascund sub pragul `md` și îl afișează de la `md` în sus.
+- Textul este randat o singură dată; nu se adaugă o copie separată pentru mobil sau desktop.
+- Nu se modifică fișierele Markdown, metadatele, schema JSON-LD, fotografia, butoanele, calculatorul sau formularul.
 
 ## Verificare
 
-- Se adaugă în `src/components/plangeri/PlangeriArticle.test.tsx` verificări pentru ambele articole: textul despre avocat apare o singură dată, numele are link către `/despre-mine`, iar fotografia păstrează linkul către `/`.
+- Se adaugă în `src/components/plangeri/PlangeriArticle.test.tsx` o verificare pentru ambele articole: paragraful autorului există o singură dată, are clasele responsive cerute și păstrează linkul numelui către `/despre-mine`.
 - Se rulează testele proiectului cu `bunx vitest run` și se verifică rezultatul compilării.
-- În browser, pe mobil la 390 px, se controlează ordinea titlu - fotografie - text autor - introducere pe ambele pagini, funcționarea celor două linkuri și absența derulării orizontale.
-- La 1280 px se verifică faptul că aranjarea de desktop rămâne ca înainte.
+- În browser, pe mobil la 390 px, se verifică pe ambele pagini că textul nu este vizibil sub titlu și că restul zonei de sus rămâne neschimbat.
+- La 1280 px se verifică că textul și linkul către `/despre-mine` sunt vizibile și funcționale, iar aranjarea de desktop rămâne ca înainte.
