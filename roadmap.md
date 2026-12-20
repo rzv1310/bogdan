@@ -5,6 +5,7 @@
 
 # Current request
 
+- [x] Add the standard lawyer photo, bio and Google review block immediately after Despre autor on both complaint articles, preserving nofollow on every external link; verify mobile, desktop, tests and build.
 - [x] Remove the visible publication date from both complaint article heroes, remove the secondary models link from the first hero and make its three primary actions full width on mobile; verify desktop, downloads, form, metadata, tests and build.
 - [x] Apply the approved refinements to the two complaint articles: external nofollow, verbal and numeric wording, page keywords, beige actions and highlights, smooth same-page anchors; regenerate and verify the form, tests, build and browsers.
 - [x] Add a calm, case-specific CTA to all ten representative cases, alternating phone, WhatsApp and contact form, and verify desktop, mobile, tests and build.
@@ -22,3 +23,4 @@
 - [x] Verify on avocatpenalbucuresti.ro both URLs (200, canonical, index), /blog, /harta-site, sitemap.xml, homepage link, current generator fixes and all 32 downloads (status, SHA256, MIME, noindex). Rich Results Test and Schema.org Validator remained blocked by CAPTCHA.
 - [ ] After this refinement commit reaches Netlify: verify the new nofollow attributes, page keywords, beige styling, smooth anchors and regenerated form on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
 - [ ] After the hero refinement commit reaches Netlify: verify both heroes, the three mobile actions and preserved publication metadata on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
+- [ ] After the author bio commit reaches Netlify: verify both author blocks, photos, review rows and Google Maps nofollow attributes on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.

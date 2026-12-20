@@ -15,12 +15,17 @@ export default function LawyerBioBlock({
   path,
   lang,
   className = "mt-6",
+  externalRel = "noopener",
+  headingTag = "h2",
 }: {
   path: string;
   lang: "ro" | "en";
   className?: string;
+  externalRel?: string;
+  headingTag?: "h2" | "h3" | "h4";
 }) {
   const isEn = lang === "en";
+  const Heading = headingTag;
   const headshotSrc = pickHeadshot(path);
 
   return (
@@ -35,11 +40,11 @@ export default function LawyerBioBlock({
         className="h-[72px] w-[72px] rounded-full object-cover border border-accent"
       />
       <div className="text-sm leading-relaxed">
-        <h2 className="block text-base font-semibold text-foreground m-0">
-          <a href="https://maps.app.goo.gl/AgVtSv4ev4ms3zvs5" target="_blank" rel="noopener" className="hover:underline">
+        <Heading className="block text-base font-semibold text-foreground m-0">
+          <a href="https://maps.app.goo.gl/AgVtSv4ev4ms3zvs5" target="_blank" rel={externalRel} className="hover:underline">
             {isEn ? "Lawyer Bogdan Lamatic" : "Avocat Bogdan Lamatic - Drept Penal Bucuresti"}
           </a>
-        </h2>
+        </Heading>
         <span className="block text-foreground">
           {isEn ? "Bucharest Bar · 19+ years of experience" : "Baroul București · 19+ ani experiență"}
         </span>

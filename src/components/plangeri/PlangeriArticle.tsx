@@ -2,6 +2,8 @@ import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, u
 import { Link } from "react-router-dom";
 import { Download, FileText, PenLine, Phone } from "lucide-react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
+import LawyerBioBlock from "@/components/services/LawyerBioBlock";
+import GoogleReviewStars from "@/components/services/GoogleReviewStars";
 import {
   SHORT_TITLES,
   docKeyOf,
@@ -215,9 +217,17 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, fu
       return isActionGroup(block.text) ? (
         <ActionGroup nodes={block.text} group={group} fullWidthOnMobile={fullWidthActionsOnMobile} />
       ) : (
-        <p className="leading-relaxed">
-          <InlineText nodes={block.text} group={group} />
-        </p>
+        <>
+          <p className="leading-relaxed">
+            <InlineText nodes={block.text} group={group} />
+          </p>
+          {lastHeading === "Despre autor" && (
+            <div>
+              <LawyerBioBlock path={article.path} lang="ro" externalRel="noopener noreferrer nofollow" headingTag="h4" />
+              <GoogleReviewStars lang="ro" className="mt-3" />
+            </div>
+          )}
+        </>
       );
     case "ul":
     case "ol": {
