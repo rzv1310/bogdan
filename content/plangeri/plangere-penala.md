@@ -110,7 +110,7 @@ Fă un tabel cu data, ora, locul și descrierea fiecărui incident. Pentru apelu
 
 ### Model de plângere penală pentru lovire sau alte violențe {#model-lovire}
 
-Descrie fiecare act de violență, cine era de față și dacă agresorul este membru de familie. Solicită îngrijiri medicale dacă ai nevoie. Poți anunța fapta înainte să primești toate actele medicale. Vezi [regulile speciale pentru violența în familie](/blog/plangere-prealabila#familie).
+Descrie fiecare act de violență, cine era de față și dacă agresorul este membru de familie. Solicită îngrijiri medicale dacă ai nevoie. Poți anunța fapta înainte să primești toate actele medicale. Vezi [regulile speciale pentru violența în familie](/blog/plangere-prealabila).
 
 <!-- FILE:lovire -->
 
@@ -128,7 +128,7 @@ Identifică documentul și arată exact ce contești. Poate fi o semnătură, o 
 
 ### Model de plângere penală pentru abandon de familie {#model-abandon-familie}
 
-Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Explică ce știi despre motivele neplății. [Vezi cum se analizează termenul](/blog/plangere-prealabila#abandon).
+Pentru neplata pensiei de întreținere, anexează actul care stabilește obligația și o situație lunară a plăților, inclusiv cele parțiale. Explică ce știi despre motivele neplății. [Vezi cum se analizează termenul](/blog/plangere-prealabila).
 
 <!-- FILE:abandon-familie -->
 
@@ -260,7 +260,7 @@ Păstrează plicul sau mesajul prin care ai primit actul. În principiu, ai **20
 
 Dacă ai recuperat banii sau ai ajuns la o înțelegere cu persoana reclamată, verifică mai întâi regimul infracțiunii. Restituirea banilor, împăcarea și retragerea plângerii au efecte diferite. Pentru unele fapte, chiar și o declarație semnată de retragere poate lăsa dosarul să continue.
 
-[Citește când produce efecte retragerea plângerii prealabile](/blog/plangere-prealabila#retragere).
+[Citește când produce efecte retragerea plângerii prealabile](/blog/plangere-prealabila).
 
 ## 7 greșeli de evitat când formulezi o plângere penală {#greseli}
 

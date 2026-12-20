@@ -340,13 +340,9 @@ export default function App() {
         Documentul nu a fost trimis. Completează rubricile rămase, verifică termenul, semnează și depune plângerea la autoritatea
         competentă.{" "}
         <a
-          href="/blog/plangere-penala#depunere-online"
+          href="/blog/plangere-penala"
           target="_blank"
           rel="noopener"
-          onClick={(event) => {
-            event.preventDefault();
-            tell({ type: "plg-goto", value: "depunere-online" });
-          }}
         >
           Vezi cum îl poți trimite electronic
         </a>

@@ -2345,7 +2345,7 @@ export const inselaciuneFraudaRo: SubServicePageData = {
             "Paguba trebuie să fie efectivă și dovedită prin documente, nu doar afirmată de persoana vătămată.",
             [
               { text: "Dacă ai fost păgubit, descarcă " },
-              { text: "modelul de plângere penală pentru înșelăciune", to: "/blog/plangere-penala#model-inselaciune" },
+              { text: "modelul de plângere penală pentru înșelăciune", to: "/blog/plangere-penala" },
               { text: "." },
             ],
           ],
@@ -3250,7 +3250,7 @@ export const fraudaInformaticaRo: SubServicePageData = {
             "Extrasele de cont pentru perioada relevantă și documentele privind transferurile contestate.",
             [
               { text: "Pentru operațiuni bancare suspecte, consultă " },
-              { text: "modelul de plângere pentru fraudă bancară", to: "/blog/plangere-penala#model-frauda-bancara" },
+              { text: "modelul de plângere pentru fraudă bancară", to: "/blog/plangere-penala" },
               { text: "." },
             ],
           ],
@@ -8037,7 +8037,7 @@ export const accidentRutierCuVictimeRo: SubServicePageData = {
             "Aceste concluzii pot fi analizate critic și, dacă este cazul, contestate.",
             [
               { text: "Vezi " },
-              { text: "modelul pentru vătămare corporală din culpă", to: "/blog/plangere-penala#model-vatamare-culpa" },
+              { text: "modelul pentru vătămare corporală din culpă", to: "/blog/plangere-penala" },
               { text: "." },
             ],
           ],
@@ -8687,7 +8687,7 @@ export const loviriVatamareCorporalaRo: SubServicePageData = {
         "Un punct important este dacă fapta descrisă de persoana vătămată corespunde probelor și dacă încadrarea juridică este corectă.",
         [
           { text: "Verifică " },
-          { text: "termenul pentru plângerea prealabilă", to: "/blog/plangere-prealabila#termen" },
+          { text: "termenul pentru plângerea prealabilă", to: "/blog/plangere-prealabila" },
           { text: " înainte să aștepți alte documente." },
         ],
         "Lovirea sau alte violențe și vătămarea corporală sunt reglementate distinct de Codul penal, iar gravitatea leziunilor și consecințele acestora pot schimba încadrarea juridică.",
@@ -8846,7 +8846,7 @@ export const violentaDomesticaRo: SubServicePageData = {
         "Legea nr. 217/2003 și legislația privind ordinul de protecție au fost modificate inclusiv în ultimii ani, motiv pentru care situația trebuie verificată după actul concret primit.",
         [
           { text: "Află " },
-          { text: "ce efect are retragerea plângerii în caz de violență în familie", to: "/blog/plangere-prealabila#familie" },
+          { text: "ce efect are retragerea plângerii în caz de violență în familie", to: "/blog/plangere-prealabila" },
           { text: "." },
         ],
       ],
@@ -8991,7 +8991,7 @@ export const lipsireDeLibertateAmenintareRo: SubServicePageData = {
         "Întrebarea juridică este dacă fapta concretă întrunește elementele prevăzute de lege. De aceea este important să vedem conversația integrală, nu doar un screenshot sau o frază izolată.",
         [
           { text: "Vezi ce informații poți include într-o " },
-          { text: "plângere penală pentru amenințare", to: "/blog/plangere-penala#model-amenintare" },
+          { text: "plângere penală pentru amenințare", to: "/blog/plangere-penala" },
           { text: "." },
         ],
       ],
@@ -9136,7 +9136,7 @@ export const santajHartuireRo: SubServicePageData = {
         "Nu șterge mesajele care par nefavorabile. Uneori exact conversația completă explică sensul unei fraze prezentate separat în plângere.",
         [
           { text: "Poți folosi acest " },
-          { text: "model de plângere pentru hărțuire", to: "/blog/plangere-penala#model-hartuire" },
+          { text: "model de plângere pentru hărțuire", to: "/blog/plangere-penala" },
           { text: " ca să descrii incidentele în ordine." },
         ],
       ],

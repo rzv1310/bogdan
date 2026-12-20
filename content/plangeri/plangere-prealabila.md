@@ -40,10 +40,10 @@ Caută în textul care descrie infracțiunea condiția privind plângerea persoa
 
 | Faptă | Cod penal | Ce merită verificat |
 |---|---|---|
-| [Amenințare](/blog/plangere-penala#model-amenintare) | Art. 206 alin. (2) | Conținutul și contextul amenințării, inclusiv dacă ți s-a cerut ceva în schimb. |
-| [Hărțuire](/blog/plangere-penala#model-hartuire) | Art. 208 alin. (3) | Frecvența, conținutul comunicărilor și starea de temere. |
+| [Amenințare](/blog/plangere-penala) | Art. 206 alin. (2) | Conținutul și contextul amenințării, inclusiv dacă ți s-a cerut ceva în schimb. |
+| [Hărțuire](/blog/plangere-penala) | Art. 208 alin. (3) | Frecvența, conținutul comunicărilor și starea de temere. |
 | [Lovire sau alte violențe](/servicii/loviri-vatamare-corporala) | Art. 193 alin. (3) și (4) | În cazurile de la alin. (2¹) acțiunea poate porni și din oficiu. Pentru familie se aplică art. 199. |
-| [Vătămare corporală din culpă](/blog/plangere-penala#model-vatamare-culpa) | Art. 196 alin. (6) | Încadrarea depinde de urmări și de împrejurările faptei. Există reguli speciale în familie. |
+| [Vătămare corporală din culpă](/blog/plangere-penala) | Art. 196 alin. (6) | Încadrarea depinde de urmări și de împrejurările faptei. Există reguli speciale în familie. |
 | Furt în situațiile speciale prevăzute de lege | Art. 231 alin. (1) | Relația dintre autor și persoana vătămată. |
 | Abuz de încredere | Art. 238 alin. (2) | Cu ce scop a fost încredințat bunul și ce a făcut ulterior persoana care l-a primit. |
 | Distrugere | Art. 253 alin. (6) | Condiția privește formele de la alin. (1) și (2). |
@@ -79,7 +79,7 @@ O poți adresa organului de cercetare penală sau procurorului. Pentru neplata p
 
 Aici apar 2 perioade distincte. Art. 378 alin. (1) lit. c) Cod penal privește neplata cu rea-credință timp de 3 luni. Separat, există termenul procedural pentru plângere. Înalta Curte a explicat prin Decizia nr. 2/2020 că momentul relevant depinde de când s-a cunoscut săvârșirea faptei. Nu adăuga automat 6 luni la prima scadență ratată.
 
-[Descarcă modelul pentru abandon de familie](/blog/plangere-penala#model-abandon-familie).
+[Descarcă modelul pentru abandon de familie](/blog/plangere-penala).
 
 ## Cum calculezi termenul de 3 luni? {#calcul}
 
@@ -105,7 +105,7 @@ Calculatorul arată reperul calendaristic de 3 luni. Verifică zilele nelucrăto
 
 ## Unde și cum depui plângerea prealabilă? {#depunere}
 
-Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea verbal, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. [Vezi pașii pentru depunerea online](/blog/plangere-penala#depunere-online).
+Adresează-te organului de cercetare penală sau procurorului. Poți formula plângerea verbal, cu consemnarea într-un proces-verbal, sau în scris, cu semnătură. Dacă alegi calea electronică, respectă cerințele privind semnătura electronică. [Vezi pașii pentru depunerea online](/blog/plangere-penala).
 
 Dacă ai depus plângerea în termen la un organ judiciar necompetent, art. 296 alin. (4) și (5) CPP îi păstrează valabilitatea și prevede trimiterea către organul competent. O sesizare trimisă unei firme, administratorului blocului sau unei platforme online nu beneficiază automat de această regulă.
 
@@ -133,7 +133,7 @@ Organul de cercetare penală trebuie să constate infracțiunea flagrantă chiar
 
 Organul de urmărire penală verifică termenul. Dacă apreciază că plângerea este tardivă, organul de cercetare penală înaintează procurorului actele și propunerea de clasare.
 
-Verifică data folosită pentru calcul, recipisa poștală și orice dovadă a primei sesizări. Dacă ai primit deja o soluție, [vezi termenele pentru contestarea clasării](/blog/plangere-penala#durata).
+Verifică data folosită pentru calcul, recipisa poștală și orice dovadă a primei sesizări. Dacă ai primit deja o soluție, [vezi termenele pentru contestarea clasării](/blog/plangere-penala).
 
 ## Când poți retrage plângerea prealabilă? {#retragere}
 
