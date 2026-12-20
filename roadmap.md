@@ -28,3 +28,6 @@
 - [ ] After the hero contact block commit reaches Netlify: verify on avocatpenalbucuresti.ro the initial state, Word, PDF, repeated clicks, reload, tel link and no duplicates on both pages. Waits on the deploy that starts after this turn ends.
 - [x] Hero actions on /blog/plangere-penala: one filled download button with a three-option list (Word, PDF, all 12 models) and an outline online-form button with its note; tests, browser checks at 360/390/768/1440 px and build.
 - [ ] After the hero actions commit reaches Netlify: verify on avocatpenalbucuresti.ro the download list (open/close, Word, PDF, #modele), the online button and note, the three links in the served HTML and the single contact block. Waits on the deploy that starts after this turn ends.
+- [x] Language switcher RO/EN in the header: beige active state, readable inactive state, accessible names starting with the visible text; axe (color-contrast, label-content-name-mismatch) clean at 1440 and 390 px on 7 pages.
+- [ ] After the language switcher commit reaches Netlify: rerun the same axe checks on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
+- [ ] Complaint-article event tracking (models list, downloads, online start, phone clicks): discussed, not implemented; waits on the user asking to resume it.

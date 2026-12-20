@@ -25,6 +25,7 @@ import { useMobileScrollTop } from "@/hooks/useMobileScrollTop";
 
 import { services, servicesEn } from "@/lib/services";
 import { mapPathToLang } from "@/lib/routeMap";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
   const { lang, setLang } = useLanguage();
@@ -105,53 +106,11 @@ export default function Header() {
           <NavLink to={mapPathToLang("/contact", lang)} className={({ isActive }) => `px-3 py-2 rounded-md transition-colors ${isActive ? 'bg-primary/10 text-primary' : 'hover:bg-muted'}`}>{t.nav.contact}</NavLink>
 
           {/* Language selector (desktop) */}
-          <div className="ml-3 pl-3 border-l flex items-center gap-1">
-            <Button
-              size="sm"
-              variant="ghost"
-              className={lang === "ro" ? "bg-muted text-muted-foreground hover:bg-muted/80" : undefined}
-              aria-label="Schimbă limba în română"
-              aria-pressed={lang === "ro"}
-              onClick={() => switchLang("ro")}
-            >
-              RO
-            </Button>
-            <Button
-              size="sm"
-              variant="ghost"
-              className={lang === "en" ? "bg-muted text-muted-foreground hover:bg-muted/80" : undefined}
-              aria-label="Schimbă limba în engleză"
-              aria-pressed={lang === "en"}
-              onClick={() => switchLang("en")}
-            >
-              EN
-            </Button>
-          </div>
+          <LanguageSwitcher lang={lang} onSwitch={switchLang} className="ml-3 pl-3 border-l flex items-center gap-1" />
         </div>
 
         {/* Mobile language buttons on the right + hamburger centered */}
-        <div className="md:hidden absolute right-4 top-1/2 -translate-y-1/2 flex items-center gap-1">
-          <Button
-            size="sm"
-            variant="ghost"
-            className={lang === "ro" ? "bg-muted text-muted-foreground hover:bg-muted/80" : undefined}
-            aria-label="Schimbă limba în română"
-            aria-pressed={lang === "ro"}
-            onClick={() => switchLang("ro")}
-          >
-            RO
-          </Button>
-          <Button
-            size="sm"
-            variant="ghost"
-            className={lang === "en" ? "bg-muted text-muted-foreground hover:bg-muted/80" : undefined}
-            aria-label="Schimbă limba în engleză"
-            aria-pressed={lang === "en"}
-            onClick={() => switchLang("en")}
-          >
-            EN
-          </Button>
-        </div>
+        <LanguageSwitcher lang={lang} onSwitch={switchLang} className="md:hidden absolute right-4 top-1/2 -translate-y-1/2 flex items-center gap-1" />
         <Drawer>
           <DrawerTrigger asChild>
             <button
