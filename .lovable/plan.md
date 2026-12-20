@@ -1,35 +1,42 @@
-# Urmărirea folosirii modelelor și a completării online
+# Selectorul de limbă RO/EN: contrast și nume accesibil
 
-## Domeniu
-Adaug măsurarea celor 3 acțiuni pe articolele `/blog/plangere-penala` și `/blog/plangere-prealabila`, fără modificări de aspect, texte, descărcări sau comportament al formularului.
+## Ce am constatat
+- Selectorul există o singură dată în cod, în antetul comun al site-ului, cu două afișări: una pentru desktop și una pentru mobil. Ambele sunt butoane, nu linkuri.
+- Limba activă folosește acum text gri pe fundal gri deschis; aceasta este combinația cu contrast insuficient.
+- Numele accesibile actuale sunt „Schimbă limba în română” și „Schimbă limba în engleză”, aceleași pe paginile românești și englezești, și nu încep cu textul vizibil RO/EN.
 
-Lista cu Word/PDF există în zona de sus a paginii plângerii penale. Descărcările sunt disponibile în ambele articole. Formularul pornește prin „Începe completarea” sau direct prin „Completează online” lângă un model; legătura din zona de sus doar sare la secțiunea formularului.
+## Ce schimb
+1. **Limba activă** (RO pe paginile românești, EN pe cele englezești): fundal `#F5E6D3`, text `#3D2B1F`, grosime 600.
+2. **Limba inactivă**: fundalul actual, textul în culoarea principală închisă a site-ului, grosime 400.
+3. **La trecerea cu mouse-ul**: tranziție de 150 ms; limba inactivă primește un fundal gri foarte deschis, cea activă rămâne bej, cu o nuanță puțin mai închisă, astfel încât diferența dintre ele se păstrează.
+4. **Nume accesibile**:
+   - pe paginile românești: „RO - Limba română” și „EN - Limba engleză”;
+   - pe paginile englezești: „RO - Romanian” și „EN - English”.
+5. Fiind butoane, păstrez `aria-pressed="true"` pe limba activă și `aria-pressed="false"` pe cea inactivă. Nu adaug `aria-current`.
+6. Dimensiunile, poziția, spațierea, fontul, colțurile rotunjite, indicatorul de focus și navigarea cu tastatura rămân cele actuale.
 
-## Ce se numără
-1. **Deschiderea listei de modele:** câte un eveniment la fiecare deschidere, cu mouse-ul sau tastatura. Închiderea, pierderea focusului și selectarea unei opțiuni nu se numără ca deschideri.
-2. **Solicitarea descărcării:** câte un eveniment pentru fiecare apăsare pe o legătură Word/PDF din zona de sus ori din articol. Se disting formatul și zona paginii. Acesta măsoară apăsarea, nu confirmă salvarea fișierului pe dispozitiv. Salturile „Vezi toate cele 12 modele” și „Descarcă model” din bara mobilă nu sunt descărcări.
-3. **Începerea completării online:** un eveniment când formularul este pornit efectiv din pagina care îl găzduiește, fie prin „Începe completarea”, fie prin butonul unui model. Saltul către secțiune nu este o pornire. Schimbarea modelului după pornire nu adaugă încă o pornire; după reîncărcarea paginii se poate număra o nouă pornire.
+## O abatere de la textul cerinței
+Numele accesibile din cerință conțin linia lungă „–”. Regula site-ului o interzice peste tot, iar compilarea eșuează dacă o găsește în cod. Folosesc cratima normală, la fel ca în restul site-ului. Cerința axe este îndeplinită oricum, pentru că numele începe cu textul vizibil.
 
-## Confidențialitate și consimțământ
-- Trimit numai tipul acțiunii, articolul, formatul Word/PDF și zona sau modalitatea de pornire, după caz.
-- Nu trimit modelul/situația juridică aleasă, nume, CNP, răspunsuri, descrieri, documente completate sau alte date personale.
-- Formularul izolat rămâne fără urmărire, rețea ori stocare. Nu schimb mesajele trimise între formular și pagină și nu urmăresc exporturile documentelor completate din interiorul lui.
-- Respect opțiunea existentă de consimțământ pentru analiză și Global Privacy Control. Nu păstrez o coadă proprie și nu trimit retroactiv acțiuni făcute fără consimțământ.
-
-## Implementare tehnică
-- Folosesc exclusiv măsurarea integrată Lovable, prin `window.__lovableEvents?.track?.(...)`, direct în punctele existente care execută acțiunile. Fără Google Analytics nou, chei, serviciu extern sau tabel.
-- Evenimente: `project.complaint_models_opened`, `project.complaint_file_download_clicked`, `project.complaint_online_started`.
-- Înregistrez cele 3 definiții în `.lovable/events.json`, cu proprietăți limitate și `additionalProperties: false`, apoi validez catalogul.
-- Adaug o singură declarație opțională a interfeței de măsurare în tipurile proiectului; verificarea sursei nu a găsit una existentă.
-- Deschiderea se urmărește în ambele ramuri existente, click și tastatură, numai la trecerea din închis în deschis.
-- Descărcările se urmăresc în handler-ele legăturilor, fără a dubla evenimentul în notificarea comună de după descărcare.
-- Pornirea se urmărește în pagina gazdă la prima activare, inclusiv calea cererii de la un model, cu protecție împotriva repetării efectelor React.
+## Ce rămâne neschimbat
+Schimbarea limbii, adresele și corespondența paginilor RO/EN, hreflang, canonical, JSON-LD, sitemap.xml, restul antetului și al meniului, conținutul paginilor și celelalte componente.
 
 ## Verificare
-- Teste pentru deschidere/închidere, tastatură, Word/PDF în ambele articole, salturi care nu se numără, pornire directă și pornire de la model, fără dublări.
-- Teste cu măsurarea absentă, consimțământ refuzat și Global Privacy Control: acțiunile rămân funcționale, fără evenimente.
-- Verificare în browser pe desktop și mobil, folosind un receptor de test local; verificarea locală nu dovedește colectarea pe site.
-- Validez tipurile, testele și catalogul. După publicare, confirm colectarea reală dintr-o vizită cu consimțământ pentru analiză. Nu modific datele istorice.
+- axe-core în Chromium prin Playwright, la 1440 px și 390 px, pe: `/`, `/en`, o pagină de servicii RO și perechea ei EN, `/blog/plangere-penala`, `/blog/plangere-prealabila`, `/contact`.
+- Confirm că selectorul nu mai produce `color-contrast` și `label-content-name-mismatch`.
+- Măsor contrastul în stările activ, inactiv, hover și focus, cu antetul în poziția inițială și după derulare. Antetul este semitransparent, deci verific și cazul în care sub el trece conținut închis la culoare.
+- Verific vizual fundalul bej pe limba activă și că apăsarea pe RO/EN duce la pagina pereche.
+- Testele existente și compilarea completă.
 
-## Indicatorul general al site-ului
-Indicatorul existent este numărul săptămânal de cereri prin formularul de contact. Aceste cereri sunt trimise prin codul de contact către Netlify Forms; cele 3 evenimente propuse măsoară folosirea instrumentelor, nu cereri de contact și nu clienți noi. Măsurarea separată a trimiterilor reușite poate fi adăugată ulterior, numai la cerere.
+## Publicare
+Site-ul avocatpenalbucuresti.ro se actualizează prin Netlify din codul salvat; de aici nu pot porni publicarea și nu pot confirma domeniul în aceeași sesiune. După ce modificarea apare pe domeniu, rulez aceleași verificări axe direct acolo.
+
+## În afara acestui plan
+Măsurarea evenimentelor pentru articolele despre plângeri, discutată anterior, nu este implementată încă și rămâne de reluat separat.
+
+## Detalii tehnice
+- Fișier: `src/components/layout/Header.tsx`, cele 4 butoane (2 desktop, 2 mobil). Extrag clasele și etichetele într-o singură definiție locală, ca desktopul și mobilul să nu poată diverge.
+- Clase pentru activ: `bg-[#F5E6D3] text-[#3D2B1F] font-semibold hover:bg-[#EEDCC4] hover:text-[#3D2B1F]`; inactiv: `font-normal text-foreground hover:bg-muted hover:text-foreground`; ambele cu `transition-colors duration-150`. Fără `opacity` pe element.
+- Contrast calculat: `#3D2B1F` pe `#F5E6D3` și pe `#EEDCC4` depășește 10:1.
+- Etichetele depind de `lang` din contextul existent; nu ating `translations.ts`, `routeMap.ts` sau `langPairs.mjs`.
+- Test mic pentru numele accesibile și `aria-pressed` în ambele limbi.
