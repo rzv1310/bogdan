@@ -59,3 +59,11 @@ export const HERO_ACTIONS = {
   } as Record<string, string>,
   onlineNote: "Gratuit · Fără cont · Direct în browser",
 };
+
+/** WhatsApp block at the end of "Cum depui o plângere penală online?" (text and address supplied by the owner). */
+export const WHATSAPP_CTA = {
+  title: "Vrei să mă ocup eu de plângerea ta penală?",
+  label: "Scrie-mi pe WhatsApp",
+  note: "Prima discuție și analiza preliminară a actelor sunt gratuite și confidențiale.",
+  href: "https://wa.me/40745506443?text=Bun%C4%83%20ziua%2C%20domnule%20avocat%21%20Am%20nevoie%20de%20ajutor%20pentru%20redactarea%20%C8%99i%20depunerea%20unei%20pl%C3%A2ngeri%20penale.",
+};

@@ -204,6 +204,8 @@ Poți trimite plângerea în formă electronică. Pentru a îndeplini condițiil
 
 O fotografie a semnăturii, un simplu e-mail sau confirmarea automată de la un formular de petiții nu îți garantează că ai formulat o plângere valabilă. Dacă termenul este apropiat și nu ai cum să semnezi electronic, mergi personal sau depune documentul semnat prin scrisoare recomandată.
 
+<!-- WHATSAPP -->
+
 ## În cât timp poți depune o plângere penală? {#termen}
 
 Nu există un termen general de 3 luni pentru orice infracțiune. Pentru faptele urmărite din oficiu contează, între altele, prescripția răspunderii penale. Durata ei depinde de infracțiune și de situația dosarului.

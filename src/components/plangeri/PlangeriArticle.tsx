@@ -18,6 +18,7 @@ import {
 import { HERO_CTA_AFTER_DOWNLOAD, requestGenerator } from "@/lib/plangeri/ui";
 import TemplateBlock from "./TemplateBlock";
 import HeroActions from "./HeroActions";
+import WhatsAppCta from "./WhatsAppCta";
 import PlangeriMobileBar from "./PlangeriMobileBar";
 
 const linkClass =
@@ -304,6 +305,7 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, he
       if (block.kind === "FILE" && block.key) return <FileActions modelKey={block.key} name={lastHeading} group={group} />;
       if (block.kind === "GENERATOR") return <>{slots.generator}</>;
       if (block.kind === "CALCULATOR") return <>{slots.calculator}</>;
+      if (block.kind === "WHATSAPP") return <WhatsAppCta />;
       return null;
   }
 }

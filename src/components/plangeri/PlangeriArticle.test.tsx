@@ -9,7 +9,7 @@ import { articles, documentsOf, h1Of, modele, sourcesOf, tocOf, PLANGERI_PATHS }
 import data from "@/lib/schemas/plangeri.json";
 import meta from "@/lib/schemas/plangeri-meta.json";
 import { resourcesGraph } from "@/lib/schema-resurse";
-import { HERO_CTA_AFTER_DOWNLOAD } from "@/lib/plangeri/ui";
+import { HERO_CTA_AFTER_DOWNLOAD, WHATSAPP_CTA } from "@/lib/plangeri/ui";
 import { buildAll, buildMeta } from "../../../scripts/build-plangeri.mjs";
 
 const FILES: Record<string, string> = {
@@ -89,7 +89,8 @@ describe.each(PLANGERI_PATHS)("%s", (route) => {
 
   it("adds nofollow while preserving safe new-tab behavior on every external link", () => {
     const { container } = renderArticle(route);
-    const external = [...container.querySelectorAll('a[href^="https://"]')];
+    // The WhatsApp button is the owner's one exception (see the WhatsApp block tests).
+    const external = [...container.querySelectorAll('a[href^="https://"]:not([href^="https://wa.me/"])')];
     expect(external.length).toBeGreaterThan(0);
     for (const link of external) {
       expect(link.getAttribute("target")).toBe("_blank");
@@ -239,5 +240,41 @@ describe("numărul de modele", () => {
     const counts = PLANGERI_PATHS.map((route) => documentsOf(articles[route]).length);
     expect(counts).toEqual([14, 2]);
     expect(counts.reduce((sum, count) => sum + count, 0) * 2).toBe(32);
+  });
+});
+
+describe("WhatsApp block", () => {
+  it("sits once at the end of the online filing section of /blog/plangere-penala, with the owner's exact link", () => {
+    const { container } = renderArticle("/blog/plangere-penala");
+    const blocks = container.querySelectorAll("[data-plangeri-whatsapp]");
+    expect(blocks).toHaveLength(1);
+    const block = blocks[0];
+    expect(block.closest("section")?.querySelector("h2")?.id).toBe("depunere-online");
+    expect(block.nextElementSibling).toBeNull();
+    expect(squash(block.previousElementSibling?.textContent ?? "")).toMatch(/prin scrisoare recomandată\.$/);
+    expect(block.querySelector("h1, h2, h3, h4")).toBeNull();
+    expect(squash(block.textContent ?? "")).toBe(`${WHATSAPP_CTA.title}${WHATSAPP_CTA.label}${WHATSAPP_CTA.note}`);
+
+    const links = block.querySelectorAll("a");
+    expect(links).toHaveLength(1);
+    const link = links[0];
+    expect(link.getAttribute("target")).toBe("_blank");
+    expect(link.getAttribute("rel")).toBe("noopener noreferrer");
+    const url = new URL(link.getAttribute("href")!);
+    expect(`${url.origin}${url.pathname}`).toBe("https://wa.me/40745506443");
+    expect([...url.searchParams.keys()]).toEqual(["text"]);
+    expect(url.searchParams.get("text")).toBe("Bună ziua, domnule avocat! Am nevoie de ajutor pentru redactarea și depunerea unei plângeri penale.");
+
+    const image = block.querySelector("img")!;
+    expect(image.getAttribute("width")).toBe("80");
+    expect(image.getAttribute("height")).toBe("80");
+    expect(image.getAttribute("loading")).toBe("lazy");
+    expect(image.getAttribute("decoding")).toBe("async");
+  });
+
+  it("is absent from /blog/plangere-prealabila", () => {
+    const { container } = renderArticle("/blog/plangere-prealabila");
+    expect(container.querySelector("[data-plangeri-whatsapp]")).toBeNull();
+    expect(container.querySelector('a[href^="https://wa.me/"]')).toBeNull();
   });
 });
