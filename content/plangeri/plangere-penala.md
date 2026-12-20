@@ -308,7 +308,7 @@ Da, dacă fapta ți-a produs un prejudiciu moral. Explică efectele concrete, su
 
 Pentru o primă discuție, nu este nevoie să ai deja toate documentele. Spune-mi când ai aflat de faptă, ce s-a întâmplat și ce dovadă s-ar putea pierde dacă așteptăm.
 
-Pot să analizez documentele, să redactez plângerea, să formulez cereri de administrare a probelor și să te asist la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
+În calitate de [avocat penal în București](/), pot să analizez documentele, să redactez plângerea, să formulez cereri de administrare a probelor și să te asist la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
 
 [Sună-mă la 0745 506 443](tel:+40745506443) · [Date de contact](/contact)
 
