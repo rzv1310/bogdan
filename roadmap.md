@@ -24,3 +24,5 @@
 - [ ] After this refinement commit reaches Netlify: verify the new nofollow attributes, page keywords, beige styling, smooth anchors and regenerated form on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
 - [ ] After the hero refinement commit reaches Netlify: verify both heroes, the three mobile actions and preserved publication metadata on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
 - [ ] After the author bio commit reaches Netlify: verify both author blocks, photos, review rows and Google Maps nofollow attributes on avocatpenalbucuresti.ro. Waits on the deploy that starts after this turn ends.
+- [x] Hero contact block on both complaint articles: one block with two states (article text, then the owner's follow-up after a hero Word/PDF download), no duplicate message; unit tests and browser checks at 360/390/768/1440 px pass.
+- [ ] After the hero contact block commit reaches Netlify: verify on avocatpenalbucuresti.ro the initial state, Word, PDF, repeated clicks, reload, tel link and no duplicates on both pages. Waits on the deploy that starts after this turn ends.

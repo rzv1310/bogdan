@@ -150,3 +150,16 @@ All colors MUST be HSL.
   font-family: 'Sacramento', cursive;
   font-display: swap;
 }
+/* Blocul de contact din zona de sus a articolelor despre plângeri: apariție discretă după descărcare */
+@keyframes plangeri-cta-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.plangeri-cta-fade {
+  animation: plangeri-cta-fade 200ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .plangeri-cta-fade {
+    animation: none;
+  }
+}

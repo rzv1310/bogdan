@@ -1,4 +1,4 @@
-import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, Fragment, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { Download, FileText, PenLine, Phone } from "lucide-react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
@@ -15,7 +15,7 @@ import {
   type Block,
   type Inline,
 } from "@/lib/plangeri/articles";
-import { requestGenerator } from "@/lib/plangeri/ui";
+import { HERO_CTA_AFTER_DOWNLOAD, requestGenerator } from "@/lib/plangeri/ui";
 import TemplateBlock from "./TemplateBlock";
 import PlangeriMobileBar from "./PlangeriMobileBar";
 
@@ -37,8 +37,12 @@ const NudgeContext = createContext<{ shown: Partial<Record<NudgeKind, string>>; 
   note: () => {},
 });
 
+const isHeroGroup = (group: string) => group.startsWith("hero-");
+
 function Nudge({ group }: { group: string }) {
   const { shown } = useContext(NudgeContext);
+  // In the hero the single contact block changes its content instead (see HeroCta).
+  if (isHeroGroup(group)) return null;
   const kinds = (["plangere", "retragere"] as NudgeKind[]).filter((kind) => shown[kind] === group);
   return (
     <div aria-live="polite">
@@ -323,6 +327,47 @@ function SectionBlocks({ section, render }: { section: Section; render: (block: 
   return <>{output}</>;
 }
 
+const hasHref = (block: Block, test: (href: string) => boolean) => block.type === "p" && block.text.some((node) => node.href && test(node.href));
+
+/** The hero contact blocks: the ones with the phone link after the downloads, plus the bold question right before a phone-only button. */
+function heroCtaRange(blocks: Block[]): [number, number] | null {
+  const downloads = blocks.findIndex((block) => hasHref(block, (href) => Boolean(docKeyOf(href))));
+  const tel = blocks.findIndex((block, index) => index > downloads && hasHref(block, (href) => href.startsWith("tel:")));
+  if (downloads < 0 || tel < 0) return null;
+  const telBlock = blocks[tel];
+  const buttonOnly = telBlock.type === "p" && isActionGroup(telBlock.text);
+  const start = buttonOnly && tel - 1 > downloads && blocks[tel - 1].type === "p" ? tel - 1 : tel;
+  return [start, tel + 1];
+}
+
+/** One contact block in the hero: the article's own text first, the follow-up after a Word or PDF download from the hero. */
+function HeroCta({ path, swapped, minHeight, containerRef, children }: { path: string; swapped: boolean; minHeight?: number; containerRef: React.RefObject<HTMLDivElement>; children: ReactNode }) {
+  const after = HERO_CTA_AFTER_DOWNLOAD[path];
+  return (
+    <div ref={containerRef} aria-live="polite" data-plangeri-hero-cta={swapped && after ? "after-download" : "initial"} className="space-y-4" style={minHeight ? { minHeight } : undefined}>
+      {swapped && after ? (
+        <div className="plangeri-cta-fade space-y-4">
+          <div className="space-y-1">
+            <p className="leading-relaxed">
+              <strong>{after.title}</strong>
+            </p>
+            <p className="leading-relaxed">{after.text}</p>
+          </div>
+          <div>
+            <a href="tel:+40745506443" className={actionPrimary}>
+              <Phone aria-hidden="true" />
+              Sună-mă la 0745 506 443
+            </a>
+          </div>
+          <p className="text-sm leading-relaxed text-muted-foreground">{after.note}</p>
+        </div>
+      ) : (
+        children
+      )}
+    </div>
+  );
+}
+
 function splitSections(blocks: Block[]) {
   const hero: Block[] = [];
   const sections: Section[] = [];
@@ -370,7 +415,13 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
 
   const { hero, sections } = useMemo(() => splitSections(article.blocks), [article]);
   const [shown, setShown] = useState<Partial<Record<NudgeKind, string>>>({});
-  const note = useCallback((kind: NudgeKind, group: string) => setShown((current) => (current[kind] ? current : { ...current, [kind]: group })), []);
+  const heroCtaRef = useRef<HTMLDivElement>(null);
+  const [heroCta, setHeroCta] = useState<{ swapped: boolean; minHeight?: number }>({ swapped: false });
+  const note = useCallback((kind: NudgeKind, group: string) => {
+    setShown((current) => (current[kind] ? current : { ...current, [kind]: group }));
+    // Keep the height the block had, so the text below it does not jump.
+    if (isHeroGroup(group)) setHeroCta((current) => (current.swapped ? current : { swapped: true, minHeight: heroCtaRef.current?.offsetHeight || undefined }));
+  }, []);
   const nudge = useMemo(() => ({ shown, note }), [shown, note]);
   const shortTitle = SHORT_TITLES[article.path];
   const [h1, author, ...intro] = hero;
@@ -389,6 +440,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
     };
   };
   const heroRender = renderer("hero", shortTitle, intro, article.path === "/blog/plangere-penala");
+  const ctaRange = useMemo(() => heroCtaRange(intro), [intro]);
 
   return (
     <NudgeContext.Provider value={nudge}>
@@ -422,7 +474,17 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
                   <InlineText nodes={author.text} group="hero-author" />
                 </p>
               )}
-              {intro.map((block) => heroRender(block))}
+              {ctaRange ? (
+                <>
+                  {intro.slice(0, ctaRange[0]).map((block) => heroRender(block))}
+                  <HeroCta path={article.path} swapped={heroCta.swapped} minHeight={heroCta.minHeight} containerRef={heroCtaRef}>
+                    {intro.slice(ctaRange[0], ctaRange[1]).map((block) => heroRender(block))}
+                  </HeroCta>
+                  {intro.slice(ctaRange[1]).map((block) => heroRender(block))}
+                </>
+              ) : (
+                intro.map((block) => heroRender(block))
+              )}
             </div>
             <img
               src="/lovable-uploads/avocat_drept_penal_Bucuresti_Bogdan_Lamatic.webp"

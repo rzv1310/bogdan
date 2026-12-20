@@ -32,3 +32,19 @@ export function resetUi() {
   state = { formActive: false, request: null };
   emit();
 }
+
+const FREE_CALL_NOTE = "Prima discuție telefonică și analiza preliminară a actelor sunt gratuite și confidențiale.";
+
+/** Interface text of the hero contact block after a Word or PDF download from the hero (supplied by the owner). */
+export const HERO_CTA_AFTER_DOWNLOAD: Record<string, { title: string; text: string; note: string }> = {
+  "/blog/plangere-penala": {
+    title: "Vrei să verific plângerea înainte să o depui?",
+    text: "Spune-mi ce s-a întâmplat și ce documente ai. Îți explic ce probe ar putea fi utile și ce trebuie să ai în vedere înainte de depunerea plângerii.",
+    note: FREE_CALL_NOTE,
+  },
+  "/blog/plangere-prealabila": {
+    title: "Nu ești sigur dacă mai ești în termen?",
+    text: "Spune-mi când ai aflat despre faptă și ce demersuri ai făcut până acum. Îți explic ce trebuie verificat înainte de depunerea plângerii prealabile.",
+    note: FREE_CALL_NOTE,
+  },
+};

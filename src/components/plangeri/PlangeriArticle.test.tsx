@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
-import { render } from "@testing-library/react";
+import { fireEvent, render } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import PlangeriArticle from "./PlangeriArticle";
@@ -9,6 +9,7 @@ import { articles, documentsOf, h1Of, modele, sourcesOf, tocOf, PLANGERI_PATHS }
 import data from "@/lib/schemas/plangeri.json";
 import meta from "@/lib/schemas/plangeri-meta.json";
 import { resourcesGraph } from "@/lib/schema-resurse";
+import { HERO_CTA_AFTER_DOWNLOAD } from "@/lib/plangeri/ui";
 import { buildAll, buildMeta } from "../../../scripts/build-plangeri.mjs";
 
 const FILES: Record<string, string> = {
@@ -117,6 +118,57 @@ describe.each(PLANGERI_PATHS)("%s", (route) => {
     const article = graph.find((node) => node["@type"] === "BlogPosting") as { headline: string; citation: { url: string }[] };
     expect(article.headline).toBe(h1Of(articles[route]));
     expect(article.citation.map(({ url }) => url)).toEqual(sourcesOf(articles[route]).map(({ url }) => url));
+  });
+});
+
+describe.each([
+  ["/blog/plangere-penala", "penala", "Ai nevoie de ajutor înainte să depui plângerea?"],
+  ["/blog/plangere-prealabila", "prealabila", "Nu ești sigur de când curge termenul?"],
+])("blocul de contact din zona de sus: %s", (route, key, initialTitle) => {
+  const setup = () => {
+    const { container } = renderArticle(route);
+    const hero = container.querySelector("#plangeri-hero")!;
+    // jsdom cannot follow the download link; the click handlers still run.
+    hero.addEventListener("click", (event) => event.preventDefault());
+    const blocks = () => [...hero.querySelectorAll("[data-plangeri-hero-cta]")];
+    const word = hero.querySelector(`a[href="/documente/plangeri/${key}.docx"]`)!;
+    const pdf = hero.querySelector(`a[href="/documente/plangeri/${key}.pdf"]`)!;
+    return { hero, blocks, word, pdf };
+  };
+  const after = HERO_CTA_AFTER_DOWNLOAD[route];
+  const expectAfter = (hero: Element, blocks: () => Element[]) => {
+    expect(blocks()).toHaveLength(1);
+    const [block] = blocks();
+    expect(block.getAttribute("data-plangeri-hero-cta")).toBe("after-download");
+    expect(squash(block.textContent ?? "")).toBe(`${after.title}${after.text}Sună-mă la 0745 506 443${after.note}`);
+    expect(block.querySelector("strong")!.textContent).toBe(after.title);
+    expect(hero.querySelectorAll('a[href^="tel:"]')).toHaveLength(1);
+    expect(hero.querySelector('a[href^="tel:"]')!.getAttribute("href")).toBe("tel:+40745506443");
+    expect(hero.textContent).not.toContain(initialTitle);
+    expect(hero.textContent).not.toContain("Vrei să discutăm înainte să depui plângerea?");
+  };
+
+  it("shows only the article's own contact text at first", () => {
+    const { hero, blocks } = setup();
+    expect(blocks()).toHaveLength(1);
+    expect(blocks()[0].getAttribute("data-plangeri-hero-cta")).toBe("initial");
+    expect(blocks()[0].getAttribute("aria-live")).toBe("polite");
+    expect(blocks()[0].textContent).toContain(initialTitle);
+    expect(hero.querySelectorAll('a[href^="tel:"]')).toHaveLength(1);
+    expect(hero.textContent).not.toContain(after.title);
+  });
+
+  it.each(["word", "pdf"] as const)("replaces it in place after a %s download, without a second message", (which) => {
+    const { hero, blocks, ...links } = setup();
+    fireEvent.click(links[which]);
+    expectAfter(hero, blocks);
+    expect(links[which].hasAttribute("download")).toBe(true);
+  });
+
+  it("stays the same after repeated clicks on both downloads", () => {
+    const { hero, blocks, word, pdf } = setup();
+    for (const link of [word, pdf, word, word, pdf]) fireEvent.click(link);
+    expectAfter(hero, blocks);
   });
 });
 
