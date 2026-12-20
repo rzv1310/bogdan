@@ -3,8 +3,6 @@ import { Link } from "react-router-dom";
 import { Download, FileText, PenLine, Phone } from "lucide-react";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import {
-  PLANGERI_PUBLISHED,
-  PLANGERI_PUBLISHED_LABEL,
   SHORT_TITLES,
   docKeyOf,
   docxHref,
@@ -112,18 +110,19 @@ function InlineText({ nodes, group }: { nodes: Inline[]; group: string }) {
 const isActionGroup = (nodes: Inline[]) =>
   nodes.some((node) => node.href) && nodes.every((node) => node.href || /^[\s·]*$/.test(node.t));
 
-function ActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
+function ActionGroup({ nodes, group, fullWidthOnMobile = false }: { nodes: Inline[]; group: string; fullWidthOnMobile?: boolean }) {
   return (
     <div>
-      <div className="flex flex-wrap gap-3">
+      <div className={`flex flex-wrap gap-3 ${fullWidthOnMobile ? "flex-col md:flex-row" : ""}`}>
         {nodes
           .filter((node) => node.href)
           .map((node) => {
             const href = node.href!;
             const tel = href.startsWith("tel:");
             const doc = docKeyOf(href);
+            const actionClass = tel ? actionPrimary : doc || href === "#completeaza-online" ? actionBeige : actionOutline;
             return (
-              <InlineLink key={href + node.t} node={node} group={group} className={tel ? actionPrimary : doc || href === "#completeaza-online" ? actionBeige : actionOutline}>
+              <InlineLink key={href + node.t} node={node} group={group} className={`${actionClass} ${fullWidthOnMobile ? "w-full md:w-auto" : ""}`}>
                 {tel ? <Phone aria-hidden="true" /> : doc ? <Download aria-hidden="true" /> : null}
                 {node.t}
               </InlineLink>
@@ -200,7 +199,7 @@ export interface ArticleSlots {
   calculator?: ReactNode;
 }
 
-function BlockView({ block, group, article, slots, lastHeading, sectionTitle }: { block: Block; group: string; article: Article; slots: ArticleSlots; lastHeading: string; sectionTitle: string }) {
+function BlockView({ block, group, article, slots, lastHeading, sectionTitle, fullWidthActionsOnMobile = false }: { block: Block; group: string; article: Article; slots: ArticleSlots; lastHeading: string; sectionTitle: string; fullWidthActionsOnMobile?: boolean }) {
   switch (block.type) {
     case "h":
       return block.level === 2 ? (
@@ -214,7 +213,7 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle }: 
       );
     case "p":
       return isActionGroup(block.text) ? (
-        <ActionGroup nodes={block.text} group={group} />
+        <ActionGroup nodes={block.text} group={group} fullWidthOnMobile={fullWidthActionsOnMobile} />
       ) : (
         <p className="leading-relaxed">
           <InlineText nodes={block.text} group={group} />
@@ -366,7 +365,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
   const shortTitle = SHORT_TITLES[article.path];
   const [h1, author, ...intro] = hero;
 
-  const renderer = (prefix: string, sectionTitle: string, blocks: Block[]) => {
+  const renderer = (prefix: string, sectionTitle: string, blocks: Block[], fullWidthActionsOnMobile = false) => {
     let lastHeading = sectionTitle;
     const headings = blocks.map((block) => {
       if (block.type === "h") lastHeading = plain(block.text);
@@ -375,11 +374,11 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
     return (block: Block) => {
       const index = blocks.indexOf(block);
       return (
-        <BlockView key={`${prefix}-${index}`} block={block} group={`${prefix}-${index}`} article={article} slots={slots} lastHeading={headings[index] ?? sectionTitle} sectionTitle={sectionTitle} />
+        <BlockView key={`${prefix}-${index}`} block={block} group={`${prefix}-${index}`} article={article} slots={slots} lastHeading={headings[index] ?? sectionTitle} sectionTitle={sectionTitle} fullWidthActionsOnMobile={fullWidthActionsOnMobile} />
       );
     };
   };
-  const heroRender = renderer("hero", shortTitle, intro);
+  const heroRender = renderer("hero", shortTitle, intro, article.path === "/blog/plangere-penala");
 
   return (
     <NudgeContext.Provider value={nudge}>
@@ -411,8 +410,6 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
               {author.type === "p" && (
                 <p className="text-sm text-muted-foreground">
                   <InlineText nodes={author.text} group="hero-author" />
-                  {" · "}
-                  Publicat la <time dateTime={PLANGERI_PUBLISHED}>{PLANGERI_PUBLISHED_LABEL}</time>
                 </p>
               )}
               {intro.map((block) => heroRender(block))}

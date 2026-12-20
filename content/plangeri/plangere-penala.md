@@ -12,8 +12,6 @@ Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau 
 
 [Descarcă model Word](/documente/plangeri/penala.docx) · [Descarcă PDF](/documente/plangeri/penala.pdf) · [Completează plângerea online](#completeaza-online)
 
-[Vezi modelele pentru fiecare situație](#modele)
-
 **Ai nevoie de ajutor înainte să depui plângerea?** Spune-mi când s-a întâmplat și ce documente ai. Prima discuție telefonică și analiza preliminară a actelor sunt gratuite și confidențiale.
 
 [Sună-mă la 0745 506 443](tel:+40745506443)
