@@ -48,3 +48,14 @@ export const HERO_CTA_AFTER_DOWNLOAD: Record<string, { title: string; text: stri
     note: FREE_CALL_NOTE,
   },
 };
+
+/** Interface text of the hero actions on /blog/plangere-penala (supplied by the owner); the option titles come from the article text. */
+export const HERO_ACTIONS = {
+  download: "Descarcă modelul gratuit",
+  subtitles: {
+    "/documente/plangeri/penala.docx": "Model editabil",
+    "/documente/plangeri/penala.pdf": "Gata de tipărit",
+    "#modele": "În funcție de infracțiune",
+  } as Record<string, string>,
+  onlineNote: "Gratuit · Fără cont · Direct în browser",
+};

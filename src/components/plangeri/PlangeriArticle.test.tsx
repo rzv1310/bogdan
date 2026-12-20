@@ -172,6 +172,68 @@ describe.each([
   });
 });
 
+describe("butoanele din zona de sus: /blog/plangere-penala", () => {
+  const setup = () => {
+    const { container } = renderArticle("/blog/plangere-penala");
+    const hero = container.querySelector("#plangeri-hero")!;
+    hero.addEventListener("click", (event) => event.preventDefault());
+    const button = hero.querySelector("button[aria-controls]") as HTMLButtonElement;
+    const panel = hero.querySelector(`[id="${button.getAttribute("aria-controls")}"]`)!;
+    const cta = () => hero.querySelector("[data-plangeri-hero-cta]")!.getAttribute("data-plangeri-hero-cta");
+    return { hero, button, panel, cta };
+  };
+
+  it("keeps the three options as real links in the page while the list is closed", () => {
+    const { hero, button, panel } = setup();
+    expect(squash(button.textContent ?? "")).toBe("Descarcă modelul gratuit");
+    expect(button.getAttribute("aria-expanded")).toBe("false");
+    expect(panel.className).toContain("invisible");
+    const links = [...panel.querySelectorAll("a")];
+    expect(links.map((link) => [link.getAttribute("href"), link.hasAttribute("download"), link.hasAttribute("rel")])).toEqual([
+      ["/documente/plangeri/penala.docx", true, false],
+      ["/documente/plangeri/penala.pdf", true, false],
+      ["#modele", false, false],
+    ]);
+    expect(links.map((link) => squash(link.textContent ?? ""))).toEqual(["Descarcă WordModel editabil", "Descarcă PDFGata de tipărit", "Vezi toate cele 12 modeleÎn funcție de infracțiune"]);
+    expect(hero.querySelectorAll('a[href="#completeaza-online"]')).toHaveLength(1);
+    expect(hero.textContent).toContain("Gratuit · Fără cont · Direct în browser");
+  });
+
+  it("opens and closes with the button, Escape and a click outside", () => {
+    const { button, panel } = setup();
+    const isOpen = () => button.getAttribute("aria-expanded") === "true" && !panel.className.includes("invisible");
+    fireEvent.click(button);
+    expect(isOpen()).toBe(true);
+    fireEvent.click(button);
+    expect(isOpen()).toBe(false);
+    fireEvent.click(button);
+    fireEvent.keyDown(panel.querySelector("a")!, { key: "Escape" });
+    expect(isOpen()).toBe(false);
+    expect(document.activeElement).toBe(button);
+    fireEvent.click(button);
+    fireEvent.pointerDown(document.body);
+    expect(isOpen()).toBe(false);
+  });
+
+  it("changes the contact block only after Word or PDF, not after opening the list or going to the models", () => {
+    const { button, panel, cta } = setup();
+    fireEvent.click(button);
+    expect(cta()).toBe("initial");
+    fireEvent.click(panel.querySelector('a[href="#modele"]')!);
+    expect(cta()).toBe("initial");
+    expect(button.getAttribute("aria-expanded")).toBe("false");
+    fireEvent.click(button);
+    fireEvent.click(panel.querySelector('a[href$="penala.pdf"]')!);
+    expect(cta()).toBe("after-download");
+    expect(button.getAttribute("aria-expanded")).toBe("false");
+  });
+
+  it("leaves the hero actions of the other article as they were", () => {
+    const { container } = renderArticle("/blog/plangere-prealabila");
+    expect(container.querySelector("[data-plangeri-hero-actions]")).toBeNull();
+  });
+});
+
 describe("numărul de modele", () => {
   it("is 14 on the first article and 2 on the second: 32 files in all", () => {
     const counts = PLANGERI_PATHS.map((route) => documentsOf(articles[route]).length);

@@ -17,6 +17,7 @@ import {
 } from "@/lib/plangeri/articles";
 import { HERO_CTA_AFTER_DOWNLOAD, requestGenerator } from "@/lib/plangeri/ui";
 import TemplateBlock from "./TemplateBlock";
+import HeroActions from "./HeroActions";
 import PlangeriMobileBar from "./PlangeriMobileBar";
 
 const linkClass =
@@ -116,10 +117,10 @@ function InlineText({ nodes, group }: { nodes: Inline[]; group: string }) {
 const isActionGroup = (nodes: Inline[]) =>
   nodes.some((node) => node.href) && nodes.every((node) => node.href || /^[\s·]*$/.test(node.t));
 
-function ActionGroup({ nodes, group, fullWidthOnMobile = false }: { nodes: Inline[]; group: string; fullWidthOnMobile?: boolean }) {
+function ActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
   return (
     <div>
-      <div className={`flex flex-wrap gap-3 ${fullWidthOnMobile ? "flex-col md:flex-row" : ""}`}>
+      <div className="flex flex-wrap gap-3">
         {nodes
           .filter((node) => node.href)
           .map((node) => {
@@ -128,7 +129,7 @@ function ActionGroup({ nodes, group, fullWidthOnMobile = false }: { nodes: Inlin
             const doc = docKeyOf(href);
             const actionClass = tel ? actionPrimary : doc || href === "#completeaza-online" ? actionBeige : actionOutline;
             return (
-              <InlineLink key={href + node.t} node={node} group={group} className={`${actionClass} ${fullWidthOnMobile ? "w-full md:w-auto" : ""}`}>
+              <InlineLink key={href + node.t} node={node} group={group} className={actionClass}>
                 {tel ? <Phone aria-hidden="true" /> : doc ? <Download aria-hidden="true" /> : null}
                 {node.t}
               </InlineLink>
@@ -200,12 +201,18 @@ function Toc({ article }: { article: Article }) {
   );
 }
 
+/** The download list and the online button in the hero of /blog/plangere-penala. */
+function HeroActionGroup({ nodes, group }: { nodes: Inline[]; group: string }) {
+  const onDownload = useDownloadClick(group);
+  return <HeroActions nodes={nodes} onDownload={onDownload} />;
+}
+
 export interface ArticleSlots {
   generator?: ReactNode;
   calculator?: ReactNode;
 }
 
-function BlockView({ block, group, article, slots, lastHeading, sectionTitle, fullWidthActionsOnMobile = false }: { block: Block; group: string; article: Article; slots: ArticleSlots; lastHeading: string; sectionTitle: string; fullWidthActionsOnMobile?: boolean }) {
+function BlockView({ block, group, article, slots, lastHeading, sectionTitle, heroActions = false }: { block: Block; group: string; article: Article; slots: ArticleSlots; lastHeading: string; sectionTitle: string; heroActions?: boolean }) {
   switch (block.type) {
     case "h":
       return block.level === 2 ? (
@@ -218,8 +225,10 @@ function BlockView({ block, group, article, slots, lastHeading, sectionTitle, fu
         </h3>
       );
     case "p":
-      return isActionGroup(block.text) ? (
-        <ActionGroup nodes={block.text} group={group} fullWidthOnMobile={fullWidthActionsOnMobile} />
+      return isActionGroup(block.text) && heroActions && block.text.some((node) => docKeyOf(node.href)) ? (
+        <HeroActionGroup nodes={block.text} group={group} />
+      ) : isActionGroup(block.text) ? (
+        <ActionGroup nodes={block.text} group={group} />
       ) : (
         <>
           <p className="leading-relaxed">
@@ -426,7 +435,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
   const shortTitle = SHORT_TITLES[article.path];
   const [h1, author, ...intro] = hero;
 
-  const renderer = (prefix: string, sectionTitle: string, blocks: Block[], fullWidthActionsOnMobile = false) => {
+  const renderer = (prefix: string, sectionTitle: string, blocks: Block[], heroActions = false) => {
     let lastHeading = sectionTitle;
     const headings = blocks.map((block) => {
       if (block.type === "h") lastHeading = plain(block.text);
@@ -435,7 +444,7 @@ export default function PlangeriArticle({ article, slots = {} }: { article: Arti
     return (block: Block) => {
       const index = blocks.indexOf(block);
       return (
-        <BlockView key={`${prefix}-${index}`} block={block} group={`${prefix}-${index}`} article={article} slots={slots} lastHeading={headings[index] ?? sectionTitle} sectionTitle={sectionTitle} fullWidthActionsOnMobile={fullWidthActionsOnMobile} />
+        <BlockView key={`${prefix}-${index}`} block={block} group={`${prefix}-${index}`} article={article} slots={slots} lastHeading={headings[index] ?? sectionTitle} sectionTitle={sectionTitle} heroActions={heroActions} />
       );
     };
   };

@@ -37,7 +37,7 @@
     "type": "p",
     "text": [
      {
-      "t": "Descarcă model Word",
+      "t": "Descarcă Word",
       "href": "/documente/plangeri/penala.docx"
      },
      {
@@ -46,6 +46,13 @@
      {
       "t": "Descarcă PDF",
       "href": "/documente/plangeri/penala.pdf"
+     },
+     {
+      "t": " · "
+     },
+     {
+      "t": "Vezi toate cele 12 modele",
+      "href": "#modele"
      },
      {
       "t": " · "

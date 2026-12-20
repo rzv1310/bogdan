@@ -10,7 +10,7 @@ description: Descarcă gratuit un model de plângere penală Word sau PDF ori co
 
 Ai transferat bani unui vânzător care a dispărut, ai primit amenințări sau ți s-a furat un bun? Alege modelul potrivit și descrie ce s-a întâmplat, chiar dacă încă nu știi cine este autorul.
 
-[Descarcă model Word](/documente/plangeri/penala.docx) · [Descarcă PDF](/documente/plangeri/penala.pdf) · [Completează plângerea online](#completeaza-online)
+[Descarcă Word](/documente/plangeri/penala.docx) · [Descarcă PDF](/documente/plangeri/penala.pdf) · [Vezi toate cele 12 modele](#modele) · [Completează plângerea online](#completeaza-online)
 
 **Ai nevoie de ajutor înainte să depui plângerea?** Spune-mi când s-a întâmplat și ce documente ai. Prima discuție telefonică și analiza preliminară a actelor sunt gratuite și confidențiale.
 
