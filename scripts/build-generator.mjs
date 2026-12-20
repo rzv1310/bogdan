@@ -2,7 +2,7 @@
  * Builds public/instrumente/generator-plangere.html: the online complaint form
  * as ONE self-contained file (script, styles and fonts inlined) that the
  * article loads in a sandboxed iframe. Its Content-Security-Policy allows only
- * that exact script and style (by hash) and no connection of any kind, so
+ * that exact script (by hash), inline styles and no connection of any kind, so
  * nothing the reader types can leave the frame. Runs in prebuild.
  */
 import { createHash } from "node:crypto";
@@ -33,7 +33,8 @@ const hash = (text) => `'sha256-${createHash("sha256").update(text).digest("base
 const csp = [
   "default-src 'none'",
   `script-src ${hash(script)}`,
-  `style-src ${hash(style)}`,
+  // Inline styles only: with img-src/font-src limited to data: and no connections, CSS cannot load anything.
+  "style-src 'unsafe-inline'",
   "img-src data:",
   "font-src data:",
   "connect-src 'none'",

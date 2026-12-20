@@ -67,6 +67,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://avocatpenalbucuresti.ro/blog/plangere-penala</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/blog/plangere-prealabila</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://avocatpenalbucuresti.ro/contact</loc>
     <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/contact" />
     <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/contact" />

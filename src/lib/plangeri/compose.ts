@@ -74,6 +74,7 @@ const REQUEST_SENTENCE = FORMULA.slice(0, FORMULA.indexOf("Dacă legea cere")).t
 
 const BLANK = "[........................]";
 const LONG_BLANK = "[....................................]";
+// eslint-disable-next-line no-control-regex
 const clean = (value: string) => value.replace(/\r/g, "").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim();
 const or = (value: string, blank: string) => clean(value) || blank;
 /** The dotted lines of the empty model, without the explanatory hint. */

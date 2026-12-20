@@ -64,7 +64,8 @@ export default function App() {
 
   // Frame <-> page: height, typing state, situation picked next to a model.
   useEffect(() => {
-    const report = () => tell({ type: "plg-height", value: document.documentElement.scrollHeight });
+    // The body height, not scrollHeight: the latter never drops below the frame itself.
+    const report = () => tell({ type: "plg-height", value: Math.ceil(document.body.getBoundingClientRect().height) });
     const observer = new ResizeObserver(report);
     observer.observe(document.body);
     report();

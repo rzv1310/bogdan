@@ -1,0 +1,119 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { render } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import { describe, expect, it } from "vitest";
+import PlangeriArticle from "./PlangeriArticle";
+import { CookieConsentProvider } from "@/context/cookie-consent";
+import { articles, documentsOf, h1Of, modele, sourcesOf, tocOf, PLANGERI_PATHS } from "@/lib/plangeri/articles";
+import data from "@/lib/schemas/plangeri.json";
+import meta from "@/lib/schemas/plangeri-meta.json";
+import { resourcesGraph } from "@/lib/schema-resurse";
+import { buildAll, buildMeta } from "../../../scripts/build-plangeri.mjs";
+
+const FILES: Record<string, string> = {
+  "/blog/plangere-penala": "plangere-penala.md",
+  "/blog/plangere-prealabila": "plangere-prealabila.md",
+};
+const squash = (text: string) => text.replace(/\s+/g, " ").trim();
+
+/** The source text of one Markdown file, block by block, with the syntax removed (independent of the parser). */
+function sourceBlocks(file: string) {
+  const markdown = readFileSync(path.resolve("content/plangeri", file), "utf8");
+  return markdown
+    .replace(/^---[\s\S]*?---\n/, "")
+    .split("\n")
+    .filter((line) => line.trim() && !/^<!--/.test(line) && !/^\|[-|\s]+\|$/.test(line) && line.trim() !== ">")
+    .flatMap((line) => (line.startsWith("|") ? line.split("|").slice(1, -1) : [line]))
+    .map((line) =>
+      squash(
+        line
+          .replace(/^#{1,3}\s+/, "")
+          .replace(/\s*\{#[a-z0-9-]+\}$/, "")
+          .replace(/^>\s?/, "")
+          .replace(/^(?:-|\d+\.)\s+/, "")
+          .replace(/\[([^\]]+)\]\([^)\s]+\)/g, "$1")
+          .replace(/\*\*/g, ""),
+      ),
+    )
+    .filter(Boolean);
+}
+
+const renderArticle = (route: string) =>
+  render(
+    <CookieConsentProvider>
+      <MemoryRouter initialEntries={[route]}>
+        <PlangeriArticle article={articles[route]} slots={{ generator: <div data-testid="generator" />, calculator: <div data-testid="calculator" /> }} />
+      </MemoryRouter>
+    </CookieConsentProvider>,
+  );
+
+describe.each(PLANGERI_PATHS)("%s", (route) => {
+  it("is generated from the Markdown source and is up to date", () => {
+    expect(buildAll()[route]).toEqual((data as Record<string, unknown>)[route]);
+    expect(buildMeta(buildAll(), modele)[route]).toEqual((meta as Record<string, unknown>)[route]);
+  });
+
+  it("renders every block of the source text, in order, with no marker or Markdown left", () => {
+    const { container } = renderArticle(route);
+    const rendered = squash(container.textContent ?? "");
+    let cursor = 0;
+    for (const block of sourceBlocks(FILES[route])) {
+      // Action groups drop the " · " separators between buttons.
+      const parts = block.includes(" · ") ? block.split(" · ") : [block];
+      for (const part of parts) {
+        const at = rendered.indexOf(part, cursor);
+        expect(at, `missing or out of order: ${part.slice(0, 80)}`).toBeGreaterThanOrEqual(0);
+        cursor = at + part.length;
+      }
+    }
+    expect(rendered).not.toMatch(/CUPRINS|FORMULAR:|GENERATOR|CALCULATOR|FILE:|\{#|\*\*|\]\(/);
+    expect(container.innerHTML).not.toMatch(/[\u2013\u2014]/);
+  });
+
+  it("has one H1, unique ids and a target for every in-page link", () => {
+    const { container } = renderArticle(route);
+    expect(container.querySelectorAll("h1")).toHaveLength(1);
+    expect(container.querySelector("h1")!.textContent).toBe(h1Of(articles[route]));
+    const ids = [...container.querySelectorAll("[id]")].map((element) => element.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const link of container.querySelectorAll('a[href^="#"]')) expect(ids).toContain(link.getAttribute("href")!.slice(1));
+    // Links to the other article point at anchors that exist there.
+    for (const link of container.querySelectorAll('a[href^="/blog/plang"]')) {
+      const [target, hash] = link.getAttribute("href")!.split("#");
+      const targetIds = articles[target].blocks.flatMap((block) => (block.type === "h" && block.id ? [block.id] : []));
+      if (hash) expect(targetIds).toContain(hash);
+    }
+  });
+
+  it("lists every H2 in the table of contents", () => {
+    const { container } = renderArticle(route);
+    const toc = container.querySelector('nav[aria-labelledby="cuprins-titlu"]')!;
+    const h2 = [...container.querySelectorAll("h2")].map((heading) => heading.id);
+    const linked = [...toc.querySelectorAll("a")].map((link) => link.getAttribute("href")!.slice(1));
+    expect(linked.filter((id) => h2.includes(id))).toEqual(h2);
+    expect(tocOf(articles[route]).length).toBe(h2.length);
+  });
+
+  it("offers a Word and a PDF link for each document and lists each document once in the schema", () => {
+    const { container } = renderArticle(route);
+    const documents = documentsOf(articles[route]);
+    const hrefs = new Set([...container.querySelectorAll('a[href^="/documente/plangeri/"]')].map((link) => link.getAttribute("href")));
+    expect([...hrefs].sort()).toEqual(documents.flatMap(({ key }) => [`/documente/plangeri/${key}.docx`, `/documente/plangeri/${key}.pdf`]).sort());
+    const graph = resourcesGraph(route)!["@graph"] as Record<string, unknown>[];
+    const list = graph.find((node) => node["@type"] === "ItemList") as { numberOfItems: number; itemListElement: { item: { name: string } }[] };
+    expect(list.numberOfItems).toBe(documents.length);
+    expect(list.itemListElement.map((entry) => entry.item.name)).toEqual(documents.map(({ name }) => name));
+    const article = graph.find((node) => node["@type"] === "BlogPosting") as { headline: string; citation: { url: string }[] };
+    expect(article.headline).toBe(h1Of(articles[route]));
+    expect(article.citation.map(({ url }) => url)).toEqual(sourcesOf(articles[route]).map(({ url }) => url));
+  });
+});
+
+describe("numărul de modele", () => {
+  it("is 14 on the first article and 2 on the second: 32 files in all", () => {
+    const counts = PLANGERI_PATHS.map((route) => documentsOf(articles[route]).length);
+    expect(counts).toEqual([14, 2]);
+    expect(counts.reduce((sum, count) => sum + count, 0) * 2).toBe(32);
+  });
+});

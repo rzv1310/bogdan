@@ -11,6 +11,7 @@ import { styleOf } from "@/lib/plangeri/compose";
 
 const bytes = (base64: string) => Uint8Array.from(atob(base64), (char) => char.charCodeAt(0));
 // Control characters never reach the files; tabs become spaces.
+// eslint-disable-next-line no-control-regex
 const safe = (text: string) => text.replace(/\t/g, "    ").replace(/[\u0000-\u0008\u000B-\u001F\u007F]/g, "");
 
 export async function buildDocx(paragraphs: string[]): Promise<Blob> {
@@ -84,7 +85,7 @@ export async function buildPdf(paragraphs: string[]): Promise<Blob> {
   let y = A4.height - MARGIN;
   // One font resource per page and face: setFont registers a new entry on every call.
   let active: PDFFont | null = null;
-  const useFont = (font: PDFFont) => {
+  const selectFont = (font: PDFFont) => {
     if (active === font) return;
     page.setFont(font);
     active = font;
@@ -111,7 +112,7 @@ export async function buildPdf(paragraphs: string[]): Promise<Blob> {
       y -= lineHeight;
       const x = style === "title" ? (A4.width - font.widthOfTextAtSize(line, size)) / 2 : MARGIN;
       if (line) {
-        useFont(font);
+        selectFont(font);
         page.drawText(line, { x, y, size, color: rgb(0, 0, 0) });
       }
     }
@@ -123,7 +124,8 @@ export async function buildPdf(paragraphs: string[]): Promise<Blob> {
     const label = `${index + 1} / ${pages.length}`;
     current.drawText(label, { x: (A4.width - regular.widthOfTextAtSize(label, 9)) / 2, y: 36, size: 9, font: regular, color: rgb(0.35, 0.35, 0.35) });
   });
-  return new Blob([await pdf.save()], { type: "application/pdf" });
+  const data = await pdf.save();
+  return new Blob([data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength) as ArrayBuffer], { type: "application/pdf" });
 }
 
 /** Saves through a Blob URL that is revoked right after use. */

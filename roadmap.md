@@ -16,3 +16,5 @@
 - [x] Remove the npm peer-dependency conflict (jest-dom 8 vs vitest 2) that made a clean npm install fail since the Cazuri reprezentative commit; clean npm and bun builds both produce the page.
 - [x] Verify avocatpenalbucuresti.ro serves /cazuri-reprezentative (200), menu, footer, homepage, sitemap.xml and /harta-site.
 - [x] Make the three WhatsApp case CTAs green with the WhatsApp glyph, matching the rest of the site; verified in browser on desktop and mobile.
+- [x] Build /blog/plangere-penala and /blog/plangere-prealabila from the Plangeri package: verbatim texts, 32 downloads, sandboxed online complaint form (DOCX + PDF), three-month calculator, schema, sitemap, hub and 9 internal links; build, unit tests and browser tests (Chromium + WebKit, 360-1440 px) pass.
+- [ ] After this commit reaches Netlify: verify on avocatpenalbucuresti.ro both URLs (200, canonical, index), /blog, /harta-site, sitemap.xml, the 32 downloads against SHA256SUMS (status, MIME), the X-Robots-Tag on /documente/plangeri/*, then Rich Results Test and Schema.org Validator. Waits on the Netlify deploy, which only starts after the turn ends.

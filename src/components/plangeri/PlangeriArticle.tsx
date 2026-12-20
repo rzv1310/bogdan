@@ -173,7 +173,7 @@ function Toc({ article }: { article: Article }) {
             </a>
             {entry.children.length > 0 && (
               <details className="mt-1">
-                <summary className="cursor-pointer rounded-sm py-1 text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <summary className="cursor-pointer rounded-sm py-1 text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
                   Modelele pe situații ({entry.children.length})
                 </summary>
                 <ul className="mt-1 list-disc space-y-1 pl-5">

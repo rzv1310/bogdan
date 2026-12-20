@@ -88,7 +88,8 @@ export default function GeneratorFrame() {
             sandbox="allow-scripts allow-downloads allow-popups allow-popups-to-escape-sandbox"
             referrerPolicy="no-referrer"
             className="block w-full rounded-md border border-border bg-background"
-            style={{ height }}
+            // The frame reports its content height; the 1px border on each side comes on top.
+            style={{ height: height + 2 }}
           />
         </div>
       )}

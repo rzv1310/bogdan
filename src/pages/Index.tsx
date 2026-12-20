@@ -645,6 +645,9 @@ const Index = () => {
               <p className="mt-8 text-center">
                 <Link to="/cazuri-reprezentative" className="font-medium text-primary underline hover:no-underline">Vezi toate cazurile reprezentative</Link>
               </p>
+              <p className="mt-6 text-center text-sm leading-relaxed">
+                Poți <Link to="/blog/plangere-penala#completeaza-online" className="text-primary underline hover:no-underline">completa online o plângere penală</Link> și descărca documentul în Word sau PDF.
+              </p>
             </div>
           </section>
         )}
