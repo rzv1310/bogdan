@@ -339,13 +339,13 @@ const HomepageEN = () => {
             </div>
               </div>
               <div data-testid="home-presentation-map-quote" className="min-w-0">
-                <div className="overflow-hidden rounded-lg border border-hero-foreground/20">
+                <div className="overflow-hidden rounded-lg border border-hero-foreground/20 lg:h-[calc(280px*2000/1414)]">
                   <iframe
                     src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d165411.15042508047!2d26.063571!3d44.457266!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b201c1d1905a29%3A0xf7485a56b50cded7!2sAvocat%20Bogdan%20Lamatic!5e1!3m2!1sro!2sro!4v1797909188215!5m2!1sro!2sro"
                     title={lang === "ro" ? "Localizarea cabinetului Avocat Bogdan Lamatic" : "Avocat Bogdan Lamatic office location"}
                     width="600"
                     height="450"
-                    className="block h-[250px] w-full border-0 lg:h-[340px]"
+                    className="block h-[250px] w-full border-0 lg:h-full"
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"

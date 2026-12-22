@@ -578,7 +578,7 @@ const Index = () => {
               <h2 className="text-lg font-semibold"><a href="https://www.google.com/maps?cid=17818591254142574295" target="_blank" rel="noopener" className="hover:underline">{t.homeBio.name}</a></h2>
               <p className="text-sm text-hero-foreground/80">{t.homeBio.line1}</p>
               <p className="text-sm text-hero-foreground/80">{t.homeBio.line2}</p>
-              <p className="text-sm text-hero-foreground/80 mt-3 space-y-1">
+              <p className="text-sm text-hero-foreground/80 mt-3 space-y-1 lg:pr-8">
                 <span className="block">Cabinetul de avocatură Bogdan Lamatic din Sectorul 1 al Capitalei este dedicat exclusiv dreptului penal.</span>
                 <span className="block">Ofer consultanță în materie penală și asistență la audieri și percheziții.</span>
                 <span className="block">Asigur reprezentare în cauze penale în fața instanțelor de toate gradele, de la judecătorii și tribunale până la curțile de apel și Înalta Curte de Casație și Justiție.</span>
@@ -588,13 +588,13 @@ const Index = () => {
             </div>
               </div>
               <div data-testid="home-presentation-map-quote" className="min-w-0">
-                <div className="overflow-hidden rounded-lg border border-hero-foreground/20">
+                <div className="overflow-hidden rounded-lg border border-hero-foreground/20 lg:h-[calc(280px*2000/1414)]">
                   <iframe
                     src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d165411.15042508047!2d26.063571!3d44.457266!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b201c1d1905a29%3A0xf7485a56b50cded7!2sAvocat%20Bogdan%20Lamatic!5e1!3m2!1sro!2sro!4v1797909188215!5m2!1sro!2sro"
                     title={lang === "ro" ? "Localizarea cabinetului Avocat Bogdan Lamatic" : "Avocat Bogdan Lamatic office location"}
                     width="600"
                     height="450"
-                    className="block h-[250px] w-full border-0 lg:h-[340px]"
+                    className="block h-[250px] w-full border-0 lg:h-full"
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"

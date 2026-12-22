@@ -5,6 +5,8 @@
 
 # Current request
 
+- [x] Match the desktop map frame height to the portrait on both homepages and add 32 px right spacing only to the Romanian five-sentence paragraph; verified at 390/1024/1280 px with equal 396.03 px desktop heights, unchanged mobile layout and build OK.
+
 - [x] Add the standard lawyer photo, bio and Google review block immediately after Despre autor on both complaint articles, preserving nofollow on every external link; verify mobile, desktop, tests and build.
 - [x] Remove the visible publication date from both complaint article heroes, remove the secondary models link from the first hero and make its three primary actions full width on mobile; verify desktop, downloads, form, metadata, tests and build.
 - [x] Apply the approved refinements to the two complaint articles: external nofollow, verbal and numeric wording, page keywords, beige actions and highlights, smooth same-page anchors; regenerate and verify the form, tests, build and browsers.
