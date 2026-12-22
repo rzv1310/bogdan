@@ -321,7 +321,7 @@ const HomepageEN = () => {
                 {lang === "ro" ? "Vezi toate serviciile" : "See all services"} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-            <div data-testid="home-presentation" className="mt-8 grid grid-cols-1 items-start gap-6 lg:mt-12 lg:grid-cols-2 lg:gap-10">
+            <div data-testid="home-presentation" className="mt-8 grid grid-cols-1 items-start gap-6 lg:mt-20 lg:grid-cols-2 lg:gap-10">
               <div data-testid="home-presentation-bio" className="min-w-0">
             <div className="flex justify-center">
               <img
