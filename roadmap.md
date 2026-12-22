@@ -48,3 +48,6 @@
 - [ ] After this phone-button commit reaches Netlify: verify on avocatpenalbucuresti.ro its mobile centering and unchanged desktop alignment. Waits on the deploy that starts after this turn ends.
 - [x] Replace every office address variant with the exact approved address and Google Maps link in visible content and JSON-LD; verified on all affected pages at 390 px and 1280 px, on 12 rendered JSON-LD routes, with 127 passing tests and build OK.
 - [ ] Verify the new address and Google Maps link on avocatpenalbucuresti.ro after Netlify deploys this commit.
+
+- [x] Reorganize the presentation below services on both homepages: two desktop columns, supplied map with quote below, compact mobile stack, all original content and links preserved; browser checks at 360/390/1280 px and tests pass, build OK. Google Maps satellite tiles were also confirmed visually in the desktop browser.
+- [ ] Verify the Google Maps visual content and the new presentation on both published homepages after Netlify deploys this commit.

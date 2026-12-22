@@ -321,28 +321,51 @@ const HomepageEN = () => {
                 {lang === "ro" ? "Vezi toate serviciile" : "See all services"} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-            <div className="mt-12 flex justify-center">
+            <div data-testid="home-presentation" className="mt-8 grid grid-cols-1 items-start gap-6 lg:mt-12 lg:grid-cols-2 lg:gap-10">
+              <div data-testid="home-presentation-bio" className="min-w-0">
+            <div className="flex justify-center">
               <img
                 src="/lovable-uploads/e6b30f85-12f8-4f74-b39f-a1f4eda76d6a.webp"
                 alt={lang === "ro" ? "Portret avocat drept penal București, fundal alb" : "Criminal defense attorney portrait, white background"}
                 title="Criminal defense lawyer Bucharest Bogdan Lamatic"
                 loading="lazy"
-                className="w-full h-auto max-w-md md:max-w-sm rounded-lg shadow-md"
+                className="w-full h-auto max-w-[240px] lg:max-w-[280px] rounded-lg shadow-md"
               />
             </div>
-            <div className="mt-6 text-center text-hero-foreground">
+            <div className="mt-4 text-left text-hero-foreground lg:mt-5">
               <h2 className="text-lg font-semibold">{t.homeBio.name}</h2>
               <p className="text-sm text-hero-foreground/80">{t.homeBio.line1}</p>
               <p className="text-sm text-hero-foreground/80">{t.homeBio.line2}</p>
             </div>
-            <div className="h-[30px]" aria-hidden="true"></div>
-            <div className="mt-10">
+              </div>
+              <div data-testid="home-presentation-map-quote" className="min-w-0">
+                <div className="overflow-hidden rounded-lg border border-hero-foreground/20">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d165411.15042508047!2d26.063571!3d44.457266!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b201c1d1905a29%3A0xf7485a56b50cded7!2sAvocat%20Bogdan%20Lamatic!5e1!3m2!1sro!2sro!4v1797909188215!5m2!1sro!2sro"
+                    title={lang === "ro" ? "Localizarea cabinetului Avocat Bogdan Lamatic" : "Avocat Bogdan Lamatic office location"}
+                    width="600"
+                    height="450"
+                    className="block h-[250px] w-full border-0 lg:h-[340px]"
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                </div>
+              <div className="mt-5 lg:mt-6">
+                <blockquote className="border-l-4 border-accent pl-4 md:pl-6 text-left italic text-[17px] md:text-xl text-hero-foreground/90">
+                  {t.heroQuote}
+                </blockquote>
+                <p className="mt-2 text-[18px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
+              </div>
+            </div>
+            </div>
+            <div data-testid="home-presentation-phone" className="mt-4 lg:mt-8">
               <PulseBeams
                 beams={beams}
                 gradientStops={gradientStops}
                 width={858}
                 height={434}
-                className="relative w-full h-[180px] md:h-[220px]"
+                className="relative w-full h-[130px] lg:h-[220px]"
               >
                 <div className="flex justify-center">
                   <a href="tel:+40745506443" aria-label={lang === "ro" ? "Apelează +40 745 506 443" : "Call +40 745 506 443"}>
