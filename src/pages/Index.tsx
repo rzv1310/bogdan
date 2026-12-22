@@ -281,6 +281,10 @@ const faqData = [
   {
     question: "25. De ce e importantă colaborarea cu un avocat penalist din București?",
     answer: "Dacă dosarul dumneavoastră se desfășoară în București, un avocat local vă poate însoți la audieri și vă poate reprezenta în fața instanței.\n\nVă explic ce drepturi aveți înainte de a da o declarație. Dacă sunteți acuzat, analizez probele împreună cu dumneavoastră și stabilim cum vă pregătim apărarea. Pentru o primă consultație gratuită și confidențială, sunați-mă la +40 745 506 443."
+  },
+  {
+    question: "26. Nu știi cum să redactezi o plângere penală?",
+    answer: "Poți completa online o plângere penală și descărca documentul în Word sau PDF."
   }
 ];
 
@@ -303,6 +307,7 @@ const homeCases = [
 ];
 
 const faqInternalLinks = [
+  { anchor: "completa online o plângere penală", to: "/blog/plangere-penala" },
   { anchor: "dosare penale privind drogurile", to: "/servicii/cauze-penale-privind-droguri" },
   { anchor: "drepturile din urmărirea penală", to: "/servicii/urmarire-penala" },
   { anchor: "asistență la audieri", to: "/servicii/audiere-politie-parchet" },
@@ -582,9 +587,6 @@ const Index = () => {
               </div>
               <p className="mt-8 text-center">
                 <Link to="/cazuri-reprezentative" className="font-medium text-primary underline hover:no-underline">Vezi toate cazurile reprezentative</Link>
-              </p>
-              <p className="mt-6 text-center text-sm leading-relaxed">
-                Poți <Link to="/blog/plangere-penala" className="text-primary underline hover:no-underline">completa online o plângere penală</Link> și descărca documentul în Word sau PDF.
               </p>
             </div>
           </section>
