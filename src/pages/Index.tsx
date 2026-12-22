@@ -280,7 +280,7 @@ const faqData = [
   },
   {
     question: "25. De ce e importantă colaborarea cu un avocat în București, mai ales cu un avocat specializat exclusiv în materie penală?",
-    answer: "Dacă dosarul dumneavoastră se desfășoară în București, un avocat local vă poate însoți la audieri și vă poate reprezenta în fața instanței. Un avocat care se ocupă exclusiv de dosare penale lucrează zi de zi cu problemele care vă preocupă încă de la prima citație. În ce calitate sunteți chemat? Ce presupune audierea? Cum vă pregătiți?\n\nVă explic ce drepturi aveți înainte de a da o declarație. Dacă sunteți acuzat, analizez probele împreună cu dumneavoastră și stabilim cum vă pregătim apărarea. Pentru o primă consultație gratuită și confidențială, sunați-mă la +40 745 506 443."
+    answer: "Dacă dosarul dumneavoastră se desfășoară în București, un avocat local vă poate însoți la audieri și vă poate reprezenta în fața instanței.\n\nVă explic ce drepturi aveți înainte de a da o declarație. Dacă sunteți acuzat, analizez probele împreună cu dumneavoastră și stabilim cum vă pregătim apărarea. Pentru o primă consultație gratuită și confidențială, sunați-mă la +40 745 506 443."
   }
 ];
 
