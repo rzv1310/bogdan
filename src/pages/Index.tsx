@@ -279,7 +279,7 @@ const faqData = [
     answer: "Este o procedură prin care recunoașteți fapta în schimbul unei pedepse reduse. Se aplică doar în anumite situații și trebuie analizat cu atenție, pentru a nu accepta o soluție dezavantajoasă."
   },
   {
-    question: "25. De ce e importantă colaborarea cu un avocat în București, mai ales cu un avocat specializat exclusiv în materie penală?",
+    question: "25. De ce e importantă colaborarea cu un avocat penalist din București?",
     answer: "Dacă dosarul dumneavoastră se desfășoară în București, un avocat local vă poate însoți la audieri și vă poate reprezenta în fața instanței.\n\nVă explic ce drepturi aveți înainte de a da o declarație. Dacă sunteți acuzat, analizez probele împreună cu dumneavoastră și stabilim cum vă pregătim apărarea. Pentru o primă consultație gratuită și confidențială, sunați-mă la +40 745 506 443."
   }
 ];
