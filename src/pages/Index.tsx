@@ -567,12 +567,12 @@ const Index = () => {
         </section>
 
         {lang !== "en" && (
-          <section aria-labelledby="cazuri-reprezentative-home" className="py-16 px-4 border-t border-accent">
+          <section aria-labelledby="cazuri-reprezentative-home" className="bg-[#faf0e6] py-16 px-4 border-t border-accent">
             <div className="max-w-6xl mx-auto">
               <h2 id="cazuri-reprezentative-home" className="text-3xl font-bold text-center mb-10">Cazuri reprezentative</h2>
               <div className="grid gap-6 md:grid-cols-3">
                 {homeCases.map((item) => (
-                  <div key={item.to} className="rounded-lg bg-[#faf0e6] p-6">
+                  <div key={item.to} className="rounded-lg bg-white p-6">
                     <h3 className="text-lg font-semibold">
                       <Link to={item.to} className="underline underline-offset-2 hover:no-underline">{item.title}</Link>
                     </h3>
