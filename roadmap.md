@@ -5,6 +5,8 @@
 
 # Current request
 
+- [x] Center the portrait only on mobile on both homepages; move the phone block into the map column only on the Romanian desktop homepage, preserving the English phone position and mobile spacing; browser checks at 390/1024/1280 px and build pass.
+
 - [x] Match the desktop map frame height to the portrait on both homepages and add 32 px right spacing only to the Romanian five-sentence paragraph; verified at 390/1024/1280 px with equal 396.03 px desktop heights, unchanged mobile layout and build OK.
 
 - [x] Add the standard lawyer photo, bio and Google review block immediately after Despre autor on both complaint articles, preserving nofollow on every external link; verify mobile, desktop, tests and build.

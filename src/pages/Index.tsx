@@ -565,7 +565,7 @@ const Index = () => {
             </div>
             <div data-testid="home-presentation" className="mt-8 grid grid-cols-1 items-start gap-6 lg:mt-20 lg:grid-cols-2 lg:gap-10">
               <div data-testid="home-presentation-bio" className="min-w-0">
-            <div className="flex justify-start">
+            <div className="flex justify-center lg:justify-start">
               <img
                 src="/lovable-uploads/e6b30f85-12f8-4f74-b39f-a1f4eda76d6a.webp"
                 alt={lang === "ro" ? "Portret avocat drept penal București, fundal alb" : "Criminal defense attorney portrait, white background"}
@@ -606,8 +606,6 @@ const Index = () => {
                 </blockquote>
                 <p className="mt-2 text-[18px] md:text-2xl italic font-light font-signature text-right py-[11px] px-[22px]">{t.heroAuthor}</p>
               </div>
-            </div>
-            </div>
             <div data-testid="home-presentation-phone" className="mt-4 lg:mt-8">
               <PulseBeams
                 beams={beams}
@@ -624,6 +622,8 @@ const Index = () => {
                   </a>
                 </div>
               </PulseBeams>
+            </div>
+            </div>
             </div>
           </div>
         </section>
