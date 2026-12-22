@@ -146,7 +146,7 @@ export default function GDPR() {
             <li><strong>Dreptul la opoziție:</strong> Aveți dreptul să vă opuneți, pe motive legate de situația dumneavoastră particulară, în orice moment Prelucrării Datelor dumneavoastră personale de către noi și ni se poate cere să nu mai prelucrăm Datele dumneavoastră personale. Dacă aveți dreptul la opoziție și exercitați acest drept, Datele dumneavoastră personale nu vor mai fi prelucrate pentru astfel de scopuri de către noi. Exercitarea acestui drept nu va implica costuri. Acest drept poate fi anulat, în special, dacă Prelucrarea Datelor dumneavoastră personale este necesară pentru a lua măsuri înainte de încheierea unui contract sau pentru a executa un contract deja încheiat.</li>
           </ul>
           <p>
-            Puteți exercita oricare dintre drepturile menționate mai sus și puteți primi mai multe informații despre astfel de drepturi prin trimiterea către noi, în calitatea noastră de operator de date, a unei cereri scrise la adresa: Cabinet Avocat Bogdan Lamatic, Strada Colonel Stefan Stoika 22, Bucuresti 012244.
+            Puteți exercita oricare dintre drepturile menționate mai sus și puteți primi mai multe informații despre astfel de drepturi prin trimiterea către noi, în calitatea noastră de operator de date, a unei cereri scrise la adresa: Cabinet Avocat Bogdan Lamatic, <a href="https://maps.app.goo.gl/zRNUysHANFEr1mhJ7" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">Strada Colonel Stefan Stoika 22, București 012244</a>.
           </p>
           <p>
             De asemenea, aveți dreptul să depuneți o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal.

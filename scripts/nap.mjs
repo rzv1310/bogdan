@@ -16,7 +16,7 @@ export const NAP = {
 const SUPPLIED_NAP = {
   ...NAP,
   businessName: "Cabinet Avocat Bogdan Lamatic",
-  streetAddress: "Strada Colonel Ștefan Stoika 22",
+  streetAddress: "Strada Colonel Stefan Stoika 22",
 };
 const SUPPLIED_ROUTES = new Set([
   "/",

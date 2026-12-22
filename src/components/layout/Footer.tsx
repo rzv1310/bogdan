@@ -76,7 +76,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2 text-sm">
               <li>
                 <span>{lang === "en" ? "Address:" : "Adresă:"}</span>{" "}
-                <a href="https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">{lang === "en" ? "Strada Colonel Stefan Stoika 22, Bucuresti 012244" : "Strada Colonel Stefan Stoika 22, București 012244"}</a>
+                <a href="https://maps.app.goo.gl/zRNUysHANFEr1mhJ7" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">Strada Colonel Stefan Stoika 22, București 012244</a>
               </li>
               <li>
                 <span>{lang === "en" ? "Telephone:" : "Telefon:"}</span>{" "}

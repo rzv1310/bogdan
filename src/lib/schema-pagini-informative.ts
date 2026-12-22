@@ -28,7 +28,7 @@ const shared = [
     "address": {
       "@id": "https://avocatpenalbucuresti.ro/#address",
       "@type": "PostalAddress",
-      "streetAddress": "Strada Colonel Ștefan Stoika 22",
+      "streetAddress": "Strada Colonel Stefan Stoika 22",
       "addressLocality": "București",
       "addressRegion": "București",
       "postalCode": "012244",
@@ -39,7 +39,7 @@ const shared = [
       "latitude": 44.4572663,
       "longitude": 26.0635712
     },
-    "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJKVqQ0cEBskAR194MtVZaSPc",
+    "hasMap": "https://maps.app.goo.gl/zRNUysHANFEr1mhJ7",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",

@@ -141,7 +141,7 @@ export default function GDPRen() {
             <li><strong>Right to object:</strong> You have the right to object, on grounds relating to your particular situation, at any time to the Processing of your Personal data by us and we can be required to no longer process your Personal data. If you have a right to object and you exercise this right, your Personal data will no longer be processed for such purposes by us. Exercising this right will not incur any costs. Such right may be cancelled, in particular, if the Processing of your Personal data is necessary to take steps prior to entering into a contract or to perform a contract already concluded.</li>
           </ul>
           <p>
-            You may exercise any of the abovementioned rights and receive more information on such rights by submitting to us, in our capacity as data controller, a written application at the address: Cabinet Avocat Bogdan Lamatic, Strada Colonel Stefan Stoika 22, Bucuresti 012244.
+            You may exercise any of the abovementioned rights and receive more information on such rights by submitting to us, in our capacity as data controller, a written application at the address: Cabinet Avocat Bogdan Lamatic, <a href="https://maps.app.goo.gl/zRNUysHANFEr1mhJ7" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">Strada Colonel Stefan Stoika 22, București 012244</a>.
           </p>
           <p>
             You also have the right to file a complaint with the National Authority for the Supervision of Personal Data Processing.

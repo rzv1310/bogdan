@@ -46,3 +46,5 @@
 - [ ] After the mobile photo-caption commit reaches Netlify: verify on avocatpenalbucuresti.ro the exact text, both links and unchanged desktop layout on both complaint articles. Waits on the deploy that starts after this turn ends.
 - [x] Center only the first yellow phone button in the /blog/plangere-penala hero on mobile; preserve its size, icon, link, vertical position and desktop alignment. 127 tests and browser measurements at 390/1280 px pass; the other complaint page is unaffected.
 - [ ] After this phone-button commit reaches Netlify: verify on avocatpenalbucuresti.ro its mobile centering and unchanged desktop alignment. Waits on the deploy that starts after this turn ends.
+- [x] Replace every office address variant with the exact approved address and Google Maps link in visible content and JSON-LD; verified on all affected pages at 390 px and 1280 px, on 12 rendered JSON-LD routes, with 127 passing tests and build OK.
+- [ ] Verify the new address and Google Maps link on avocatpenalbucuresti.ro after Netlify deploys this commit.

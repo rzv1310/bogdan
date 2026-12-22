@@ -534,7 +534,7 @@ export default function CauzeDroguri() {
           <p>
             Experiența mea în dosare penale complexe îți poate oferi șansa unei apărări eficiente și strategice.
           </p>
-          <p>📍 Adresă: Str. Ștefan Stoika nr. 22, bl. 17B, sc. 1, et. 1, ap. 5, Sector 1, București</p>
+          <p>📍 Adresă: <a href="https://maps.app.goo.gl/zRNUysHANFEr1mhJ7" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">Strada Colonel Stefan Stoika 22, București 012244</a></p>
           <p>📞 Telefon: +40 745 506 443</p>
           <p>📧 E-mail: contact@avocatpenalbucuresti.ro</p>
         </CardContent>
