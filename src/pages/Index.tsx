@@ -563,6 +563,35 @@ const Index = () => {
                 {lang === "ro" ? "Vezi toate serviciile" : "See all services"} <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
+          </div>
+        </section>
+
+        {lang !== "en" && (
+          <section aria-labelledby="cazuri-reprezentative-home" className="py-16 px-4 border-t border-accent">
+            <div className="max-w-6xl mx-auto">
+              <h2 id="cazuri-reprezentative-home" className="text-3xl font-bold text-center mb-10">Cazuri reprezentative</h2>
+              <div className="grid gap-6 md:grid-cols-3">
+                {homeCases.map((item) => (
+                  <div key={item.to} className="rounded-lg bg-[#faf0e6] p-6">
+                    <h3 className="text-lg font-semibold">
+                      <Link to={item.to} className="underline underline-offset-2 hover:no-underline">{item.title}</Link>
+                    </h3>
+                    <p className="mt-3 text-sm leading-relaxed">{item.text}</p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-8 text-center">
+                <Link to="/cazuri-reprezentative" className="font-medium text-primary underline hover:no-underline">Vezi toate cazurile reprezentative</Link>
+              </p>
+              <p className="mt-6 text-center text-sm leading-relaxed">
+                Poți <Link to="/blog/plangere-penala" className="text-primary underline hover:no-underline">completa online o plângere penală</Link> și descărca documentul în Word sau PDF.
+              </p>
+            </div>
+          </section>
+        )}
+
+        <section className="w-full bg-hero text-hero-foreground">
+          <div className="mx-auto max-w-6xl px-4 md:px-6 pb-12 md:pb-16 pt-px">
             <div data-testid="home-presentation" className="mt-8 grid grid-cols-1 items-start gap-6 lg:mt-20 lg:grid-cols-2 lg:gap-10">
               <div data-testid="home-presentation-bio" className="min-w-0">
             <div className="flex justify-center lg:justify-start">
@@ -645,29 +674,7 @@ const Index = () => {
           <ReviewsCarousel3D reviews={lang === "ro" ? reviewsRO : reviewsEN} cardClassName="bg-[#faf0e6]" arrowClassName="bg-[#faf0e6] hover:bg-[#faf0e6]/90 text-foreground" />
         </section>
 
-        {lang !== "en" && (
-          <section aria-labelledby="cazuri-reprezentative-home" className="py-16 px-4 border-t border-accent">
-            <div className="max-w-6xl mx-auto">
-              <h2 id="cazuri-reprezentative-home" className="text-3xl font-bold text-center mb-10">Cazuri reprezentative</h2>
-              <div className="grid gap-6 md:grid-cols-3">
-                {homeCases.map((item) => (
-                  <div key={item.to} className="rounded-lg bg-[#faf0e6] p-6">
-                    <h3 className="text-lg font-semibold">
-                      <Link to={item.to} className="underline underline-offset-2 hover:no-underline">{item.title}</Link>
-                    </h3>
-                    <p className="mt-3 text-sm leading-relaxed">{item.text}</p>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-8 text-center">
-                <Link to="/cazuri-reprezentative" className="font-medium text-primary underline hover:no-underline">Vezi toate cazurile reprezentative</Link>
-              </p>
-              <p className="mt-6 text-center text-sm leading-relaxed">
-                Poți <Link to="/blog/plangere-penala" className="text-primary underline hover:no-underline">completa online o plângere penală</Link> și descărca documentul în Word sau PDF.
-              </p>
-            </div>
-          </section>
-        )}
+
 
         {/* FAQ Section */}
         <section className="py-20 px-4 border-t border-accent">
