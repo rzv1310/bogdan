@@ -99,6 +99,8 @@ export interface SubServiceResource {
 }
 
 export interface SubServicePageData {
+  /** Paths hidden from "Servicii conexe"; when set, replaces the automatic exclusion of paths linked in the text. */
+  relatedExclude?: string[];
   lang: "ro" | "en";
   /** Path of this page, e.g. "/servicii/avocat-dna" */
   path: string;
@@ -616,7 +618,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         </CardContent>
       </Card>
 
-      <RelatedServices current={data.path} lang={data.lang} exclude={contextualPaths} />
+      <RelatedServices current={data.path} lang={data.lang} exclude={data.relatedExclude ?? contextualPaths} />
     </section>
   );
 }

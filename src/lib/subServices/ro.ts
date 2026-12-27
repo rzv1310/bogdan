@@ -1278,6 +1278,11 @@ export const controlJudiciarRo: SubServicePageData = {
           { text: "regimul măsurilor preventive", to: "/servicii/masuri-preventive" },
           { text: " se aplică și aici." },
         ],
+        [
+          { text: "Dacă ești cetățean străin și trebuie să te întorci în țara în care locuiești sau lucrezi, îți pot explica ce documente sunt utile pentru a justifica deplasarea. Află mai multe despre serviciile de " },
+          { text: "asistență penală pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
+          { text: " în România." },
+        ],
       ],
       calloutAfterBullets:
         "Ai nevoie să pleci din țară sau din localitate? Trimite-mi ordonanța și verific obligația exactă.",

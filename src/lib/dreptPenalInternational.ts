@@ -36,6 +36,19 @@ export const DPI_RESOURCES_NOTE =
   "Informațiile sunt generale. Procedura și termenele depind de actele dosarului, de statele implicate și de legea aplicabilă. Dacă ai fost reținut sau ai primit o hotărâre, verifică imediat termenul indicat în act.";
 
 /** Data for one of the six pages under the pillar, in the shared sub-service template. */
+/**
+ * "Servicii conexe" of the six subpages, as approved by the owner: the list stays fixed
+ * even when one of these pages is also linked in the text.
+ */
+export const DPI_RELATED: Record<string, string[]> = {
+  "/servicii/extradare": ["/servicii/recunoastere-hotarari-penale-straine", "/servicii/transfer-persoane-condamnate", "/servicii/avocat-cetateni-straini"],
+  "/servicii/mandat-european-arestare": ["/servicii/extradare", "/servicii/interpol", "/servicii/transfer-persoane-condamnate"],
+  "/servicii/interpol": ["/servicii/recunoastere-hotarari-penale-straine", "/servicii/transfer-persoane-condamnate", "/servicii/avocat-cetateni-straini"],
+  "/servicii/recunoastere-hotarari-penale-straine": ["/servicii/extradare", "/servicii/mandat-european-arestare", "/servicii/interpol", "/servicii/avocat-cetateni-straini"],
+  "/servicii/transfer-persoane-condamnate": ["/servicii/extradare", "/servicii/mandat-european-arestare", "/servicii/interpol", "/servicii/avocat-cetateni-straini"],
+  "/servicii/avocat-cetateni-straini": ["/servicii/extradare", "/servicii/interpol", "/servicii/recunoastere-hotarari-penale-straine", "/servicii/transfer-persoane-condamnate"],
+};
+
 export function dpiSubService(path: string): SubServicePageData {
   const page = dpiPages.find((item) => item.path === path);
   if (!page || page === dpiPillar) throw new Error(`Unknown international criminal law page: ${path}`);
@@ -66,5 +79,6 @@ export function dpiSubService(path: string): SubServicePageData {
     contactWhatsApp: true,
     contactWhatsAppLabel: DPI_WHATSAPP_LABEL,
     parent: { to: dpiPillar.path, label: dpiPillar.breadcrumb, breadcrumbLabel: dpiPillar.breadcrumb },
+    relatedExclude: dpiPages.map((other) => other.path).filter((other) => !DPI_RELATED[path].includes(other)),
   };
 }

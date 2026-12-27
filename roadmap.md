@@ -64,3 +64,6 @@
 
 - [x] /servicii ItemList now generated from the same data as the visible cards (66 entries, same order, build check + vitest); WhatsApp text buttons moved to #147A3E / hover #106633 from one Tailwind definition. 147 tests, full build (0 SEO errors), Chromium + axe-core at 390/1440 px on 19 pages: no colour-contrast flag on any WhatsApp button.
 - [ ] After Netlify deploys this commit: repeat the ItemList order and WhatsApp contrast checks on avocatpenalbucuresti.ro and report local vs LIVE in a table. Schema.org Validator could not be run from the sandbox.
+
+- [x] 15 contextual internal links added on eight Romanian service pages (exact sentences and anchors from the owner's document); "Servicii conexe" on the six international subpages kept fixed. 164 tests, full build (0 SEO errors), before/after comparison of the prerendered pages, Chromium at 390/1440 px with axe-core.
+- [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro the 15 links in the served HTML and HTTP 200 without redirects for the six destinations.

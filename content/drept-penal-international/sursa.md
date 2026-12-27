@@ -213,6 +213,8 @@ Poți contesta identitatea persoanei căutate sau poți arăta de ce condițiile
 
 În procedura prevăzută de art. 49 alin. (2) din Legea nr. 302/2004, după audiere, dosarul este pus la dispoziția avocatului pentru formularea opoziției motivate în scris și indicarea probelor în termen de 8 zile. Verific imediat când a fost pus dosarul la dispoziție și ce a consemnat instanța.
 
+Dacă ai primit deja cererea de extrădare, poți discuta cu un [avocat penal din București](/) pentru a identifica documentele și probele pe care le poți prezenta instanței în susținerea opoziției.
+
 ## Ce se întâmplă dacă accepți extrădarea?
 
 Instanța verifică dacă ai înțeles consecințele și dacă există vreun impediment legal. Dacă admite extrădarea voluntară în condițiile art. 47 din Legea nr. 302/2004, sentința este definitivă.
@@ -273,6 +275,8 @@ Verific de ce a fost emis mandatul, dacă există motive pentru refuzul predări
 
 ## În ce situație te afli acum?
 
+Dacă ți s-a comunicat că un alt stat solicită predarea ta, primul lucru pe care îl verific este dacă există un mandat european de arestare sau dacă se aplică [procedura de extrădare](/servicii/extradare). Condițiile și motivele pentru care te poți opune predării diferă.
+
 ### Mandatul a fost emis pentru urmărire penală sau judecată
 
 Verific descrierea faptelor, perioada și locul în care se susține că ai fost implicat. Dacă ai primit anterior acte în acel dosar, le compar cu informațiile din mandat.
@@ -285,6 +289,8 @@ Caut hotărârea definitivă, pedeapsa aplicată și restul rămas de executat. 
 
 Cere un avocat în statul în care ai fost reținut. În România pot identifica dosarul și hotărârea ori mandatul național care a stat la baza emiterii mandatului european. Pot transmite avocatului local documentele utile pentru termen.
 
+Dacă la controlul de frontieră ți s-a comunicat că există și o [notificare roșie INTERPOL](/servicii/interpol), verific separat ce autoritate a solicitat-o și dacă privește același dosar.
+
 ## Ce analizez înainte de ședința de judecată
 
 1. Dacă tu ești persoana indicată în mandat și dacă actul conține informațiile necesare.
@@ -292,6 +298,8 @@ Cere un avocat în statul în care ai fost reținut. În România pot identifica
 3. Dacă împrejurările dosarului permit invocarea unui motiv obligatoriu sau facultativ de refuz.
 4. Dacă sunt necesare informații ori garanții suplimentare de la autoritatea emitentă.
 5. Ce argumente și documente pot prezenta în privința măsurii care îți limitează libertatea.
+
+Dacă ai și un dosar penal în România în care s-a dispus [arestarea preventivă](/servicii/arest-preventiv), verific în ce măsură această situație poate influența momentul predării către statul emitent.
 
 ## Ce să pregătești pentru prima discuție
 
@@ -315,7 +323,7 @@ Contează ce a decis instanța. Art. 110 din Legea nr. 302/2004 prevede termene 
 - **24 de ore de la pronunțare** pentru încheierile indicate la art. 102 și art. 104 alin. (8) și (9).
 - **5 zile de la pronunțare** pentru hotărârea asupra executării mandatului prevăzută la art. 109 alin. (1), dacă nu ai consimțit la predare.
 
-Dacă familia a aflat doar că „s-a dat o soluție”, primul document pe care îl verific este minuta. Nu aștepta să primești motivarea pentru a cere asistență.
+Dacă familia a aflat doar că „s-a dat o soluție”, primul document pe care îl verific este minuta. Nu aștepta să primești motivarea pentru a discuta cu un [avocat specializat în drept penal](/) despre posibilitatea de a contesta hotărârea.
 
 ## Întrebări frecvente
 
@@ -408,6 +416,8 @@ Verific cerințele de identificare și reprezentare, pregătesc cronologia și l
 
 Spune-mi unde ai aflat despre alertă, ce stat ar fi cerut-o și dacă ai primit vreo soluție în dosarul inițial. Pentru primul mesaj este suficientă o descriere scurtă. Stabilim apoi cum transmiți documentele de identitate și actele sensibile.
 
+Dacă intenționezi să călătorești și ai motive să crezi că există o alertă pe numele tău, poți discuta înainte de plecare cu un [avocat penalist](/) despre verificările pe care le poți face și riscurile unei eventuale opriri la frontieră.
+
 {{WA}}
 
 ## Întrebări frecvente
@@ -473,6 +483,8 @@ Dacă soliciți deducerea unei perioade de detenție, am nevoie de confirmarea o
 
 Verific ce hotărâre a fost transmisă, dacă este definitivă și executorie, durata pedepsei și ce perioade sunt deja recunoscute ca executate. Dacă persoana se află încă în detenție în străinătate, verific și procedura de [transfer al persoanei condamnate](/servicii/transfer-persoane-condamnate).
 
+Dacă pentru executarea aceleiași pedepse a fost emis și un [mandat european de arestare](/servicii/mandat-european-arestare), analizez în ce condiții condamnarea poate fi recunoscută și pedeapsa executată în România.
+
 ## Ce documente verific
 
 - Hotărârea integrală și soluția dată în calea de atac, dacă a existat una.
@@ -482,6 +494,8 @@ Verific ce hotărâre a fost transmisă, dacă este definitivă și executorie, 
 - Citația sau actul din dosarul român în care vrei să folosești hotărârea.
 
 Dacă ai doar un extras de cazier, putem identifica împreună ce documente lipsesc. Înainte de a plăti traducerea întregului dosar, verificăm ce acte sunt necesare.
+
+Înainte să suporți costurile traducerii întregului dosar din străinătate, poți consulta un [avocat de drept penal](/) pentru a stabili ce documente sunt necesare în procedura din România.
 
 {{WA}}
 
@@ -571,6 +585,8 @@ Verific hotărârea străină, certificatul sau documentele echivalente și date
 
 Analizez în special cetățenia, locul în care persoana trăia înainte de condamnare, unde urmează să locuiască după liberare și sprijinul pe care îl poate primi aici. Dacă există o decizie de expulzare, verific statul de destinație și efectele deciziei asupra procedurii.
 
+Transferul unei persoane condamnate și [procedura de extrădare](/servicii/extradare) au scopuri diferite. Prin transfer se urmărește continuarea executării unei pedepse în alt stat, în timp ce extrădarea poate fi solicitată inclusiv pentru desfășurarea urmăririi penale sau a judecății.
+
 ## Ce acte poate pregăti familia?
 
 - Hotărârea de condamnare și dovada că a rămas definitivă.
@@ -580,6 +596,8 @@ Analizez în special cetățenia, locul în care persoana trăia înainte de con
 - Dacă este relevantă, decizia privind expulzarea după executarea pedepsei.
 
 Dacă nu ai acces la actele din penitenciar, spune-mi ce a primit persoana condamnată. Stabilim ce putem solicita și în baza cărui mandat.
+
+Dacă un membru al familiei tale execută o pedeapsă în străinătate, mă poți contacta direct, [avocat Bogdan Lamatic](/), pentru a discuta despre posibilitatea transferului și documentele pe care le poți obține din România.
 
 {{WA}}
 
@@ -653,9 +671,13 @@ Caut în document instituția, numărul dosarului și calitatea în care ești c
 
 Cere să ți se explice motivul măsurii într-o limbă pe care o înțelegi și să discuți cu un avocat. Dacă dorești să fie anunțat consulatul, comunică acest lucru autorității. Spune-mi ora la care ai fost privat de libertate și unde te afli acum.
 
+Dacă ai fost reținut la solicitarea altui stat, îți pot acorda [asistență juridică în procedura de extrădare](/servicii/extradare) și pot verifica motivele pe care le poți invoca pentru a te opune extrădării.
+
 ### Ai fost oprit la intrarea sau ieșirea din țară
 
 Verific dacă este vorba despre un dosar penal român, o restricție de deplasare ori o solicitare a altui stat. Dacă există un [mandat european de arestare](/servicii/mandat-european-arestare), trebuie pregătită și discuția despre predare.
+
+Dacă polițiștii de frontieră ți-au spus că figurezi în evidențele INTERPOL, verific dacă este vorba despre o [notificare roșie INTERPOL](/servicii/interpol) și ce demersuri poți face pentru corectarea sau ștergerea datelor.
 
 ### Ai fost victima unei infracțiuni în România
 
@@ -673,6 +695,8 @@ Te pot ajuta să descrii faptele, să identifici probele care trebuie păstrate 
 Spune-mi localitatea, autoritatea, limba în care poți discuta și ora următoarei întâlniri. Dacă suni din străinătate pentru un membru al familiei, precizează când ai vorbit ultima dată cu el și de unde te-a sunat.
 
 Nu este nevoie să trimiți fotografia pașaportului în primul mesaj.
+
+Dacă te afli în străinătate și ai primit o citație din România, poți discuta cu un [avocat penalist în București](/) înainte de a-ți organiza deplasarea, pentru a clarifica în ce calitate ai fost chemat și ce presupune audierea.
 
 {{WA}}
 

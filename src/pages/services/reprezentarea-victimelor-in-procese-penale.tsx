@@ -82,6 +82,9 @@ export default function ReprezentareaVictimelor() {
               <strong>Asistență pentru drepturile victimei.</strong> Configurez strategia de parte vătămată / parte civilă, valorificând drepturile prevăzute de Codul de procedură penală (art. 84-85 CPP - consultarea dosarului, formularea de cereri/excepții, adresarea de întrebări, administrarea probelor). (<a href="https://legislatie.just.ro/Public/DetaliiDocument/185907" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Portal Legislativ</a>)
             </li>
           </ol>
+          <p>
+            Acord asistență juridică și pentru <Link to="/servicii/avocat-cetateni-straini" className="text-primary underline underline-offset-2">cetățenii străini victime ale unor infracțiuni în România</Link>, inclusiv atunci când aceștia se întorc în țara de origine înainte de finalizarea dosarului penal.
+          </p>
         </CardContent>
       </Card>
 

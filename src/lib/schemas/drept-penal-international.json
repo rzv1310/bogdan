@@ -491,6 +491,21 @@
                   "text": "În procedura prevăzută de art. 49 alin. (2) din Legea nr. 302/2004, după audiere, dosarul este pus la dispoziția avocatului pentru formularea opoziției motivate în scris și indicarea probelor în termen de 8 zile. Verific imediat când a fost pus dosarul la dispoziție și ce a consemnat instanța."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit deja cererea de extrădare, poți discuta cu un "
+                },
+                {
+                  "text": "avocat penal din București",
+                  "to": "/"
+                },
+                {
+                  "text": " pentru a identifica documentele și probele pe care le poți prezenta instanței în susținerea opoziției."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -618,7 +633,23 @@
       "sections": [
         {
           "h2": "În ce situație te afli acum?",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ți s-a comunicat că un alt stat solicită predarea ta, primul lucru pe care îl verific este dacă există un mandat european de arestare sau dacă se aplică "
+                },
+                {
+                  "text": "procedura de extrădare",
+                  "to": "/servicii/extradare"
+                },
+                {
+                  "text": ". Condițiile și motivele pentru care te poți opune predării diferă."
+                }
+              ]
+            }
+          ],
           "subsections": [
             {
               "h3": "Mandatul a fost emis pentru urmărire penală sau judecată",
@@ -654,6 +685,21 @@
                   "content": [
                     {
                       "text": "Cere un avocat în statul în care ai fost reținut. În România pot identifica dosarul și hotărârea ori mandatul național care a stat la baza emiterii mandatului european. Pot transmite avocatului local documentele utile pentru termen."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă la controlul de frontieră ți s-a comunicat că există și o "
+                    },
+                    {
+                      "text": "notificare roșie INTERPOL",
+                      "to": "/servicii/interpol"
+                    },
+                    {
+                      "text": ", verific separat ce autoritate a solicitat-o și dacă privește același dosar."
                     }
                   ]
                 }
@@ -692,6 +738,21 @@
                     "text": "Ce argumente și documente pot prezenta în privința măsurii care îți limitează libertatea."
                   }
                 ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai și un dosar penal în România în care s-a dispus "
+                },
+                {
+                  "text": "arestarea preventivă",
+                  "to": "/servicii/arest-preventiv"
+                },
+                {
+                  "text": ", verific în ce măsură această situație poate influența momentul predării către statul emitent."
+                }
               ]
             }
           ],
@@ -789,7 +850,14 @@
               "type": "p",
               "content": [
                 {
-                  "text": "Dacă familia a aflat doar că „s-a dat o soluție”, primul document pe care îl verific este minuta. Nu aștepta să primești motivarea pentru a cere asistență."
+                  "text": "Dacă familia a aflat doar că „s-a dat o soluție”, primul document pe care îl verific este minuta. Nu aștepta să primești motivarea pentru a discuta cu un "
+                },
+                {
+                  "text": "avocat specializat în drept penal",
+                  "to": "/"
+                },
+                {
+                  "text": " despre posibilitatea de a contesta hotărârea."
                 }
               ]
             }
@@ -1038,6 +1106,21 @@
                   "text": "Spune-mi unde ai aflat despre alertă, ce stat ar fi cerut-o și dacă ai primit vreo soluție în dosarul inițial. Pentru primul mesaj este suficientă o descriere scurtă. Stabilim apoi cum transmiți documentele de identitate și actele sensibile."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă intenționezi să călătorești și ai motive să crezi că există o alertă pe numele tău, poți discuta înainte de plecare cu un "
+                },
+                {
+                  "text": "avocat penalist",
+                  "to": "/"
+                },
+                {
+                  "text": " despre verificările pe care le poți face și riscurile unei eventuale opriri la frontieră."
+                }
+              ]
             }
           ],
           "subsections": [],
@@ -1186,6 +1269,21 @@
                       "text": "."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă pentru executarea aceleiași pedepse a fost emis și un "
+                    },
+                    {
+                      "text": "mandat european de arestare",
+                      "to": "/servicii/mandat-european-arestare"
+                    },
+                    {
+                      "text": ", analizez în ce condiții condamnarea poate fi recunoscută și pedeapsa executată în România."
+                    }
+                  ]
                 }
               ]
             }
@@ -1229,6 +1327,21 @@
               "content": [
                 {
                   "text": "Dacă ai doar un extras de cazier, putem identifica împreună ce documente lipsesc. Înainte de a plăti traducerea întregului dosar, verificăm ce acte sunt necesare."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Înainte să suporți costurile traducerii întregului dosar din străinătate, poți consulta un "
+                },
+                {
+                  "text": "avocat de drept penal",
+                  "to": "/"
+                },
+                {
+                  "text": " pentru a stabili ce documente sunt necesare în procedura din România."
                 }
               ]
             }
@@ -1453,6 +1566,21 @@
                   "text": "Analizez în special cetățenia, locul în care persoana trăia înainte de condamnare, unde urmează să locuiască după liberare și sprijinul pe care îl poate primi aici. Dacă există o decizie de expulzare, verific statul de destinație și efectele deciziei asupra procedurii."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Transferul unei persoane condamnate și "
+                },
+                {
+                  "text": "procedura de extrădare",
+                  "to": "/servicii/extradare"
+                },
+                {
+                  "text": " au scopuri diferite. Prin transfer se urmărește continuarea executării unei pedepse în alt stat, în timp ce extrădarea poate fi solicitată inclusiv pentru desfășurarea urmăririi penale sau a judecății."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1495,6 +1623,21 @@
               "content": [
                 {
                   "text": "Dacă nu ai acces la actele din penitenciar, spune-mi ce a primit persoana condamnată. Stabilim ce putem solicita și în baza cărui mandat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă un membru al familiei tale execută o pedeapsă în străinătate, mă poți contacta direct, "
+                },
+                {
+                  "text": "avocat Bogdan Lamatic",
+                  "to": "/"
+                },
+                {
+                  "text": ", pentru a discuta despre posibilitatea transferului și documentele pe care le poți obține din România."
                 }
               ]
             }
@@ -1656,6 +1799,21 @@
                       "text": "Cere să ți se explice motivul măsurii într-o limbă pe care o înțelegi și să discuți cu un avocat. Dacă dorești să fie anunțat consulatul, comunică acest lucru autorității. Spune-mi ora la care ai fost privat de libertate și unde te afli acum."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă ai fost reținut la solicitarea altui stat, îți pot acorda "
+                    },
+                    {
+                      "text": "asistență juridică în procedura de extrădare",
+                      "to": "/servicii/extradare"
+                    },
+                    {
+                      "text": " și pot verifica motivele pe care le poți invoca pentru a te opune extrădării."
+                    }
+                  ]
                 }
               ]
             },
@@ -1674,6 +1832,21 @@
                     },
                     {
                       "text": ", trebuie pregătită și discuția despre predare."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă polițiștii de frontieră ți-au spus că figurezi în evidențele INTERPOL, verific dacă este vorba despre o "
+                    },
+                    {
+                      "text": "notificare roșie INTERPOL",
+                      "to": "/servicii/interpol"
+                    },
+                    {
+                      "text": " și ce demersuri poți face pentru corectarea sau ștergerea datelor."
                     }
                   ]
                 }
@@ -1748,6 +1921,21 @@
               "content": [
                 {
                   "text": "Nu este nevoie să trimiți fotografia pașaportului în primul mesaj."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă te afli în străinătate și ai primit o citație din România, poți discuta cu un "
+                },
+                {
+                  "text": "avocat penalist în București",
+                  "to": "/"
+                },
+                {
+                  "text": " înainte de a-ți organiza deplasarea, pentru a clarifica în ce calitate ai fost chemat și ce presupune audierea."
                 }
               ]
             }
