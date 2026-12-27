@@ -21,6 +21,8 @@ import {
 } from "@/lib/dreptPenalInternational";
 
 /** A paragraph made of a single internal link is shown as the card's link button. */
+const BEIGE_SECTION_H2 = "În ce situație te afli?";
+
 function CardBlocks({ blocks }: { blocks: ContentBlock[] }) {
   return (
     <>
@@ -86,7 +88,7 @@ export default function DreptPenalInternational() {
 
       {page.sections.map((section, sectionIndex) => (
         <div key={section.h2}>
-          <Card className="mt-12 md:mt-16 border-accent">
+          <Card className={`mt-12 md:mt-16 border-accent${section.h2 === BEIGE_SECTION_H2 ? " bg-[#faf0e6]" : ""}`}>
             <CardHeader className="pb-3">
               <h2 className="text-2xl font-semibold leading-none tracking-tight">{section.h2}</h2>
             </CardHeader>
