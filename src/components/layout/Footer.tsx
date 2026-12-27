@@ -24,11 +24,7 @@ export default function Footer() {
     const slug = path.split("/").pop() || "";
     return (t as any).navServices?.[slug] ?? fallback;
   };
-  // The Romanian footer list also carries the international criminal law pillar; the main menu does not.
-  const svcList =
-    lang === "en"
-      ? servicesEn
-      : [...services, { label: "Drept penal internațional", to: "/servicii/drept-penal-international" }];
+  const svcList = lang === "en" ? servicesEn : services;
 
   const AccordionHeading = ({
     id,

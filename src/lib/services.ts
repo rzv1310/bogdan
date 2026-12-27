@@ -1,6 +1,7 @@
 export const services = [
   { label: "Urmărire penală", to: "/servicii/urmarire-penala" },
   { label: "Măsuri preventive", to: "/servicii/masuri-preventive" },
+  { label: "Drept penal internațional", to: "/servicii/drept-penal-international" },
   { label: "Criminalitate economică", to: "/servicii/criminalitate-economica" },
   { label: "Infracțiuni de corupție", to: "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" },
   { label: "Investigații criptomonede", to: "/servicii/investigatii-privind-activele-cripto" },

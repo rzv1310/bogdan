@@ -67,3 +67,6 @@
 
 - [x] 15 contextual internal links added on eight Romanian service pages (exact sentences and anchors from the owner's document); "Servicii conexe" on the six international subpages kept fixed. 164 tests, full build (0 SEO errors), before/after comparison of the prerendered pages, Chromium at 390/1440 px with axe-core.
 - [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro the 15 links in the served HTML and HTTP 200 without redirects for the six destinations.
+
+- [x] Add "Drept penal internațional" to the Romanian main services menu immediately after "Măsuri preventive" and before "Criminalitate economică"; real mobile href links, prerendered closed desktop dropdown, low-height scrolling and one footer occurrence. 167 tests, full build with SEO validation, static HTML checks and Chromium desktop/mobile/low-height checks pass.
+- [ ] After Netlify deploys this commit: verify on avocatpenalbucuresti.ro the desktop dropdown, prerendered header HTML, mobile navigation, single footer link and unchanged English menu. Waits on the deploy that starts after this turn ends.

@@ -32,7 +32,7 @@ export default function Header() {
   const t = translations[lang];
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  const { handleMobileNavigation } = useMobileScrollTop();
+  const { handleMobileNavigation, scrollToTop } = useMobileScrollTop();
   const [scrolled, setScrolled] = useState(false);
   const isHomepage = pathname === "/" || pathname === "/en" || pathname === "/en/";
 
@@ -75,8 +75,8 @@ export default function Header() {
             <NavigationMenuList>
               <NavigationMenuItem>
                 <NavigationMenuTrigger className="px-3 py-2 text-base">{t.nav.services}</NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <ul className="grid gap-1 p-3 w-[480px] sm:w-[560px] bg-popover text-popover-foreground shadow-md rounded-md relative z-50">
+                <NavigationMenuContent forceMount className="data-[state=closed]:hidden">
+                  <ul className="grid gap-1 p-3 w-[480px] sm:w-[560px] bg-popover text-popover-foreground shadow-md rounded-md relative z-50 max-h-[calc(100vh-5rem)] overflow-y-auto overscroll-contain">
                     <li>
                       <NavigationMenuLink asChild>
                         <Link to={lang === "en" ? "/en/services" : "/servicii"} className="block rounded-md px-3 py-2 hover:bg-muted text-sm font-semibold leading-snug">
@@ -184,9 +184,10 @@ export default function Header() {
                                 asChild
                                 variant="ghost"
                                 className="w-full justify-start text-[15px] h-auto min-h-11 py-2 px-2 text-left whitespace-normal break-words leading-snug"
-                                onClick={() => handleMobileNavigation(() => navigate(s.to))}
                               >
-                                <span>{labelFor(s.to, s.label)}</span>
+                                <Link to={s.to} onClick={scrollToTop}>
+                                  <span>{labelFor(s.to, s.label)}</span>
+                                </Link>
                               </Button>
                             </DrawerClose>
                           </li>
