@@ -59,3 +59,5 @@
 - [x] Build the 7 Romanian-only international criminal law pages from the approved document (verbatim text), link them in /servicii, footer, both sitemaps and JSON-LD, add the two sentences in the old pages; 144 tests, full build with SEO validation (152 routes), prerendered HTML compared with the document, Chromium at 390/1440 px with router journey and axe-core, all 10 external links confirmed.
 - [ ] After Netlify deploys this commit: run `python3 /tmp/verify/static.py https://avocatpenalbucuresti.ro`-style checks on the 7 production URLs (real content, canonical, no noindex incl. X-Robots-Tag), /servicii, /harta-site, sitemap.xml and the live mobile view. Waits on the deploy that starts after this turn ends. Schema.org Validator and Google Rich Results Test could not be run from the sandbox.
 
+
+- [x] Beige background (#faf0e6) on the "În ce situație te afli?" section of /servicii/drept-penal-international and /servicii/interpol; inner cards and text unchanged.
