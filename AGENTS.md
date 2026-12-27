@@ -15,3 +15,5 @@
 - Tests run with `bunx vitest run`; keep `vitest` on the 2.x line while the project uses Vite 5 (newer majors fail to start).
 - The Netlify install command is set outside the repo and may be npm, where a peer-dependency conflict fails the whole deploy: after any dependency change run `npm install --dry-run --ignore-scripts` on a copy of `package.json` + `package-lock.json` in /tmp and fix every ERESOLVE (e.g. keep `@testing-library/jest-dom` on 6.x while `vitest` is 2.x).
 - The 7 Romanian-only international criminal law pages take their text only from `content/drept-penal-international/sursa.md`; rebuild with `node scripts/build-drept-penal-international.mjs` (vitest fails on drift).
+- The `/servicii` cards and its JSON-LD `ItemList` both come from `roServiceIndexGroups` / `roServiceIndexPaths` in `src/lib/serviceGroups.ts` (positions are generated); `validate-seo.mjs` fails the build when the list order differs from the visible links.
+- WhatsApp buttons with white text use only the Tailwind colours `whatsapp` / `whatsapp-hover` from `tailwind.config.ts` (AA contrast); never hard-code another green for them.

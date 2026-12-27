@@ -61,3 +61,6 @@
 
 
 - [x] Beige background (#faf0e6) on the "În ce situație te afli?" section of /servicii/drept-penal-international and /servicii/interpol; inner cards and text unchanged.
+
+- [x] /servicii ItemList now generated from the same data as the visible cards (66 entries, same order, build check + vitest); WhatsApp text buttons moved to #147A3E / hover #106633 from one Tailwind definition. 147 tests, full build (0 SEO errors), Chromium + axe-core at 390/1440 px on 19 pages: no colour-contrast flag on any WhatsApp button.
+- [ ] After Netlify deploys this commit: repeat the ItemList order and WhatsApp contrast checks on avocatpenalbucuresti.ro and report local vs LIVE in a table. Schema.org Validator could not be run from the sandbox.

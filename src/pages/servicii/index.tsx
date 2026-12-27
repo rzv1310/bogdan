@@ -4,7 +4,7 @@ import { GlowCard } from "@/components/ui/spotlight-card";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Link } from "react-router-dom";
 import { Phone, ArrowRight } from "lucide-react";
-import { roServiceGroups } from "@/lib/serviceGroups";
+import { roServiceIndexGroups } from "@/lib/serviceGroups";
 import { CTA_CLASS } from "@/lib/cta";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
@@ -13,22 +13,6 @@ import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 const TITLE = "Servicii avocat penal București - av. Bogdan Lamatic";
 const DESCRIPTION =
   "Servicii de avocat penal în București: urmărire penală, măsuri preventive, criminalitate economică, corupție, spălare de bani, crypto, droguri, infracțiuni rutiere, malpraxis, accidente de muncă și reprezentarea victimelor.";
-
-const MAIN_SERVICE_PATHS = new Set([
-  "/servicii/urmarire-penala",
-  "/servicii/masuri-preventive",
-  "/servicii/criminalitate-economica",
-  "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
-  "/servicii/spalare-de-bani-si-ascundere-de-bunuri",
-  "/servicii/investigatii-privind-activele-cripto",
-  "/servicii/drept-penal-international",
-  "/servicii/cauze-penale-privind-droguri",
-  "/servicii/infractiuni-rutiere-cu-victime",
-  "/servicii/infractiuni-contra-persoanei",
-  "/servicii/neglijenta-profesionala-si-malpraxis",
-  "/servicii/raspundere-penala-incidente-locul-de-munca",
-  "/servicii/reprezentarea-victimelor-in-procese-penale",
-]);
 
 function CallCta({ label = "Discută cu avocatul" }: { label?: string }) {
   return (
@@ -43,9 +27,7 @@ function CallCta({ label = "Discută cu avocatul" }: { label?: string }) {
 }
 
 export default function ServiciiPage() {
-  const filteredGroups = roServiceGroups
-    .map((group) => ({ ...group, cards: group.cards.filter((card) => MAIN_SERVICE_PATHS.has(card.to)) }))
-    .filter((group) => group.cards.length > 0);
+  const filteredGroups = roServiceIndexGroups;
 
   useServiceSEO({
     canonical: "/servicii",

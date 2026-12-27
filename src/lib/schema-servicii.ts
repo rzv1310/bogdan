@@ -1,5 +1,6 @@
 /** JSON-LD pentru rutele românești de servicii. Funcționează și la prerandare. */
 import { schemaBusinessIdentity } from "./schemas/businessIdentity";
+import { roServiceIndexPaths } from "./serviceGroups";
 type Trail = [label: string, slug: string][];
 type PageData = {title: string; description: string; trail: Trail};
 const root = "https://avocatpenalbucuresti.ro/";
@@ -1252,6 +1253,9 @@ const pages: Record<string,PageData> = {
   }
 };
 const names = new Map<string,string>(rows);
+/** ItemList order = the order of the service links on /servicii (same data as the page cards). */
+const listed = roServiceIndexPaths.map((path) => path.slice("/servicii/".length));
+
 
 export function serviceGraph(pathname: string, meta: Partial<PageData> = {}) {
   const path = pathname.split(/[?#]/)[0].replace(/\/$/, "");
@@ -1275,8 +1279,8 @@ export function serviceGraph(pathname: string, meta: Partial<PageData> = {}) {
   });
   const primary = isIndex ? {
     "@type":"ItemList", "@id":index+"#lista-servicii",
-    name:"Servicii de drept penal", numberOfItems:rows.length,
-    itemListElement:rows.map(([key],i)=>({"@type":"ListItem",position:i+1,item:makeService(key)}))
+    name:"Servicii de drept penal", numberOfItems:listed.length,
+    itemListElement:listed.map((key,i)=>({"@type":"ListItem",position:i+1,item:makeService(key)}))
   } : {
     ...makeService(slug), description, serviceType:names.get(slug)!,
     mainEntityOfPage:ref(url+"#webpage")

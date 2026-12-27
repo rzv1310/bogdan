@@ -366,6 +366,23 @@ function validateServiceGraph(route, html) {
     const extra = listed.filter((item) => !prerendered.includes(item));
     if (missing.length) err(route, `schema-servicii.ts is missing service pages: ${missing.join(", ")}`);
     if (extra.length) err(route, `schema-servicii.ts lists pages that do not exist: ${extra.join(", ")}`);
+    // The ItemList follows the service links the page shows, in the same order.
+    const entries = graph[1].itemListElement ?? [];
+    const ordered = entries.map((entry) => entry?.item?.url);
+    if (new Set(ordered).size !== ordered.length) err(route, "ItemList lists a service more than once");
+    entries.forEach((entry, index) => {
+      if (entry?.position !== index + 1) err(route, `ItemList position ${entry?.position} at index ${index} is not consecutive`);
+    });
+    const body = html.slice(html.indexOf("<main"), html.lastIndexOf("</main>")).replace(/<!--.*?-->/g, "");
+    const shown = [];
+    for (const [, href] of body.matchAll(/<a\s[^>]*href="(\/servicii\/[^"#?]+)"/g)) {
+      const item = SITE_ORIGIN + href;
+      if (!shown.includes(item)) shown.push(item);
+    }
+    if (shown.length !== ordered.length || shown.some((item, index) => item !== ordered[index])) {
+      const at = shown.findIndex((item, index) => item !== ordered[index]);
+      err(route, `ItemList order differs from the visible service links (${shown.length} shown, ${ordered.length} listed; first difference at position ${at + 1}: page ${shown[at]}, list ${ordered[at]})`);
+    }
   }
 }
 

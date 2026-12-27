@@ -490,3 +490,37 @@ export const enServiceGroups: ServiceGroup[] = [
     ],
   },
 ];
+
+/** Pillar pages that get a card on /servicii. */
+const RO_INDEX_CARD_PATHS = new Set([
+  "/servicii/urmarire-penala",
+  "/servicii/masuri-preventive",
+  "/servicii/criminalitate-economica",
+  "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
+  "/servicii/spalare-de-bani-si-ascundere-de-bunuri",
+  "/servicii/investigatii-privind-activele-cripto",
+  "/servicii/drept-penal-international",
+  "/servicii/cauze-penale-privind-droguri",
+  "/servicii/infractiuni-rutiere-cu-victime",
+  "/servicii/infractiuni-contra-persoanei",
+  "/servicii/neglijenta-profesionala-si-malpraxis",
+  "/servicii/raspundere-penala-incidente-locul-de-munca",
+  "/servicii/reprezentarea-victimelor-in-procese-penale",
+]);
+
+/** The groups and cards /servicii renders, in display order. */
+export const roServiceIndexGroups: ServiceGroup[] = roServiceGroups
+  .map((group) => ({ ...group, cards: group.cards.filter((card) => RO_INDEX_CARD_PATHS.has(card.to)) }))
+  .filter((group) => group.cards.length > 0);
+
+/**
+ * Service paths in the order /servicii shows their links (each card: its sub-service links, then its own link),
+ * first occurrence only. The JSON-LD ItemList of /servicii is built from this list, so it follows the page.
+ */
+export const roServiceIndexPaths: string[] = [
+  ...new Set(
+    roServiceIndexGroups.flatMap((group) =>
+      group.cards.flatMap((card) => [...card.subServices.flatMap((sub) => (sub.to ? [sub.to] : [])), card.to]),
+    ),
+  ),
+];

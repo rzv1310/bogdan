@@ -56,6 +56,11 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				// WhatsApp buttons with white text (AA contrast): the only definition of these two greens.
+				whatsapp: {
+					DEFAULT: "#147A3E",
+					hover: "#106633"
+				},
 				hero: {
 					DEFAULT: 'hsl(var(--hero))',
 					foreground: 'hsl(var(--hero-foreground))'

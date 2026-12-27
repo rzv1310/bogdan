@@ -35,7 +35,7 @@ export default function MobileConversionBar({ lang = 'ro' }: MobileConversionBar
         href="https://wa.me/+40745506443"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex basis-[32%] items-center justify-center gap-1.5 bg-[#25D366] px-2 py-4 text-sm font-semibold text-white"
+        className="flex basis-[32%] items-center justify-center gap-1.5 bg-whatsapp px-2 py-4 text-sm font-semibold text-white hover:bg-whatsapp-hover active:bg-whatsapp-hover"
         aria-label="WhatsApp"
       >
         <svg

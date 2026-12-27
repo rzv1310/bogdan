@@ -51,7 +51,7 @@ function CaseCtaBlock({ caseId }: { caseId: string }) {
           href={cta.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-4 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-white transition-colors bg-[#25D366] hover:bg-[#25D366]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:w-auto"
+          className="mt-4 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md px-3 text-sm font-medium text-white transition-colors bg-whatsapp hover:bg-whatsapp-hover active:bg-whatsapp-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:w-auto"
         >
           {whatsappGlyph}
           {cta.label}
