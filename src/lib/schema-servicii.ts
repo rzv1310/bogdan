@@ -148,6 +148,34 @@ const rows: [string,string][] = [
     "Arest la domiciliu"
   ],
   [
+    "drept-penal-international",
+    "Drept penal internațional"
+  ],
+  [
+    "extradare",
+    "Extrădare"
+  ],
+  [
+    "mandat-european-arestare",
+    "Mandat european de arestare"
+  ],
+  [
+    "interpol",
+    "Notificări roșii INTERPOL"
+  ],
+  [
+    "recunoastere-hotarari-penale-straine",
+    "Recunoașterea hotărârilor penale străine"
+  ],
+  [
+    "transfer-persoane-condamnate",
+    "Transferul persoanelor condamnate"
+  ],
+  [
+    "avocat-cetateni-straini",
+    "Asistență penală pentru cetățeni străini"
+  ],
+  [
     "masuri-preventive",
     "Reținere, arest și măsuri preventive"
   ],
@@ -1125,6 +1153,100 @@ const pages: Record<string,PageData> = {
       [
         "Arest la domiciliu",
         "arest-la-domiciliu"
+      ]
+    ]
+  },
+  "drept-penal-international": {
+    "title": "Avocat drept penal internațional | Bogdan Lamatic",
+    "description": "Ai un dosar penal în care sunt implicate două state? Verific procedura, actele și termenele pentru extrădare, mandat european de arestare sau transfer.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ]
+    ]
+  },
+  "extradare": {
+    "title": "Avocat extrădare București | Bogdan Lamatic",
+    "description": "Un stat cere extrădarea ta din România? Află ce verifică instanța, cum te poți opune și ce efecte are consimțământul la extrădare.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Extrădare",
+        "extradare"
+      ]
+    ]
+  },
+  "mandat-european-arestare": {
+    "title": "Avocat mandat european de arestare | Bogdan Lamatic",
+    "description": "Ai fost reținut în baza unui mandat european de arestare? Verific motivele de refuz, efectele consimțământului la predare și termenele de contestație.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Mandat european de arestare",
+        "mandat-european-arestare"
+      ]
+    ]
+  },
+  "interpol": {
+    "title": "Avocat INTERPOL România | Notificări roșii și cereri CCF",
+    "description": "Ai aflat despre o notificare roșie INTERPOL? Află cum poți cere accesul la datele tale, corectarea sau ștergerea lor și ce se întâmplă cu mandatul național.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Notificări roșii INTERPOL",
+        "interpol"
+      ]
+    ]
+  },
+  "recunoastere-hotarari-penale-straine": {
+    "title": "Recunoașterea hotărârilor penale străine | Bogdan Lamatic",
+    "description": "Ai o condamnare în străinătate? Verific dacă hotărârea poate produce efecte în România și ce acte sunt necesare pentru perioadele executate în alt stat.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Recunoașterea hotărârilor penale străine",
+        "recunoastere-hotarari-penale-straine"
+      ]
+    ]
+  },
+  "transfer-persoane-condamnate": {
+    "title": "Transferul persoanelor condamnate în România | Bogdan Lamatic",
+    "description": "O persoană apropiată execută o pedeapsă în străinătate? Află ce acte sunt utile pentru transferul în România și cum se verifică restul de pedeapsă.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Transferul persoanelor condamnate",
+        "transfer-persoane-condamnate"
+      ]
+    ]
+  },
+  "avocat-cetateni-straini": {
+    "title": "Avocat penal pentru cetățeni străini în România | Bogdan Lamatic",
+    "description": "Ai fost citat sau reținut în România și nu înțelegi limba română? Află cum soliciți un interpret, ce acte se traduc și cum poți contacta consulatul.",
+    "trail": [
+      [
+        "Drept penal internațional",
+        "drept-penal-international"
+      ],
+      [
+        "Asistență penală pentru cetățeni străini",
+        "avocat-cetateni-straini"
       ]
     ]
   }

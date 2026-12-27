@@ -3,6 +3,12 @@ import { roToEn } from "./routeMap";
 
 /** Related-service map (RO paths). EN equivalents are derived via routeMap. */
 export const relatedServices: Record<string, string[]> = {
+  "/servicii/drept-penal-international": [
+    "/servicii/masuri-preventive",
+    "/servicii/urmarire-penala",
+    "/servicii/reprezentarea-victimelor-in-procese-penale",
+    "/servicii/criminalitate-economica",
+  ],
   "/servicii/urmarire-penala": [
     "/servicii/masuri-preventive",
     "/servicii/criminalitate-economica",
@@ -136,6 +142,14 @@ export const subServiceGroups: Record<string, string[]> = {
     "/servicii/viol-agresiune-sexuala",
     "/servicii/omor-ucidere-din-culpa",
   ],
+  "/servicii/drept-penal-international": [
+    "/servicii/extradare",
+    "/servicii/mandat-european-arestare",
+    "/servicii/interpol",
+    "/servicii/recunoastere-hotarari-penale-straine",
+    "/servicii/transfer-persoane-condamnate",
+    "/servicii/avocat-cetateni-straini",
+  ],
   "/servicii/cauze-penale-privind-droguri": [
     "/servicii/avocat-diicot",
     "/servicii/detinere-droguri-consum-propriu",
@@ -204,6 +218,13 @@ const extraLabelsRo: Record<string, string> = {
   "/servicii/ucidere-din-culpa-medicala": "Ucidere din culpă medicală",
   "/servicii/plangere-colegiul-medicilor": "Plângere Colegiul Medicilor",
   "/servicii/malpraxis-stomatologic": "Malpraxis stomatologic",
+  "/servicii/drept-penal-international": "Drept penal internațional",
+  "/servicii/extradare": "Extrădare",
+  "/servicii/mandat-european-arestare": "Mandat european de arestare",
+  "/servicii/interpol": "Notificări roșii INTERPOL",
+  "/servicii/recunoastere-hotarari-penale-straine": "Recunoașterea hotărârilor penale străine",
+  "/servicii/transfer-persoane-condamnate": "Transferul persoanelor condamnate",
+  "/servicii/avocat-cetateni-straini": "Asistență penală pentru cetățeni străini",
   "/calculator-despagubiri": "Calculator despăgubiri",
 
   "/despre-mine": "Despre mine",

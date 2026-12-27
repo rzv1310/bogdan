@@ -21,6 +21,7 @@ const MAIN_SERVICE_PATHS = new Set([
   "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
   "/servicii/spalare-de-bani-si-ascundere-de-bunuri",
   "/servicii/investigatii-privind-activele-cripto",
+  "/servicii/drept-penal-international",
   "/servicii/cauze-penale-privind-droguri",
   "/servicii/infractiuni-rutiere-cu-victime",
   "/servicii/infractiuni-contra-persoanei",
@@ -100,14 +101,23 @@ export default function ServiciiPage() {
                 {group.title}
               </h2>
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {group.cards.map((card) => (
-                  <GlowCard key={card.to} customSize borderPx={1} blackBg borderRunner noShadow className="w-full h-full hover:border-accent transition-colors">
+                {group.cards.map((card, cardIndex) => {
+                  // A flagged last card that would sit alone on its row spans the row.
+                  const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
+                  const aloneOnTwo = isLast && group.cards.length % 2 === 1;
+                  const aloneOnThree = isLast && group.cards.length % 3 === 1;
+                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : "lg:col-span-1"}`;
+                  const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
+                    aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo ? "lg:block lg:space-y-2.5" : ""
+                  }`;
+                  return (
+                  <GlowCard key={card.to} customSize borderPx={1} blackBg borderRunner noShadow className={`w-full h-full hover:border-accent transition-colors ${spanClass}`}>
                     <article className="flex flex-col h-full text-hero-foreground">
                       <h3 className="text-lg font-semibold leading-snug mb-3">
                         {card.title}
                       </h3>
                       <p className="text-sm text-hero-foreground/80 leading-relaxed">{card.description}</p>
-                      <ul className="mt-4 space-y-2.5 text-sm text-hero-foreground/90">
+                      <ul className={`mt-4 space-y-2.5 text-sm text-hero-foreground/90 ${listClass}`}>
                         {card.subServices.map((sub) => (
                           <li key={sub.label} className="flex items-start gap-2">
                             <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent" />
@@ -133,7 +143,8 @@ export default function ServiciiPage() {
                       </Link>
                     </article>
                   </GlowCard>
-                ))}
+                  );
+                })}
               </div>
               {groupIndex === 0 && (
                 <div className="mt-6 flex justify-start">

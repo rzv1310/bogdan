@@ -14,10 +14,13 @@ import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import GoogleReviewCard from "@/components/services/GoogleReviewCard";
+import ContentBlocks, { Inline, type ContentBlock, type InlineSegment } from "@/components/services/ContentBlocks";
 
 
 export interface SubServiceSubsection {
   h3: string;
+  /** Ordered content blocks, rendered before the other fields. */
+  blocks?: ContentBlock[];
   paragraphs?: (string | { text: string; bold?: boolean; to?: string; href?: string }[])[];
   bullets?: (string | { bold: string; rest: string })[];
   /** Renders a CTA button at the end of the subsection, with this label. */
@@ -40,6 +43,8 @@ export interface SubServiceSection {
   h2: string;
   /** Optional DOM id, used as in-page anchor target. */
   id?: string;
+  /** Ordered content blocks, rendered before the other fields. */
+  blocks?: ContentBlock[];
   paragraphs?: (string | { text: string; bold?: boolean; to?: string; href?: string }[])[];
   bullets?: (string | { bold: string; rest: string })[];
   /** Renders a CTA button at the end of the section, with this label. */
@@ -83,7 +88,8 @@ export interface SubServiceSection {
 
 export interface SubServiceFaqItem {
   q: string;
-  a: string;
+  /** Plain text, or inline segments when the answer carries links. */
+  a: string | InlineSegment[];
 }
 
 export interface SubServiceResource {
@@ -96,14 +102,14 @@ export interface SubServicePageData {
   lang: "ro" | "en";
   /** Path of this page, e.g. "/servicii/avocat-dna" */
   path: string;
-  /** Path of the RO/EN counterpart */
-  altPath: string;
+  /** Path of the RO/EN counterpart; omitted for a page without a translation (no hreflang). */
+  altPath?: string;
   /** RO path of the pair (used for x-default) */
   roPath: string;
   title: string;
   h1: string;
   description: string;
-  keywords: string;
+  keywords?: string;
   breadcrumbLabel: string;
   serviceName: string;
   /** Bold-first urgency lines, one sentence per line */
@@ -114,8 +120,15 @@ export interface SubServicePageData {
   faq: SubServiceFaqItem[];
   /** Optional custom FAQ card title. Defaults to "Întrebări frecvente" / "Frequently asked questions". */
   faqTitle?: string;
+  /** Optional title of the resources card. */
+  resourcesTitle?: string;
+  /** A resource with an empty `text` renders as a plain link. */
   resources: SubServiceResource[];
-  contactText: string;
+  /** Optional discreet note under the resources list. */
+  resourcesNote?: string;
+  contactText: string | InlineSegment[];
+  /** Optional line under the contact paragraph. */
+  contactNote?: string;
   /** Replaces the email button in the final contact card with a WhatsApp CTA. */
   contactWhatsApp?: boolean;
   /** Custom label for the WhatsApp CTA in the contact card. */
@@ -159,6 +172,16 @@ function collectContextualPaths(data: SubServicePageData): string[] {
     });
   };
 
+  const fromSegments = (segments: InlineSegment[]) =>
+    segments.forEach((segment) => {
+      if (segment.to) addPath(segment.to);
+    });
+  const fromBlocks = (blocks?: ContentBlock[]) =>
+    blocks?.forEach((block) => {
+      if ("items" in block) block.items.forEach(fromSegments);
+      else fromSegments(block.content);
+    });
+
   data.sections.forEach((section) => {
     fromParagraphs(section.paragraphs);
     fromParagraphs(section.paragraphsAfterBullets);
@@ -166,13 +189,20 @@ function collectContextualPaths(data: SubServicePageData): string[] {
       if (link.to && !link.to.startsWith("#")) addPath(link.to);
     });
 
-    section.subsections?.forEach((sub) => fromParagraphs(sub.paragraphs));
+    section.subsections?.forEach((sub) => {
+      fromParagraphs(sub.paragraphs);
+      fromBlocks(sub.blocks);
+    });
+    fromBlocks(section.blocks);
   });
 
   const hrefPattern = /href="((?:\/en)?\/serv[^"]+)"/g;
   data.faq.forEach((item) => {
-    for (const match of item.a.matchAll(hrefPattern)) addPath(match[1]);
+    if (typeof item.a === "string") {
+      for (const match of item.a.matchAll(hrefPattern)) addPath(match[1]);
+    } else fromSegments(item.a);
   });
+  if (typeof data.contactText !== "string") fromSegments(data.contactText);
 
   return [...paths];
 }
@@ -201,11 +231,13 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
     title: data.title,
     description: data.description,
     keywords: data.keywords,
-    alternates: {
-      ro: isEn ? data.altPath : data.path,
-      en: isEn ? data.path : data.altPath,
-      xDefault: data.roPath,
-    },
+    alternates: data.altPath
+      ? {
+          ro: isEn ? data.altPath : data.path,
+          en: isEn ? data.path : data.altPath,
+          xDefault: data.roPath,
+        }
+      : undefined,
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
     schemas,
   });
@@ -454,6 +486,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           </CardHeader>
 
           <CardContent className="text-base leading-relaxed space-y-3">
+            <ContentBlocks blocks={section.blocks} />
             <SectionContent
               paragraphs={section.paragraphs}
               bullets={section.bullets}
@@ -476,6 +509,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
                 {section.subsections.map((sub) => (
                   <div key={sub.h3} className="space-y-3">
                     <h3 className="text-xl font-semibold leading-snug tracking-tight">{sub.h3}</h3>
+                    <ContentBlocks blocks={sub.blocks} />
                     <SectionContent
                       paragraphs={sub.paragraphs}
                       bullets={sub.bullets}
@@ -518,7 +552,10 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
 
       <ServiceFaq
         title={data.faqTitle ?? (isEn ? "Frequently asked questions" : "Întrebări frecvente")}
-        items={data.faq.map((item) => ({ q: item.q, a: item.a }))}
+        items={data.faq.map((item) => ({
+          q: item.q,
+          a: typeof item.a === "string" ? item.a : <p><Inline segments={item.a} /></p>,
+        }))}
         ordered
       />
 
@@ -530,7 +567,8 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           </h3>
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2">
-          <p>{data.contactText}</p>
+          <p>{typeof data.contactText === "string" ? data.contactText : <Inline segments={data.contactText} />}</p>
+          {data.contactNote && <p>{data.contactNote}</p>}
           <div className="flex flex-wrap gap-3 pt-1">
             <Button asChild variant="premium" className={CTA_CLASS}>
               <a href="tel:+40745506443">
@@ -554,14 +592,14 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
       <Card className="mt-8 border-accent">
         <CardHeader>
           <h2 className="text-2xl font-semibold leading-none tracking-tight">
-            {isEn ? "Official resources" : "Resurse oficiale (linkuri utile)"}
+            {data.resourcesTitle ?? (isEn ? "Official resources" : "Resurse oficiale (linkuri utile)")}
           </h2>
         </CardHeader>
         <CardContent className="text-base leading-relaxed">
           <ul className="list-disc pl-6 space-y-2">
             {data.resources.map((resource) => (
-              <li key={resource.text}>
-                {resource.text} (
+              <li key={`${resource.href}-${resource.linkLabel}-${resource.text}`}>
+                {resource.text && <>{resource.text} (</>}
                 <a
                   href={resource.href}
                   target="_blank"
@@ -570,10 +608,11 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
                 >
                   {resource.linkLabel}
                 </a>
-                )
+                {resource.text && ")"}
               </li>
             ))}
           </ul>
+          {data.resourcesNote && <p className="mt-4 text-sm text-muted-foreground">{data.resourcesNote}</p>}
         </CardContent>
       </Card>
 

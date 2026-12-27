@@ -1,0 +1,1884 @@
+{
+  "pages": [
+    {
+      "path": "/servicii/drept-penal-international",
+      "slug": "drept-penal-international",
+      "breadcrumb": "Drept penal internațional",
+      "title": "Avocat drept penal internațional | Bogdan Lamatic",
+      "description": "Ai un dosar penal în care sunt implicate două state? Verific procedura, actele și termenele pentru extrădare, mandat european de arestare sau transfer.",
+      "h1": "Avocat de drept penal internațional în București",
+      "intro": [
+        "Ai fost oprit la frontieră sau ai aflat că un alt stat cere arestarea ta? Poate că o persoană apropiată execută o pedeapsă în străinătate și vrei să afli dacă se poate întoarce în România.",
+        "Spune-mi în ce țară se află persoana, ce autoritate a contactat-o și când are următorul termen. Îți explic ce se poate face în România și când trebuie să discutăm cu un avocat din celălalt stat."
+      ],
+      "sections": [
+        {
+          "h2": "Ce verific imediat după ce mă contactezi",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Unde se află persoana.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Dacă este privată de libertate, identific locul de deținere și autoritatea în fața căreia urmează să fie prezentată."
+                  }
+                ],
+                [
+                  {
+                    "text": "Care este actul de la care a pornit procedura.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Caut denumirea, autoritatea emitentă, numărul dosarului și scopul solicitării."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce decizie urmează.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Verific dacă se discută arestarea, predarea, recunoașterea unei condamnări sau doar audierea unei persoane."
+                  }
+                ],
+                [
+                  {
+                    "text": "Cât timp avem.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Verific ora pronunțării, data comunicării și calea de atac prevăzută pentru actul respectiv."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "În ce situație te afli?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Extrădare",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Un stat solicită României predarea unei persoane pentru o anchetă, o judecată sau executarea unei condamnări. Verific tratatul aplicabil și motivele pentru care te poți opune."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ce poți face dacă se cere extrădarea ta",
+                      "to": "/servicii/extradare"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Mandat european de arestare",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ai fost oprit în România în baza unui mandat emis de o autoritate judiciară din alt stat al UE. Înainte de a decide dacă accepți predarea, trebuie să înțelegi ce efecte are declarația ta."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Cum se judecă un mandat european de arestare",
+                      "to": "/servicii/mandat-european-arestare"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Notificări roșii INTERPOL",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ai aflat despre o alertă la un control de frontieră sau ai obținut între timp o hotărâre prin care mandatul a fost retras. Verific ce demers poți face pentru accesul la date, corectarea sau ștergerea lor."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Cum verifici și contești datele INTERPOL",
+                      "to": "/servicii/interpol"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Recunoașterea hotărârilor penale străine",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "O instanță din străinătate a pronunțat o hotărâre care poate conta într-un dosar din România. Identific efectul urmărit și actele necesare pentru a-l solicita."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Când ai nevoie de recunoașterea hotărârii",
+                      "to": "/servicii/recunoastere-hotarari-penale-straine"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Transferul persoanelor condamnate",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "O persoană apropiată vrea să execute în România restul unei pedepse primite în străinătate. Verific situația executării și legăturile pe care le are cu România."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ce presupune transferul într-un penitenciar din România",
+                      "to": "/servicii/transfer-persoane-condamnate"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Asistență penală pentru cetățeni străini",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ai primit o citație în limba română ori ai fost chemat la o audiere și ai nevoie de interpret. Te ajut să înțelegi în ce calitate participi și ce drepturi ai."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Asistență pentru cetățeni străini în România",
+                      "to": "/servicii/avocat-cetateni-straini"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce îmi poți trimite pentru prima evaluare",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Prima pagină a actului și partea în care apare măsura dispusă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Data și ora următoarei audieri sau ședințe de judecată."
+                  }
+                ],
+                [
+                  {
+                    "text": "Datele de contact ale avocatului din străinătate, dacă ai unul și dorești să discutăm."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă suni pentru cineva reținut și nu ai actele, spune-mi unde a avut loc oprirea și când ai vorbit ultima dată cu persoana respectivă."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Ce înseamnă cooperarea judiciară internațională în materie penală?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Într-un dosar penal, autoritățile dintr-un stat pot avea nevoie de probe, de predarea unei persoane sau de executarea unei hotărâri în alt stat. În România, Legea nr. 302/2004 reglementează aceste proceduri împreună cu instrumentele europene și tratatele aplicabile."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, o autoritate judiciară dintr-un alt stat al UE poate solicita printr-un ordin european de anchetă audierea ta în România. Dacă actul cere doar audierea, din el nu rezultă că se solicită și predarea ta. Verific în ce calitate ai fost citat și ce măsură concretă trebuie efectuată."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum pregătesc apărarea când dosarul implică două state",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Separ demersurile care se fac în România de cele care țin de dosarul străin. Dacă mandatul a fost retras, de exemplu, solicit documentul care confirmă retragerea și verific dacă autoritatea română l-a primit înaintea termenului."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai nevoie de un "
+                },
+                {
+                  "text": "avocat penalist în București",
+                  "to": "/"
+                },
+                {
+                  "text": ", pot analiza actele românești și, cu acordul tău, pot discuta cu avocatul care te reprezintă în statul emitent."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Cum aflu dacă este vorba despre extrădare sau despre un mandat european?",
+          "a": [
+            {
+              "text": "Verificăm ce autoritate cere predarea și ce act a emis. Pentru predarea între statele UE se folosește, de regulă, mandatul european de arestare. În relația cu alte state trebuie verificat acordul aplicabil."
+            }
+          ]
+        },
+        {
+          "q": "Pot fi audiat în România într-un dosar deschis în străinătate?",
+          "a": [
+            {
+              "text": "Da. Verifică instituția care te citează, calitatea în care ești chemat și dacă audierea se face în persoană sau prin videoconferință."
+            }
+          ]
+        },
+        {
+          "q": "Pot să te contactez dacă sunt în străinătate?",
+          "a": [
+            {
+              "text": "Da. Spune-mi țara, ora locală a termenului și ce act ai primit din România. Dacă ai fost reținut în străinătate, cere imediat acces la un avocat acolo."
+            }
+          ]
+        },
+        {
+          "q": "Trebuie să traduc toate documentele înainte să te contactez?",
+          "a": [
+            {
+              "text": "Poți începe cu actul în limba în care l-ai primit. După ce identificăm procedura, îți spun ce documente trebuie traduse și în ce formă."
+            }
+          ]
+        },
+        {
+          "q": "Cât costă asistența într-un dosar internațional?",
+          "a": [
+            {
+              "text": "Contează câte acte trebuie analizate, urgența și termenele la care este necesară prezența mea. Îți comunic onorariul pentru activitatea din România și discutăm separat eventualele traduceri sau servicii ale unui avocat din alt stat."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Spune-mi ce stat a emis actul și unde se află acum persoana vizată. Dacă termenul este astăzi, începe cu ora și instanța."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Ministerul Justiției - proceduri și instrumente de cooperare judiciară",
+          "href": "https://www.just.ro/cooperare-judiciara/cooperare-judiciara-internationala-in-materie-penala/"
+        },
+        {
+          "label": "Directiva 2014/41/UE privind ordinul european de anchetă",
+          "href": "https://eur-lex.europa.eu/legal-content/RO/TXT/PDF/?uri=CELEX%3A32014L0041"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/extradare",
+      "slug": "extradare",
+      "breadcrumb": "Extrădare",
+      "title": "Avocat extrădare București | Bogdan Lamatic",
+      "description": "Un stat cere extrădarea ta din România? Află ce verifică instanța, cum te poți opune și ce efecte are consimțământul la extrădare.",
+      "h1": "Avocat pentru extrădare în București",
+      "intro": [
+        "Ai fost reținut în România la cererea altui stat? Dacă urmează să fii prezentat instanței, cere să discuți cu avocatul înainte să declari dacă ești de acord cu extrădarea.",
+        "Verific pe ce act se bazează cererea, ce termen ai pentru apărare și dacă există motive pentru a te opune extrădării sau arestării provizorii."
+      ],
+      "sections": [
+        {
+          "h2": "În ce situație te afli acum?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai fost oprit la frontieră",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Întreabă ce stat a solicitat localizarea ta, ce măsură s-a dispus și unde vei fi dus. Dacă ți s-a vorbit despre o "
+                    },
+                    {
+                      "text": "notificare roșie INTERPOL",
+                      "to": "/servicii/interpol"
+                    },
+                    {
+                      "text": ", este important să aflăm ce mandat sau hotărâre stă la baza ei."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai primit o citație de la curtea de apel",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific obiectul ședinței. Instanța poate discuta măsura arestării provizorii înainte să primească întreaga documentație necesară pentru soluționarea cererii de extrădare."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "România cere extrădarea ta din alt stat",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Procedura de predare se desfășoară în statul în care ai fost găsit. Pot verifica în România actele care au stat la baza solicitării și pot comunica avocatului local informațiile relevante pentru apărare."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce verific în cererea de extrădare",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Dacă datele de identificare coincid cu ale tale, inclusiv în cazul unor nume scrise diferit."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă statul solicitant urmărește judecarea ta sau executarea unei condamnări."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce tratat se aplică și ce condiții impune în privința faptei și a pedepsei."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă există o hotărâre anterioară pentru aceleași fapte ori o problemă de prescripție."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă există un risc concret de tratament inuman sau degradant și ce documente îl pot demonstra."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă actele sunt incomplete, identific informațiile pe care instanța le poate solicita înainte de a decide."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce trebuie să-mi spui când mă suni",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Spune-mi unde te afli, cetățenia ta, statul care cere extrădarea și ora ședinței. Dacă ai fost deja judecat, precizează dacă ai participat la proces și când ai aflat de hotărâre."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă mă contactezi din partea familiei, este util să ai numărul dosarului de la curtea de apel. Putem discuta și dacă nu l-ai primit încă."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Cum te poți opune extrădării din România?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Poți contesta identitatea persoanei căutate sau poți arăta de ce condițiile extrădării nu sunt îndeplinite. Dacă susții că este vorba de altă persoană, compar datele din cerere cu actele tale. Dacă invoci o hotărâre anterioară, verific dacă privește efectiv aceleași fapte."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În procedura prevăzută de art. 49 alin. (2) din Legea nr. 302/2004, după audiere, dosarul este pus la dispoziția avocatului pentru formularea opoziției motivate în scris și indicarea probelor în termen de 8 zile. Verific imediat când a fost pus dosarul la dispoziție și ce a consemnat instanța."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce se întâmplă dacă accepți extrădarea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Instanța verifică dacă ai înțeles consecințele și dacă există vreun impediment legal. Dacă admite extrădarea voluntară în condițiile art. 47 din Legea nr. 302/2004, sentința este definitivă."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Discutăm separat regula specialității. Ea limitează, cu anumite excepții, posibilitatea statului solicitant de a te urmări, judeca sau supune executării unei pedepse pentru alte fapte anterioare predării. Îți explic ce ar însemna să renunți la această protecție."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Poți contesta hotărârea de extrădare?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În procedura obișnuită reglementată de art. 52 alin. (8) din Legea nr. 302/2004, termenul de contestație este de 5 zile de la pronunțare. Contestația se judecă la Înalta Curte de Casație și Justiție. Pentru arestarea provizorie verific separat actul și termenul aplicabil."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Un cetățean român poate fi extrădat din România?",
+          "a": [
+            {
+              "text": "Da, în anumite condiții. Verific cetățenia, convenția aplicabilă, reciprocitatea și celelalte cerințe legale în raport cu statul care solicită extrădarea."
+            }
+          ]
+        },
+        {
+          "q": "Dacă mă opun extrădării, instanța va decide dacă sunt vinovat?",
+          "a": [
+            {
+              "text": "Instanța română verifică îndeplinirea condițiilor extrădării. Apărarea față de acuzația propriu-zisă se pregătește în dosarul în care ești urmărit sau judecat."
+            }
+          ]
+        },
+        {
+          "q": "Orice solicitare din Europa este o cerere de extrădare?",
+          "a": [
+            {
+              "text": "Nu. Dacă o autoritate din alt stat al UE solicită predarea, verific mai întâi dacă a emis un "
+            },
+            {
+              "text": "mandat european de arestare",
+              "to": "/servicii/mandat-european-arestare"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Dacă am probleme medicale, ce documente sunt utile?",
+          "a": [
+            {
+              "text": "Sunt utile scrisorile medicale recente, schema de tratament și o explicație a riscurilor pe care le-ar implica transportul sau întreruperea tratamentului. Importanța lor depinde de starea actuală și de etapa procedurii."
+            }
+          ]
+        },
+        {
+          "q": "Pot discuta cu tine dacă o rudă a fost reținută?",
+          "a": [
+            {
+              "text": "Da. Îmi poți transmite informațiile pe care le ai. Discut direct cu persoana vizată despre decizia de a accepta ori de a contesta extrădarea și respect confidențialitatea apărării."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Dacă ai deja o hotărâre, spune-mi data pronunțării. Pentru celelalte proceduri în care sunt implicate două state, vezi pagina de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Ministerul Justiției - extrădarea și tratatele aplicabile",
+          "href": "https://www.just.ro/cooperare-judiciara/cooperare-judiciara-internationala-in-materie-penala/"
+        },
+        {
+          "label": "Consiliul Europei - Convenția europeană de extrădare, nr. 024",
+          "href": "https://www.coe.int/en/web/conventions/by-subject-matters1?module=treaty-detail&treatynum=024"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/mandat-european-arestare",
+      "slug": "mandat-european-arestare",
+      "breadcrumb": "Mandat european de arestare",
+      "title": "Avocat mandat european de arestare | Bogdan Lamatic",
+      "description": "Ai fost reținut în baza unui mandat european de arestare? Verific motivele de refuz, efectele consimțământului la predare și termenele de contestație.",
+      "h1": "Avocat pentru mandat european de arestare în București",
+      "intro": [
+        "Un alt stat al Uniunii Europene cere predarea ta? La curtea de apel poți fi întrebat dacă ești de acord să fii predat. În procedura din România, consimțământul la predare este irevocabil.",
+        "Verific de ce a fost emis mandatul, dacă există motive pentru refuzul predării și ce consecințe are fiecare declarație pe care urmează să o dai."
+      ],
+      "sections": [
+        {
+          "h2": "În ce situație te afli acum?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Mandatul a fost emis pentru urmărire penală sau judecată",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific descrierea faptelor, perioada și locul în care se susține că ai fost implicat. Dacă ai primit anterior acte în acel dosar, le compar cu informațiile din mandat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Mandatul a fost emis pentru executarea unei pedepse",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Caut hotărârea definitivă, pedeapsa aplicată și restul rămas de executat. Dacă ai fost judecat în lipsă, verific ce informații există despre citarea ta, reprezentarea prin avocat și posibilitatea de a obține o nouă judecată."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "România a emis mandatul și ai fost reținut în străinătate",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Cere un avocat în statul în care ai fost reținut. În România pot identifica dosarul și hotărârea ori mandatul național care a stat la baza emiterii mandatului european. Pot transmite avocatului local documentele utile pentru termen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce analizez înainte de ședința de judecată",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Dacă tu ești persoana indicată în mandat și dacă actul conține informațiile necesare."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă ai fost judecat definitiv pentru aceleași fapte și ce s-a întâmplat cu pedeapsa."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă împrejurările dosarului permit invocarea unui motiv obligatoriu sau facultativ de refuz."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă sunt necesare informații ori garanții suplimentare de la autoritatea emitentă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce argumente și documente pot prezenta în privința măsurii care îți limitează libertatea."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce să pregătești pentru prima discuție",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Copia mandatului și traducerea primită, dacă sunt disponibile."
+                  }
+                ],
+                [
+                  {
+                    "text": "Numele curții de apel, numărul dosarului și ora termenului."
+                  }
+                ],
+                [
+                  {
+                    "text": "Hotărârea străină și dovada perioadelor de detenție, dacă există."
+                  }
+                ],
+                [
+                  {
+                    "text": "Documentele privind locuința, familia și activitatea ta în România, dacă pot conta pentru cererea analizată."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Care este diferența dintre consimțământul la predare și renunțarea la regula specialității?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Prin consimțământ accepți predarea către autoritatea emitentă. Dacă ai consimțit, hotărârea asupra executării mandatului este definitivă în condițiile art. 110 alin. (2) din Legea nr. 302/2004."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Regula specialității privește ce se poate întâmpla după predare pentru alte fapte anterioare acesteia. De exemplu, dacă mandatul se referă la un dosar, dar știi că mai există unul în același stat, spune-mi înaintea audierii. Verific ce protecție ai și în ce situații legea permite excepții."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cât timp ai pentru contestație în România?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Contează ce a decis instanța. Art. 110 din Legea nr. 302/2004 prevede termene diferite."
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "24 de ore de la pronunțare",
+                    "bold": true
+                  },
+                  {
+                    "text": " pentru încheierile indicate la art. 102 și art. 104 alin. (8) și (9)."
+                  }
+                ],
+                [
+                  {
+                    "text": "5 zile de la pronunțare",
+                    "bold": true
+                  },
+                  {
+                    "text": " pentru hotărârea asupra executării mandatului prevăzută la art. 109 alin. (1), dacă nu ai consimțit la predare."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă familia a aflat doar că „s-a dat o soluție”, primul document pe care îl verific este minuta. Nu aștepta să primești motivarea pentru a cere asistență."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dacă refuz predarea, procedura se oprește?",
+          "a": [
+            {
+              "text": "Nu. Curtea analizează condițiile de executare a mandatului și motivele de refuz aplicabile. Este important să explici de ce te opui și pe ce acte te bazezi."
+            }
+          ]
+        },
+        {
+          "q": "Pot avea avocat în ambele state?",
+          "a": [
+            {
+              "text": "Da. Avocatul din statul emitent poate obține informații și acte care să ajute apărarea din statul în care se judecă predarea."
+            }
+          ]
+        },
+        {
+          "q": "Dacă accept predarea, înseamnă că recunosc acuzația?",
+          "a": [
+            {
+              "text": "Consimțământul privește predarea. Poziția ta față de acuzație se discută separat în dosarul penal din statul emitent."
+            }
+          ]
+        },
+        {
+          "q": "Pot executa pedeapsa în România dacă am familie aici?",
+          "a": [
+            {
+              "text": "În anumite situații se poate analiza executarea în România. Legăturile familiale sunt doar unul dintre elemente. Verific și condițiile privind "
+            },
+            {
+              "text": "recunoașterea hotărârii străine",
+              "to": "/servicii/recunoastere-hotarari-penale-straine"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Ce fac dacă nu înțeleg limba în care este redactat mandatul?",
+          "a": [
+            {
+              "text": "Cere interpret și semnalează ce document nu înțelegi. Poți consulta și pagina despre "
+            },
+            {
+              "text": "asistența pentru cetățeni străini",
+              "to": "/servicii/avocat-cetateni-straini"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Spune-mi dacă ai fost întrebat deja despre predare și ce ai declarat. Dacă nu știi ce act a fost emis, vezi și celelalte proceduri de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Ministerul Justiției - mandatul european de arestare",
+          "href": "https://www.just.ro/cooperare-judiciara/cooperare-judiciara-internationala-in-materie-penala/"
+        },
+        {
+          "label": "Decizia-cadru 2002/584/JAI privind mandatul european de arestare",
+          "href": "https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=celex%3A32002F0584"
+        },
+        {
+          "label": "Directiva 2013/48/UE privind accesul la avocat, art. 10",
+          "href": "https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX%3A32013L0048"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/interpol",
+      "slug": "interpol",
+      "breadcrumb": "Notificări roșii INTERPOL",
+      "title": "Avocat INTERPOL România | Notificări roșii și cereri CCF",
+      "description": "Ai aflat despre o notificare roșie INTERPOL? Află cum poți cere accesul la datele tale, corectarea sau ștergerea lor și ce se întâmplă cu mandatul național.",
+      "h1": "Avocat pentru notificări roșii INTERPOL în România",
+      "intro": [
+        "Ai fost oprit la frontieră, dar numele tău nu apare pe site-ul INTERPOL? Sau dosarul din străinătate s-a închis, iar la un control recent ți s-a spus că încă figurezi ca persoană căutată?",
+        "Verific ce autoritate a emis actul inițial, ce informații ai despre alertă și dacă este utilă o cerere către Comisia de Control al Fișierelor INTERPOL (CCF)."
+      ],
+      "sections": [
+        {
+          "h2": "În ce situație te afli?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai aflat verbal că figurezi în evidențele INTERPOL",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Notează data, țara, locul controlului și ce ți s-a comunicat. Dacă ai primit un document, caut denumirea sistemului în care apare semnalarea. O alertă din Sistemul de Informații Schengen (SIS) și o notificare INTERPOL au proceduri diferite de verificare."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Mandatul a fost retras sau hotărârea a fost desființată",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific documentul prin care s-a dispus măsura și dacă privește exact dosarul din notificare. Când există mai multe mandate, retragerea unuia poate lăsa celelalte acte în vigoare."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Crezi că ai fost confundat cu altă persoană",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Comparăm numele, data și locul nașterii, cetățenia și celelalte elemente de identificare disponibile. Alegem documentele care explică diferențele, inclusiv variantele de scriere a numelui în alfabete diferite."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce este o notificare roșie INTERPOL?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Prin notificarea roșie, autoritățile de poliție sunt solicitate să localizeze o persoană și să o aresteze provizoriu în vederea extrădării, predării sau unei proceduri similare. La baza notificării se află un mandat ori o decizie judiciară din statul solicitant."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Notificarea roșie nu este, în sine, un mandat internațional de arestare. Fiecare stat decide în condițiile propriei legi dacă poate dispune arestarea. Dacă ai fost reținut, apărarea în procedura locală trebuie pregătită imediat, chiar dacă ai trimis deja o cerere la CCF."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce poți solicita Comisiei de Control al Fișierelor INTERPOL?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Acces la date",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Când nu știi ce informații există, poți cere acces la datele care te privesc. Răspunsul poate fi limitat de regulile de confidențialitate. Nu presupune că vei primi întregul dosar penal."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Corectarea sau ștergerea datelor",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă o informație este greșită, identific exact ce trebuie corectat și documentul care arată eroarea. Pentru ștergere, explic de ce păstrarea sau utilizarea datelor contravine regulilor INTERPOL și anexez dovezile relevante."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "CCF verifică prelucrarea datelor de către INTERPOL. Anularea mandatului național se solicită autorității competente din statul emitent."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Cum se depune cererea la CCF?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru o cerere nouă, accesează "
+                },
+                {
+                  "text": "portalul de depunere de pe pagina oficială CCF",
+                  "href": "https://www.interpol.int/Who-we-are/Commission-for-the-Control-of-INTERPOL-s-Files-CCF/How-to-submit-a-request"
+                },
+                {
+                  "text": ". Comisia acceptă alte modalități de transmitere numai în împrejurările excepționale pe care le admite potrivit propriilor reguli."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific cerințele de identificare și reprezentare, pregătesc cronologia și leg fiecare solicitare de documentul care o susține. Păstrează confirmarea depunerii și numărul de înregistrare al cererii."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce îmi poți spune la primul contact",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Spune-mi unde ai aflat despre alertă, ce stat ar fi cerut-o și dacă ai primit vreo soluție în dosarul inițial. Pentru primul mesaj este suficientă o descriere scurtă. Stabilim apoi cum transmiți documentele de identitate și actele sensibile."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dacă nu apar pe lista publică, înseamnă că nu există o notificare?",
+          "a": [
+            {
+              "text": "Nu. Doar o parte dintre notificările roșii sunt publicate pe site. O căutare după nume nu îți poate confirma că poți călători fără riscul unei opriri."
+            }
+          ]
+        },
+        {
+          "q": "Cât costă o cerere la CCF?",
+          "a": [
+            {
+              "text": "Comisia nu percepe taxă pentru accesul la date sau pentru contestarea lor. Dacă îmi soliciți asistența, discutăm separat onorariul și eventualele cheltuieli de traducere."
+            }
+          ]
+        },
+        {
+          "q": "Cât durează examinarea unei cereri?",
+          "a": [
+            {
+              "text": "CCF indică, în mod obișnuit, 4 luni pentru decizia privind accesul și 9 luni pentru corectare sau ștergere. Termenele curg de la declararea cererii ca admisibilă. Comunicarea rezultatului poate avea loc ulterior."
+            }
+          ]
+        },
+        {
+          "q": "Cererea de ștergere suspendă extrădarea?",
+          "a": [
+            {
+              "text": "Nu te baza pe o suspendare automată. Dacă există o "
+            },
+            {
+              "text": "cerere de extrădare",
+              "to": "/servicii/extradare"
+            },
+            {
+              "text": ", termenele și măsurile din acel dosar trebuie verificate separat."
+            }
+          ]
+        },
+        {
+          "q": "Dacă INTERPOL șterge datele, mai poate exista un mandat european?",
+          "a": [
+            {
+              "text": "Da. Verifică separat situația "
+            },
+            {
+              "text": "mandatului european de arestare",
+              "to": "/servicii/mandat-european-arestare"
+            },
+            {
+              "text": " și a semnalărilor din alte sisteme."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Spune-mi ce s-a întâmplat la ultimul control și dacă ai un termen în instanță. Pentru a identifica procedura aplicabilă, poți consulta și pagina de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "INTERPOL - ce înseamnă o notificare roșie",
+          "href": "https://www.interpol.int/How-we-work/Notices/Red-Notices"
+        },
+        {
+          "label": "CCF - depunerea cererilor prin portal",
+          "href": "https://www.interpol.int/Who-we-are/Commission-for-the-Control-of-INTERPOL-s-Files-CCF/How-to-submit-a-request"
+        },
+        {
+          "label": "CCF - costuri, admisibilitate și termene",
+          "href": "https://www.interpol.int/Who-we-are/Commission-for-the-Control-of-INTERPOL-s-Files-CCF/Frequently-Asked-Questions"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/recunoastere-hotarari-penale-straine",
+      "slug": "recunoastere-hotarari-penale-straine",
+      "breadcrumb": "Recunoașterea hotărârilor penale străine",
+      "title": "Recunoașterea hotărârilor penale străine | Bogdan Lamatic",
+      "description": "Ai o condamnare în străinătate? Verific dacă hotărârea poate produce efecte în România și ce acte sunt necesare pentru perioadele executate în alt stat.",
+      "h1": "Avocat pentru recunoașterea hotărârilor penale străine",
+      "intro": [
+        "Ai executat o pedeapsă în altă țară și vrei ca perioada respectivă să fie luată în calcul într-un dosar din România? Sau ai primit o citație prin care afli că o instanță română urmează să recunoască o condamnare străină?",
+        "Primul lucru pe care îl verific este ce efect ar avea hotărârea în România. De acest răspuns depind procedura, autoritatea competentă și documentele necesare."
+      ],
+      "sections": [
+        {
+          "h2": "De ce ai nevoie de recunoașterea hotărârii?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Există deja un proces penal în România",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific dacă problema recunoașterii poate fi soluționată în dosarul aflat în curs. Compar faptele, datele și soluțiile din cele două state, inclusiv atunci când denumirea infracțiunii diferă."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai terminat de executat pedeapsa în străinătate",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă soliciți deducerea unei perioade de detenție, am nevoie de confirmarea oficială a executării și de datele exacte ale privării de libertate. Data liberării și data la care statul străin consideră pedeapsa executată pot fi diferite."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Alt stat cere executarea pedepsei în România",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific ce hotărâre a fost transmisă, dacă este definitivă și executorie, durata pedepsei și ce perioade sunt deja recunoscute ca executate. Dacă persoana se află încă în detenție în străinătate, verific și procedura de "
+                    },
+                    {
+                      "text": "transfer al persoanei condamnate",
+                      "to": "/servicii/transfer-persoane-condamnate"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce documente verific",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Hotărârea integrală și soluția dată în calea de atac, dacă a existat una."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dovada caracterului definitiv și, când se cere executarea, a caracterului executoriu."
+                  }
+                ],
+                [
+                  {
+                    "text": "Certificatul sau adresa autorității străine privind executarea pedepsei."
+                  }
+                ],
+                [
+                  {
+                    "text": "Actele despre arest, încarcerare, liberare și eventualele modificări ale pedepsei."
+                  }
+                ],
+                [
+                  {
+                    "text": "Citația sau actul din dosarul român în care vrei să folosești hotărârea."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai doar un extras de cazier, putem identifica împreună ce documente lipsesc. Înainte de a plăti traducerea întregului dosar, verificăm ce acte sunt necesare."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Cererea se depune separat sau în dosarul existent?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru alte efecte decât executarea pedepsei în detenție, art. 147 din Legea nr. 302/2004 permite, în condițiile sale, două modalități de recunoaștere."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pe cale principală",
+                  "bold": true
+                },
+                {
+                  "text": ", persoana interesată sau procurorul poate sesiza judecătoria competentă în funcție de domiciliul persoanei, în ipoteza reglementată de alin. (1)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pe cale incidentală",
+                  "bold": true
+                },
+                {
+                  "text": ", problema recunoașterii se poate ridica într-un proces penal în curs. În faza urmăririi penale o examinează procurorul, iar în faza judecății, instanța care soluționează cauza."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă se solicită executarea în detenție a unei condamnări străine, verific procedura distinctă aplicabilă statului emitent și persoanei condamnate."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum verific perioada executată în străinătate?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Întocmesc un tabel cu fiecare interval de detenție, dosarul pentru care ai fost privat de libertate și documentul care confirmă perioada. Îl compar cu perioadele deja deduse în România."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, o adeverință de penitenciar poate indica numai ziua încarcerării după condamnare. Dacă ai fost arestat anterior în același dosar, caut actul care confirmă și acel interval."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În cazul art. 147 alin. (3), statul străin trebuie să confirme că pedeapsa a fost executată integral sau este considerată executată. Pentru deducere contează perioada efectiv executată. Verific și temeiul pentru care perioada poate fi dedusă în dosarul tău."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "O traducere autorizată este suficientă pentru recunoaștere?",
+          "a": [
+            {
+              "text": "Traducerea permite citirea actului. Pentru a stabili efectul lui juridic verific și soluția definitivă, procedura aplicabilă și, după caz, documentele de executare."
+            }
+          ]
+        },
+        {
+          "q": "Pot solicita recunoașterea dacă între cele două state nu există un tratat?",
+          "a": [
+            {
+              "text": "În situațiile prevăzute de art. 147 alin. (4), lipsa unui tratat nu împiedică întotdeauna recunoașterea. Trebuie explicat de ce este necesară în cauza respectivă sau cum poate contribui la îmbunătățirea situației persoanei ori la reintegrarea ei."
+            }
+          ]
+        },
+        {
+          "q": "Se judecă din nou acuzația în România?",
+          "a": [
+            {
+              "text": "În procedura de recunoaștere se verifică dacă hotărârea poate produce efectul solicitat. Dacă urmărești desființarea condamnării, trebuie analizate căile disponibile în statul în care a fost pronunțată."
+            }
+          ]
+        },
+        {
+          "q": "Am primit o citație, deși nu am depus nicio cerere. Este posibil?",
+          "a": [
+            {
+              "text": "Da. Procedura poate porni și la inițiativa autorităților. Verific cine a sesizat instanța, ce se cere și cum te poate afecta soluția."
+            }
+          ]
+        },
+        {
+          "q": "Dacă am două condamnări, perioadele de detenție se adună automat?",
+          "a": [
+            {
+              "text": "Nu. Verific raportul dintre fapte, datele hotărârilor, ce s-a executat și dacă vreun interval a fost deja valorificat. Două documente pot descrie aceeași perioadă."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Spune-mi ce rezultat urmărești în România și dacă există deja un dosar. Pentru alte proceduri între state, vezi pagina de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Ministerul Justiției - cooperarea în materie penală",
+          "href": "https://www.just.ro/cooperare-judiciara/cooperare-judiciara-internationala-in-materie-penala/"
+        },
+        {
+          "label": "Decizia-cadru 2008/909/JAI - recunoașterea hotărârilor privind pedepse privative de libertate în UE",
+          "href": "https://eur-lex.europa.eu/eli/dec_framw/2008/909/oj/ron/pdf"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/transfer-persoane-condamnate",
+      "slug": "transfer-persoane-condamnate",
+      "breadcrumb": "Transferul persoanelor condamnate",
+      "title": "Transferul persoanelor condamnate în România | Bogdan Lamatic",
+      "description": "O persoană apropiată execută o pedeapsă în străinătate? Află ce acte sunt utile pentru transferul în România și cum se verifică restul de pedeapsă.",
+      "h1": "Transferul persoanelor condamnate în România",
+      "intro": [
+        "Cineva din familie execută o pedeapsă în străinătate și vrea să fie mai aproape de casă? Pentru a verifica dacă poate continua executarea în România, am nevoie de țara în care se află, hotărârea de condamnare și situația actuală a pedepsei.",
+        "Dacă a depus deja o cerere în penitenciar, spune-mi când a depus-o și ce răspuns a primit. Așa putem identifica autoritatea care a primit ultima solicitare."
+      ],
+      "sections": [
+        {
+          "h2": "În ce etapă se află cererea de transfer?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Persoana condamnată vrea să înceapă procedura",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific dacă hotărârea este definitivă, cât a rămas de executat și ce legături are persoana cu România. În funcție de stat, identific unde poate fi exprimată dorința de transfer și cine poate transmite oficial hotărârea."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Cererea a fost depusă, dar familia nu a primit răspuns",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pornesc de la dovada depunerii. O cerere înregistrată la penitenciar nu înseamnă că documentele au ajuns deja în România. Verific dacă s-a luat o decizie privind transmiterea lor și dacă există o referință a autorității destinatare."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Există un dosar în România",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific hotărârea străină, certificatul sau documentele echivalente și datele privind detenția. Dacă între timp persoana a mai executat o parte din pedeapsă, verific dacă este necesară o situație actualizată."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce condiții contează pentru transfer?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În relația dintre statele UE verific regulile privind recunoașterea și executarea pedepselor privative de libertate. Pentru alte state verific convenția, protocoalele sau acordul bilateral aplicabil. Aceeași listă de condiții nu se aplică tuturor statelor."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Analizez în special cetățenia, locul în care persoana trăia înainte de condamnare, unde urmează să locuiască după liberare și sprijinul pe care îl poate primi aici. Dacă există o decizie de expulzare, verific statul de destinație și efectele deciziei asupra procedurii."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce acte poate pregăti familia?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Hotărârea de condamnare și dovada că a rămas definitivă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Denumirea penitenciarului, referința cererii și răspunsurile primite."
+                  }
+                ],
+                [
+                  {
+                    "text": "Documentul care arată începutul detenției, perioadele deduse și restul de executat."
+                  }
+                ],
+                [
+                  {
+                    "text": "Acte privind domiciliul sau reședința și relația cu membrii familiei din România."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă este relevantă, decizia privind expulzarea după executarea pedepsei."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu ai acces la actele din penitenciar, spune-mi ce a primit persoana condamnată. Stabilim ce putem solicita și în baza cărui mandat."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Cum se stabilește cât mai rămâne de executat?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Compar durata pedepsei cu perioadele de detenție confirmate de autoritatea străină. Verific dacă arestarea anterioară condamnării a fost deja inclusă și dacă documentul arată data până la care s-a făcut calculul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În procedura europeană, perioada de privare de libertate executată în legătură cu pedeapsa respectivă se deduce din durata totală. Dacă natura sau durata sancțiunii ridică o problemă de compatibilitate cu legea română, verific limitele în care instanța o poate adapta."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Recunoașterea hotărârii penale străine",
+                  "to": "/servicii/recunoastere-hotarari-penale-straine"
+                },
+                {
+                  "text": " și deplasarea efectivă între penitenciare sunt etape distincte. După soluția instanței verific ce mai trebuie transmis pentru organizarea transferului."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot cere eu transferul soțului meu?",
+          "a": [
+            {
+              "text": "Poți pregăti acte despre familie și locuință și poți cere informații în limitele permise. Verificăm separat cine poate iniția formal procedura și dacă este necesară declarația soțului tău."
+            }
+          ]
+        },
+        {
+          "q": "Este obligatoriu acordul persoanei condamnate?",
+          "a": [
+            {
+              "text": "Depinde de instrumentul aplicabil. În UE există situații în care transferul se poate face și fără consimțământ. Verific cetățenia, statul în care persoana trăiește și eventualele măsuri de expulzare înainte de a trage o concluzie."
+            }
+          ]
+        },
+        {
+          "q": "Transferul garantează o liberare mai rapidă?",
+          "a": [
+            {
+              "text": "Nu. Trebuie verificate regulile de executare aplicabile după transfer. O dată estimată pentru liberarea condiționată în statul de condamnare nu devine automat data liberării în România."
+            }
+          ]
+        },
+        {
+          "q": "Pot alege penitenciarul din România?",
+          "a": [
+            {
+              "text": "Poți documenta unde locuiește familia și ce dificultăți întâmpină la vizite. Transferul în România nu garantează repartizarea într-un anumit penitenciar."
+            }
+          ]
+        },
+        {
+          "q": "Dacă persoana este încă în arest preventiv, se aplică această procedură?",
+          "a": [
+            {
+              "text": "Procedura prezentată aici privește executarea unei condamnări definitive. Dacă procesul continuă, verificăm ce măsură este în vigoare și ce demersuri sunt posibile în statul respectiv."
+            }
+          ]
+        },
+        {
+          "q": "Cât durează transferul?",
+          "a": [
+            {
+              "text": "Depinde de procedura aplicabilă și de etapa la care s-a ajuns. Pentru a estima ce urmează, verific data transmiterii oficiale, eventualele solicitări de completare și dacă hotărârea din România a rămas definitivă."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Spune-mi în ce țară se află penitenciarul și data ultimului răspuns scris. Dacă întrebarea privește o altă procedură între state, vezi pagina de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Ministerul Justiției - transferarea persoanelor condamnate",
+          "href": "https://www.just.ro/cooperare-judiciara/cooperare-judiciara-internationala-in-materie-penala/"
+        },
+        {
+          "label": "Decizia-cadru 2008/909/JAI - transmiterea hotărârii, consimțământul și executarea pedepsei",
+          "href": "https://eur-lex.europa.eu/eli/dec_framw/2008/909/oj/ron/pdf"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/avocat-cetateni-straini",
+      "slug": "avocat-cetateni-straini",
+      "breadcrumb": "Asistență penală pentru cetățeni străini",
+      "title": "Avocat penal pentru cetățeni străini în România | Bogdan Lamatic",
+      "description": "Ai fost citat sau reținut în România și nu înțelegi limba română? Află cum soliciți un interpret, ce acte se traduc și cum poți contacta consulatul.",
+      "h1": "Avocat penal pentru cetățeni străini în România",
+      "intro": [
+        "Ai fost chemat la Poliție sau la Parchet în România și nu înțelegi ce scrie în citație? Dacă urmează să fii audiat, spune autorității în ce limbă poți înțelege întrebările și cere un interpret dacă ai nevoie.",
+        "Spune-mi unde te afli, la ce oră trebuie să te prezinți și ce limbă vorbești. Verific în ce calitate ai fost chemat și cum te pot asista."
+      ],
+      "sections": [
+        {
+          "h2": "În ce situație te afli acum?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai primit o citație în limba română",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Caut în document instituția, numărul dosarului și calitatea în care ești chemat. Un martor, un suspect și o persoană vătămată au drepturi și obligații diferite. Dacă citația nu lămurește situația, verific ce informații putem obține înainte de "
+                    },
+                    {
+                      "text": "audierea la Poliție sau la Parchet",
+                      "to": "/servicii/audiere-politie-parchet"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai fost reținut în România",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Cere să ți se explice motivul măsurii într-o limbă pe care o înțelegi și să discuți cu un avocat. Dacă dorești să fie anunțat consulatul, comunică acest lucru autorității. Spune-mi ora la care ai fost privat de libertate și unde te afli acum."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai fost oprit la intrarea sau ieșirea din țară",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific dacă este vorba despre un dosar penal român, o restricție de deplasare ori o solicitare a altui stat. Dacă există un "
+                    },
+                    {
+                      "text": "mandat european de arestare",
+                      "to": "/servicii/mandat-european-arestare"
+                    },
+                    {
+                      "text": ", trebuie pregătită și discuția despre predare."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai fost victima unei infracțiuni în România",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Te pot ajuta să descrii faptele, să identifici probele care trebuie păstrate și să stabilești cum vei primi comunicările dacă pleci din România. Pentru cererea de despăgubiri, vezi cum te pot "
+                    },
+                    {
+                      "text": "reprezenta ca persoană vătămată",
+                      "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce verific înainte de audiere",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Dacă ți s-a comunicat în ce calitate participi și, când ești acuzat, ce faptă ți se impută."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă înțelegi suficient limba în care se desfășoară audierea și dacă a fost solicitat un interpret."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce acte ai primit, ce ai semnat și dacă ai primit un exemplar."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă există o măsură care îți limitează deplasările sau îți impune să te prezinți la anumite date."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce să-mi comunici la primul contact",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Spune-mi localitatea, autoritatea, limba în care poți discuta și ora următoarei întâlniri. Dacă suni din străinătate pentru un membru al familiei, precizează când ai vorbit ultima dată cu el și de unde te-a sunat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Nu este nevoie să trimiți fotografia pașaportului în primul mesaj."
+                }
+              ]
+            }
+          ],
+          "subsections": [],
+          "whatsapp": true
+        },
+        {
+          "h2": "Ce poți spune dacă ai nevoie de interpret?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu înțelegi suficient limba română, poți arăta persoanei care te audiază următorul text. Completează spațiul cu limba pe care o înțelegi."
+                }
+              ]
+            },
+            {
+              "type": "quote",
+              "content": [
+                {
+                  "text": "Nu înțeleg suficient limba română. Am nevoie de un interpret de limba ________. Vreau să discut cu un avocat înainte de audiere."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru un suspect sau inculpat care nu înțelege limba procedurii, interpretarea necesară exercitării dreptului la apărare este gratuită. Dacă nu înțelegi interpretarea ori o frază a fost redată greșit, spune imediat ce nu ai înțeles și cere să fie consemnată problema."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce documente se traduc?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru suspecți și inculpați, dreptul la traducere privește documentele esențiale pentru apărare. Printre acestea se află decizia privind privarea de libertate, actul de acuzare și hotărârea instanței. Dacă ai nevoie și de alte acte, explic de ce sunt importante pentru apărare și solicit traducerea lor în condițiile legii."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Înainte să semnezi o declarație, cere să îți fie redat integral conținutul într-o limbă pe care o înțelegi. Dacă o dată, un nume sau o explicație a fost consemnată greșit, cere corectarea înainte de semnare."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Am nevoie de interpret dacă vorbesc puțin românește?",
+          "a": [
+            {
+              "text": "Contează dacă poți înțelege întrebările, acuzația și consecințele declarației tale. Dacă te descurci în conversații obișnuite, dar nu înțelegi actele sau termenii folosiți, explică această dificultate și cere interpret."
+            }
+          ]
+        },
+        {
+          "q": "Pot cere să fie anunțat consulatul dacă sunt reținut?",
+          "a": [
+            {
+              "text": "Da. Dacă ești cetățean străin privat de libertate, poți cere informarea autorităților consulare și comunicarea cu acestea. Dacă ai solicitat protecție internațională ori te temi să fie contactate autoritățile țării de origine, spune-i imediat avocatului."
+            }
+          ]
+        },
+        {
+          "q": "Pot pleca din România după audiere?",
+          "a": [
+            {
+              "text": "Verific dacă există o interdicție de deplasare, limite teritoriale sau obligații de prezentare. Dacă ești sub "
+            },
+            {
+              "text": "control judiciar",
+              "to": "/servicii/control-judiciar"
+            },
+            {
+              "text": ", trebuie citite obligațiile exacte din actul prin care s-a dispus măsura."
+            }
+          ]
+        },
+        {
+          "q": "Poate familia mea din străinătate să contacteze avocatul?",
+          "a": [
+            {
+              "text": "Da. Familia poate transmite informații despre locul în care te afli și actele primite. Discut cu tine ce informații pot comunica mai departe."
+            }
+          ]
+        },
+        {
+          "q": "Dacă am semnat deja o declarație pe care nu am înțeles-o, ce pot face?",
+          "a": [
+            {
+              "text": "Notează când și unde ai semnat, cine a participat și ce explicații ai primit. Verific declarația, cum s-a asigurat interpretarea și ce cereri se pot formula în etapa actuală a dosarului."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Dacă audierea este astăzi, spune-mi ora din România și limba în care ai nevoie de interpret. Pentru o solicitare venită din alt stat, vezi pagina de "
+        },
+        {
+          "text": "drept penal internațional",
+          "to": "/servicii/drept-penal-international"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Directiva 2010/64/UE - interpretarea și traducerea în procedurile penale",
+          "href": "https://eur-lex.europa.eu/legal-content/RO/TXT/?toc=OJ%3AL%3A2010%3A280%3AFULL&uri=uriserv%3AOJ.L_.2010.280.01.0001.01.RON"
+        },
+        {
+          "label": "Directiva 2013/48/UE - accesul la avocat și comunicarea cu autoritățile consulare",
+          "href": "https://eur-lex.europa.eu/legal-content/RO/TXT/HTML/?uri=CELEX%3A32013L0048"
+        }
+      ]
+    }
+  ]
+}

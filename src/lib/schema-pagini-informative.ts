@@ -488,6 +488,34 @@ const snapshot: SitemapLink[] = [
     "name": "Arest la domiciliu"
   },
   {
+    "href": "/servicii/drept-penal-international",
+    "name": "Drept penal internațional"
+  },
+  {
+    "href": "/servicii/extradare",
+    "name": "Extrădare"
+  },
+  {
+    "href": "/servicii/mandat-european-arestare",
+    "name": "Mandat european de arestare"
+  },
+  {
+    "href": "/servicii/interpol",
+    "name": "Notificări roșii INTERPOL"
+  },
+  {
+    "href": "/servicii/recunoastere-hotarari-penale-straine",
+    "name": "Recunoașterea hotărârilor penale străine"
+  },
+  {
+    "href": "/servicii/transfer-persoane-condamnate",
+    "name": "Transferul persoanelor condamnate"
+  },
+  {
+    "href": "/servicii/avocat-cetateni-straini",
+    "name": "Asistență penală pentru cetățeni străini"
+  },
+  {
     "href": "/blog",
     "name": "Resurse - Articole Juridice"
   },

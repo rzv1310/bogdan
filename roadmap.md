@@ -55,3 +55,7 @@
 
 - [x] Reorganize the presentation below services on both homepages: two desktop columns, supplied map with quote below, compact mobile stack, all original content and links preserved; browser checks at 360/390/1280 px and tests pass, build OK. Google Maps satellite tiles were also confirmed visually in the desktop browser.
 - [ ] Verify the Google Maps visual content and the new presentation on both published homepages after Netlify deploys this commit.
+
+- [x] Build the 7 Romanian-only international criminal law pages from the approved document (verbatim text), link them in /servicii, footer, both sitemaps and JSON-LD, add the two sentences in the old pages; 144 tests, full build with SEO validation (152 routes), prerendered HTML compared with the document, Chromium at 390/1440 px with router journey and axe-core, all 10 external links confirmed.
+- [ ] After Netlify deploys this commit: run `python3 /tmp/verify/static.py https://avocatpenalbucuresti.ro`-style checks on the 7 production URLs (real content, canonical, no noindex incl. X-Robots-Tag), /servicii, /harta-site, sitemap.xml and the live mobile view. Waits on the deploy that starts after this turn ends. Schema.org Validator and Google Rich Results Test could not be run from the sandbox.
+

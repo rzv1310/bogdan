@@ -51,6 +51,13 @@ const Retinere24Ore = lazyRoute(() => import("./pages/services/retinere-24-ore")
 const ArestPreventiv = lazyRoute(() => import("./pages/services/arest-preventiv"));
 const ControlJudiciar = lazyRoute(() => import("./pages/services/control-judiciar"));
 const ArestLaDomiciliu = lazyRoute(() => import("./pages/services/arest-la-domiciliu"));
+const DreptPenalInternational = lazyRoute(() => import("./pages/services/drept-penal-international"));
+const Extradare = lazyRoute(() => import("./pages/services/extradare"));
+const MandatEuropeanArestare = lazyRoute(() => import("./pages/services/mandat-european-arestare"));
+const Interpol = lazyRoute(() => import("./pages/services/interpol"));
+const RecunoastereHotarariPenaleStraine = lazyRoute(() => import("./pages/services/recunoastere-hotarari-penale-straine"));
+const TransferPersoaneCondamnate = lazyRoute(() => import("./pages/services/transfer-persoane-condamnate"));
+const AvocatCetateniStraini = lazyRoute(() => import("./pages/services/avocat-cetateni-straini"));
 const EvaziuneFiscala = lazyRoute(() => import("./pages/services/evaziune-fiscala"));
 const InselaciuneFrauda = lazyRoute(() => import("./pages/services/inselaciune-frauda"));
 const Delapidare = lazyRoute(() => import("./pages/services/delapidare"));
@@ -221,6 +228,13 @@ export default function AppRoutes() {
           <Route path="/servicii/arest-preventiv" element={<ArestPreventiv />} />
           <Route path="/servicii/control-judiciar" element={<ControlJudiciar />} />
           <Route path="/servicii/arest-la-domiciliu" element={<ArestLaDomiciliu />} />
+          <Route path="/servicii/drept-penal-international" element={<DreptPenalInternational />} />
+          <Route path="/servicii/extradare" element={<Extradare />} />
+          <Route path="/servicii/mandat-european-arestare" element={<MandatEuropeanArestare />} />
+          <Route path="/servicii/interpol" element={<Interpol />} />
+          <Route path="/servicii/recunoastere-hotarari-penale-straine" element={<RecunoastereHotarariPenaleStraine />} />
+          <Route path="/servicii/transfer-persoane-condamnate" element={<TransferPersoaneCondamnate />} />
+          <Route path="/servicii/avocat-cetateni-straini" element={<AvocatCetateniStraini />} />
           <Route path="/servicii/criminalitate-economica" element={<CriminalitateEconomica />} />
           <Route path="/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" element={<CoruptieSiFunctiePublica />} />
           <Route path="/servicii/investigatii-privind-activele-cripto" element={<InvestigatiiCripto />} />

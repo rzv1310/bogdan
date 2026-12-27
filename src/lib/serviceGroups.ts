@@ -4,6 +4,8 @@ export interface ServiceCard {
   subServices: { label: string; to?: string }[];
   to: string;
   cta: string;
+  /** When the card is the last one and alone on its row, it spans the row and lists its links in two columns. */
+  wideWhenAlone?: boolean;
 }
 
 export interface ServiceGroup {
@@ -150,6 +152,21 @@ export const roServiceGroups: ServiceGroup[] = [
         ],
         to: "/servicii/investigatii-privind-activele-cripto",
         cta: "Vezi pagina de investigații crypto",
+      },
+      {
+        title: "Drept penal internațional",
+        description: "Asistență juridică în proceduri de extrădare, mandate europene de arestare, notificări INTERPOL și alte forme de cooperare judiciară internațională în materie penală.",
+        subServices: [
+          { label: "Extrădare", to: "/servicii/extradare" },
+          { label: "Mandat european de arestare", to: "/servicii/mandat-european-arestare" },
+          { label: "Notificări roșii INTERPOL", to: "/servicii/interpol" },
+          { label: "Recunoașterea hotărârilor penale străine", to: "/servicii/recunoastere-hotarari-penale-straine" },
+          { label: "Transferul persoanelor condamnate", to: "/servicii/transfer-persoane-condamnate" },
+          { label: "Asistență penală pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
+        ],
+        to: "/servicii/drept-penal-international",
+        cta: "Vezi pagina de drept penal internațional",
+        wideWhenAlone: true,
       },
     ],
   },

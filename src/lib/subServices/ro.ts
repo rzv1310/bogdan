@@ -54,6 +54,13 @@ export const audierePolitieParchetRo: SubServicePageData = {
         ],
         "Codul de procedură penală prevede că suspectului sau inculpatului trebuie să îi fie comunicată calitatea procesuală, fapta și încadrarea juridică, iar acesta se poate consulta cu avocatul înainte și în timpul audierii și își poate exercita dreptul la tăcere.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă nu înțelegi suficient limba română, vezi cum poți solicita un interpret și " },
+          { text: "asistență juridică pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
+          { text: "." },
+        ],
+      ],
       cta: "Am primit o citație - vreau să discut",
     },
     {
@@ -957,6 +964,11 @@ export const arestPreventivRo: SubServicePageData = {
             [
               { text: "Verificăm ce cale procedurală mai este deschisă: contestația, apărarea împotriva prelungirii, verificarea periodică a măsurii, revocarea sau înlocuirea cu " },
               { text: "o măsură mai ușoară", to: "/servicii/masuri-preventive" },
+              { text: "." },
+            ],
+            [
+              { text: "Dacă un alt stat din UE cere predarea ta, vezi ce presupune executarea unui " },
+              { text: "mandat european de arestare", to: "/servicii/mandat-european-arestare" },
               { text: "." },
             ],
           ],

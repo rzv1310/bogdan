@@ -82,6 +82,13 @@ const services = [
   { url: "/servicii/arest-preventiv", title: "Arest preventiv" },
   { url: "/servicii/control-judiciar", title: "Control judiciar" },
   { url: "/servicii/arest-la-domiciliu", title: "Arest la domiciliu" },
+  { url: "/servicii/drept-penal-international", title: "Drept penal internațional" },
+  { url: "/servicii/extradare", title: "Extrădare" },
+  { url: "/servicii/mandat-european-arestare", title: "Mandat european de arestare" },
+  { url: "/servicii/interpol", title: "Notificări roșii INTERPOL" },
+  { url: "/servicii/recunoastere-hotarari-penale-straine", title: "Recunoașterea hotărârilor penale străine" },
+  { url: "/servicii/transfer-persoane-condamnate", title: "Transferul persoanelor condamnate" },
+  { url: "/servicii/avocat-cetateni-straini", title: "Asistență penală pentru cetățeni străini" },
 ];
 
 const legalPages = [
