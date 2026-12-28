@@ -141,8 +141,10 @@ async function main() {
       .replace("</head>", () => `${buildHead(route, head)}\n  </head>`)
       .replace('<div id="root"></div>', () => `<div id="root">${html}</div>`);
 
-    // Per-page keywords override the sitewide default from index.html.
-    if (head?.keywords) {
+    // Null opts this page out; undefined preserves the sitewide template tag.
+    if (head?.keywords === null) {
+      page = page.replace(/\s*<meta\s+name="keywords"[^>]*>/gi, "");
+    } else if (head?.keywords) {
       page = page.replace(
         /<meta\s+name="keywords"[^>]*>/i,
         () => `<meta name="keywords" content="${escapeHtml(head.keywords)}" />`,

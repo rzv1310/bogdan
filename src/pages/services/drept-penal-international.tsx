@@ -48,6 +48,7 @@ export default function DreptPenalInternational() {
     locale: "ro_RO",
     title: page.title,
     description: page.description,
+    keywords: null,
     alternates: { ro: page.path, en: roToEn[page.path], xDefault: page.path },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });

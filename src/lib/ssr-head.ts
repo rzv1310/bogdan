@@ -11,13 +11,15 @@
  */
 
 export const SITE_ORIGIN = "https://avocatpenalbucuresti.ro";
+// Matches the template; used only when leaving a keywords-free initial page.
+export const DEFAULT_META_KEYWORDS = "avocat drept penal, avocat penalist, avocat penal bucuresti";
 
 export interface CollectedHead {
   path: string;
   lang: string;
   title?: string;
   description?: string;
-  keywords?: string;
+  keywords?: string | null;
   canonical?: string;
   alternates?: { ro?: string; en?: string; xDefault?: string };
   locale?: string;
@@ -32,7 +34,7 @@ export interface CollectedHead {
 export interface CollectHeadInput {
   title?: string;
   description?: string;
-  keywords?: string;
+  keywords?: string | null;
   canonical?: string;
   alternates?: { ro?: string; en?: string; xDefault?: string };
   locale?: string;
@@ -67,7 +69,7 @@ export function collectHead(input: CollectHeadInput): void {
 
   if (current.title === undefined && input.title) current.title = input.title;
   if (current.description === undefined && input.description) current.description = input.description;
-  if (current.keywords === undefined && input.keywords) current.keywords = input.keywords;
+  if (current.keywords === undefined && (input.keywords === null || input.keywords)) current.keywords = input.keywords;
   if (current.canonical === undefined && input.canonical) current.canonical = input.canonical;
   if (current.alternates === undefined && input.alternates) current.alternates = input.alternates;
   if (current.locale === undefined && input.locale) current.locale = input.locale;

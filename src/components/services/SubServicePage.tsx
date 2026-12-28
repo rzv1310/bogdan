@@ -111,7 +111,7 @@ export interface SubServicePageData {
   title: string;
   h1: string;
   description: string;
-  keywords?: string;
+  keywords?: string | null;
   breadcrumbLabel: string;
   serviceName: string;
   /** Bold-first urgency lines, one sentence per line */

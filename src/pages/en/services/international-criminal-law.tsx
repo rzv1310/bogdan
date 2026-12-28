@@ -29,6 +29,7 @@ export default function InternationalCriminalLawEn() {
     locale: "en_GB",
     title: page.title,
     description: page.description,
+    keywords: null,
     alternates: { ro: page.roPath, en: page.path, xDefault: page.roPath },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });

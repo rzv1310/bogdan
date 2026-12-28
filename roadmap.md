@@ -74,3 +74,8 @@
 - [x] Seven English international criminal law pages (pairs of the Romanian ones) built from `content/international-criminal-law/source.md`: routes, language pairs with reciprocal hreflang, English menu/footer entry, `/en/services` card, four contextual paragraphs on older English pages, sitemaps, schema-en. 188 tests, full build (159 routes, 0 SEO errors), static checks on `dist`, Chromium at 390/1440 px with axe-core.
 - [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro, for each of the seven `/en/services/*` URLs, HTTP 200 without redirect, own title/canonical, hreflang pair, full text without JavaScript, plus the menu entry, the card, sitemap.xml (159 URLs) and the four older pages. Waits on the deploy that starts after this turn ends.
 - [ ] Not run from this environment: Schema.org Validator and Google Rich Results Test for the seven English pages.
+
+# Keywords on international criminal law pages
+
+- [x] Remove keywords only on the 14 RO/EN pages: 208 tests, full production build, all 160 prerendered pages compared (14 lose keywords only; 146 keep identical metadata), rendered bodies unchanged apart from existing random animation IDs; Chromium checks direct entry on all 14, language pairs, history, six contextual links and restoration on explicit/inherited/default pages pass.
+- [ ] Verify the 14 production URLs after the saved commit reaches the existing Netlify deployment. All 14 currently return their own page with keywords still present; waits on the code transfer after this turn ends and Netlify deployment. No connected Netlify service is available here.

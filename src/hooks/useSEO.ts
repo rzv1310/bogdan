@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { collectHead, isPrerender, SITE_ORIGIN } from "@/lib/ssr-head";
+import { collectHead, DEFAULT_META_KEYWORDS, isPrerender, SITE_ORIGIN } from "@/lib/ssr-head";
 
 /**
  * Canonical / og:url must be absolute URLs on the production origin, with no
@@ -15,8 +15,8 @@ function toAbsoluteUrl(value: string) {
 interface SEOOptions {
   title?: string;
   description?: string;
-  // Page-specific meta keywords; overrides the sitewide default in index.html
-  keywords?: string;
+  // Undefined preserves existing behavior; null explicitly removes the tag.
+  keywords?: string | null;
   canonical?: string;
   // Absolute or path-only URLs; if path-only, origin will be prefixed automatically
   alternates?: { ro?: string; en?: string; xDefault?: string };
@@ -55,7 +55,12 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       meta.setAttribute('content', description);
     }
 
-    if (keywords) {
+    const removedKeywords = keywords === null
+      ? Array.from(document.head.querySelectorAll<HTMLMetaElement>('meta[name="keywords"]'))
+      : [];
+    if (keywords === null) {
+      removedKeywords.forEach((tag) => tag.remove());
+    } else if (keywords) {
       let kw = document.querySelector('meta[name="keywords"]') as HTMLMetaElement | null;
       if (!kw) {
         kw = document.createElement('meta');
@@ -162,6 +167,22 @@ export function useSEO({ title, description, keywords, canonical, alternates, lo
       script.setAttribute('data-managed', 'true');
       script.textContent = JSON.stringify(payload);
       document.head.appendChild(script);
+    }
+
+    // Restore only the tags this route removed. The destination's own keywords
+    // effect may then override them, exactly as before this opt-out existed.
+    if (keywords === null) {
+      return () => {
+        if (document.head.querySelector('meta[name="keywords"]')) return;
+        if (removedKeywords.length) {
+          removedKeywords.forEach((tag) => document.head.appendChild(tag));
+        } else {
+          const tag = document.createElement('meta');
+          tag.name = 'keywords';
+          tag.content = DEFAULT_META_KEYWORDS;
+          document.head.appendChild(tag);
+        }
+      };
     }
   }, [title, description, keywords, canonical, alternates, locale, robotsDirectives, schemas, ogType, ogImageAlt, publishedTime, modifiedTime]);
 }

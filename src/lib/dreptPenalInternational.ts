@@ -61,6 +61,7 @@ export function dpiSubService(path: string): SubServicePageData {
     title: page.title,
     h1: page.h1,
     description: page.description,
+    keywords: null,
     breadcrumbLabel: page.breadcrumb,
     serviceName: page.breadcrumb,
     urgency: page.intro,

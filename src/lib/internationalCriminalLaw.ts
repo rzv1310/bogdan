@@ -57,6 +57,7 @@ export function iclSubService(path: string): SubServicePageData {
     title: page.title,
     h1: page.h1,
     description: page.description,
+    keywords: null,
     breadcrumbLabel: page.label,
     serviceName: page.label,
     urgency: page.intro,
