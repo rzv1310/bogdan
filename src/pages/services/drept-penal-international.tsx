@@ -11,6 +11,7 @@ import GoogleReviewCard from "@/components/services/GoogleReviewCard";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import SubServiceLinkButton from "@/components/services/SubServiceLinkButton";
 import ServiceFaq from "@/components/services/ServiceFaq";
+import { roToEn } from "@/lib/routeMap";
 import ContentBlocks, { Inline, type ContentBlock } from "@/components/services/ContentBlocks";
 import {
   dpiPillar as page,
@@ -47,6 +48,7 @@ export default function DreptPenalInternational() {
     locale: "ro_RO",
     title: page.title,
     description: page.description,
+    alternates: { ro: page.path, en: roToEn[page.path], xDefault: page.path },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });
 

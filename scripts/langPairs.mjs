@@ -75,4 +75,11 @@ export const RO_TO_EN = {
   "/servicii/arest-preventiv": "/en/services/pre-trial-detention",
   "/servicii/control-judiciar": "/en/services/judicial-control",
   "/servicii/arest-la-domiciliu": "/en/services/house-arrest",
+  "/servicii/drept-penal-international": "/en/services/international-criminal-law",
+  "/servicii/extradare": "/en/services/extradition",
+  "/servicii/mandat-european-arestare": "/en/services/european-arrest-warrant",
+  "/servicii/interpol": "/en/services/interpol-red-notice",
+  "/servicii/recunoastere-hotarari-penale-straine": "/en/services/recognition-foreign-criminal-judgments",
+  "/servicii/transfer-persoane-condamnate": "/en/services/prisoner-transfer-to-romania",
+  "/servicii/avocat-cetateni-straini": "/en/services/criminal-defense-foreigners",
 };

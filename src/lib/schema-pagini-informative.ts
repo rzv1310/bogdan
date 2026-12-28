@@ -592,6 +592,34 @@ const snapshot: SitemapLink[] = [
     "name": "House Arrest"
   },
   {
+    "href": "/en/services/international-criminal-law",
+    "name": "International criminal law"
+  },
+  {
+    "href": "/en/services/extradition",
+    "name": "Extradition"
+  },
+  {
+    "href": "/en/services/european-arrest-warrant",
+    "name": "European Arrest Warrant"
+  },
+  {
+    "href": "/en/services/interpol-red-notice",
+    "name": "INTERPOL Red Notices"
+  },
+  {
+    "href": "/en/services/recognition-foreign-criminal-judgments",
+    "name": "Recognition of foreign criminal judgments"
+  },
+  {
+    "href": "/en/services/prisoner-transfer-to-romania",
+    "name": "Prisoner transfer to Romania"
+  },
+  {
+    "href": "/en/services/criminal-defense-foreigners",
+    "name": "Criminal defense for foreign nationals"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
   },

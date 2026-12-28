@@ -1,4 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
@@ -80,6 +81,13 @@ export default function VictimRepresentationEn() {
                 <strong>Work accidents / employer liability.</strong> Both criminal and civil limbs (damages, lost income, care, full repair).
               </li>
             </ol>
+            <p>
+              If you are visiting Romania and need to leave soon, see{" "}
+              <Link to="/en/services/criminal-defense-foreigners" className="text-primary underline hover:text-primary/80">
+                legal assistance for foreign nationals
+              </Link>{" "}
+              for the steps we can take before you travel.
+            </p>
           </CardContent>
         </Card>
 

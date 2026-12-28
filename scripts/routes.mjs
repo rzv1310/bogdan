@@ -159,6 +159,13 @@ export const ROUTES = [
   "/en/services/pre-trial-detention",
   "/en/services/judicial-control",
   "/en/services/house-arrest",
+  "/en/services/international-criminal-law",
+  "/en/services/extradition",
+  "/en/services/european-arrest-warrant",
+  "/en/services/interpol-red-notice",
+  "/en/services/recognition-foreign-criminal-judgments",
+  "/en/services/prisoner-transfer-to-romania",
+  "/en/services/criminal-defense-foreigners",
 ];
 
 /** Sub-service (cluster) pages: lower sitemap priority than their pillar page. */
@@ -206,6 +213,12 @@ export const SUB_SERVICE_ROUTES = new Set([
   "/en/services/pre-trial-detention",
   "/en/services/judicial-control",
   "/en/services/house-arrest",
+  "/en/services/extradition",
+  "/en/services/european-arrest-warrant",
+  "/en/services/interpol-red-notice",
+  "/en/services/recognition-foreign-criminal-judgments",
+  "/en/services/prisoner-transfer-to-romania",
+  "/en/services/criminal-defense-foreigners",
   "/servicii/despagubiri-malpraxis-medical",
   "/en/services/medical-malpractice-compensation",
   "/servicii/raspundere-penala-medic",

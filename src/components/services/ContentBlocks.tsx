@@ -5,7 +5,7 @@ export type InlineSegment = { text: string; bold?: boolean; to?: string; href?: 
 export type ContentBlock =
   | { type: "p"; content: InlineSegment[] }
   | { type: "ul" | "ol"; items: InlineSegment[][] }
-  | { type: "quote"; content: InlineSegment[] };
+  | { type: "quote"; content: InlineSegment[]; /** Language of the quoted text when it differs from the page. */ lang?: string };
 
 const LINK_CLASS = "text-primary underline hover:text-primary/80";
 
@@ -50,7 +50,7 @@ export default function ContentBlocks({ blocks }: { blocks?: ContentBlock[] }) {
         }
         if (block.type === "quote") {
           return (
-            <blockquote key={index} className="rounded-lg border border-accent bg-[#faf0e6] px-5 py-4 text-foreground">
+            <blockquote key={index} lang={block.lang} className="rounded-lg border border-accent bg-[#faf0e6] px-5 py-4 text-foreground">
               <Inline segments={block.content} />
             </blockquote>
           );

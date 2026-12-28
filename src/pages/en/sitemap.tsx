@@ -72,6 +72,13 @@ const services = [
   { url: "/en/services/pre-trial-detention", title: "Pre-trial Detention" },
   { url: "/en/services/judicial-control", title: "Judicial Control" },
   { url: "/en/services/house-arrest", title: "House Arrest" },
+  { url: "/en/services/international-criminal-law", title: "International criminal law" },
+  { url: "/en/services/extradition", title: "Extradition" },
+  { url: "/en/services/european-arrest-warrant", title: "European Arrest Warrant" },
+  { url: "/en/services/interpol-red-notice", title: "INTERPOL Red Notices" },
+  { url: "/en/services/recognition-foreign-criminal-judgments", title: "Recognition of foreign criminal judgments" },
+  { url: "/en/services/prisoner-transfer-to-romania", title: "Prisoner transfer to Romania" },
+  { url: "/en/services/criminal-defense-foreigners", title: "Criminal defense for foreign nationals" },
 ];
 
 const romanianPages = [

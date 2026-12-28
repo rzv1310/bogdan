@@ -135,6 +135,16 @@ export interface SubServicePageData {
   contactWhatsApp?: boolean;
   /** Custom label for the WhatsApp CTA in the contact card. */
   contactWhatsAppLabel?: string;
+  /** Custom title of the contact card. */
+  contactTitle?: string;
+  /** Custom label of the phone button in the contact card. */
+  contactCallLabel?: string;
+  /** Shows the email button with this label, next to the WhatsApp CTA when both are set. */
+  contactEmailLabel?: string;
+  /** Replaces the line under the hero call button. */
+  heroNote?: string;
+  /** When false, hides the Google reviews line in the hero. */
+  heroReviews?: boolean;
 
   /** Inserts the Google review card after the section at this index. */
   reviewAfterSection?: number;
@@ -473,7 +483,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           </p>
         </div>
 
-        <ServiceHeroCta lang={data.lang} ariaLabel={`${heroCallLabel} - ${data.serviceName}`} />
+        <ServiceHeroCta lang={data.lang} ariaLabel={`${heroCallLabel} - ${data.serviceName}`} note={data.heroNote} reviews={data.heroReviews} />
 
         <LawyerBioBlock path={data.path} lang={data.lang} />
       </div>
@@ -565,7 +575,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
       <Card className="mt-8 border-accent">
         <CardHeader>
           <h3 className="text-xl font-semibold leading-none tracking-tight">
-            {isEn ? "Contact | Free initial assessment" : "Contact | Evaluare inițială gratuită"}
+            {data.contactTitle ?? (isEn ? "Contact | Free initial assessment" : "Contact | Evaluare inițială gratuită")}
           </h3>
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2">
@@ -574,7 +584,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           <div className="flex flex-wrap gap-3 pt-1">
             <Button asChild variant="premium" className={CTA_CLASS}>
               <a href="tel:+40745506443">
-                <Phone className="mr-2 h-4 w-4" /> {callLabel}
+                <Phone className="mr-2 h-4 w-4" /> {data.contactCallLabel ?? callLabel}
               </a>
             </Button>
             {data.contactWhatsApp ? (
@@ -584,7 +594,12 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
               />
             ) : (
               <Button asChild variant="outline">
-                <a href="mailto:contact@avocatpenalbucuresti.ro">{isEn ? "Send email" : "Trimite email"}</a>
+                <a href="mailto:contact@avocatpenalbucuresti.ro">{data.contactEmailLabel ?? (isEn ? "Send email" : "Trimite email")}</a>
+              </Button>
+            )}
+            {data.contactWhatsApp && data.contactEmailLabel && (
+              <Button asChild variant="outline">
+                <a href="mailto:contact@avocatpenalbucuresti.ro">{data.contactEmailLabel}</a>
               </Button>
             )}
           </div>

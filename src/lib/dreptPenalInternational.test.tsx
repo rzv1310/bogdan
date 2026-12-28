@@ -58,10 +58,10 @@ describe("paginile de drept penal internațional", () => {
     expect(dpiPages.map((page) => page.path)).toEqual(PATHS);
   });
 
-  it("sunt publicate doar în română", () => {
+  it("sunt publicate și au fiecare o pereche în engleză", () => {
     for (const path of PATHS) {
       expect(ROUTES).toContain(path);
-      expect(RO_TO_EN).not.toHaveProperty(path);
+      expect(ROUTES).toContain((RO_TO_EN as Record<string, string>)[path]);
     }
   });
 

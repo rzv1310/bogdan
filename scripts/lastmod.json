@@ -150,5 +150,12 @@
   "/servicii/interpol": "2026-12-27",
   "/servicii/recunoastere-hotarari-penale-straine": "2026-12-27",
   "/servicii/transfer-persoane-condamnate": "2026-12-27",
-  "/servicii/avocat-cetateni-straini": "2026-12-27"
+  "/servicii/avocat-cetateni-straini": "2026-12-27",
+  "/en/services/international-criminal-law": "2026-12-28",
+  "/en/services/extradition": "2026-12-28",
+  "/en/services/european-arrest-warrant": "2026-12-28",
+  "/en/services/interpol-red-notice": "2026-12-28",
+  "/en/services/recognition-foreign-criminal-judgments": "2026-12-28",
+  "/en/services/prisoner-transfer-to-romania": "2026-12-28",
+  "/en/services/criminal-defense-foreigners": "2026-12-28"
 }

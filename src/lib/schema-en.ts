@@ -110,6 +110,163 @@ const lawyer = {
   ]
 };
 const routes: Record<string, Route> = {
+  "/en/services/international-criminal-law": {
+    "title": "International Criminal Lawyer in Romania | Bogdan Lamatic",
+    "description": "Facing a cross-border criminal case involving Romania? Get help with extradition, European Arrest Warrants, INTERPOL alerts and foreign sentences.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ]
+    ],
+    "service": "International criminal law"
+  },
+  "/en/services/extradition": {
+    "title": "Extradition Lawyer in Romania | Bogdan Lamatic",
+    "description": "Has Romania requested your return, or are you detained in Romania? Check the grounds for opposing extradition, consent and court deadlines.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "Extradition",
+        "/en/services/extradition"
+      ]
+    ],
+    "service": "Extradition"
+  },
+  "/en/services/european-arrest-warrant": {
+    "title": "European Arrest Warrant Lawyer in Romania | Bogdan Lamatic",
+    "description": "Arrested on a European Arrest Warrant involving Romania? Check surrender, consent and the Romanian deadlines for challenging a court ruling.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "European Arrest Warrant",
+        "/en/services/european-arrest-warrant"
+      ]
+    ],
+    "service": "European Arrest Warrant"
+  },
+  "/en/services/interpol-red-notice": {
+    "title": "INTERPOL Red Notice Lawyer in Romania | Bogdan Lamatic",
+    "description": "Stopped at a border or concerned about an INTERPOL alert? Find out how to request access, correction or deletion and check the Romanian case.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "INTERPOL Red Notices",
+        "/en/services/interpol-red-notice"
+      ]
+    ],
+    "service": "INTERPOL Red Notices"
+  },
+  "/en/services/recognition-foreign-criminal-judgments": {
+    "title": "Recognition of Foreign Criminal Judgments in Romania",
+    "description": "Need time served abroad taken into account in Romania? Check the recognition procedure, proof of detention and enforcement of a foreign sentence.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "Recognition of foreign criminal judgments",
+        "/en/services/recognition-foreign-criminal-judgments"
+      ]
+    ],
+    "service": "Recognition of foreign criminal judgments"
+  },
+  "/en/services/prisoner-transfer-to-romania": {
+    "title": "Prisoner Transfer to Romania | Bogdan Lamatic",
+    "description": "Is a relative serving a prison sentence abroad? Check how to trace a transfer request, document family ties and verify the time left to serve.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "Prisoner transfer to Romania",
+        "/en/services/prisoner-transfer-to-romania"
+      ]
+    ],
+    "service": "Prisoner transfer to Romania"
+  },
+  "/en/services/criminal-defense-foreigners": {
+    "title": "Criminal Lawyer for Foreigners in Romania | Bogdan Lamatic",
+    "description": "Summoned or detained in Romania? Find out how to ask for an interpreter in Romanian and speak to an English-speaking lawyer before questioning.",
+    "trail": [
+      [
+        "Home",
+        "/en"
+      ],
+      [
+        "Services",
+        "/en/services"
+      ],
+      [
+        "International criminal law",
+        "/en/services/international-criminal-law"
+      ],
+      [
+        "Criminal defense for foreign nationals",
+        "/en/services/criminal-defense-foreigners"
+      ]
+    ],
+    "service": "Criminal defense for foreign nationals"
+  },
   "/en/services/asset-freezing-order": {
     "title": "Asset Seizure Lawyer Bucharest | Bogdan Lamatic",
     "description": "Bank accounts or real estate frozen in a criminal case? Challenging the seizure order, lifting and limiting precautionary measures. 19+ years of experience.",
@@ -1817,6 +1974,34 @@ const mapLinks: Link[] = [
     "House Arrest"
   ],
   [
+    "/en/services/international-criminal-law",
+    "International criminal law"
+  ],
+  [
+    "/en/services/extradition",
+    "Extradition"
+  ],
+  [
+    "/en/services/european-arrest-warrant",
+    "European Arrest Warrant"
+  ],
+  [
+    "/en/services/interpol-red-notice",
+    "INTERPOL Red Notices"
+  ],
+  [
+    "/en/services/recognition-foreign-criminal-judgments",
+    "Recognition of foreign criminal judgments"
+  ],
+  [
+    "/en/services/prisoner-transfer-to-romania",
+    "Prisoner transfer to Romania"
+  ],
+  [
+    "/en/services/criminal-defense-foreigners",
+    "Criminal defense for foreign nationals"
+  ],
+  [
     "/",
     "Pagina Principală - Avocat Penal București"
   ],
@@ -1881,6 +2066,13 @@ const servicePaths = [
   "/en/services/judicial-control",
   "/en/services/house-arrest",
   "/en/services/preventive-measures",
+  "/en/services/extradition",
+  "/en/services/european-arrest-warrant",
+  "/en/services/interpol-red-notice",
+  "/en/services/recognition-foreign-criminal-judgments",
+  "/en/services/prisoner-transfer-to-romania",
+  "/en/services/criminal-defense-foreigners",
+  "/en/services/international-criminal-law",
   "/en/services/tax-evasion",
   "/en/services/fraud-and-deception",
   "/en/services/embezzlement",

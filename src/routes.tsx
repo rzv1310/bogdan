@@ -149,6 +149,13 @@ const PoliceCustody24HoursEn = lazyRoute(() => import("./pages/en/services/polic
 const PreTrialDetentionEn = lazyRoute(() => import("./pages/en/services/pre-trial-detention"));
 const JudicialControlEn = lazyRoute(() => import("./pages/en/services/judicial-control"));
 const HouseArrestEn = lazyRoute(() => import("./pages/en/services/house-arrest"));
+const InternationalCriminalLawEn = lazyRoute(() => import("./pages/en/services/international-criminal-law"));
+const ExtraditionEn = lazyRoute(() => import("./pages/en/services/extradition"));
+const EuropeanArrestWarrantEn = lazyRoute(() => import("./pages/en/services/european-arrest-warrant"));
+const InterpolRedNoticeEn = lazyRoute(() => import("./pages/en/services/interpol-red-notice"));
+const RecognitionForeignCriminalJudgmentsEn = lazyRoute(() => import("./pages/en/services/recognition-foreign-criminal-judgments"));
+const PrisonerTransferToRomaniaEn = lazyRoute(() => import("./pages/en/services/prisoner-transfer-to-romania"));
+const CriminalDefenseForeignersEn = lazyRoute(() => import("./pages/en/services/criminal-defense-foreigners"));
 const CompensationCalculatorEn = lazyRoute(() => import("./pages/en/compensation-calculator"));
 const AlcoolLaVolan = lazyRoute(() => import("./pages/services/alcool-la-volan"));
 const DrunkDrivingEn = lazyRoute(() => import("./pages/en/services/drunk-driving"));
@@ -318,6 +325,13 @@ export default function AppRoutes() {
           <Route path="/en/services/pre-trial-detention" element={<PreTrialDetentionEn />} />
           <Route path="/en/services/judicial-control" element={<JudicialControlEn />} />
           <Route path="/en/services/house-arrest" element={<HouseArrestEn />} />
+          <Route path="/en/services/international-criminal-law" element={<InternationalCriminalLawEn />} />
+          <Route path="/en/services/extradition" element={<ExtraditionEn />} />
+          <Route path="/en/services/european-arrest-warrant" element={<EuropeanArrestWarrantEn />} />
+          <Route path="/en/services/interpol-red-notice" element={<InterpolRedNoticeEn />} />
+          <Route path="/en/services/recognition-foreign-criminal-judgments" element={<RecognitionForeignCriminalJudgmentsEn />} />
+          <Route path="/en/services/prisoner-transfer-to-romania" element={<PrisonerTransferToRomaniaEn />} />
+          <Route path="/en/services/criminal-defense-foreigners" element={<CriminalDefenseForeignersEn />} />
           <Route path="/en/services/financial-crime" element={<FinancialCrimeEn />} />
           <Route path="/en/services/tax-evasion" element={<TaxEvasionEn />} />
           <Route path="/en/services/fraud-and-deception" element={<FraudAndDeceptionEn />} />

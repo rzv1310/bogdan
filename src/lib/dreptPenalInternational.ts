@@ -1,9 +1,10 @@
 import data from "./schemas/drept-penal-international.json";
 import type { ContentBlock, InlineSegment } from "@/components/services/ContentBlocks";
 import type { SubServicePageData } from "@/components/services/SubServicePage";
+import { roToEn } from "./routeMap";
 
 /**
- * The seven Romanian-only international criminal law pages. Their text comes
+ * The seven Romanian international criminal law pages (English pairs: internationalCriminalLaw.ts). Their text comes
  * only from content/drept-penal-international/sursa.md through
  * scripts/build-drept-penal-international.mjs.
  */
@@ -56,6 +57,7 @@ export function dpiSubService(path: string): SubServicePageData {
     lang: "ro",
     path: page.path,
     roPath: page.path,
+    altPath: roToEn[page.path],
     title: page.title,
     h1: page.h1,
     description: page.description,

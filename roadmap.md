@@ -70,3 +70,7 @@
 
 - [x] Add "Drept penal internațional" to the Romanian main services menu immediately after "Măsuri preventive" and before "Criminalitate economică"; real mobile href links, prerendered closed desktop dropdown, low-height scrolling and one footer occurrence. 167 tests, full build with SEO validation, static HTML checks and Chromium desktop/mobile/low-height checks pass.
 - [ ] After Netlify deploys this commit: verify on avocatpenalbucuresti.ro the desktop dropdown, prerendered header HTML, mobile navigation, single footer link and unchanged English menu. Waits on the deploy that starts after this turn ends.
+
+- [x] Seven English international criminal law pages (pairs of the Romanian ones) built from `content/international-criminal-law/source.md`: routes, language pairs with reciprocal hreflang, English menu/footer entry, `/en/services` card, four contextual paragraphs on older English pages, sitemaps, schema-en. 188 tests, full build (159 routes, 0 SEO errors), static checks on `dist`, Chromium at 390/1440 px with axe-core.
+- [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro, for each of the seven `/en/services/*` URLs, HTTP 200 without redirect, own title/canonical, hreflang pair, full text without JavaScript, plus the menu entry, the card, sitemap.xml (159 URLs) and the four older pages. Waits on the deploy that starts after this turn ends.
+- [ ] Not run from this environment: Schema.org Validator and Google Rich Results Test for the seven English pages.

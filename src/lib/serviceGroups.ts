@@ -345,6 +345,21 @@ export const enServiceGroups: ServiceGroup[] = [
         to: "/en/services/dna-lawyer",
         cta: "See the DNA defense page",
       },
+      {
+        title: "International criminal law",
+        description: "Has another country requested your arrest or return? Choose the procedure on your paperwork, or start with the overview if you are unsure.",
+        subServices: [
+          { label: "Extradition", to: "/en/services/extradition" },
+          { label: "European Arrest Warrant", to: "/en/services/european-arrest-warrant" },
+          { label: "INTERPOL Red Notices", to: "/en/services/interpol-red-notice" },
+          { label: "Recognition of foreign criminal judgments", to: "/en/services/recognition-foreign-criminal-judgments" },
+          { label: "Prisoner transfer to Romania", to: "/en/services/prisoner-transfer-to-romania" },
+          { label: "Criminal defense for foreign nationals", to: "/en/services/criminal-defense-foreigners" },
+        ],
+        to: "/en/services/international-criminal-law",
+        cta: "Explore international criminal law services",
+        wideWhenAlone: true,
+      },
     ],
   },
   {

@@ -6,9 +6,13 @@ interface ServiceHeroCtaProps {
   lang: "ro" | "en";
   /** @deprecated kept for backward compatibility; visible label now includes the phone number */
   ariaLabel?: string;
+  /** Replaces the line under the button. */
+  note?: string;
+  /** When false, hides the Google reviews line. Defaults to true. */
+  reviews?: boolean;
 }
 
-export function ServiceHeroCta({ lang, ariaLabel: _ariaLabel }: ServiceHeroCtaProps) {
+export function ServiceHeroCta({ lang, ariaLabel: _ariaLabel, note, reviews = true }: ServiceHeroCtaProps) {
   const label =
     lang === "en"
       ? "☎ Call now - +40 745 506 443"
@@ -28,10 +32,10 @@ export function ServiceHeroCta({ lang, ariaLabel: _ariaLabel }: ServiceHeroCtaPr
       </div>
 
       <p className="mt-3 text-base font-semibold text-foreground">
-        {lang === "en" ? "I personally handle your case" : "Mă ocup personal de dosar"}
+        {note ?? (lang === "en" ? "I personally handle your case" : "Mă ocup personal de dosar")}
       </p>
 
-      <GoogleReviewStars lang={lang} className="mt-2" />
+      {reviews && <GoogleReviewStars lang={lang} className="mt-2" />}
     </>
   );
 }

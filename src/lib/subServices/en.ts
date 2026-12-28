@@ -61,6 +61,13 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
         "A statement given without preparation can be used against you throughout the whole case.",
         "The difference between being questioned as a witness and as a suspect is essential - and the switch from one to the other can happen during the hearing itself.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "If you cannot follow the interview in Romanian, see " },
+          { text: "how to ask for an interpreter", to: "/en/services/criminal-defense-foreigners" },
+          { text: " before you sign a statement." },
+        ],
+      ],
     },
     {
       h2: "Situations where I intervene most often",
@@ -614,6 +621,13 @@ export const preTrialDetentionEn: SubServicePageData = {
         "revocation;",
         "replacement with a less severe preventive measure.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "If the court order refers to surrender to another EU country, check the " },
+          { text: "European Arrest Warrant procedure", to: "/en/services/european-arrest-warrant" },
+          { text: " before relying on the deadlines for detention in a Romanian criminal case." },
+        ],
+      ],
       callout:
         "The Criminal Procedure Code allows revocation when the grounds that determined the measure have ceased or new circumstances have appeared, and also regulates replacement with a lighter measure when the legal conditions are met.",
       cta: "The measure was ordered - Check your options",
@@ -699,6 +713,13 @@ export const judicialControlEn: SubServicePageData = {
         "other obligations permitted by law.",
       ],
       callout: "The exact obligations must be checked in the document by which the measure was ordered.",
+      paragraphsAfterBullets: [
+        [
+          { text: "If you live abroad and need to return home, I can review your travel restrictions and explain the " },
+          { text: "assistance available to foreign nationals in Romania", to: "/en/services/criminal-defense-foreigners" },
+          { text: "." },
+        ],
+      ],
     },
     {
       h2: "What I analyse in a judicial control case",
