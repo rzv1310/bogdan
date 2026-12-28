@@ -115,7 +115,7 @@ export default function Header() {
           <DrawerTrigger asChild>
             <button
               className="md:hidden p-2 rounded-sm text-foreground absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
-              aria-label="Meniu"
+              aria-label={t.nav.menu}
               type="button"
             >
               <Menu size={22} strokeWidth={2} />
