@@ -146,6 +146,9 @@ export default function ReprezentareaVictimelor() {
               <strong>De la cine?</strong> făptuitor, asigurătorul RCA (dacă e accident rutier), angajator (accidente de muncă), alți responsabili civilmente. (<a href="https://legislatie.just.ro/Public/DetaliiDocumentAfis/190029" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-2">Portal Legislativ</a>)
             </li>
           </ul>
+          <p>
+            Dacă instanța ți-a respins cererea de despăgubiri sau ți-a acordat doar o parte din suma cerută, verific ce putem contesta prin <Link to="/servicii/apel-penal" className="text-primary underline underline-offset-2">apel penal</Link>.
+          </p>
           <p className="pt-2">
             <Link
               to="/calculator-despagubiri"

@@ -1,4 +1,5 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
+import { Link } from "react-router-dom";
 import { CTA_CLASS } from "@/lib/cta";
 import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
@@ -143,6 +144,9 @@ export default function UrmarirePenala() {
             </li>
           </ol>
           <p>Am reprezentat și societăți care au sesizat parchetul. Într-un <a href="/cazuri-reprezentative#delapidare" className="text-primary underline underline-offset-2">dosar de delapidare și înșelăciune</a>, am redactat plângerea penală și am reprezentat compania inclusiv la audierea martorilor.</p>
+          <p>
+            Dacă procurorul îți propune un <Link to="/servicii/acord-recunoastere-vinovatie" className="text-primary underline underline-offset-2">acord de recunoaștere a vinovăției</Link>, verificăm faptele și soluția propusă înainte să semnezi. Dacă ai fost deja trimis în judecată, vezi ce putem contesta în <Link to="/servicii/camera-preliminara" className="text-primary underline underline-offset-2">camera preliminară</Link>.
+          </p>
           <CallCta />
         </CardContent>
       </Card>

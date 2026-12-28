@@ -488,6 +488,46 @@ const snapshot: SitemapLink[] = [
     "name": "Arest la domiciliu"
   },
   {
+    "href": "/servicii/aparare-instanta-penala",
+    "name": "Apărare în instanță și căi de atac"
+  },
+  {
+    "href": "/servicii/camera-preliminara",
+    "name": "Camera preliminară"
+  },
+  {
+    "href": "/servicii/judecata-prima-instanta",
+    "name": "Judecata în primă instanță"
+  },
+  {
+    "href": "/servicii/apel-penal",
+    "name": "Apel penal"
+  },
+  {
+    "href": "/servicii/acord-recunoastere-vinovatie",
+    "name": "Acord de recunoaștere a vinovăției"
+  },
+  {
+    "href": "/servicii/procedura-simplificata",
+    "name": "Procedura simplificată de judecată"
+  },
+  {
+    "href": "/servicii/recurs-in-casatie",
+    "name": "Recurs în casație"
+  },
+  {
+    "href": "/servicii/contestatie-in-anulare",
+    "name": "Contestație în anulare"
+  },
+  {
+    "href": "/servicii/revizuire-penala",
+    "name": "Revizuire penală"
+  },
+  {
+    "href": "/servicii/redeschiderea-procesului-penal",
+    "name": "Redeschiderea procesului penal"
+  },
+  {
     "href": "/servicii/drept-penal-international",
     "name": "Drept penal internațional"
   },

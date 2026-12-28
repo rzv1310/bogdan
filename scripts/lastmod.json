@@ -157,5 +157,15 @@
   "/en/services/interpol-red-notice": "2026-12-28",
   "/en/services/recognition-foreign-criminal-judgments": "2026-12-28",
   "/en/services/prisoner-transfer-to-romania": "2026-12-28",
-  "/en/services/criminal-defense-foreigners": "2026-12-28"
+  "/en/services/criminal-defense-foreigners": "2026-12-28",
+  "/servicii/aparare-instanta-penala": "2026-12-28",
+  "/servicii/camera-preliminara": "2026-12-28",
+  "/servicii/judecata-prima-instanta": "2026-12-28",
+  "/servicii/apel-penal": "2026-12-28",
+  "/servicii/acord-recunoastere-vinovatie": "2026-12-28",
+  "/servicii/procedura-simplificata": "2026-12-28",
+  "/servicii/recurs-in-casatie": "2026-12-28",
+  "/servicii/contestatie-in-anulare": "2026-12-28",
+  "/servicii/revizuire-penala": "2026-12-28",
+  "/servicii/redeschiderea-procesului-penal": "2026-12-28"
 }

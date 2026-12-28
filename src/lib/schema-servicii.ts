@@ -1,3 +1,4 @@
+import aparareInstanta from "./schemas/aparare-instanta.json";
 /** JSON-LD pentru rutele românești de servicii. Funcționează și la prerandare. */
 import { schemaBusinessIdentity } from "./schemas/businessIdentity";
 import { roServiceIndexPaths } from "./serviceGroups";
@@ -1252,6 +1253,18 @@ const pages: Record<string,PageData> = {
     ]
   }
 };
+// "Apărare în instanță și căi de atac": names, titles and trails come from the approved document.
+for (const item of aparareInstanta.pages) {
+  rows.push([item.slug, item.breadcrumb]);
+  const pillar = aparareInstanta.pages[0];
+  pages[item.slug] = {
+    title: item.title,
+    description: item.description,
+    trail: item === pillar
+      ? [[pillar.breadcrumb, pillar.slug]]
+      : [[pillar.breadcrumb, pillar.slug], [item.breadcrumb, item.slug]],
+  };
+}
 const names = new Map<string,string>(rows);
 /** ItemList order = the order of the service links on /servicii (same data as the page cards). */
 const listed = roServiceIndexPaths.map((path) => path.slice("/servicii/".length));

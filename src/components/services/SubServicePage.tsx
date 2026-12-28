@@ -145,6 +145,8 @@ export interface SubServicePageData {
   contactEmailLabel?: string;
   /** Replaces the line under the hero call button. */
   heroNote?: string;
+  /** Links the lawyer's name in the profile block to this internal page. */
+  bioProfileTo?: string;
   /** When false, hides the Google reviews line in the hero. */
   heroReviews?: boolean;
 
@@ -488,7 +490,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
 
         <ServiceHeroCta lang={data.lang} ariaLabel={`${heroCallLabel} - ${data.serviceName}`} note={data.heroNote} reviews={data.heroReviews} />
 
-        <LawyerBioBlock path={data.path} lang={data.lang} />
+        <LawyerBioBlock path={data.path} lang={data.lang} profileTo={data.bioProfileTo} />
       </div>
 
 

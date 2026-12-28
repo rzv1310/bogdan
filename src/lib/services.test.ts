@@ -12,10 +12,11 @@ const DPI_SUBPATHS = [
 ];
 
 describe("main services navigation", () => {
-  it("places the international criminal law pillar immediately after preventive measures", () => {
+  it("places the international criminal law pillar after the court defence pillar and before economic crime", () => {
     expect(services[1]).toEqual({ label: "Măsuri preventive", to: "/servicii/masuri-preventive" });
-    expect(services[2]).toEqual({ label: "Drept penal internațional", to: DPI_PATH });
-    expect(services[3]).toEqual({ label: "Criminalitate economică", to: "/servicii/criminalitate-economica" });
+    expect(services[2]).toEqual({ label: "Apărare în instanță și căi de atac", to: "/servicii/aparare-instanta-penala" });
+    expect(services[3]).toEqual({ label: "Drept penal internațional", to: DPI_PATH });
+    expect(services[4]).toEqual({ label: "Criminalitate economică", to: "/servicii/criminalitate-economica" });
   });
 
   it("keeps the pillar unique in Romanian navigation and absent from English navigation", () => {

@@ -51,6 +51,16 @@ const Retinere24Ore = lazyRoute(() => import("./pages/services/retinere-24-ore")
 const ArestPreventiv = lazyRoute(() => import("./pages/services/arest-preventiv"));
 const ControlJudiciar = lazyRoute(() => import("./pages/services/control-judiciar"));
 const ArestLaDomiciliu = lazyRoute(() => import("./pages/services/arest-la-domiciliu"));
+const AparareInstantaPenala = lazyRoute(() => import("./pages/services/aparare-instanta-penala"));
+const CameraPreliminara = lazyRoute(() => import("./pages/services/camera-preliminara"));
+const JudecataPrimaInstanta = lazyRoute(() => import("./pages/services/judecata-prima-instanta"));
+const ApelPenal = lazyRoute(() => import("./pages/services/apel-penal"));
+const AcordRecunoastereVinovatie = lazyRoute(() => import("./pages/services/acord-recunoastere-vinovatie"));
+const ProceduraSimplificata = lazyRoute(() => import("./pages/services/procedura-simplificata"));
+const RecursInCasatie = lazyRoute(() => import("./pages/services/recurs-in-casatie"));
+const ContestatieInAnulare = lazyRoute(() => import("./pages/services/contestatie-in-anulare"));
+const RevizuirePenala = lazyRoute(() => import("./pages/services/revizuire-penala"));
+const RedeschidereaProcesuluiPenal = lazyRoute(() => import("./pages/services/redeschiderea-procesului-penal"));
 const DreptPenalInternational = lazyRoute(() => import("./pages/services/drept-penal-international"));
 const Extradare = lazyRoute(() => import("./pages/services/extradare"));
 const MandatEuropeanArestare = lazyRoute(() => import("./pages/services/mandat-european-arestare"));
@@ -235,6 +245,16 @@ export default function AppRoutes() {
           <Route path="/servicii/arest-preventiv" element={<ArestPreventiv />} />
           <Route path="/servicii/control-judiciar" element={<ControlJudiciar />} />
           <Route path="/servicii/arest-la-domiciliu" element={<ArestLaDomiciliu />} />
+          <Route path="/servicii/aparare-instanta-penala" element={<AparareInstantaPenala />} />
+          <Route path="/servicii/camera-preliminara" element={<CameraPreliminara />} />
+          <Route path="/servicii/judecata-prima-instanta" element={<JudecataPrimaInstanta />} />
+          <Route path="/servicii/apel-penal" element={<ApelPenal />} />
+          <Route path="/servicii/acord-recunoastere-vinovatie" element={<AcordRecunoastereVinovatie />} />
+          <Route path="/servicii/procedura-simplificata" element={<ProceduraSimplificata />} />
+          <Route path="/servicii/recurs-in-casatie" element={<RecursInCasatie />} />
+          <Route path="/servicii/contestatie-in-anulare" element={<ContestatieInAnulare />} />
+          <Route path="/servicii/revizuire-penala" element={<RevizuirePenala />} />
+          <Route path="/servicii/redeschiderea-procesului-penal" element={<RedeschidereaProcesuluiPenal />} />
           <Route path="/servicii/drept-penal-international" element={<DreptPenalInternational />} />
           <Route path="/servicii/extradare" element={<Extradare />} />
           <Route path="/servicii/mandat-european-arestare" element={<MandatEuropeanArestare />} />

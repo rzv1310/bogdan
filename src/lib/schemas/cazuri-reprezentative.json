@@ -41,7 +41,17 @@
             {
               "heading": "Stadiul dosarului",
               "text": [
-                "Dosarul a parcurs urmărirea penală, camera preliminară, judecata în primă instanță și apelul. Cauza a fost soluționată definitiv."
+                "Dosarul a parcurs urmărirea penală, ",
+                {
+                  "text": "camera preliminară",
+                  "to": "/servicii/camera-preliminara"
+                },
+                ", judecata în primă instanță și ",
+                {
+                  "text": "apelul",
+                  "to": "/servicii/apel-penal"
+                },
+                ". Cauza a fost soluționată definitiv."
               ]
             },
             {

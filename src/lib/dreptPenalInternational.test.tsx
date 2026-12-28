@@ -103,11 +103,11 @@ describe("paginile de drept penal internațional", () => {
     );
   });
 
-  it("caseta din /servicii urmează după Crypto și listează cele șase pagini în ordine", () => {
-    const cards = roServiceGroups.find((group) => group.id === "economic")!.cards;
+  it("caseta din /servicii stă în primul grup, după apărarea în instanță, și listează cele șase pagini în ordine", () => {
+    const cards = roServiceGroups.find((group) => group.id === "urgent")!.cards;
     const index = cards.findIndex((card) => card.to === dpiPillar.path);
-    expect(cards[index - 1].title).toBe("Crypto și active digitale");
-    expect(index).toBe(cards.length - 1);
+    expect(cards[index - 1].title).toBe("Apărare în instanță și căi de atac");
+    expect(roServiceGroups.flatMap((group) => group.cards).filter((card) => card.to === dpiPillar.path)).toHaveLength(1);
     expect(cards[index].subServices.map((sub) => sub.to)).toEqual(PATHS.slice(1));
     expect(cards[index].subServices.map((sub) => sub.label)).toEqual(dpiPages.slice(1).map((page) => page.breadcrumb));
   });

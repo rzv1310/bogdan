@@ -1,8 +1,11 @@
+import aparareInstanta from "./schemas/aparare-instanta.json";
 import { services, servicesEn } from "./services";
 import { roToEn } from "./routeMap";
 
 /** Related-service map (RO paths). EN equivalents are derived via routeMap. */
 export const relatedServices: Record<string, string[]> = {
+  // "Servicii conexe" of the ten court defence pages: the exact lists of the approved document.
+  ...Object.fromEntries(aparareInstanta.pages.map((page) => [page.path, page.related.map((link) => link.to)])),
   "/servicii/drept-penal-international": [
     "/servicii/masuri-preventive",
     "/servicii/urmarire-penala",
@@ -89,6 +92,7 @@ export const relatedServices: Record<string, string[]> = {
  * parent page + sibling sub-services.
  */
 export const subServiceGroups: Record<string, string[]> = {
+  [aparareInstanta.pages[0].path]: aparareInstanta.pages.slice(1).map((page) => page.path),
   "/servicii/urmarire-penala": [
     "/servicii/audiere-politie-parchet",
     "/servicii/perchezitie-domiciliara",
@@ -171,6 +175,7 @@ function subServiceTargets(roPath: string): string[] {
 
 
 const extraLabelsRo: Record<string, string> = {
+  ...Object.fromEntries(aparareInstanta.pages.map((page) => [page.path, page.breadcrumb])),
   "/servicii/audiere-politie-parchet": "Audiere Poliție și Parchet",
   "/servicii/perchezitie-domiciliara": "Percheziție domiciliară",
   "/servicii/perchezitie-informatica": "Percheziție informatică",

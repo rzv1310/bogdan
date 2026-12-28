@@ -1,3 +1,5 @@
+import aparareInstanta from "./schemas/aparare-instanta.json";
+
 export interface ServiceCard {
   title: string;
   description: string;
@@ -17,7 +19,7 @@ export interface ServiceGroup {
 export const roServiceGroups: ServiceGroup[] = [
   {
     id: "urgent",
-    title: "Ai nevoie urgentă de avocat?",
+    title: "Asistență și apărare în dosare penale",
     cards: [
       {
         title: "Audieri și urmărire penală",
@@ -43,6 +45,22 @@ export const roServiceGroups: ServiceGroup[] = [
         ],
         to: "/servicii/masuri-preventive",
         cta: "Vezi pagina privind măsurile preventive",
+      },
+      // Text and links of this card come from the approved document (content/aparare-instanta/sursa.md).
+      aparareInstanta.card,
+      {
+        title: "Drept penal internațional",
+        description: "Asistență juridică în proceduri de extrădare, mandate europene de arestare, notificări INTERPOL și alte forme de cooperare judiciară internațională în materie penală.",
+        subServices: [
+          { label: "Extrădare", to: "/servicii/extradare" },
+          { label: "Mandat european de arestare", to: "/servicii/mandat-european-arestare" },
+          { label: "Notificări roșii INTERPOL", to: "/servicii/interpol" },
+          { label: "Recunoașterea hotărârilor penale străine", to: "/servicii/recunoastere-hotarari-penale-straine" },
+          { label: "Transferul persoanelor condamnate", to: "/servicii/transfer-persoane-condamnate" },
+          { label: "Asistență penală pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
+        ],
+        to: "/servicii/drept-penal-international",
+        cta: "Vezi pagina de drept penal internațional",
       },
       {
         title: "Audiere la Poliție sau Parchet",
@@ -152,21 +170,6 @@ export const roServiceGroups: ServiceGroup[] = [
         ],
         to: "/servicii/investigatii-privind-activele-cripto",
         cta: "Vezi pagina de investigații crypto",
-      },
-      {
-        title: "Drept penal internațional",
-        description: "Asistență juridică în proceduri de extrădare, mandate europene de arestare, notificări INTERPOL și alte forme de cooperare judiciară internațională în materie penală.",
-        subServices: [
-          { label: "Extrădare", to: "/servicii/extradare" },
-          { label: "Mandat european de arestare", to: "/servicii/mandat-european-arestare" },
-          { label: "Notificări roșii INTERPOL", to: "/servicii/interpol" },
-          { label: "Recunoașterea hotărârilor penale străine", to: "/servicii/recunoastere-hotarari-penale-straine" },
-          { label: "Transferul persoanelor condamnate", to: "/servicii/transfer-persoane-condamnate" },
-          { label: "Asistență penală pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
-        ],
-        to: "/servicii/drept-penal-international",
-        cta: "Vezi pagina de drept penal internațional",
-        wideWhenAlone: true,
       },
     ],
   },
@@ -510,6 +513,7 @@ export const enServiceGroups: ServiceGroup[] = [
 const RO_INDEX_CARD_PATHS = new Set([
   "/servicii/urmarire-penala",
   "/servicii/masuri-preventive",
+  "/servicii/aparare-instanta-penala",
   "/servicii/criminalitate-economica",
   "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice",
   "/servicii/spalare-de-bani-si-ascundere-de-bunuri",

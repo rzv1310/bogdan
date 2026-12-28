@@ -199,6 +199,8 @@ Procedura de predare se desfășoară în statul în care ai fost găsit. Pot ve
 
 Dacă actele sunt incomplete, identific informațiile pe care instanța le poate solicita înainte de a decide.
 
+Dacă ai fost extrădat în România pentru executarea unei condamnări pronunțate în lipsă, păstrează dovada comunicării hotărârii după aducerea în țară. Poate fi esențială pentru [termenul de redeschidere a procesului penal](/servicii/redeschiderea-procesului-penal).
+
 ## Ce trebuie să-mi spui când mă suni
 
 Spune-mi unde te afli, cetățenia ta, statul care cere extrădarea și ora ședinței. Dacă ai fost deja judecat, precizează dacă ai participat la proces și când ai aflat de hotărâre.
@@ -290,6 +292,8 @@ Caut hotărârea definitivă, pedeapsa aplicată și restul rămas de executat. 
 Cere un avocat în statul în care ai fost reținut. În România pot identifica dosarul și hotărârea ori mandatul național care a stat la baza emiterii mandatului european. Pot transmite avocatului local documentele utile pentru termen.
 
 Dacă la controlul de frontieră ți s-a comunicat că există și o [notificare roșie INTERPOL](/servicii/interpol), verific separat ce autoritate a solicitat-o și dacă privește același dosar.
+
+Dacă România a emis mandatul pentru executarea unei condamnări pronunțate în lipsa ta, verific și condițiile în care ai putea cere [redeschiderea procesului penal în România](/servicii/redeschiderea-procesului-penal).
 
 ## Ce analizez înainte de ședința de judecată
 

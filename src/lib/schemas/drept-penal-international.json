@@ -446,6 +446,21 @@
                   "text": "Dacă actele sunt incomplete, identific informațiile pe care instanța le poate solicita înainte de a decide."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai fost extrădat în România pentru executarea unei condamnări pronunțate în lipsă, păstrează dovada comunicării hotărârii după aducerea în țară. Poate fi esențială pentru "
+                },
+                {
+                  "text": "termenul de redeschidere a procesului penal",
+                  "to": "/servicii/redeschiderea-procesului-penal"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -700,6 +715,21 @@
                     },
                     {
                       "text": ", verific separat ce autoritate a solicitat-o și dacă privește același dosar."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă România a emis mandatul pentru executarea unei condamnări pronunțate în lipsa ta, verific și condițiile în care ai putea cere "
+                    },
+                    {
+                      "text": "redeschiderea procesului penal în România",
+                      "to": "/servicii/redeschiderea-procesului-penal"
+                    },
+                    {
+                      "text": "."
                     }
                   ]
                 }

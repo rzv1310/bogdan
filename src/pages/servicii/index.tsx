@@ -77,17 +77,20 @@ export default function ServiciiPage() {
 
         {/* Service groups */}
         <div className="space-y-14 md:space-y-20">
-          {filteredGroups.map((group, groupIndex) => (
+          {filteredGroups.map((group, groupIndex) => {
+            // The first group shows its four categories two per row on desktop.
+            const twoColumns = group.id === "urgent";
+            return (
             <section key={group.id}>
               <h2 className="text-xl md:text-2xl font-semibold mb-6">
                 {group.title}
               </h2>
-              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className={`grid gap-5 sm:grid-cols-2 ${twoColumns ? "lg:grid-cols-2" : "lg:grid-cols-3"}`}>
                 {group.cards.map((card, cardIndex) => {
                   // A flagged last card that would sit alone on its row spans the row.
                   const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
                   const aloneOnTwo = isLast && group.cards.length % 2 === 1;
-                  const aloneOnThree = isLast && group.cards.length % 3 === 1;
+                  const aloneOnThree = isLast && !twoColumns && group.cards.length % 3 === 1;
                   const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : "lg:col-span-1"}`;
                   const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
                     aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo ? "lg:block lg:space-y-2.5" : ""
@@ -134,7 +137,8 @@ export default function ServiciiPage() {
                 </div>
               )}
             </section>
-          ))}
+            );
+          })}
         </div>
 
         {/* Final CTA */}

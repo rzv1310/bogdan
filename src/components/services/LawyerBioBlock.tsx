@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 /** Headshots alternate page by page. */
 const HEADSHOTS = [
   "/lovable-uploads/avocat_bogdan_lamatic_headshot.webp",
@@ -17,12 +19,15 @@ export default function LawyerBioBlock({
   className = "mt-6",
   externalRel = "noopener",
   headingTag = "h2",
+  profileTo,
 }: {
   path: string;
   lang: "ro" | "en";
   className?: string;
   externalRel?: string;
   headingTag?: "h2" | "h3" | "h4";
+  /** When set, the lawyer's name links to this internal profile page instead of the map. */
+  profileTo?: string;
 }) {
   const isEn = lang === "en";
   const Heading = headingTag;
@@ -41,9 +46,18 @@ export default function LawyerBioBlock({
       />
       <div className="text-sm leading-relaxed">
         <Heading className="block text-base font-semibold text-foreground m-0">
-          <a href="https://maps.app.goo.gl/AgVtSv4ev4ms3zvs5" target="_blank" rel={externalRel} className="hover:underline">
-            {isEn ? "Lawyer Bogdan Lamatic" : "Avocat Bogdan Lamatic - Drept Penal Bucuresti"}
-          </a>
+          {profileTo ? (
+            <>
+              <Link to={profileTo} className="hover:underline">
+                {isEn ? "Lawyer Bogdan Lamatic" : "Avocat Bogdan Lamatic"}
+              </Link>
+              {!isEn && " - Drept Penal Bucuresti"}
+            </>
+          ) : (
+            <a href="https://maps.app.goo.gl/AgVtSv4ev4ms3zvs5" target="_blank" rel={externalRel} className="hover:underline">
+              {isEn ? "Lawyer Bogdan Lamatic" : "Avocat Bogdan Lamatic - Drept Penal Bucuresti"}
+            </a>
+          )}
         </Heading>
         <span className="block text-foreground">
           {isEn ? "Bucharest Bar · 19+ years of experience" : "Baroul București · 19+ ani experiență"}

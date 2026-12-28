@@ -96,6 +96,11 @@ export const audierePolitieParchetRo: SubServicePageData = {
           { text: " și dreptul de a se consulta cu avocatul înainte și în cursul audierii. Declarația este consemnată în scris, iar completările sau rectificările pot fi menționate înainte de semnare." },
         ],
         "Situația este diferită atunci când o persoană este audiată ca martor. Tocmai de aceea, nu tratez toate audierile după același șablon: mai întâi stabilim calitatea procesuală și abia apoi discutăm strategia potrivită situației concrete.",
+        [
+          { text: "Dacă ești chemat ulterior în fața judecătorului, comparăm declarația dată la urmărirea penală cu celelalte probe înainte de " },
+          { text: "judecata în primă instanță", to: "/servicii/judecata-prima-instanta" },
+          { text: "." },
+        ],
       ],
     },
   ],
@@ -216,6 +221,13 @@ export const perchezitieDomiciliaraRo: SubServicePageData = {
         "Există reguli privind ora începerii. În principiu, percheziția domiciliară nu poate fi începută înainte de 06:00 sau după 20:00. Codul prevede excepții pentru infracțiunea flagrantă și pentru localurile deschise publicului la acea oră.",
         "Verifică atent procesul-verbal. Este documentul prin care sunt consemnate operațiunile efectuate și bunurile sau înscrisurile ridicate. Orice diferență relevantă trebuie identificată înainte ca procedura să fie considerată încheiată.",
         "Ridicarea telefonului și percheziția telefonului nu sunt același lucru. Un telefon sau laptop poate fi ridicat în cadrul unei proceduri, dar percheziția informatică a datelor este reglementată distinct de art. 168 CPP și are propriile condiții de autorizare și efectuare.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Păstrează copia procesului-verbal și a inventarului. Dacă dosarul ajunge în instanță, aceste acte pot fi importante pentru " },
+          { text: "verificarea legalității probelor în camera preliminară", to: "/servicii/camera-preliminara" },
+          { text: "." },
+        ],
       ],
     },
   ],
@@ -1097,6 +1109,13 @@ export const arestPreventivRo: SubServicePageData = {
       calloutAfterBullets:
         "Dacă ai primit deja încheierea, spune-mi cât mai exact data și ora pronunțării sau comunicării. Niciun rezultat nu poate fi garantat, dar termenul trebuie respectat.",
       calloutAfterBulletsCta: "Verifică termenul de 48 de ore",
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă ai primit și o sentință în dosarul principal, verificăm separat termenul pentru măsura preventivă și opțiunile de " },
+          { text: "apărare în instanță și exercitare a căilor de atac", to: "/servicii/aparare-instanta-penala" },
+          { text: "." },
+        ],
+      ],
     },
     {
       h2: "Cât poate dura arestarea preventivă și prelungirea",
@@ -6998,6 +7017,13 @@ export const alcoolLaVolanRo: SubServicePageData = {
       ],
       cta: "☎ Sună-mă acum - +40 745 506 443",
       ctaIcon: false,
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă ai primit rechizitoriul, discutăm ce rezultă din probe despre momentul conducerii înainte să decizi dacă soliciți " },
+          { text: "procedura simplificată de judecată", to: "/servicii/procedura-simplificata" },
+          { text: "." },
+        ],
+      ],
     },
     {
       h2: "Ce trebuie să-mi trimiți",

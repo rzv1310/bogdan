@@ -30,6 +30,16 @@ const RO_ONLY = new Set([
   "/servicii/urmarire-penala",
   "/servicii/masuri-preventive",
   "/servicii/infractiuni-contra-persoanei",
+  "/servicii/aparare-instanta-penala",
+  "/servicii/camera-preliminara",
+  "/servicii/judecata-prima-instanta",
+  "/servicii/apel-penal",
+  "/servicii/acord-recunoastere-vinovatie",
+  "/servicii/procedura-simplificata",
+  "/servicii/recurs-in-casatie",
+  "/servicii/contestatie-in-anulare",
+  "/servicii/revizuire-penala",
+  "/servicii/redeschiderea-procesului-penal",
 ]);
 
 const errors = [];
