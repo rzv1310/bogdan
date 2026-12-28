@@ -115,13 +115,15 @@ export interface SubServicePageData {
   breadcrumbLabel: string;
   serviceName: string;
   /** Bold-first urgency lines, one sentence per line */
-  urgency: string[];
+  urgency: (string | InlineSegment[])[];
   /** Intro/bio paragraphs, plain text with optional {parentLink} placeholder */
   bio: string[];
   sections: SubServiceSection[];
   faq: SubServiceFaqItem[];
   /** Optional custom FAQ card title. Defaults to "Întrebări frecvente" / "Frequently asked questions". */
   faqTitle?: string;
+  /** Shows the questions as an accordion (answers stay in the markup while closed). */
+  faqAccordion?: boolean;
   /** Optional title of the resources card. */
   resourcesTitle?: string;
   /** A resource with an empty `text` renders as a plain link. */
@@ -225,6 +227,8 @@ function collectContextualPaths(data: SubServicePageData): string[] {
 
 
 
+
+const introLine = (line: string | InlineSegment[]) => (typeof line === "string" ? line : <Inline segments={line} />);
 
 export default function SubServicePage({ data }: { data: SubServicePageData }) {
   const isEn = data.lang === "en";
@@ -481,8 +485,8 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         <div className="space-y-3 text-base leading-relaxed text-muted-foreground">
           <p className="text-foreground">
             {data.urgency.map((line, index) => (
-              <span className="block" key={line}>
-                {index === 0 ? <strong>{line}</strong> : line}
+              <span className="block" key={index}>
+                {index === 0 ? <strong>{introLine(line)}</strong> : introLine(line)}
               </span>
             ))}
           </p>
@@ -574,6 +578,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           a: typeof item.a === "string" ? item.a : <p><Inline segments={item.a} /></p>,
         }))}
         ordered
+        accordion={data.faqAccordion}
       />
 
 

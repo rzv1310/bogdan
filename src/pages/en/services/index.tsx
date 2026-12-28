@@ -16,6 +16,7 @@ const DESCRIPTION =
 const MAIN_SERVICE_PATHS = new Set([
   "/en/services/criminal-investigation",
   "/en/services/preventive-measures",
+  "/en/services/criminal-court-defense",
   "/en/services/international-criminal-law",
   "/en/services/financial-crime",
   "/en/services/corruption-and-public-office-offenses",
@@ -103,12 +104,12 @@ export default function EnServicesPage() {
               <h2 className="text-xl md:text-2xl font-semibold mb-6">
                 {group.title}
               </h2>
-              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className={`grid gap-5 sm:grid-cols-2 ${group.id === "urgent" ? "" : "lg:grid-cols-3"}`}>
                 {group.cards.map((card, cardIndex) => {
                   // A flagged last card that would sit alone on its row spans the row.
                   const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
                   const aloneOnTwo = isLast && group.cards.length % 2 === 1;
-                  const aloneOnThree = isLast && group.cards.length % 3 === 1;
+                  const aloneOnThree = isLast && group.id !== "urgent" && group.cards.length % 3 === 1;
                   const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : "lg:col-span-1"}`;
                   const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
                     aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo ? "lg:block lg:space-y-2.5" : ""

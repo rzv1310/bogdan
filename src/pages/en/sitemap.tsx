@@ -79,6 +79,16 @@ const services = [
   { url: "/en/services/recognition-foreign-criminal-judgments", title: "Recognition of foreign criminal judgments" },
   { url: "/en/services/prisoner-transfer-to-romania", title: "Prisoner transfer to Romania" },
   { url: "/en/services/criminal-defense-foreigners", title: "Criminal defense for foreign nationals" },
+  { url: "/en/services/criminal-court-defense", title: "Criminal trials and appeals" },
+  { url: "/en/services/preliminary-chamber", title: "Preliminary chamber" },
+  { url: "/en/services/criminal-trial", title: "Trial at first instance" },
+  { url: "/en/services/criminal-appeal", title: "Criminal appeal" },
+  { url: "/en/services/plea-agreement", title: "Plea agreement" },
+  { url: "/en/services/simplified-criminal-procedure", title: "Simplified trial procedure" },
+  { url: "/en/services/appeal-in-cassation", title: "Appeal in cassation" },
+  { url: "/en/services/challenge-for-annulment", title: "Challenge for annulment" },
+  { url: "/en/services/revision-criminal-judgment", title: "Revision of a criminal judgment" },
+  { url: "/en/services/trial-in-absentia", title: "Reopening a trial in absentia" },
 ];
 
 const romanianPages = [

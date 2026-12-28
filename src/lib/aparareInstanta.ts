@@ -1,9 +1,10 @@
 import data from "./schemas/aparare-instanta.json";
 import type { ContentBlock, InlineSegment } from "@/components/services/ContentBlocks";
 import type { SubServicePageData } from "@/components/services/SubServicePage";
+import { roToEn } from "./routeMap";
 
 /**
- * The ten Romanian "Apărare în instanță și căi de atac" pages (Romanian only, no English pairs).
+ * The ten Romanian "Apărare în instanță și căi de atac" pages (English pairs: criminalTrialsAppeals.ts).
  * Their text comes only from content/aparare-instanta/sursa.md through
  * scripts/build-aparare-instanta.mjs.
  */
@@ -46,6 +47,7 @@ export function aiSubService(path: string): SubServicePageData {
   return {
     lang: "ro",
     path: page.path,
+    altPath: roToEn[page.path],
     roPath: page.path,
     title: page.title,
     h1: page.h1,

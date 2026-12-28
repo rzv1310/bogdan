@@ -167,5 +167,15 @@
   "/servicii/recurs-in-casatie": "2026-12-28",
   "/servicii/contestatie-in-anulare": "2026-12-28",
   "/servicii/revizuire-penala": "2026-12-28",
-  "/servicii/redeschiderea-procesului-penal": "2026-12-28"
+  "/servicii/redeschiderea-procesului-penal": "2026-12-28",
+  "/en/services/criminal-court-defense": "2026-12-28",
+  "/en/services/preliminary-chamber": "2026-12-28",
+  "/en/services/criminal-trial": "2026-12-28",
+  "/en/services/criminal-appeal": "2026-12-28",
+  "/en/services/plea-agreement": "2026-12-28",
+  "/en/services/simplified-criminal-procedure": "2026-12-28",
+  "/en/services/appeal-in-cassation": "2026-12-28",
+  "/en/services/challenge-for-annulment": "2026-12-28",
+  "/en/services/revision-criminal-judgment": "2026-12-28",
+  "/en/services/trial-in-absentia": "2026-12-28"
 }

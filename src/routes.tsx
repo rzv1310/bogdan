@@ -166,6 +166,16 @@ const InterpolRedNoticeEn = lazyRoute(() => import("./pages/en/services/interpol
 const RecognitionForeignCriminalJudgmentsEn = lazyRoute(() => import("./pages/en/services/recognition-foreign-criminal-judgments"));
 const PrisonerTransferToRomaniaEn = lazyRoute(() => import("./pages/en/services/prisoner-transfer-to-romania"));
 const CriminalDefenseForeignersEn = lazyRoute(() => import("./pages/en/services/criminal-defense-foreigners"));
+const CriminalCourtDefenseEn = lazyRoute(() => import("./pages/en/services/criminal-court-defense"));
+const PreliminaryChamberEn = lazyRoute(() => import("./pages/en/services/preliminary-chamber"));
+const CriminalTrialEn = lazyRoute(() => import("./pages/en/services/criminal-trial"));
+const CriminalAppealEn = lazyRoute(() => import("./pages/en/services/criminal-appeal"));
+const PleaAgreementEn = lazyRoute(() => import("./pages/en/services/plea-agreement"));
+const SimplifiedCriminalProcedureEn = lazyRoute(() => import("./pages/en/services/simplified-criminal-procedure"));
+const AppealInCassationEn = lazyRoute(() => import("./pages/en/services/appeal-in-cassation"));
+const ChallengeForAnnulmentEn = lazyRoute(() => import("./pages/en/services/challenge-for-annulment"));
+const RevisionCriminalJudgmentEn = lazyRoute(() => import("./pages/en/services/revision-criminal-judgment"));
+const TrialInAbsentiaEn = lazyRoute(() => import("./pages/en/services/trial-in-absentia"));
 const CompensationCalculatorEn = lazyRoute(() => import("./pages/en/compensation-calculator"));
 const AlcoolLaVolan = lazyRoute(() => import("./pages/services/alcool-la-volan"));
 const DrunkDrivingEn = lazyRoute(() => import("./pages/en/services/drunk-driving"));
@@ -352,6 +362,16 @@ export default function AppRoutes() {
           <Route path="/en/services/recognition-foreign-criminal-judgments" element={<RecognitionForeignCriminalJudgmentsEn />} />
           <Route path="/en/services/prisoner-transfer-to-romania" element={<PrisonerTransferToRomaniaEn />} />
           <Route path="/en/services/criminal-defense-foreigners" element={<CriminalDefenseForeignersEn />} />
+          <Route path="/en/services/criminal-court-defense" element={<CriminalCourtDefenseEn />} />
+          <Route path="/en/services/preliminary-chamber" element={<PreliminaryChamberEn />} />
+          <Route path="/en/services/criminal-trial" element={<CriminalTrialEn />} />
+          <Route path="/en/services/criminal-appeal" element={<CriminalAppealEn />} />
+          <Route path="/en/services/plea-agreement" element={<PleaAgreementEn />} />
+          <Route path="/en/services/simplified-criminal-procedure" element={<SimplifiedCriminalProcedureEn />} />
+          <Route path="/en/services/appeal-in-cassation" element={<AppealInCassationEn />} />
+          <Route path="/en/services/challenge-for-annulment" element={<ChallengeForAnnulmentEn />} />
+          <Route path="/en/services/revision-criminal-judgment" element={<RevisionCriminalJudgmentEn />} />
+          <Route path="/en/services/trial-in-absentia" element={<TrialInAbsentiaEn />} />
           <Route path="/en/services/financial-crime" element={<FinancialCrimeEn />} />
           <Route path="/en/services/tax-evasion" element={<TaxEvasionEn />} />
           <Route path="/en/services/fraud-and-deception" element={<FraudAndDeceptionEn />} />

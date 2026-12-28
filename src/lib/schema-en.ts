@@ -1,6 +1,7 @@
 // EN pages only. Keep the same firm, lawyer and website IDs as on the Romanian pages.
 // Supplied module; the firm and website names come from the shared identity constant.
 import { schemaBusinessIdentity } from "@/lib/schemas/businessIdentity";
+import criminalTrialsAppeals from "@/lib/schemas/criminal-trials-appeals.json";
 
 export type EnglishLink = readonly [path: string, label: string];
 /** Page-owned lists, in visible order; the module's own lists are the fallback. */
@@ -109,7 +110,25 @@ const lawyer = {
     "White-collar crime"
   ]
 };
+/** The ten "Criminal trials and appeals" pages: title, description and trail from the approved document. */
+const trialRoutes: Record<string, Route> = Object.fromEntries(
+  criminalTrialsAppeals.pages.map((page, index, pages) => [
+    page.path,
+    {
+      title: page.title,
+      description: page.description,
+      trail: [
+        ["Home", "/en"],
+        ["Services", "/en/services"],
+        [pages[0].label, pages[0].path],
+        ...(index > 0 ? [[page.label, page.path]] : []),
+      ] as [string, string][],
+      service: page.label,
+    },
+  ]),
+);
 const routes: Record<string, Route> = {
+  ...trialRoutes,
   "/en/services/international-criminal-law": {
     "title": "International Criminal Lawyer in Romania | Bogdan Lamatic",
     "description": "Facing a cross-border criminal case involving Romania? Get help with extradition, European Arrest Warrants, INTERPOL alerts and foreign sentences.",
@@ -2001,6 +2020,7 @@ const mapLinks: Link[] = [
     "/en/services/criminal-defense-foreigners",
     "Criminal defense for foreign nationals"
   ],
+  ...criminalTrialsAppeals.pages.map((page): Link => [page.path, page.label]),
   [
     "/",
     "Pagina Principală - Avocat Penal București"
@@ -2066,6 +2086,8 @@ const servicePaths = [
   "/en/services/judicial-control",
   "/en/services/house-arrest",
   "/en/services/preventive-measures",
+  ...criminalTrialsAppeals.pages.slice(1).map((page) => page.path),
+  criminalTrialsAppeals.pages[0].path,
   "/en/services/extradition",
   "/en/services/european-arrest-warrant",
   "/en/services/interpol-red-notice",

@@ -4,6 +4,7 @@ import { useEnglishSEO } from "@/hooks/useEnglishSEO";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
+import { Link } from "react-router-dom";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
 
 import RelatedServices from "@/components/RelatedServices";
@@ -184,6 +185,9 @@ export default function CriminalInvestigation() {
           </p>
           <p>
             <strong>D) Full representation until the prosecutor's decision.</strong> I represent you personally throughout the criminal investigation, whether it ends with the closing of the case, a waiver of prosecution or referral to trial - and I continue the defense without interruption if the case reaches court.
+          </p>
+          <p>
+            If the prosecutor proposes a <Link to="/en/services/plea-agreement" className="text-primary underline hover:text-primary/80">plea agreement</Link>, I review the exact facts and sentence before you sign. If you receive an indictment instead, keep the notice setting your <Link to="/en/services/preliminary-chamber" className="text-primary underline hover:text-primary/80">preliminary chamber deadline</Link>.
           </p>
           <CallCta label="I need a lawyer!" />
         </CardContent>

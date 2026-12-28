@@ -1,0 +1,2293 @@
+{
+  "card": {
+    "title": "Criminal trials and appeals",
+    "description": "Have you received an indictment or a court decision in Romania? Find out what you can challenge, which documents to keep and when you need to act.",
+    "subServices": [
+      {
+        "label": "Preliminary chamber",
+        "to": "/en/services/preliminary-chamber"
+      },
+      {
+        "label": "Trial at first instance",
+        "to": "/en/services/criminal-trial"
+      },
+      {
+        "label": "Criminal appeal",
+        "to": "/en/services/criminal-appeal"
+      },
+      {
+        "label": "Plea agreement",
+        "to": "/en/services/plea-agreement"
+      },
+      {
+        "label": "Simplified trial procedure",
+        "to": "/en/services/simplified-criminal-procedure"
+      },
+      {
+        "label": "Appeal in cassation",
+        "to": "/en/services/appeal-in-cassation"
+      },
+      {
+        "label": "Challenge for annulment",
+        "to": "/en/services/challenge-for-annulment"
+      },
+      {
+        "label": "Revision of a criminal judgment",
+        "to": "/en/services/revision-criminal-judgment"
+      },
+      {
+        "label": "Reopening a trial in absentia",
+        "to": "/en/services/trial-in-absentia"
+      }
+    ],
+    "to": "/en/services/criminal-court-defense",
+    "cta": "Explore criminal trials and appeals"
+  },
+  "pages": [
+    {
+      "path": "/en/services/criminal-court-defense",
+      "roPath": "/servicii/aparare-instanta-penala",
+      "label": "Criminal trials and appeals",
+      "title": "Criminal Trials and Appeals in Romania | Bogdan Lamatic",
+      "description": "Received a Romanian indictment or judgment? Identify the next hearing, the deadline and the documents a criminal lawyer in Bucharest will need.",
+      "h1": "Criminal trials and appeals in Romania",
+      "intro": [
+        [
+          {
+            "text": "Have you received a Romanian court document while living abroad? Look for the court name, the case number and the date you received it. Keep the envelope or the original email, even if you are still waiting for a translation."
+          }
+        ],
+        [
+          {
+            "text": "I am "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can review the document with you in English, identify what the court expects and prepare your defense in Romania."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which document have you received?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "An indictment or a summons",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "A "
+                    },
+                    {
+                      "text": "rechizitoriu",
+                      "lang": "ro"
+                    },
+                    {
+                      "text": " sets out the prosecutor’s charges. If it comes with a notice mentioning "
+                    },
+                    {
+                      "text": "camera preliminară",
+                      "lang": "ro"
+                    },
+                    {
+                      "text": ", the judge has set a period for "
+                    },
+                    {
+                      "text": "preliminary chamber objections",
+                      "to": "/en/services/preliminary-chamber"
+                    },
+                    {
+                      "text": ". A hearing date printed elsewhere in the papers may be later than that deadline."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the case has reached "
+                    },
+                    {
+                      "text": "trial at first instance",
+                      "to": "/en/services/criminal-trial"
+                    },
+                    {
+                      "text": ", I check which witnesses the court plans to hear, what evidence we should request and whether you need to attend in person."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A proposal to admit the facts",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "During the investigation, you may be offered a "
+                    },
+                    {
+                      "text": "plea agreement",
+                      "to": "/en/services/plea-agreement"
+                    },
+                    {
+                      "text": " that specifies a proposed outcome. Once an indictment reaches court, a "
+                    },
+                    {
+                      "text": "simplified trial",
+                      "to": "/en/services/simplified-criminal-procedure"
+                    },
+                    {
+                      "text": " involves a different decision. You admit the facts set out in the indictment and the judge decides the sentence if you are convicted."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A first judgment",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Look at the last paragraph for the words "
+                    },
+                    {
+                      "text": "cu drept de apel",
+                      "lang": "ro"
+                    },
+                    {
+                      "text": ". If the judgment allows a "
+                    },
+                    {
+                      "text": "criminal appeal",
+                      "to": "/en/services/criminal-appeal"
+                    },
+                    {
+                      "text": ", the usual time limit for the parties is 10 days from the relevant service date. Tell me immediately if you received only a short record of the decision."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What if the decision says “definitivă”?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A final decision sharply limits the issues a court can examine. The reason you want to challenge it determines which documents I need."
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "If the court applied a penalty outside the legal limits, I check whether an "
+                  },
+                  {
+                    "text": "appeal in cassation",
+                    "to": "/en/services/appeal-in-cassation"
+                  },
+                  {
+                    "text": " is available."
+                  }
+                ],
+                [
+                  {
+                    "text": "If the appeal went ahead without lawful summons, I examine the grounds for a "
+                  },
+                  {
+                    "text": "challenge for annulment",
+                    "to": "/en/services/challenge-for-annulment"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "If you discovered a fact the court did not know, I assess whether it supports "
+                  },
+                  {
+                    "text": "revision of the judgment",
+                    "to": "/en/services/revision-criminal-judgment"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "If you learned about the conviction through an arrest abroad, I check the conditions for "
+                  },
+                  {
+                    "text": "reopening a trial held in your absence",
+                    "to": "/en/services/trial-in-absentia"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can my family contact you from abroad?",
+          "a": [
+            {
+              "text": "Yes. A relative can tell me where you are held and which authority contacted them. Before discussing the case file, I establish whom I represent and what I may disclose."
+            }
+          ]
+        },
+        {
+          "q": "What if I cannot read the summons?",
+          "a": [
+            {
+              "text": "Tell me which language you understand. I can explain the document in English and help you request an interpreter. See also "
+            },
+            {
+              "text": "criminal defense for foreign nationals",
+              "to": "/en/services/criminal-defense-foreigners"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Can you take over after another lawyer handled the investigation?",
+          "a": [
+            {
+              "text": "Yes, subject to availability and a conflict check. I first review pending deadlines and the requests already filed so we can identify what remains open."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me the heading on the first page, the date you received it and the next hearing date, if listed."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 342 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-342"
+        },
+        {
+          "label": "Article 374 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-374"
+        },
+        {
+          "label": "Article 410 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-410"
+        },
+        {
+          "label": "Article 478 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-478"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/en/services/preliminary-chamber",
+      "roPath": "/servicii/camera-preliminara",
+      "label": "Preliminary chamber",
+      "title": "Preliminary Chamber in Romania | Criminal Defense Lawyer",
+      "description": "Received a rechizitoriu? See how to challenge unlawful evidence, check the deadline for written objections and prepare for the preliminary chamber.",
+      "h1": "Preliminary chamber proceedings in Romania",
+      "intro": [
+        [
+          {
+            "text": "The letter accompanying your indictment may ask for "
+          },
+          {
+            "text": "cereri și excepții",
+            "lang": "ro"
+          },
+          {
+            "text": ". This is your opportunity to raise specific legal objections before the trial. Keep the letter together with the indictment."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I review the prosecution file, identify the act you can challenge and explain what a successful objection could change."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What does the preliminary chamber judge check?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "The charge described in the indictment",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "I compare the facts attributed to you with the prosecutor’s decision to send you to trial. If several people are accused of the same transaction, I check whether the indictment identifies your alleged role clearly enough for the court to determine what it must try."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "How the authorities obtained evidence",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For a "
+                    },
+                    {
+                      "text": "home search",
+                      "to": "/en/services/home-search"
+                    },
+                    {
+                      "text": ", I compare the address, scope and timing in the warrant with the search record. For data copied from a device, I check the authority for the examination and how the material entered the file."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "A witness who gave two different accounts raises a separate question. The reliability of the accounts will usually be examined at the "
+                    },
+                    {
+                      "text": "trial on the merits",
+                      "to": "/en/services/criminal-trial"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "How long do you have to object?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Under Article 344, the judge sets a period of at least 20 days from service for written requests and objections. Check the actual period in your notice. If you have only a translation or an incomplete copy, tell me when each document arrived."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I identify the rule breached, the record that proves it and the remedy we can request. Where the law requires proof of prejudice, I explain how the irregularity affected your defense."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What can happen next?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The judge may order the trial to begin or, in specific circumstances, return the case to the prosecutor. Excluding one item of evidence does not automatically end the case."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For orders covered by Article 347, the time limit for a challenge is three days from communication. This is separate from the "
+                },
+                {
+                  "text": "appeal against a trial judgment",
+                  "to": "/en/services/criminal-appeal"
+                },
+                {
+                  "text": ". Keep the order and the proof of service together."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Will the judge decide whether I committed the offense?",
+          "a": [
+            {
+              "text": "No. This stage concerns jurisdiction, the legality of the referral and how the investigation and evidence were handled."
+            }
+          ]
+        },
+        {
+          "q": "Can I wait until the first trial hearing?",
+          "a": [
+            {
+              "text": "You risk losing the opportunity to raise certain objections. I check the notice as soon as you receive it and explain the remaining "
+            },
+            {
+              "text": "steps in the criminal proceedings",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "What if I am considering admitting the facts?",
+          "a": [
+            {
+              "text": "We can review the legality of the evidence before discussing a "
+            },
+            {
+              "text": "simplified trial",
+              "to": "/en/services/simplified-criminal-procedure"
+            },
+            {
+              "text": ". These decisions arise at different stages."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me when the indictment arrived, how many days the notice gives you and whether you have access to the prosecution file."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 342 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-342"
+        },
+        {
+          "label": "Article 344 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-344"
+        },
+        {
+          "label": "Article 346 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-346"
+        },
+        {
+          "label": "Article 347 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-347"
+        }
+      ],
+      "related": [
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Appeal in cassation",
+          "to": "/en/services/appeal-in-cassation"
+        },
+        {
+          "label": "Challenge for annulment",
+          "to": "/en/services/challenge-for-annulment"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-trial",
+      "roPath": "/servicii/judecata-prima-instanta",
+      "label": "Trial at first instance",
+      "title": "Criminal Trial Lawyer in Bucharest | Bogdan Lamatic",
+      "description": "Preparing for a criminal trial in Romania? Find out what happens at the first hearing, how to request evidence and when to ask for an interpreter.",
+      "h1": "Criminal trial lawyer in Bucharest",
+      "intro": [
+        [
+          {
+            "text": "Your summons may list several defendants, witnesses and a claim for damages. The entry beside your name tells us whether the court expects you to answer a charge, give evidence or pursue a claim."
+          }
+        ],
+        [
+          {
+            "text": "I am "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ". I prepare you for the first hearing, request evidence and represent you throughout the trial."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "How do we prepare for the first hearing?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Identify the facts you dispute",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "We read the indictment alongside your statements. Suppose you accept that money reached an account in your name but dispute that you controlled it. I would check who had access, when the transfers were authorized and which bank records might establish that."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the papers still refer to the "
+                    },
+                    {
+                      "text": "preliminary chamber",
+                      "to": "/en/services/preliminary-chamber"
+                    },
+                    {
+                      "text": ", I first check whether the judge has decided the objections about the investigation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Decide which evidence to request",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For each witness, I identify what they saw or heard personally. For technical evidence, I review the expert’s instructions, the data used and any gaps that call for clarification. We discuss whether you wish to give a statement and how to exercise your right to remain silent."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What happens when the court reads the charge?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The judge explains the accusation and your rights. Before the court starts examining evidence, you may have to decide whether to request a "
+                },
+                {
+                  "text": "simplified procedure based on admitting the facts",
+                  "to": "/en/services/simplified-criminal-procedure"
+                },
+                {
+                  "text": ". A disagreement about your role can be crucial even if you accept several parts of the account."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "During an ordinary trial, I question witnesses, address new evidence and respond if the court considers a different legal classification. In closing submissions I deal separately with guilt, any sentence and the civil claim."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What if you are claiming damages?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you suffered a loss, tell me whether you have already made a civil claim. The ordinary deadline for joining as a civil party is before the judicial examination of evidence begins. I can review "
+                },
+                {
+                  "text": "your claim as an injured party",
+                  "to": "/en/services/victim-representation-in-criminal-cases"
+                },
+                {
+                  "text": " and the supporting records."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I attend from another country?",
+          "a": [
+            {
+              "text": "I check the summons and whether the court requires your presence. Do not book travel on the assumption that a video link or attendance by counsel alone has been approved."
+            }
+          ]
+        },
+        {
+          "q": "Can I correct a translation during the hearing?",
+          "a": [
+            {
+              "text": "Raise the problem immediately. I can ask for clarification and for your objection to be recorded."
+            }
+          ]
+        },
+        {
+          "q": "What should I keep after judgment?",
+          "a": [
+            {
+              "text": "Keep the decision and proof of delivery. They help me assess a "
+            },
+            {
+              "text": "criminal appeal",
+              "to": "/en/services/criminal-appeal"
+            },
+            {
+              "text": " and explain the remaining "
+            },
+            {
+              "text": "options after trial",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me the court, your role in the case and the date of the first hearing. Mention any travel or language difficulty now."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 12 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-12"
+        },
+        {
+          "label": "Article 20 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-20"
+        },
+        {
+          "label": "Article 374 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-374"
+        },
+        {
+          "label": "Article 375 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-375"
+        },
+        {
+          "label": "Article 386 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-386"
+        }
+      ],
+      "related": [
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Appeal in cassation",
+          "to": "/en/services/appeal-in-cassation"
+        },
+        {
+          "label": "Challenge for annulment",
+          "to": "/en/services/challenge-for-annulment"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-appeal",
+      "roPath": "/servicii/apel-penal",
+      "label": "Criminal appeal",
+      "title": "Criminal Appeal Lawyer in Romania | Bogdan Lamatic",
+      "description": "Appealing a Romanian criminal judgment? Check the usual 10-day time limit, where to file and how to challenge findings, sentence or damages.",
+      "h1": "Criminal appeal lawyer in Romania",
+      "intro": [
+        [
+          {
+            "text": "Have you received a Romanian judgment and want to challenge the conviction, sentence or damages? Keep the original message or envelope. The date on the judgment and the date it was served may differ."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I check the filing deadline first. I then compare the court’s reasons with the evidence and explain what I would ask the appeal court to change."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When does the 10-day appeal period start?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For the prosecutor, injured person and parties, Article 410 generally allows 10 days unless a special rule applies. The starting event depends on what the court must communicate."
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "In cases covered by Article 406(1), the period runs from service of the judgment."
+                  }
+                ],
+                [
+                  {
+                    "text": "In the other cases, it runs from service of a copy of the "
+                  },
+                  {
+                    "text": "minută",
+                    "lang": "ro"
+                  },
+                  {
+                    "text": ", the formal record of the outcome."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A short document can therefore matter before you receive detailed reasons. If you found the case on the court portal, I check the official service record. If the time appears to have expired, I examine whether a justified impediment could support reinstatement under Article 411. This requires the appeal to be filed within 10 days after the impediment ends, and the appeal court must accept the reason for the delay."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Where do you file an appeal?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The notice goes to the court that delivered the judgment under challenge. I confirm filing and keep proof. We then develop the grounds using the material from the "
+                },
+                {
+                  "text": "first-instance trial",
+                  "to": "/en/services/criminal-trial"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For example, if the judgment relies on one witness placing you at a meeting, I compare the exact testimony with travel records and explain why a new hearing or additional evidence could change the finding."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Can the appeal court increase the sentence?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court cannot make your position worse on your own appeal alone. A prosecution appeal against you can change that assessment. I check who appealed and what each appeal concerns before advising you."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I appeal only the damages?",
+          "a": [
+            {
+              "text": "Depending on your procedural role, you can challenge the civil part. I check the disputed amount, the evidence of loss and the relief requested."
+            }
+          ]
+        },
+        {
+          "q": "Can I appeal after a simplified trial?",
+          "a": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "simplified trial",
+              "to": "/en/services/simplified-criminal-procedure"
+            },
+            {
+              "text": " can still lead to an appeal. What you admitted and what the judge decided will shape the arguments."
+            }
+          ]
+        },
+        {
+          "q": "What if the decision already came from the appeal court?",
+          "a": [
+            {
+              "text": "I check whether a specific legal error permits "
+            },
+            {
+              "text": "cassation",
+              "to": "/en/services/appeal-in-cassation"
+            },
+            {
+              "text": " or a procedural defect supports "
+            },
+            {
+              "text": "annulment",
+              "to": "/en/services/challenge-for-annulment"
+            },
+            {
+              "text": ". The "
+            },
+            {
+              "text": "overview of criminal remedies",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": " explains the other possibilities."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me what you received, on which date and whether anyone else has appealed. Mention immediately if you are in custody."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 410 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-410"
+        },
+        {
+          "label": "Article 411 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-411"
+        },
+        {
+          "label": "Article 413 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-413"
+        },
+        {
+          "label": "Article 418 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-418"
+        },
+        {
+          "label": "Article 420 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-420"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/plea-agreement",
+      "roPath": "/servicii/acord-recunoastere-vinovatie",
+      "label": "Plea agreement",
+      "title": "Plea Bargaining in Romania | Criminal Defense Lawyer",
+      "description": "Considering a Romanian plea agreement? Review the facts you would admit, the proposed sentence, financial consequences and the court’s role.",
+      "h1": "Plea agreements in Romanian criminal cases",
+      "intro": [
+        [
+          {
+            "text": "A prosecutor has suggested an "
+          },
+          {
+            "text": "acord de recunoaștere a vinovăției",
+            "lang": "ro"
+          },
+          {
+            "text": ". Before you answer, check exactly what conduct you would admit and what the proposal says about the sentence and how it would be served."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ", I compare the proposed agreement with the evidence and explain in English what would remain unresolved after signature."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When is a plea agreement available?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "During the "
+                },
+                {
+                  "text": "criminal investigation",
+                  "to": "/en/services/criminal-investigation"
+                },
+                {
+                  "text": ", after criminal proceedings have formally been initiated against you as a defendant, either side can propose an agreement. The prosecutor must agree and the law provides for supervision by a senior prosecutor."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 480 covers offenses punishable by a fine or a maximum prison term of up to 15 years. The file must contain sufficient evidence of the act and your guilt. Legal assistance is mandatory."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What do I check before you sign?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Your role and the legal classification",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If a draft says you authorized every payment, but your job was to prepare invoices, we compare the proposed admission with signatures, access logs and instructions. The agreement includes acceptance of the legal classification as well as an admission of the act."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "The sentence and its consequences",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "The statutory sentencing limits are reduced by one third for imprisonment and one quarter for a fine. These reductions apply to the legal range. I check the proposed sentence, how it would be enforced, any restrictions and what happens to seized assets or outstanding damages."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What does the court decide?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The judge checks the agreement and may accept or reject it. A judge can reject an unlawful outcome or one that is unjustifiably lenient. If the agreement is rejected, the case returns to the prosecutor for further investigation."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you have already been indicted, check the "
+                },
+                {
+                  "text": "simplified trial procedure",
+                  "to": "/en/services/simplified-criminal-procedure"
+                },
+                {
+                  "text": ". At that stage there is no negotiated sentence for the trial judge to approve."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I insist on a plea bargain?",
+          "a": [
+            {
+              "text": "No. I can initiate discussions and explain why a particular proposal is justified. The prosecutor can decline."
+            }
+          ]
+        },
+        {
+          "q": "Does signing settle the victim’s claim?",
+          "a": [
+            {
+              "text": "A damages claim can remain unresolved. I check whether a separate settlement exists and which amounts it covers."
+            }
+          ]
+        },
+        {
+          "q": "What if I disagree with part of the accusation?",
+          "a": [
+            {
+              "text": "Identify the disputed sentence in the draft. We can examine an amendment and compare the "
+            },
+            {
+              "text": "ordinary trial process",
+              "to": "/en/services/criminal-trial"
+            },
+            {
+              "text": " with the other "
+            },
+            {
+              "text": "stages of a Romanian criminal case",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me whether the proposal is written, which offense is listed and when you are expected to respond."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 478 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-478"
+        },
+        {
+          "label": "Article 480 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-480"
+        },
+        {
+          "label": "Article 482 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-482"
+        },
+        {
+          "label": "Article 485 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-485"
+        },
+        {
+          "label": "Article 486 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-486"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Criminal appeal",
+          "to": "/en/services/criminal-appeal"
+        },
+        {
+          "label": "Appeal in cassation",
+          "to": "/en/services/appeal-in-cassation"
+        },
+        {
+          "label": "Challenge for annulment",
+          "to": "/en/services/challenge-for-annulment"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/simplified-criminal-procedure",
+      "roPath": "/servicii/procedura-simplificata",
+      "label": "Simplified trial procedure",
+      "title": "Simplified Criminal Procedure in Romania | Bogdan Lamatic",
+      "description": "What happens if you admit the facts in a Romanian indictment? Compare sentence ranges, evidence rules and the alternatives before the hearing.",
+      "h1": "Simplified criminal procedure in Romania",
+      "intro": [
+        [
+          {
+            "text": "At the first hearing, the judge may ask whether you admit the facts in the indictment and want the case decided mainly on the evidence collected during the investigation. The Romanian term is "
+          },
+          {
+            "text": "procedura simplificată",
+            "lang": "ro"
+          },
+          {
+            "text": "."
+          }
+        ],
+        [
+          {
+            "text": "I am "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". Before you answer, I go through the allegations with you and identify any fact that conflicts with your account."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What exactly would you be admitting?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The procedure requires you to admit all the facts held against you in the indictment. It is unavailable where the charge concerns an offense punishable by life imprisonment. The request is made before the judicial examination of evidence begins, and the court decides whether to allow it."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Suppose you accept that you drove but dispute the time of driving. If that timing affects the interpretation of a blood test, agreeing to the entire account may conflict with your defense. I check the records before advising you."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What evidence will the judge consider?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court relies on the investigation file and documents submitted by the parties and the injured person. The judge hears you on the request. If your defense requires witnesses to be questioned about disputed events, we discuss an "
+                },
+                {
+                  "text": "ordinary criminal trial",
+                  "to": "/en/services/criminal-trial"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Admitting the facts can leave a legal issue open. I can argue that those facts call for a different legal classification. If a change requires further evidence, the way the trial proceeds may change too."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How does the sentence reduction work?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Where Article 396(10) applies, the statutory limits for imprisonment fall by one third and those for a fine by one quarter. For example, an illustrative range of three to nine years would become two to six years before any other applicable adjustments. The judge still determines the outcome."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "In a "
+                },
+                {
+                  "text": "plea agreement",
+                  "to": "/en/services/plea-agreement"
+                },
+                {
+                  "text": ", the prosecutor and defendant agree on a proposed outcome during the investigation. A simplified trial gives you no advance agreement on the sentence."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is a police admission enough?",
+          "a": [
+            {
+              "text": "No. The court must consider the procedural request. I check your earlier statement against the final wording of the indictment."
+            }
+          ]
+        },
+        {
+          "q": "What happens if the judge refuses?",
+          "a": [
+            {
+              "text": "The trial can continue under ordinary rules. I review the reason for refusal because Article 396(10) also covers certain cases where the request was refused and the court ultimately finds the same facts."
+            }
+          ]
+        },
+        {
+          "q": "Can I challenge the judgment?",
+          "a": [
+            {
+              "text": "An "
+            },
+            {
+              "text": "appeal",
+              "to": "/en/services/criminal-appeal"
+            },
+            {
+              "text": " may still be available. Keep the judgment so I can check the "
+            },
+            {
+              "text": "next procedural step",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me the date of the hearing and which part of the indictment you would describe differently."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 374 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-374"
+        },
+        {
+          "label": "Article 375 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-375"
+        },
+        {
+          "label": "Article 377 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-377"
+        },
+        {
+          "label": "Article 396 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-396"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Appeal in cassation",
+          "to": "/en/services/appeal-in-cassation"
+        },
+        {
+          "label": "Challenge for annulment",
+          "to": "/en/services/challenge-for-annulment"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/appeal-in-cassation",
+      "roPath": "/servicii/recurs-in-casatie",
+      "label": "Appeal in cassation",
+      "title": "Appeal in Cassation in Romania | Criminal Cases",
+      "description": "Have you received a final appeal decision? Check the 30-day deadline, the decisions that qualify and the errors of law the High Court can examine.",
+      "h1": "Appeal in cassation in Romanian criminal cases",
+      "intro": [
+        [
+          {
+            "text": "If the appeal court has issued a final decision, you may be wondering whether the High Court can hear the case again. A "
+          },
+          {
+            "text": "recurs în casație",
+            "lang": "ro"
+          },
+          {
+            "text": " lets it examine specific errors of law within the limits of the Code."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "Romanian criminal defense lawyer",
+            "to": "/en"
+          },
+          {
+            "text": ", I first check whether the decision is eligible and whether the error can be shown using the facts the courts have already established."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which decisions can be challenged?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I check the court that delivered the decision, whether it ruled on an "
+                },
+                {
+                  "text": "ordinary criminal appeal",
+                  "to": "/en/services/criminal-appeal"
+                },
+                {
+                  "text": " and what it ordered. Article 434 excludes certain decisions. An order sending the case back for retrial, for example, requires a different assessment from a final conviction."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which errors can the High Court examine?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "The conduct found by the court is outside the criminal law",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "I compare the facts as stated in the judgment with the legal requirements of the offense. If the argument depends on believing a different witness, cassation generally cannot resolve it. A genuinely unknown fact may call for "
+                    },
+                    {
+                      "text": "revision of the judgment",
+                      "to": "/en/services/revision-criminal-judgment"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "The sentence exceeds the legal range",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "I reconstruct the applicable limits and compare them with the penalty imposed. Asking for greater leniency within a lawful range is a different issue."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "The court made an error about ending proceedings",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Following Law 94/2026, Article 438(1)(8) covers both wrongly ending proceedings and failing to end them when required. I review the relevant dates and the reasons already given by the appeal court before relying on this ground."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What is the deadline?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 435 sets 30 days from service of the appeal court’s decision. The reasoned application and supporting documents go to the court that issued the decision under challenge. The High Court first examines admissibility."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does filing stop enforcement?",
+          "a": [
+            {
+              "text": "There is no automatic stay. I assess whether a separate request for suspension is available and what evidence supports it."
+            }
+          ]
+        },
+        {
+          "q": "What if I was never summoned to the appeal?",
+          "a": [
+            {
+              "text": "That issue may support a "
+            },
+            {
+              "text": "challenge for annulment",
+              "to": "/en/services/challenge-for-annulment"
+            },
+            {
+              "text": ". I check the service records and its separate time limit."
+            }
+          ]
+        },
+        {
+          "q": "Can I send only the final page?",
+          "a": [
+            {
+              "text": "It helps identify the decision, but I need the reasoning and the earlier judgment to assess the "
+            },
+            {
+              "text": "available remedies",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me which court decided the appeal, when its decision was served and the legal error you believe it contains."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 434 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-434"
+        },
+        {
+          "label": "Article 435 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-435"
+        },
+        {
+          "label": "Article 437 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-437"
+        },
+        {
+          "label": "Article 438 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-438"
+        },
+        {
+          "label": "Article 439 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-439"
+        },
+        {
+          "label": "Law 94/2026 | Amendment to Article 438 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/1996308197aa"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Trial at first instance",
+          "to": "/en/services/criminal-trial"
+        },
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Simplified trial procedure",
+          "to": "/en/services/simplified-criminal-procedure"
+        },
+        {
+          "label": "Reopening a trial in absentia",
+          "to": "/en/services/trial-in-absentia"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/challenge-for-annulment",
+      "roPath": "/servicii/contestatie-in-anulare",
+      "label": "Challenge for annulment",
+      "title": "Challenge for Annulment in Romania | Criminal Judgments",
+      "description": "Missed an appeal hearing in Romania? Check service records, the specific grounds for annulment and which filing deadline applies to your case.",
+      "h1": "Challenging a final Romanian criminal judgment by annulment",
+      "intro": [
+        [
+          {
+            "text": "Did the appeal court decide your case while the summons was being sent to a different address? The court file should show where the summons went, who received it and what happened at the hearing."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ", I compare those records with the grounds for a "
+          },
+          {
+            "text": "contestație în anulare",
+            "lang": "ro"
+          },
+          {
+            "text": ". The exact ground determines how much time you have."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When can you seek annulment?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "You could not participate in the appeal",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Article 426(a) concerns an appeal heard without lawful summons of a party. It can also apply if you were properly summoned but could neither attend nor tell the court why. In the latter situation, I look for evidence of both obstacles."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For example, hospital admission records may establish where you were. The timing of emergency treatment may help explain why you could not contact the court. If you were unaware of the proceedings altogether, I also check the conditions for "
+                    },
+                    {
+                      "text": "reopening a trial in absentia",
+                      "to": "/en/services/trial-in-absentia"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A procedural safeguard was missing",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Other grounds include an appeal heard without a lawyer where legal assistance was mandatory, or an unlawfully constituted appeal panel. I check the hearing record, the lawyers listed and the composition of the court across the relevant hearings."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Is there a 30-day deadline?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For Article 426(a) and (c) through (h), Article 428 provides 30 days from service of the appeal decision. Grounds (b) and (i) can be raised at any time. They concern specific situations involving evidence of a reason to end proceedings or two final judgments against the same person for the same act."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I check what the "
+                },
+                {
+                  "text": "appeal court",
+                  "to": "/en/services/criminal-appeal"
+                },
+                {
+                  "text": " actually decided. A disagreement with its legal reasoning may instead call for an "
+                },
+                {
+                  "text": "appeal in cassation",
+                  "to": "/en/services/appeal-in-cassation"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Where does the application go?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Generally, the court that delivered the challenged judgment examines the application. For conflicting final proceedings concerning the same act and person, the competent court is the one where the last judgment became final. The court first examines admissibility."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is an old address enough to prove defective service?",
+          "a": [
+            {
+              "text": "No. I check the address you supplied, any duty to report a change and the method of service used."
+            }
+          ]
+        },
+        {
+          "q": "Can I submit a new witness statement?",
+          "a": [
+            {
+              "text": "Tell me what it proves. A new fact about the underlying charge may be relevant to "
+            },
+            {
+              "text": "revision",
+              "to": "/en/services/revision-criminal-judgment"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Can I ask the court to suspend enforcement?",
+          "a": [
+            {
+              "text": "Yes. Suspension requires a separate judicial decision. I discuss urgency when we review your "
+            },
+            {
+              "text": "post-judgment options",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me which hearing you missed, when you learned of the decision and what prevented you from attending."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 426 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-426"
+        },
+        {
+          "label": "Article 428 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-428"
+        },
+        {
+          "label": "Article 429 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-429"
+        },
+        {
+          "label": "Article 430 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-430"
+        },
+        {
+          "label": "Article 431 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-431"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Trial at first instance",
+          "to": "/en/services/criminal-trial"
+        },
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Simplified trial procedure",
+          "to": "/en/services/simplified-criminal-procedure"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/revision-criminal-judgment",
+      "roPath": "/servicii/revizuire-penala",
+      "label": "Revision of a criminal judgment",
+      "title": "Revision of a Criminal Judgment in Romania | New Evidence",
+      "description": "Found new evidence after a final Romanian conviction? See how to document an unknown fact, preserve the original and assess a revision request.",
+      "h1": "Revision of a final criminal judgment in Romania",
+      "intro": [
+        [
+          {
+            "text": "Have you found a record that could change a fact on which your conviction depended? Preserve the original file, the message that delivered it and the date you obtained it."
+          }
+        ],
+        [
+          {
+            "text": "I am "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I compare the discovery with the trial record to assess whether it supports "
+          },
+          {
+            "text": "revizuire",
+            "lang": "ro"
+          },
+          {
+            "text": ", the Romanian procedure for reopening a final judgment on specific statutory grounds."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What qualifies as a new fact?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Imagine the court found that you personally collected a shipment. The warehouse later recovers a separate access log identifying a different person. I would check how the system recorded entry, whether the record identifies the collector and whether the court already knew that fact."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A document created yesterday can repeat something the judges considered years ago. Conversely, an old record can reveal a previously unknown circumstance. The application must explain how the discovery undermines the judgment."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What other grounds can apply?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 453 also covers specific cases involving false testimony, a forged document that influenced the outcome, misconduct amounting to an offense by certain judicial officials, or final judgments that cannot be reconciled. The required proof varies by ground."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the problem concerns the legal effect of facts the court accepted, I check "
+                },
+                {
+                  "text": "cassation",
+                  "to": "/en/services/appeal-in-cassation"
+                },
+                {
+                  "text": ". If it concerns how the appeal hearing took place, I examine "
+                },
+                {
+                  "text": "annulment",
+                  "to": "/en/services/challenge-for-annulment"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When and where do you apply?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Revision in favor of a convicted person is generally available even after the sentence has been served. For the specific constitutional ground in Article 453(1)(f), the limit is one year from publication of the Constitutional Court decision in Romania’s Official Gazette. Different rules apply to applications against the person’s interests."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The written application normally goes to the court that heard the case at first instance. I identify the statutory ground, the passage in the judgment it affects and the evidence the court should examine."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a witness simply withdraw an earlier statement?",
+          "a": [
+            {
+              "text": "A changed account alone may be insufficient. I check why it changed, what corroborates it and whether the statutory requirements are met."
+            }
+          ]
+        },
+        {
+          "q": "What if my appeal is still pending?",
+          "a": [
+            {
+              "text": "We should consider presenting the material in the "
+            },
+            {
+              "text": "pending appeal",
+              "to": "/en/services/criminal-appeal"
+            },
+            {
+              "text": " while the court can still examine the facts."
+            }
+          ]
+        },
+        {
+          "q": "What if I found out about the whole case only yesterday?",
+          "a": [
+            {
+              "text": "If you were tried without knowing about the proceedings, we should check "
+            },
+            {
+              "text": "reopening after conviction in absentia",
+              "to": "/en/services/trial-in-absentia"
+            },
+            {
+              "text": " immediately. The "
+            },
+            {
+              "text": "available procedures",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": " have different time limits."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me what you discovered, when you obtained it and which finding in the judgment you believe it changes."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 453 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-453"
+        },
+        {
+          "label": "Article 456 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-456"
+        },
+        {
+          "label": "Article 457 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-457"
+        },
+        {
+          "label": "Article 458 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-458"
+        },
+        {
+          "label": "Article 459 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-459"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Trial at first instance",
+          "to": "/en/services/criminal-trial"
+        },
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Simplified trial procedure",
+          "to": "/en/services/simplified-criminal-procedure"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/trial-in-absentia",
+      "roPath": "/servicii/redeschiderea-procesului-penal",
+      "label": "Reopening a trial in absentia",
+      "title": "Convicted in Absentia in Romania? Reopening a Criminal Trial",
+      "description": "Learn when a Romanian conviction in absentia may be reopened, how official notice affects the deadline and what changes after surrender or extradition.",
+      "h1": "Convicted in absentia in Romania? How to request a retrial",
+      "intro": [
+        [
+          {
+            "text": "You may have learned about a Romanian conviction when police abroad showed you a warrant. Write down when and where this happened and keep every document you received, including any translation."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ", I check whether you qualify for "
+          },
+          {
+            "text": "redeschiderea procesului penal",
+            "lang": "ro"
+          },
+          {
+            "text": ", which notice starts the time limit and whether a court in another country is also dealing with your surrender."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Who qualifies as having been tried in absentia?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I check whether you were summoned and whether you received official notice of the trial in another way. If you knew about the trial, I examine whether you had a justified reason for being absent and were unable to notify the court."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Living abroad throughout the case is only one part of that inquiry. I obtain the summons records, hearing minutes and documents showing who represented you."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When does the one-month period begin?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "You received official notice",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Under Article 466, the general period is one month from the day an official notification made you aware that criminal proceedings had taken place against you. Keep the notice even if it gives little information. A calendar month can differ from 30 days."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A foreign state ordered your return",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If a foreign state ordered your "
+                    },
+                    {
+                      "text": "extradition",
+                      "to": "/en/services/extradition"
+                    },
+                    {
+                      "text": " or surrender under a "
+                    },
+                    {
+                      "text": "European Arrest Warrant",
+                      "to": "/en/services/european-arrest-warrant"
+                    },
+                    {
+                      "text": ", Article 466(3) sets a special starting point. The period runs from service of the conviction judgment after you have been brought to Romania. Keep the return record and proof of service separately."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What can prevent reopening?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The Code excludes a person who asked to be tried in their absence. It also addresses appearances by a lawyer or representative you appointed and situations where the conviction was lawfully served and you did not appeal, waived the appeal or withdrew it."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I distinguish those situations from a missed "
+                },
+                {
+                  "text": "appeal hearing that may justify annulment",
+                  "to": "/en/services/challenge-for-annulment"
+                },
+                {
+                  "text": ". The application for reopening goes to the court that conducted the "
+                },
+                {
+                  "text": "first-instance trial",
+                  "to": "/en/services/criminal-trial"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does a court-appointed lawyer count as a lawyer I chose?",
+          "a": [
+            {
+              "text": "The distinction matters. I check the appointment document and who actually appeared before drawing a conclusion."
+            }
+          ]
+        },
+        {
+          "q": "Should I wait until I return to Romania?",
+          "a": [
+            {
+              "text": "Contact a lawyer now. I can check whether the special rule applies and coordinate with counsel abroad. Proceedings in the other country have their own deadlines."
+            }
+          ]
+        },
+        {
+          "q": "What if the conviction is still open to appeal?",
+          "a": [
+            {
+              "text": "I first check the "
+            },
+            {
+              "text": "ordinary appeal deadline",
+              "to": "/en/services/criminal-appeal"
+            },
+            {
+              "text": ". A final conviction is a condition for this particular "
+            },
+            {
+              "text": "post-trial remedy",
+              "to": "/en/services/criminal-court-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "text": "Tell me which country you are in, what the authorities handed you and whether a surrender or extradition hearing has been scheduled."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure | Official legislation portal (in Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/310738"
+        },
+        {
+          "label": "Article 466 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-466"
+        },
+        {
+          "label": "Article 467 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-467"
+        },
+        {
+          "label": "Article 468 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-468"
+        },
+        {
+          "label": "Article 469 | Code of Criminal Procedure, JURIDICE.ro (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-469"
+        }
+      ],
+      "related": [
+        {
+          "label": "Preliminary chamber",
+          "to": "/en/services/preliminary-chamber"
+        },
+        {
+          "label": "Plea agreement",
+          "to": "/en/services/plea-agreement"
+        },
+        {
+          "label": "Simplified trial procedure",
+          "to": "/en/services/simplified-criminal-procedure"
+        },
+        {
+          "label": "Appeal in cassation",
+          "to": "/en/services/appeal-in-cassation"
+        },
+        {
+          "label": "Revision of a criminal judgment",
+          "to": "/en/services/revision-criminal-judgment"
+        }
+      ]
+    }
+  ]
+}

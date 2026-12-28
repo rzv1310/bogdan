@@ -660,6 +660,46 @@ const snapshot: SitemapLink[] = [
     "name": "Criminal defense for foreign nationals"
   },
   {
+    "href": "/en/services/criminal-court-defense",
+    "name": "Criminal trials and appeals"
+  },
+  {
+    "href": "/en/services/preliminary-chamber",
+    "name": "Preliminary chamber"
+  },
+  {
+    "href": "/en/services/criminal-trial",
+    "name": "Trial at first instance"
+  },
+  {
+    "href": "/en/services/criminal-appeal",
+    "name": "Criminal appeal"
+  },
+  {
+    "href": "/en/services/plea-agreement",
+    "name": "Plea agreement"
+  },
+  {
+    "href": "/en/services/simplified-criminal-procedure",
+    "name": "Simplified trial procedure"
+  },
+  {
+    "href": "/en/services/appeal-in-cassation",
+    "name": "Appeal in cassation"
+  },
+  {
+    "href": "/en/services/challenge-for-annulment",
+    "name": "Challenge for annulment"
+  },
+  {
+    "href": "/en/services/revision-criminal-judgment",
+    "name": "Revision of a criminal judgment"
+  },
+  {
+    "href": "/en/services/trial-in-absentia",
+    "name": "Reopening a trial in absentia"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
   },

@@ -1,4 +1,5 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
+import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import { services, servicesEn } from "./services";
 import { roToEn } from "./routeMap";
 
@@ -246,6 +247,7 @@ const extraLabelsEn: Record<string, string> = {
   "/en/services/pre-trial-detention": "Pre-trial detention",
   "/en/services/judicial-control": "Judicial control",
   "/en/services/house-arrest": "House arrest",
+  ...Object.fromEntries(criminalTrialsAppeals.pages.map((page) => [page.path, page.label])),
   "/en/services/extradition": "Extradition",
   "/en/services/european-arrest-warrant": "European Arrest Warrant",
   "/en/services/interpol-red-notice": "INTERPOL Red Notices",
@@ -301,6 +303,14 @@ const extraLabelsEn: Record<string, string> = {
 
 export type RelatedLink = { to: string; label: string };
 
+/**
+ * "Related services" of the nine English court pages: the exact lists of the approved
+ * document, which differ from the lists of their Romanian pairs.
+ */
+const relatedServicesEn: Record<string, RelatedLink[]> = Object.fromEntries(
+  criminalTrialsAppeals.pages.slice(1).map((page) => [page.path, page.related.map((link) => ({ to: link.to, label: link.label }))]),
+);
+
 function labelRo(path: string): string | undefined {
   return services.find((s) => s.to === path)?.label ?? extraLabelsRo[path];
 }
@@ -323,8 +333,11 @@ export function getRelatedServices(
     ? Object.entries(roToEn).find(([, en]) => en === currentPath)?.[0] ?? currentPath
     : currentPath;
 
-  const targets = relatedServices[roPath] ?? subServiceTargets(roPath);
   const excluded = new Set(exclude);
+  if (lang === "en" && relatedServicesEn[currentPath]) {
+    return relatedServicesEn[currentPath].filter((link) => !excluded.has(link.to));
+  }
+  const targets = relatedServices[roPath] ?? subServiceTargets(roPath);
 
   return targets
     .map((target) => {

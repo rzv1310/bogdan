@@ -18,6 +18,7 @@ export const services = [
 export const servicesEn = [
   { label: "Criminal investigation", to: "/en/services/criminal-investigation" },
   { label: "Preventive measures", to: "/en/services/preventive-measures" },
+  { label: "Criminal trials and appeals", to: "/en/services/criminal-court-defense" },
   { label: "International criminal law", to: "/en/services/international-criminal-law" },
   { label: "Economic crime", to: "/en/services/financial-crime" },
   { label: "Corruption offenses and acts related to the exercise of public office", to: "/en/services/corruption-and-public-office-offenses" },

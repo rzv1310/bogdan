@@ -1,4 +1,5 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
+import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 
 export interface ServiceCard {
   title: string;
@@ -266,7 +267,7 @@ export const roServiceGroups: ServiceGroup[] = [
 export const enServiceGroups: ServiceGroup[] = [
   {
     id: "urgent",
-    title: "Do you urgently need a lawyer?",
+    title: "Criminal defense and representation",
     cards: [
       {
         title: "Questioning and criminal investigation",
@@ -348,6 +349,8 @@ export const enServiceGroups: ServiceGroup[] = [
         to: "/en/services/dna-lawyer",
         cta: "See the DNA defense page",
       },
+      // Text and links of this card come from the approved document (content/criminal-trials-appeals/source.md).
+      criminalTrialsAppeals.card,
       {
         title: "International criminal law",
         description: "Has another country requested your arrest or return? Choose the procedure on your paperwork, or start with the overview if you are unsure.",
@@ -361,7 +364,6 @@ export const enServiceGroups: ServiceGroup[] = [
         ],
         to: "/en/services/international-criminal-law",
         cta: "Explore international criminal law services",
-        wideWhenAlone: true,
       },
     ],
   },

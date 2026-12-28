@@ -162,6 +162,8 @@ Get a local lawyer for the proceedings where you are held. I can check the under
 
 Find out whether the police mentioned an [INTERPOL Red Notice](/en/services/interpol-red-notice). Ask for the name of the authority handling the case and the next court date. An alert alone tells us little about the legal basis for keeping someone in custody.
 
+If you were extradited to Romania after a conviction in your absence, the date you received the judgment after your return can affect the [deadline to request a retrial](/en/services/trial-in-absentia).
+
 ## How can I oppose extradition from Romania?
 
 I read the request against the applicable treaty and Romanian Law No. 302/2004. The documents we need depend on the objection.
@@ -240,6 +242,8 @@ Your lawyer in the country of arrest handles the surrender hearing there. I can 
 ### The police mentioned several alerts
 
 Tell me whether you were shown an EAW or told about an [INTERPOL Red Notice](/en/services/interpol-red-notice). I check which file each relates to. If the request falls outside the EAW system, you may need advice on [extradition](/en/services/extradition).
+
+If Romania seeks your surrender to serve a sentence imposed in your absence, keep the papers needed to assess [reopening the Romanian trial](/en/services/trial-in-absentia).
 
 ## What can you raise at the hearing?
 
@@ -582,6 +586,8 @@ In English, this means “I do not understand Romanian well enough. I need an in
 If you are a suspect or defendant who cannot understand the language of the proceedings, necessary interpretation is free. Essential documents can include a decision depriving you of liberty, the charge or indictment and the judgment.
 
 Before you sign a statement, ask for the entire account to be read back in a language you understand. Point out any errors in names, dates or what you said and ask for them to be corrected.
+
+If you have a Romanian court document but cannot identify the procedure, use this [guide to criminal trials and appeals](/en/services/criminal-court-defense) to find the next step.
 
 ## Frequently asked questions
 

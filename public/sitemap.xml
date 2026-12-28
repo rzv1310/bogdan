@@ -701,60 +701,90 @@
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/aparare-instanta-penala</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/aparare-instanta-penala" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-court-defense" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/aparare-instanta-penala" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/camera-preliminara</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/camera-preliminara" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/preliminary-chamber" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/camera-preliminara" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/judecata-prima-instanta</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/judecata-prima-instanta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-trial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/judecata-prima-instanta" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/apel-penal</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/apel-penal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-appeal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/apel-penal" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/acord-recunoastere-vinovatie</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/acord-recunoastere-vinovatie" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/plea-agreement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/acord-recunoastere-vinovatie" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/procedura-simplificata</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/procedura-simplificata" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/simplified-criminal-procedure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/procedura-simplificata" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/recurs-in-casatie</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/recurs-in-casatie" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/appeal-in-cassation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/recurs-in-casatie" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/contestatie-in-anulare</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/contestatie-in-anulare" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/challenge-for-annulment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/contestatie-in-anulare" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/revizuire-penala</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/revizuire-penala" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/revision-criminal-judgment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/revizuire-penala" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://avocatpenalbucuresti.ro/servicii/redeschiderea-procesului-penal</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/redeschiderea-procesului-penal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/trial-in-absentia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/redeschiderea-procesului-penal" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1466,6 +1496,96 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/avocat-cetateni-straini" />
     <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-defense-foreigners" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/avocat-cetateni-straini" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/criminal-court-defense</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/aparare-instanta-penala" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-court-defense" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/aparare-instanta-penala" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/preliminary-chamber</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/camera-preliminara" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/preliminary-chamber" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/camera-preliminara" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/criminal-trial</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/judecata-prima-instanta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-trial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/judecata-prima-instanta" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/criminal-appeal</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/apel-penal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/criminal-appeal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/apel-penal" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/plea-agreement</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/acord-recunoastere-vinovatie" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/plea-agreement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/acord-recunoastere-vinovatie" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/simplified-criminal-procedure</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/procedura-simplificata" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/simplified-criminal-procedure" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/procedura-simplificata" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/appeal-in-cassation</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/recurs-in-casatie" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/appeal-in-cassation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/recurs-in-casatie" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/challenge-for-annulment</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/contestatie-in-anulare" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/challenge-for-annulment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/contestatie-in-anulare" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/revision-criminal-judgment</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/revizuire-penala" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/revision-criminal-judgment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/revizuire-penala" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://avocatpenalbucuresti.ro/en/services/trial-in-absentia</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://avocatpenalbucuresti.ro/servicii/redeschiderea-procesului-penal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://avocatpenalbucuresti.ro/en/services/trial-in-absentia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avocatpenalbucuresti.ro/servicii/redeschiderea-procesului-penal" />
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -82,3 +82,9 @@
 - [x] Build the 10 Romanian court defence pages (pillar + 9) from the approved document, the /servicii card and regrouping, RO menu and footer, 11 links in 9 old pages, schema, sitemaps; 273 tests, full build (169 routes, 0 errors), static checks on dist, Chromium at 1440 and 390 px with axe-core.
 - [ ] After the court defence commit reaches Netlify: verify on avocatpenalbucuresti.ro the 10 URLs (200, full text without JavaScript, canonical, index, no keywords), /servicii, menu, footer, sitemap.xml (169), /harta-site (168), the 11 old-page links and the 14 international pages. Waits on the deploy that starts after this turn ends.
 - [ ] Schema.org Validator and Google Rich Results Test for the 10 new URLs: not run (need the live URLs; previously blocked by CAPTCHA).
+
+# Criminal trials and appeals (EN)
+
+- [x] Ten English pages (pairs of the Romanian court defence pages) built from `content/criminal-trials-appeals/source.md`: routes, reciprocal language pairs, English menu/footer entry, `/en/services` first group renamed with four cards in a 2x2 grid, ten links in nine older English pages, sitemaps, schema-en, FAQ accordion. Owner confirmed the four restored article citations. 321 tests, full build (179 routes, 0 SEO errors), BeautifulSoup checks on `dist` (90 links = 47 + 43), Chromium at 390/1440 px with axe-core, 20 language switches, legal sources compared with the cited articles.
+- [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro each of the ten `/en/services/*` URLs (200 without redirect, own title/canonical, hreflang pair, full text without JavaScript), the ten Romanian pairs' hreflang, `/en/services`, menu, footer, sitemap.xml (179), `/harta-site` (178), `/en/sitemap` (95) and the nine older pages. Waits on the deploy that starts after this turn ends.
+- [ ] Schema.org Validator and Google Rich Results Test for the ten English URLs: need the live URLs.

@@ -1,6 +1,7 @@
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { CTA_CLASS } from "@/lib/cta";
 import { useServiceSEO } from "@/hooks/useServiceSEO";
+import { roToEn } from "@/lib/routeMap";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -27,6 +28,7 @@ export default function AparareInstantaPenala() {
     title: page.title,
     description: page.description,
     keywords: null,
+    alternates: { ro: page.path, en: roToEn[page.path], xDefault: page.path },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });
 

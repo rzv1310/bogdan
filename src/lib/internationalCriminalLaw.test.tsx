@@ -178,7 +178,8 @@ describe("English international criminal law pages", () => {
   it("menu and services card follow the document", () => {
     const labels = servicesEn.map((item) => item.label);
     const at = labels.indexOf("International criminal law");
-    expect(labels[at - 1]).toBe("Preventive measures");
+    expect(labels[at - 1]).toBe("Criminal trials and appeals");
+    expect(labels[at - 2]).toBe("Preventive measures");
     expect(servicesEn[at + 1].to).toBe("/en/services/financial-crime");
     expect(servicesEn.filter((item) => PATHS.includes(item.to))).toHaveLength(1);
 

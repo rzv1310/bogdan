@@ -66,11 +66,12 @@ describe("paginile de apărare în instanță și căi de atac", () => {
     for (const page of aiPages) expect(page.intro).toHaveLength(2);
   });
 
-  it("sunt publicate doar în română, fără pereche în engleză", () => {
+  it("sunt publicate și au fiecare o pereche în engleză", () => {
     for (const path of PATHS) {
       expect(ROUTES).toContain(path);
-      expect((RO_TO_EN as Record<string, string>)[path]).toBeUndefined();
+      expect((RO_TO_EN as Record<string, string>)[path]).toMatch(/^\/en\/services\/[a-z-]+$/);
     }
+    expect(new Set(PATHS.map((path) => (RO_TO_EN as Record<string, string>)[path])).size).toBe(PATHS.length);
   });
 
   it.each(PATHS)("%s afișează integral textul documentului, fără marcaje interne", (path) => {
@@ -169,7 +170,10 @@ describe("paginile de apărare în instanță și căi de atac", () => {
     document.head.appendChild(tag);
     renderPage(path);
     expect(document.head.querySelectorAll('meta[name="keywords"]')).toHaveLength(0);
-    expect(document.head.querySelector('link[hreflang="en"]')).toBeNull();
+    const alternate = (lang: string) => new URL(document.head.querySelector(`link[hreflang="${lang}"]`)!.getAttribute("href")!).pathname;
+    expect(alternate("en")).toBe((RO_TO_EN as Record<string, string>)[path]);
+    expect(alternate("ro")).toBe(path);
+    expect(alternate("x-default")).toBe(path);
   });
 
   it("primul grup din /servicii are cele patru casete în ordinea cerută", () => {

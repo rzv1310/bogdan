@@ -291,6 +291,21 @@
                       "text": ". Ask for the name of the authority handling the case and the next court date. An alert alone tells us little about the legal basis for keeping someone in custody."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you were extradited to Romania after a conviction in your absence, the date you received the judgment after your return can affect the "
+                    },
+                    {
+                      "text": "deadline to request a retrial",
+                      "to": "/en/services/trial-in-absentia"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
                 }
               ]
             }
@@ -517,6 +532,21 @@
                     {
                       "text": "extradition",
                       "to": "/en/services/extradition"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If Romania seeks your surrender to serve a sentence imposed in your absence, keep the papers needed to assess "
+                    },
+                    {
+                      "text": "reopening the Romanian trial",
+                      "to": "/en/services/trial-in-absentia"
                     },
                     {
                       "text": "."
@@ -1554,6 +1584,21 @@
               "content": [
                 {
                   "text": "Before you sign a statement, ask for the entire account to be read back in a language you understand. Point out any errors in names, dates or what you said and ask for them to be corrected."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you have a Romanian court document but cannot identify the procedure, use this "
+                },
+                {
+                  "text": "guide to criminal trials and appeals",
+                  "to": "/en/services/criminal-court-defense"
+                },
+                {
+                  "text": " to find the next step."
                 }
               ]
             }

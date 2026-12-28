@@ -81,6 +81,13 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
         "Questioning in cases handled by the DIICOT or the DNA.",
         "Questioning followed by a proposal for a preventive measure.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "If you later receive a summons for a " },
+          { text: "criminal trial in Romania", to: "/en/services/criminal-trial" },
+          { text: ", bring a copy of your earlier statement and flag any translation you disputed." },
+        ],
+      ],
     },
   ],
   faq: [
@@ -164,6 +171,11 @@ export const homeSearchEn: SubServicePageData = {
           { text: "." },
         ],
         "A search is usually followed by questioning and, in more serious cases, by a proposal for a preventive measure. If your phone or laptop was seized, the procedure continues with a computer search of the data.",
+        [
+          { text: "If an indictment relies on what officers seized, I compare the warrant and the search record before " },
+          { text: "challenging the evidence in the preliminary chamber", to: "/en/services/preliminary-chamber" },
+          { text: "." },
+        ],
       ],
     },
   ],
@@ -638,6 +650,11 @@ export const preTrialDetentionEn: SubServicePageData = {
       paragraphs: [
         "Deadlines are very short in this area. For appeals under art. 204-206 of the Criminal Procedure Code the deadline is 48 hours from delivery or, as the case may be, from communication.",
         "If you already have the court decision, tell me the exact date and hour when it was delivered or communicated.",
+        [
+          { text: "If the court has also ruled on the charge, check the separate deadline for a " },
+          { text: "criminal appeal against the judgment", to: "/en/services/criminal-appeal" },
+          { text: "." },
+        ],
       ],
       links: [
         { label: "Judicial control - obligations, appeal and revocation", to: "/en/services/judicial-control" },
@@ -5734,6 +5751,13 @@ export const drunkDrivingEn: SubServicePageData = {
         "the record of withholding the driving licence;",
         "medical conditions or treatments that may influence the result;",
         "the option of a forensic expert report recalculating the blood alcohol level.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Before you request a " },
+          { text: "simplified trial", to: "/en/services/simplified-criminal-procedure" },
+          { text: ", check whether you agree with the driving time and the sequence of blood samples described in the indictment." },
+        ],
       ],
       cta: "☎ Call me now - +40 745 506 443",
       ctaIcon: false,

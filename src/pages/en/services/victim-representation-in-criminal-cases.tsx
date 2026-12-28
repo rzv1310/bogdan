@@ -130,6 +130,9 @@ export default function VictimRepresentationEn() {
                 evidence.
               </p>
             </div>
+            <p>
+              If the court awards less than you claimed, I check the ruling and your right to <Link to="/en/services/criminal-appeal" className="text-primary underline hover:text-primary/80">appeal the civil part of the judgment</Link>.
+            </p>
           </CardContent>
         </Card>
 

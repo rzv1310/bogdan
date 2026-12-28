@@ -1,6 +1,13 @@
 import { Link } from "react-router-dom";
 
-export type InlineSegment = { text: string; bold?: boolean; to?: string; href?: string };
+export type InlineSegment = {
+  text: string;
+  bold?: boolean;
+  to?: string;
+  href?: string;
+  /** Language of a term quoted in another language; shown in italics. */
+  lang?: string;
+};
 
 export type ContentBlock =
   | { type: "p"; content: InlineSegment[] }
@@ -27,6 +34,13 @@ export function Inline({ segments }: { segments: InlineSegment[] }) {
             <a key={index} href={segment.href} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>
               {text}
             </a>
+          );
+        }
+        if (segment.lang) {
+          return (
+            <em key={index} lang={segment.lang}>
+              {text}
+            </em>
           );
         }
         return <span key={index}>{text}</span>;
