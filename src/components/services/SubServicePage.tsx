@@ -137,6 +137,8 @@ export interface SubServicePageData {
   contactWhatsAppLabel?: string;
   /** Custom title of the contact card. */
   contactTitle?: string;
+  /** Semantic level of the contact title; visual styling stays unchanged. */
+  contactTitleLevel?: "h2" | "h3";
   /** Custom label of the phone button in the contact card. */
   contactCallLabel?: string;
   /** Shows the email button with this label, next to the WhatsApp CTA when both are set. */
@@ -224,6 +226,7 @@ function collectContextualPaths(data: SubServicePageData): string[] {
 
 export default function SubServicePage({ data }: { data: SubServicePageData }) {
   const isEn = data.lang === "en";
+  const ContactTitle = data.contactTitleLevel ?? "h3";
   const callLabel = isEn ? "Call now" : "Sună-mă acum";
   const heroCallLabel = isEn ? "Call now!" : "Sună-mă acum!";
   const contextualPaths = collectContextualPaths(data);
@@ -574,9 +577,9 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
 
       <Card className="mt-8 border-accent">
         <CardHeader>
-          <h3 className="text-xl font-semibold leading-none tracking-tight">
+          <ContactTitle className="text-xl font-semibold leading-none tracking-tight">
             {data.contactTitle ?? (isEn ? "Contact | Free initial assessment" : "Contact | Evaluare inițială gratuită")}
-          </h3>
+          </ContactTitle>
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2">
           <p>{typeof data.contactText === "string" ? data.contactText : <Inline segments={data.contactText} />}</p>

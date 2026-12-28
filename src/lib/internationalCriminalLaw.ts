@@ -75,6 +75,7 @@ export function iclSubService(path: string): SubServicePageData {
     resources: page.resources.map((resource) => ({ text: "", href: resource.href, linkLabel: resource.label })),
     resourcesNote: ICL_RESOURCES_NOTE,
     contactTitle: ICL_CONTACT_TITLE,
+    contactTitleLevel: "h2",
     contactText: page.contact,
     contactNote: ICL_CONTACT_NOTE,
     contactCallLabel: ICL_CALL_LABEL,

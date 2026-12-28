@@ -98,7 +98,7 @@ export default function InternationalCriminalLawEn() {
 
       <Card className="mt-12 md:mt-16 border-accent">
         <CardHeader className="pb-3">
-          <h3 className="text-xl font-semibold leading-none tracking-tight">{ICL_CONTACT_TITLE}</h3>
+          <h2 className="text-xl font-semibold leading-none tracking-tight">{ICL_CONTACT_TITLE}</h2>
         </CardHeader>
         <CardContent className="text-base leading-relaxed space-y-2 pb-5">
           <p>

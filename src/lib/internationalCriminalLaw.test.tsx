@@ -84,6 +84,7 @@ describe("English international criminal law pages", () => {
     for (const line of documentBlock(index)) expect(text).toContain(plain(line));
     expect(text).not.toMatch(/Configurare|START EN|END EN|\*\*|\]\(/);
     expect(container.querySelectorAll("h1")).toHaveLength(1);
+    expect([...container.querySelectorAll("h2")].map((heading) => heading.textContent)).toContain(ICL_CONTACT_TITLE);
     for (const once of [ICL_HERO_NOTE, ICL_CONTACT_NOTE, ICL_RESOURCES_NOTE, ICL_CONTACT_TITLE, "Frequently asked questions", "Official resources"]) {
       expect(text.split(once)).toHaveLength(2);
     }
