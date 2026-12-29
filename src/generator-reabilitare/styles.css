@@ -10,3 +10,5 @@ fieldset{min-width:0;margin:0 0 16px;padding:0;border:0}
 .group{margin:0 0 24px}
 .small{margin-top:12px}
 .warn ul{margin:0 0 12px;padding-left:20px}
+.preview-box .label{font-weight:600;margin-bottom:2px}
+.note ul{margin:0;padding-left:20px}

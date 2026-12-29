@@ -50,9 +50,10 @@ const linkList = (label, block, internal) => {
 
 /**
  * One page of an approved document. Options: `widgets` accepts {{NAME}} blocks, `richIntro` keeps
- * links in the intro paragraphs, `relatedOptional` allows a page without "Servicii conexe".
+ * links in the intro paragraphs, `relatedOptional` allows a page without "Servicii conexe",
+ * `longFaq` allows answers of several paragraphs.
  */
-export function parsePage(id, breadcrumb, config, text, { widgets = false, richIntro = false, relatedOptional = false } = {}) {
+export function parsePage(id, breadcrumb, config, text, { widgets = false, richIntro = false, relatedOptional = false, longFaq = false } = {}) {
   const label = `RO ${id}`;
   const meta = {};
   for (const [key, name] of [["path", "URL"], ["title", "Title tag"], ["description", "Meta description"]]) {
@@ -120,6 +121,11 @@ export function parsePage(id, breadcrumb, config, text, { widgets = false, richI
     } else if (mode === "body") (sub ?? section).blocks.push(block);
     else if (mode === "faq") {
       const item = page.faq.at(-1);
+      // Only documents that allow it: later paragraphs of the same answer.
+      if (longFaq && item?.a && block.type === "p") {
+        (item.more ??= []).push(block.content);
+        continue;
+      }
       if (!item || item.a || block.type !== "p") fail(label, "each question needs exactly one answer paragraph");
       item.a = block.content;
     } else if (mode === "contact") {

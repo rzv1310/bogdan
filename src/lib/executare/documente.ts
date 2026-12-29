@@ -1,38 +1,54 @@
+import type { ExtraStyle } from "@/generator/export";
 import type { ParagraphStyle } from "@/lib/plangeri/compose";
 
 /** 2 cm, in points. */
 export const MARGINE = 56.7;
 export const DATA_RUBRICA = "Data [zi/lună/an]";
 export const SEMNATURA_RUBRICA = "Semnătura [semnătură]";
-/** First paragraph of a document saved with missing answers. */
-export const INCOMPLET = "PROIECT INCOMPLET";
+/** First paragraph of a request that must be checked before it is filed. */
+export const PROIECT = "PROIECT PENTRU VERIFICARE";
 
-/** The addressee comes first and the title is centred under it. */
-export const stilDocument =
-  (titlu: string) =>
-  (paragraf: string): ParagraphStyle =>
-    paragraf === titlu ? "title" : paragraf.startsWith(INCOMPLET) ? "heading" : /^Data [\s\S]*Semnătura/.test(paragraf) ? "signature" : "body";
-
-export const semnatura = (data = DATA_RUBRICA) => `${data}\n\n${SEMNATURA_RUBRICA}`;
-
+/** One paragraph with its style. The style never depends on the text, so typed text cannot change it. */
+export interface Bloc {
+  text: string;
+  style: ParagraphStyle | ExtraStyle;
+}
+export interface BlocModel extends Bloc {
+  /** Writing lines of the version made for paper. */
+  rows?: number;
+}
 export interface Model {
   id: number;
   slug: string;
   title: string;
-  paragraphs: string[];
+  blocks: BlocModel[];
 }
 
-const LINIE = ".".repeat(140);
-/** Places that ask for a history or for several facts: they get extra lines. */
-const CRONOLOGIE = /\[interval|cronolog|\[motivare|\[fapte și date|repetați pentru|\[conduita|\[date, acte|\[data\], conform|\[intervale/i;
-/** Hints and one-letter choices that need no writing space of their own. */
-const FARA_SPATIU = /^\[(Eliminați|litera aplicabilă|a sau b)/;
+export const semnatura = (data = DATA_RUBRICA): Bloc => ({ text: `${data}\n\n${SEMNATURA_RUBRICA}`, style: "signature" });
 
-/** The text of an empty model. The version made for paper also has dotted space after each bracket. */
-export function modelNecompletat(model: Model, hartie: boolean): string[] {
-  const spatiu = (paragraf: string) =>
-    (hartie ? paragraf.replace(/\[[^\]]+\]/g, (camp) => (FARA_SPATIU.test(camp) ? camp : `${camp} ${".".repeat(camp.length > 40 ? 48 : 28)}`)) : paragraf) +
-    (CRONOLOGIE.test(paragraf) ? `\n${Array(4).fill(LINIE).join("\n")}` : "");
-  const [destinatar, ...rest] = model.paragraphs;
-  return [spatiu(destinatar), model.title, ...rest.map(spatiu), semnatura()];
+/** The blocks before the first annex: the request itself. */
+export const corpul = (model: Model) => {
+  const annex = model.blocks.findIndex((block) => block.style === "annex");
+  return annex < 0 ? model.blocks : model.blocks.slice(0, annex);
+};
+
+/** An empty model: addressee, title, rubrics, one signature, then the annexes. Only the paper version has ruled lines. */
+export function modelNecompletat(model: Model, hartie: boolean): Bloc[] {
+  const cuRanduri = ({ text, style, rows }: BlocModel): Bloc[] => [
+    { text, style },
+    ...(hartie && rows ? [{ text: "\n".repeat(rows - 1), style: "rows" as const }] : []),
+  ];
+  const corp = corpul(model);
+  const [destinatar, ...rest] = corp;
+  return [
+    ...cuRanduri(destinatar),
+    { text: model.title, style: "title" },
+    ...rest.flatMap(cuRanduri),
+    semnatura(),
+    ...model.blocks.slice(corp.length).flatMap(cuRanduri),
+  ];
 }
+
+/** Arguments of the export functions for a list of blocks. */
+export const pentruExport = (blocuri: Bloc[], title: string) =>
+  [blocuri.map((bloc) => bloc.text), { title, margin: MARGINE, styleOf: (_: string, index: number) => blocuri[index].style }] as const;

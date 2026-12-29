@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import data from "./schemas/executare-pedepse.json";
 import type { InlineSegment } from "@/components/services/ContentBlocks";
+import type { LawyerBioText } from "@/components/services/LawyerBioBlock";
 import type { SubServicePageData } from "@/components/services/SubServicePage";
 import { AI_CONTACT_NOTE, AI_PROFILE_PATH, AI_RESOURCES_NOTE, AI_RESOURCES_TITLE, AI_WHATSAPP_LABEL, type AiPage } from "./aparareInstanta";
 
@@ -12,6 +13,7 @@ export type EpPage = Omit<AiPage, "intro"> & { intro: (string | InlineSegment[])
 
 export const epPages = data.pages as unknown as EpPage[];
 export const epPillar = epPages[0];
+export const EP_BIO: LawyerBioText = { suffix: " - drept penal, București", line: "Avocat în Baroul București din 2007" };
 /** The section of the pillar whose situations are shown as grouped cards. */
 export const EP_GROUPED_SECTION = epPillar.sections[0].h2;
 
@@ -43,6 +45,7 @@ export function epSubService(path: string, widgets: Record<string, ReactNode> = 
     bio: [],
     heroReviews: false,
     bioProfileTo: AI_PROFILE_PATH,
+    bioText: EP_BIO,
     jumpLinks: calculator
       ? [
           { label: "Calculează", to: "#calculator" },

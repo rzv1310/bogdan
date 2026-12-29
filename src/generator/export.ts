@@ -13,8 +13,13 @@ import { styleOf as complaintStyle, type ParagraphStyle } from "@/lib/plangeri/c
 export interface DocumentOptions {
   title?: string;
   margin?: number;
-  styleOf?: (paragraph: string, index: number) => ParagraphStyle;
+  styleOf?: (paragraph: string, index: number) => ParagraphStyle | ExtraStyle;
 }
+/**
+ * Styles of the models with rubrics: a label kept with its text, a hint, a tick box, an annex on a
+ * new page and, only in the PDF, `rows`: one ruled writing line for each line of the paragraph.
+ */
+export type ExtraStyle = "label" | "hint" | "check" | "annex" | "rows";
 const TITLE = "Plângere penală";
 
 const bytes = (base64: string) => Uint8Array.from(atob(base64), (char) => char.charCodeAt(0));
@@ -27,14 +32,19 @@ export async function buildDocx(paragraphs: string[], { title = TITLE, margin, s
   const edge = margin === undefined ? 1418 : Math.round(margin * 20);
   const children = paragraphs.map((paragraph, index) => {
     const style = styleOf(paragraph, index);
-    const bold = style === "title" || style === "heading";
+    const bold = style === "title" || style === "heading" || style === "label" || style === "annex";
     return new Paragraph({
       alignment: style === "title" ? AlignmentType.CENTER : AlignmentType.LEFT,
       keepLines: style === "signature",
-      spacing: { before: style === "heading" ? 240 : style === "signature" ? 480 : 0, after: style === "title" ? 320 : 160, line: 300 },
-      children: safe(paragraph)
+      // The signature never stands alone on a page of a model.
+      ...(style === "label" || (style === "hint" && index + 1 < paragraphs.length && styleOf(paragraphs[index + 1], index + 1) === "signature") ? { keepNext: true } : style === "annex" ? { pageBreakBefore: true } : {}),
+      spacing: { before: style === "heading" ? 240 : style === "signature" ? 480 : 0, after: style === "title" ? 320 : style === "label" ? 40 : 160, line: 300 },
+      children: safe(style === "check" ? `\u2610 ${paragraph}` : paragraph)
         .split("\n")
-        .map((line, lineIndex) => new TextRun({ text: line, bold, size: style === "title" ? 28 : 22, font: "Arial", break: lineIndex ? 1 : 0 })),
+        .flatMap((line, lineIndex) => {
+          const run = (text: string, font: string) => new TextRun({ text, bold, size: style === "title" ? 28 : 22, font, break: lineIndex ? 1 : 0 });
+          return style === "check" && lineIndex === 0 ? [run(line.slice(0, 1), "Segoe UI Symbol"), run(line.slice(1), "Arial")] : [run(line, "Arial")];
+        }),
     });
   });
   const document = new Document({
@@ -49,6 +59,8 @@ export async function buildDocx(paragraphs: string[], { title = TITLE, margin, s
 
 const A4 = { width: 595.28, height: 841.89 };
 const DEFAULT_MARGIN = 70;
+/** Height of a line for handwriting. */
+const ROW = 23;
 
 /** Wraps one logical line; a word wider than the page is broken between characters. */
 function wrapLine(line: string, font: PDFFont, size: number, maxWidth: number): string[] {
@@ -110,25 +122,41 @@ export async function buildPdf(
 
   paragraphs.forEach((paragraph, index) => {
     const style = styleOf(paragraph, index);
-    const size = style === "title" ? 14 : 11;
+    if (style === "rows") {
+      paragraph.split("\n").forEach(() => {
+        if (y - ROW < MARGIN) newPage();
+        y -= ROW;
+        page.drawLine({ start: { x: MARGIN, y }, end: { x: A4.width - MARGIN, y }, thickness: 0.5, color: rgb(0.45, 0.45, 0.45) });
+      });
+      y -= 12;
+      return;
+    }
+    if (style === "annex") newPage();
+    const size = style === "title" ? 14 : style === "hint" ? 9 : 11;
+    const indent = style === "check" ? 20 : 0;
     const lineHeight = size * 1.45;
     // The bold face is a Latin subset: text outside it keeps the regular face.
-    const font = (style === "title" || style === "heading") && /^[\u0020-\u024F\u2010-\u202F]*$/.test(paragraph) ? bold : regular;
-    const lines = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size, A4.width - MARGIN * 2));
+    const font = (style === "title" || style === "heading" || style === "label" || style === "annex") && /^[\u0020-\u024F\u2010-\u202F]*$/.test(paragraph) ? bold : regular;
+    const lines = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size, A4.width - MARGIN * 2 - indent));
     y -= style === "heading" ? 10 : style === "signature" ? 26 : 0;
     // Headings stay with their first lines; the signature line is never split from its space.
-    const keep = style === "signature" ? lineHeight * lines.length + 40 : style === "heading" ? lineHeight * 3 : lineHeight;
+    const keep = style === "signature" ? lineHeight * lines.length + 40 : style === "heading" ? lineHeight * 3 : style === "label" ? lineHeight * lines.length + 60 : lineHeight;
     if (y - keep < MARGIN) newPage();
+    let box = style === "check";
     for (const line of lines) {
       if (y - lineHeight < MARGIN) newPage();
       y -= lineHeight;
-      const x = style === "title" ? (A4.width - font.widthOfTextAtSize(line, size)) / 2 : MARGIN;
+      const x = style === "title" ? (A4.width - font.widthOfTextAtSize(line, size)) / 2 : MARGIN + indent;
+      if (box) {
+        page.drawRectangle({ x: MARGIN, y: y - 1.5, width: 11, height: 11, borderColor: rgb(0, 0, 0), borderWidth: 0.8 });
+        box = false;
+      }
       if (line) {
         selectFont(font);
         page.drawText(line, { x, y, size, color: rgb(0, 0, 0) });
       }
     }
-    y -= style === "title" ? 16 : 8;
+    y -= style === "title" ? 16 : style === "label" ? 1 : style === "hint" && styleOf(paragraphs[index + 1] ?? "", index + 1) === "rows" ? 0 : 8;
   });
 
   const pages = pdf.getPages();

@@ -21,7 +21,7 @@ export interface AiPage {
     blocks: ContentBlock[];
     subsections: { h3: string; blocks: ContentBlock[] }[];
   }[];
-  faq: { q: string; a: InlineSegment[] }[];
+  faq: { q: string; a: InlineSegment[]; more?: InlineSegment[][] }[];
   contactTitle: string;
   contact: InlineSegment[];
   resources: { label: string; href: string }[];

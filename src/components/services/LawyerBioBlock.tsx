@@ -13,6 +13,12 @@ function pickHeadshot(path: string) {
   return HEADSHOTS[sum % HEADSHOTS.length];
 }
 
+/** Replaces the text after the name and the second line. */
+export interface LawyerBioText {
+  suffix: string;
+  line: string;
+}
+
 export default function LawyerBioBlock({
   path,
   lang,
@@ -20,6 +26,7 @@ export default function LawyerBioBlock({
   externalRel = "noopener",
   headingTag = "h2",
   profileTo,
+  text,
 }: {
   path: string;
   lang: "ro" | "en";
@@ -28,6 +35,7 @@ export default function LawyerBioBlock({
   headingTag?: "h2" | "h3" | "h4";
   /** When set, the lawyer's name links to this internal profile page instead of the map. */
   profileTo?: string;
+  text?: LawyerBioText;
 }) {
   const isEn = lang === "en";
   const Heading = headingTag;
@@ -51,7 +59,7 @@ export default function LawyerBioBlock({
               <Link to={profileTo} className="hover:underline">
                 {isEn ? "Lawyer Bogdan Lamatic" : "Avocat Bogdan Lamatic"}
               </Link>
-              {!isEn && " - Drept Penal Bucuresti"}
+              {text ? text.suffix : !isEn && " - Drept Penal Bucuresti"}
             </>
           ) : (
             <a href="https://maps.app.goo.gl/AgVtSv4ev4ms3zvs5" target="_blank" rel={externalRel} className="hover:underline">
@@ -60,7 +68,7 @@ export default function LawyerBioBlock({
           )}
         </Heading>
         <span className="block text-foreground">
-          {isEn ? "Bucharest Bar · 19+ years of experience" : "Baroul București · 19+ ani experiență"}
+          {text?.line ?? (isEn ? "Bucharest Bar · 19+ years of experience" : "Baroul București · 19+ ani experiență")}
         </span>
         <span className="block text-foreground">Legal 500 · White-Collar Crime</span>
       </div>

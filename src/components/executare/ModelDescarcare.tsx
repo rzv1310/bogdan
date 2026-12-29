@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import modele from "@/lib/schemas/executare-modele.json";
 
 export const MODEL_NOTE =
-  "Model orientativ. Completează rubricile dintre paranteze, elimină indicațiile și variantele care nu se aplică și verifică instanța, anexele, data și semnătura înainte de depunere.";
+  "Model orientativ. Completează rubricile și verifică instanța, anexele, data și semnătura înainte de depunere. În Word, șterge indicațiile dintre paranteze și variantele care nu se aplică. În PDF-ul tipărit, bifează varianta aplicabilă acolo unde există căsuțe.";
 const STYLE = "min-h-11 border-[#e8d9c5] bg-[#faf0e6] text-foreground hover:bg-[#f3e4d0]";
 
 /** Word and PDF downloads of the empty model of a page. */

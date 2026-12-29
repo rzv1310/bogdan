@@ -10,7 +10,7 @@ import { serviceGraph } from "@/lib/schema-servicii";
 import { englishGraph } from "@/lib/schema-en";
 import RelatedServices from "@/components/RelatedServices";
 import { ServiceHeroCta } from "@/components/services/ServiceHeroCta";
-import LawyerBioBlock from "@/components/services/LawyerBioBlock";
+import LawyerBioBlock, { type LawyerBioText } from "@/components/services/LawyerBioBlock";
 import ServiceFaq from "@/components/services/ServiceFaq";
 import WhatsAppDocsCta from "@/components/services/WhatsAppDocsCta";
 import GoogleReviewCard from "@/components/services/GoogleReviewCard";
@@ -92,6 +92,8 @@ export interface SubServiceFaqItem {
   q: string;
   /** Plain text, or inline segments when the answer carries links. */
   a: string | InlineSegment[];
+  /** Later paragraphs of the same answer. */
+  more?: InlineSegment[][];
 }
 
 export interface SubServiceResource {
@@ -157,6 +159,8 @@ export interface SubServicePageData {
   heroNote?: string;
   /** Links the lawyer's name in the profile block to this internal page. */
   bioProfileTo?: string;
+  /** Other wording for the profile block. */
+  bioText?: LawyerBioText;
   /** When false, hides the Google reviews line in the hero. */
   heroReviews?: boolean;
 
@@ -226,7 +230,7 @@ function collectContextualPaths(data: SubServicePageData): string[] {
   data.faq.forEach((item) => {
     if (typeof item.a === "string") {
       for (const match of item.a.matchAll(hrefPattern)) addPath(match[1]);
-    } else fromSegments(item.a);
+    } else [item.a, ...(item.more ?? [])].forEach(fromSegments);
   });
   if (typeof data.contactText !== "string") fromSegments(data.contactText);
 
@@ -502,7 +506,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
 
         <ServiceHeroCta lang={data.lang} ariaLabel={`${heroCallLabel} - ${data.serviceName}`} note={data.heroNote} reviews={data.heroReviews} />
 
-        <LawyerBioBlock path={data.path} lang={data.lang} profileTo={data.bioProfileTo} />
+        <LawyerBioBlock path={data.path} lang={data.lang} profileTo={data.bioProfileTo} text={data.bioText} />
 
         {data.jumpLinks && (
           <nav aria-label="În această pagină" className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
@@ -593,7 +597,17 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         title={data.faqTitle ?? (isEn ? "Frequently asked questions" : "Întrebări frecvente")}
         items={data.faq.map((item) => ({
           q: item.q,
-          a: typeof item.a === "string" ? item.a : <p><Inline segments={item.a} /></p>,
+          a:
+            typeof item.a === "string" ? (
+              item.a
+            ) : (
+              <>
+                <p><Inline segments={item.a} /></p>
+                {item.more?.map((segments, index) => (
+                  <p key={index} className="mt-3"><Inline segments={segments} /></p>
+                ))}
+              </>
+            ),
         }))}
         ordered
         accordion={data.faqAccordion}

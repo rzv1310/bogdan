@@ -92,6 +92,12 @@
 # Sentence enforcement and rehabilitation (RO)
 
 - [x] Ten Romanian pages built from `content/executare-pedepse/sursa.md`: four calculators, isolated online rehabilitation form, 7 models in Word and PDF, fifth card on /servicii, RO menu and footer, ten links in eight older pages, schema, sitemaps. 428 tests, full build (189 routes, 0 errors), BeautifulSoup checks on `dist` (90 links = 42 + 48; 179 older pages compared), Chromium at 1440/390 px with axe-core, 14 downloads, form export while offline.
-- [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro the ten URLs (own title/canonical, full text without JavaScript, index), the 14 files (200, MIME, attachment name, noindex), the form, /servicii (86), menu, footer, sitemap.xml (189), /harta-site (188) and the ten older-page links. Waits on the deploy that starts after this turn ends.
+- [x] Live check of the ten URLs, files, form, menus and sitemaps: confirmed by the owner's audit of 29 December 2026.
 - [ ] Schema.org Validator and Google Rich Results Test for the ten URLs: need the live URLs.
 - [ ] Owner review: interface texts of the calculators and form, and the two JURIDICE.ro links (art. 161 and 91 Cod penal) that show an older form of the law.
+
+# Corrections after the audit of 29 December 2026 (sentence enforcement, RO)
+
+- [x] Rehabilitation form checks the term and the periods against the request date and marks drafts; 7 models rebuilt with separate rubrics, tick boxes, writing lines and annexes; audit wording on the ten pages. All tests, full build (189 routes, 0 errors), old and new builds compared (only the ten pages differ), form exported in Chromium at 1440/390 px.
+- [ ] After Netlify deploys this commit: confirm on avocatpenalbucuresti.ro the new texts of the ten pages, the content of the 14 files and the form with fictitious data (12, 13 and 14 March 2029). Waits on the deploy that starts after this turn ends.
+- [ ] Owner review of the wording that is not in the audit, highlighted in the review document in Files.

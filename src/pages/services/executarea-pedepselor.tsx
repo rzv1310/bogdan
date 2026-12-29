@@ -17,7 +17,7 @@ import {
   AI_RESOURCES_TITLE,
   AI_WHATSAPP_LABEL,
 } from "@/lib/aparareInstanta";
-import { epPillar as page, EP_GROUPED_SECTION } from "@/lib/executarePedepse";
+import { epPillar as page, EP_BIO, EP_GROUPED_SECTION } from "@/lib/executarePedepse";
 
 export default function ExecutareaPedepselor() {
   useServiceSEO({
@@ -62,7 +62,7 @@ export default function ExecutareaPedepselor() {
 
         <ServiceHeroCta lang="ro" reviews={false} />
 
-        <LawyerBioBlock path={page.path} lang="ro" profileTo={AI_PROFILE_PATH} />
+        <LawyerBioBlock path={page.path} lang="ro" profileTo={AI_PROFILE_PATH} text={EP_BIO} />
       </div>
 
       {page.sections.map((section) => {

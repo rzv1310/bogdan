@@ -3,96 +3,1162 @@
     "id": 1,
     "slug": "liberare-conditionata",
     "title": "Cerere de liberare condiționată",
-    "paragraphs": [
-      "Către Judecătoria [instanța de la locul de deținere]",
-      "Subsemnatul/Subsemnata [nume], deținut(ă) în [unitatea], în executarea pedepsei de [durata] aplicate prin [instanță, hotărâre, dosar, data rămânerii definitive], mandat nr. [număr], solicit liberarea condiționată în temeiul art. 100 Cod penal și art. 587 CPP.",
-      "La [data], conform [document], situația executării este următoarea [durata totală, perioada executată efectiv, perioade deduse, zile considerate executate suplimentar, regim]. Comisia a consemnat [proces-verbal, dată și concluzii, dacă există]. Cu privire la o cerere anterioară precizez [hotărârea, data rămânerii definitive și termenul stabilit, dacă este cazul].",
-      "În susținere arăt [conduita, activitățile, recompensele, eventualele sancțiuni și evoluția, sprijinul și planul de reintegrare]. Situația obligațiilor civile este [sume, plăți și dovezi ori circumstanțele concrete ale imposibilității și probele].",
-      "Solicit obținerea situației actualizate a executării și a caracterizării, dacă lipsesc, precum și administrarea următoarelor probe [lista și relevanța].",
-      "Anexez [lista documentelor]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [denumirea completă a judecătoriei]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele solicitantului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Locul de deținere"
+      },
+      {
+        "style": "hint",
+        "text": "[penitenciarul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedeapsa în executare"
+      },
+      {
+        "style": "hint",
+        "text": "[durata, instanța, numărul hotărârii și al dosarului, data rămânerii definitive, numărul mandatului]",
+        "rows": 3
+      },
+      {
+        "style": "body",
+        "text": "Solicit liberarea condiționată în temeiul art. 100 Cod penal și art. 587 CPP."
+      },
+      {
+        "style": "label",
+        "text": "Data și documentul din care rezultă situația executării"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an, documentul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Durata totală a pedepsei"
+      },
+      {
+        "style": "hint",
+        "text": "[zile]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Zile executate efectiv"
+      },
+      {
+        "style": "hint",
+        "text": "[inclusiv perioadele deduse]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Zile considerate executate suplimentar"
+      },
+      {
+        "style": "hint",
+        "text": "[separat de zilele efective]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Regimul de executare"
+      },
+      {
+        "style": "hint",
+        "text": "[regimul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Procesul-verbal al comisiei"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data întocmirii și concluziile, dacă există]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Data la care mi s-a adus la cunoștință procesul-verbal, sub semnătură (dacă este cazul)"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Cererea anterioară de liberare condiționată"
+      },
+      {
+        "style": "hint",
+        "text": "[hotărârea, data rămânerii definitive și termenul stabilit pentru reînnoire, dacă este cazul]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Conduita și planul de reintegrare"
+      },
+      {
+        "style": "hint",
+        "text": "[conduita, activitățile, recompensele, eventualele sancțiuni și evoluția, sprijinul și planul de reintegrare]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Situația obligațiilor civile"
+      },
+      {
+        "style": "hint",
+        "text": "[sume, plăți și dovezi ori circumstanțele concrete ale imposibilității și probele]",
+        "rows": 4
+      },
+      {
+        "style": "body",
+        "text": "Solicit obținerea situației actualizate a executării și a caracterizării, dacă lipsesc."
+      },
+      {
+        "style": "label",
+        "text": "Probele solicitate"
+      },
+      {
+        "style": "hint",
+        "text": "[lista și relevanța]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[lista documentelor]",
+        "rows": 4
+      }
     ]
   },
   {
     "id": 2,
     "slug": "reabilitare-judecatoreasca",
     "title": "Cerere de reabilitare judecătorească",
-    "paragraphs": [
-      "Către [instanța competentă]",
-      "Subsemnatul/Subsemnata [nume și prenume], cu domiciliul în [adresa completă], solicit, în temeiul art. 166-168 Cod penal și art. 529-530 CPP, reabilitarea judecătorească pentru condamnarea descrisă mai jos.",
-      "Prin [hotărârea, numărul, data, instanța și numărul dosarului], rămasă definitivă prin [modalitatea și data], am fost condamnat(ă) la [pedeapsa] pentru [fapta și încadrarea juridică].",
-      "Executarea pedepsei principale s-a încheiat astfel [modalitatea, data și dovada]. Consider împlinit termenul de reabilitare pentru următoarele motive [temeiul, durata și calculul].",
-      "Localitățile în care am locuit în perioada relevantă sunt [interval și localitate pentru fiecare perioadă].",
-      "Locurile de muncă și perioadele în care nu am lucrat sunt [interval, angajator sau situație pentru fiecare perioadă].",
-      "Cu privire la condiția referitoare la săvârșirea unei alte infracțiuni precizez [situația reală și eventualele proceduri relevante].",
-      "Cheltuielile judiciare au următoarea situație [sume, plăți și dovezi]. Pentru obligațiile civile arăt [sume, plăți, dovezi, eventuală imposibilitate justificată ori renunțarea părții civile].",
-      "Alte informații utile pentru identificarea dosarului și soluționarea cererii [detalii].",
-      "Solicit administrarea următoarelor probe și anexez [lista documentelor care dovedesc îndeplinirea condițiilor]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [instanța competentă]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele solicitantului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Domiciliul"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa completă]",
+        "rows": 2
+      },
+      {
+        "style": "body",
+        "text": "Solicit reabilitarea judecătorească pentru condamnarea identificată mai jos, în temeiul art. 166-168 Cod penal și art. 529-530 CPP."
+      },
+      {
+        "style": "label",
+        "text": "Hotărârea de condamnare"
+      },
+      {
+        "style": "hint",
+        "text": "[felul, numărul și data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Instanța și numărul dosarului"
+      },
+      {
+        "style": "hint",
+        "text": "[instanța de fond și numărul dosarului]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Rămânerea definitivă a hotărârii"
+      },
+      {
+        "style": "hint",
+        "text": "[modalitatea și data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedeapsa aplicată"
+      },
+      {
+        "style": "hint",
+        "text": "[felul și durata]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Fapta și încadrarea juridică"
+      },
+      {
+        "style": "hint",
+        "text": "[fapta și articolul din hotărâre]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Modul de executare a pedepsei principale"
+      },
+      {
+        "style": "hint",
+        "text": "[modalitatea]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data încheierii executării"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Dovada executării"
+      },
+      {
+        "style": "hint",
+        "text": "[documentul]",
+        "rows": 1
+      },
+      {
+        "style": "body",
+        "text": "Solicit instanței să verifice îndeplinirea condițiilor de reabilitare."
+      },
+      {
+        "style": "label",
+        "text": "Temeiul legal și calculul termenului"
+      },
+      {
+        "style": "hint",
+        "text": "[articolul, durata, data de la care curge și calculul]",
+        "rows": 4
+      },
+      {
+        "style": "label",
+        "text": "Localitățile în care am locuit"
+      },
+      {
+        "style": "hint",
+        "text": "[interval și localitate, de la executarea pedepsei până la introducerea cererii]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Locurile de muncă și perioadele fără serviciu"
+      },
+      {
+        "style": "hint",
+        "text": "[interval, angajator și adresa lui sau situația, de la executarea pedepsei până la introducerea cererii]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Declarația privind săvârșirea altor infracțiuni"
+      },
+      {
+        "style": "hint",
+        "text": "[situația reală și eventualele proceduri relevante]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Situația cheltuielilor judiciare"
+      },
+      {
+        "style": "hint",
+        "text": "[sume, plăți și dovezi]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Situația obligațiilor civile"
+      },
+      {
+        "style": "hint",
+        "text": "[sume, plăți, dovezi, eventuală imposibilitate justificată ori renunțarea părții civile]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Informații utile pentru identificarea dosarului și soluționarea cererii"
+      },
+      {
+        "style": "hint",
+        "text": "[detalii]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Probele solicitate"
+      },
+      {
+        "style": "hint",
+        "text": "[probele]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[lista documentelor care dovedesc îndeplinirea condițiilor]",
+        "rows": 3
+      },
+      {
+        "style": "annex",
+        "text": "Anexa 1. Continuarea istoricului"
+      },
+      {
+        "style": "label",
+        "text": "Localitățile în care am locuit"
+      },
+      {
+        "style": "hint",
+        "text": "[interval și localitate]",
+        "rows": 12
+      },
+      {
+        "style": "label",
+        "text": "Locurile de muncă și perioadele fără serviciu"
+      },
+      {
+        "style": "hint",
+        "text": "[interval, angajator și adresa lui sau situația]",
+        "rows": 12
+      }
     ]
   },
   {
     "id": 3,
     "slug": "contestatie-executare-penala",
     "title": "Contestație la executare penală",
-    "paragraphs": [
-      "Către [instanța competentă]",
-      "Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în calitate de [calitatea], formulez contestație privind executarea [hotărârea, instanța, dosarul, mandatul și actul contestat].",
-      "În temeiul art. 598 alin. (1) lit. [litera aplicabilă] CPP, solicit [măsura concretă].",
-      "Dispoziția relevantă a hotărârii este [pasaj]. La executare a intervenit următoarea problemă [fapte și date]. Consider că situația se încadrează în temeiul indicat deoarece [motivare și consecința asupra executării].",
-      "Solicit verificarea următoarelor acte [lista] și administrarea probelor [descriere].",
-      "Anexez [hotărâri, mandat și alte documente relevante]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [instanța competentă]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele contestatorului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Adresa și locul de deținere, dacă este cazul"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa, penitenciarul]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Calitatea"
+      },
+      {
+        "style": "hint",
+        "text": "[calitatea în care formulezi contestația]",
+        "rows": 1
+      },
+      {
+        "style": "body",
+        "text": "Formulez contestație la executare cu privire la hotărârea și actele de mai jos."
+      },
+      {
+        "style": "label",
+        "text": "Hotărârea și actele vizate"
+      },
+      {
+        "style": "hint",
+        "text": "[hotărârea, instanța, dosarul, mandatul și actul contestat]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Dispoziția relevantă a hotărârii"
+      },
+      {
+        "style": "hint",
+        "text": "[pasaj]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Împrejurările pe care se întemeiază contestația"
+      },
+      {
+        "style": "hint",
+        "text": "[fapte și date]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Motivul legal"
+      },
+      {
+        "style": "hint",
+        "text": "[litera aplicabilă din art. 598 alin. (1) CPP, de ce situația se încadrează în acest temei și consecința asupra executării]",
+        "rows": 4
+      },
+      {
+        "style": "label",
+        "text": "Solicitarea concretă"
+      },
+      {
+        "style": "hint",
+        "text": "[măsura pe care o ceri instanței]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Actele a căror verificare o solicit"
+      },
+      {
+        "style": "hint",
+        "text": "[lista]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Probele solicitate"
+      },
+      {
+        "style": "hint",
+        "text": "[descriere]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[hotărâri, mandat și alte documente relevante]",
+        "rows": 3
+      }
     ]
   },
   {
     "id": 4,
     "slug": "contopire-pedepse",
     "title": "Cerere de contopire a pedepselor",
-    "paragraphs": [
-      "Către [instanța competentă]",
-      "Subsemnatul/Subsemnata [nume și adresă, loc de deținere dacă este cazul], în temeiul art. 38-40 Cod penal și art. 585 alin. (1) lit. a) CPP, solicit constatarea concursului de infracțiuni și contopirea pedepselor de mai jos.",
-      "Prima hotărâre [instanța, dosarul, numărul, data, data definitivării, data faptei, pedepsele individuale, eventualul spor, mandatul].",
-      "A doua hotărâre [aceleași informații]. Alte hotărâri [repetați pentru fiecare hotărâre relevantă].",
-      "Motivele pentru care consider că există concurs sunt [cronologia faptelor și a condamnărilor definitive]. Solicit, după caz, repunerea pedepselor componente în individualitatea lor, stabilirea rezultantei și deducerea perioadelor prevăzute de lege [intervale, dosare, dovezi].",
-      "Solicit măsurile corespunzătoare privind mandatele de executare și atașarea hotărârilor cu datele definitivării, precum și a situației executării.",
-      "Anexez [lista documentelor]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [instanța competentă]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele solicitantului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Adresa și locul de deținere, dacă este cazul"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa, penitenciarul]",
+        "rows": 2
+      },
+      {
+        "style": "body",
+        "text": "Solicit constatarea concursului de infracțiuni și contopirea pedepselor de mai jos, în temeiul art. 38-40 Cod penal și art. 585 alin. (1) lit. a) CPP."
+      },
+      {
+        "style": "heading",
+        "text": "Prima hotărâre"
+      },
+      {
+        "style": "label",
+        "text": "Instanța și numărul dosarului"
+      },
+      {
+        "style": "hint",
+        "text": "[instanța, dosarul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numărul și data hotărârii"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data faptei"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data rămânerii definitive"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedepsele individuale și eventualul spor"
+      },
+      {
+        "style": "hint",
+        "text": "[fiecare pedeapsă, separat]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Mandatul de executare"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Perioadele executate"
+      },
+      {
+        "style": "hint",
+        "text": "[intervale, dovezi]",
+        "rows": 2
+      },
+      {
+        "style": "heading",
+        "text": "A doua hotărâre"
+      },
+      {
+        "style": "label",
+        "text": "Instanța și numărul dosarului"
+      },
+      {
+        "style": "hint",
+        "text": "[instanța, dosarul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numărul și data hotărârii"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data faptei"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data rămânerii definitive"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedepsele individuale și eventualul spor"
+      },
+      {
+        "style": "hint",
+        "text": "[fiecare pedeapsă, separat]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Mandatul de executare"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Perioadele executate"
+      },
+      {
+        "style": "hint",
+        "text": "[intervale, dovezi]",
+        "rows": 2
+      },
+      {
+        "style": "heading",
+        "text": "Motivele și solicitările"
+      },
+      {
+        "style": "body",
+        "text": "Pentru alte hotărâri se completează anexa 1."
+      },
+      {
+        "style": "label",
+        "text": "Motivele pentru care consider că există concurs"
+      },
+      {
+        "style": "hint",
+        "text": "[cronologia faptelor și a condamnărilor definitive]",
+        "rows": 6
+      },
+      {
+        "style": "body",
+        "text": "Solicit, după caz, repunerea pedepselor componente în individualitatea lor, stabilirea rezultantei și deducerea perioadelor prevăzute de lege."
+      },
+      {
+        "style": "label",
+        "text": "Perioadele pentru care solicit deducerea"
+      },
+      {
+        "style": "hint",
+        "text": "[intervale, dosare, dovezi]",
+        "rows": 3
+      },
+      {
+        "style": "body",
+        "text": "Solicit măsurile corespunzătoare privind mandatele de executare și atașarea hotărârilor cu datele definitivării, precum și a situației executării."
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[lista documentelor]",
+        "rows": 4
+      },
+      {
+        "style": "annex",
+        "text": "Anexa 1. Altă hotărâre"
+      },
+      {
+        "style": "hint",
+        "text": "[Repetă această pagină pentru fiecare hotărâre suplimentară.]"
+      },
+      {
+        "style": "label",
+        "text": "Instanța și numărul dosarului"
+      },
+      {
+        "style": "hint",
+        "text": "[instanța, dosarul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numărul și data hotărârii"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data faptei"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data rămânerii definitive"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedepsele individuale și eventualul spor"
+      },
+      {
+        "style": "hint",
+        "text": "[fiecare pedeapsă, separat]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Mandatul de executare"
+      },
+      {
+        "style": "hint",
+        "text": "[numărul, data]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Perioadele executate"
+      },
+      {
+        "style": "hint",
+        "text": "[intervale, dovezi]",
+        "rows": 2
+      }
     ]
   },
   {
     "id": 5,
     "slug": "amanare-executare-pedeapsa",
     "title": "Cerere de amânare a executării pedepsei",
-    "paragraphs": [
-      "Către [instanța de executare, pentru motiv medical în atenția judecătorului delegat cu executarea]",
-      "Subsemnatul/Subsemnata [nume, domiciliu], condamnat(ă) prin [hotărâre, instanță, dosar și data definitivării] la [pedeapsa], mandat [număr, dacă este cunoscut], solicit amânarea executării în temeiul art. 589 alin. (1) lit. [a sau b] și art. 591 CPP.",
-      "Situația executării la data cererii este [precizați]. Solicit amânarea pentru [perioada justificată sau până la încetarea cauzei, după temei].",
-      "Motivul concret este [situația medicală, tratamentul necesar și condițiile de asigurare a acestuia ori sarcina sau situația copilului mai mic de un an]. În susținere invoc [împrejurări și dovezi specifice temeiului ales].",
-      "Pentru motivul medical solicit efectuarea expertizei medico-legale cu privire la condițiile prevăzute la art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]",
-      "Pe perioada solicitată voi locui la [adresă]. Anexez [înscrisuri medicale sau de stare civilă și celelalte acte relevante]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [denumirea instanței de executare]",
+        "rows": 1
+      },
+      {
+        "style": "hint",
+        "text": "[Pentru motivul medical, cererea se depune la judecătorul delegat cu executarea din cadrul instanței de executare.]"
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele solicitantului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Domiciliul"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa completă]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Hotărârea de condamnare"
+      },
+      {
+        "style": "hint",
+        "text": "[hotărârea, instanța, dosarul și data rămânerii definitive]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Pedeapsa și mandatul de executare"
+      },
+      {
+        "style": "hint",
+        "text": "[durata, numărul mandatului, dacă este cunoscut]",
+        "rows": 1
+      },
+      {
+        "style": "body",
+        "text": "Solicit amânarea executării pedepsei în temeiul art. 589 alin. (1) și art. 591 CPP, pentru motivul bifat mai jos."
+      },
+      {
+        "style": "check",
+        "text": "Motiv medical, art. 589 alin. (1) lit. a) CPP"
+      },
+      {
+        "style": "check",
+        "text": "Sarcină, art. 589 alin. (1) lit. b) CPP"
+      },
+      {
+        "style": "check",
+        "text": "Copil mai mic de un an, art. 589 alin. (1) lit. b) CPP"
+      },
+      {
+        "style": "label",
+        "text": "Situația executării la data cererii"
+      },
+      {
+        "style": "hint",
+        "text": "[precizați]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Perioada pentru care solicit amânarea"
+      },
+      {
+        "style": "hint",
+        "text": "[perioada justificată la motivul medical; până la încetarea cauzei la sarcină sau copil]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Descrierea motivului"
+      },
+      {
+        "style": "hint",
+        "text": "[situația medicală, tratamentul necesar și condițiile de asigurare a acestuia ori sarcina sau situația copilului]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Dovezile pe care mă bazez"
+      },
+      {
+        "style": "hint",
+        "text": "[împrejurări și dovezi specifice motivului bifat]",
+        "rows": 3
+      },
+      {
+        "style": "body",
+        "text": "Bifează rândul următor numai dacă invoci motivul medical."
+      },
+      {
+        "style": "check",
+        "text": "Solicit efectuarea expertizei medico-legale cu privire la condițiile prevăzute la art. 589 alin. (1) lit. a) CPP."
+      },
+      {
+        "style": "label",
+        "text": "Adresa pe perioada amânării"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[înscrisuri medicale sau de stare civilă și celelalte acte relevante]",
+        "rows": 3
+      }
     ]
   },
   {
     "id": 6,
     "slug": "intrerupere-executare-pedeapsa",
     "title": "Cerere de întrerupere a executării pedepsei",
-    "paragraphs": [
-      "Către [instanța competentă de la locul de deținere]",
-      "Subsemnatul/Subsemnata [nume, domiciliu], deținut(ă) în [unitatea], în executarea pedepsei [durata, hotărârea, instanța, dosarul, data definitivării și mandatul], solicit întreruperea executării în temeiul art. 592-593 CPP raportat la art. 589 alin. (1) lit. [a sau b] CPP.",
-      "Executarea a început la [data]. Motivul cererii este [descriere concretă, cronologie, situația medicală ori date privind sarcina sau copilul mai mic de un an]. Solicit întreruperea pentru [durata motivată sau până la încetarea cauzei, după caz].",
-      "Pentru motivul medical solicit obținerea evidențelor medicale de la [unitatea] și efectuarea expertizei medico-legale privind condițiile art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]",
-      "Adresa pentru perioada întreruperii este [adresă]. Precizez următoarele informații privind întreruperile anterioare [date și soluții, dacă există].",
-      "Anexez [lista documentelor relevante]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [instanța competentă de la locul de deținere]",
+        "rows": 1
+      },
+      {
+        "style": "hint",
+        "text": "[Instanța de același grad cu instanța de executare, în a cărei circumscripție se află locul de deținere.]"
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele solicitantului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Domiciliul și locul de deținere"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa, penitenciarul]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Pedeapsa în executare"
+      },
+      {
+        "style": "hint",
+        "text": "[durata, hotărârea, instanța, dosarul, data rămânerii definitive și mandatul]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Data la care a început executarea"
+      },
+      {
+        "style": "hint",
+        "text": "[zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "body",
+        "text": "Solicit întreruperea executării în temeiul art. 592 și 593 CPP, coroborate cu art. 589 alin. (1) lit. [a sau b] CPP, pentru motivul bifat mai jos."
+      },
+      {
+        "style": "check",
+        "text": "Motiv medical, art. 589 alin. (1) lit. a) CPP"
+      },
+      {
+        "style": "check",
+        "text": "Sarcină, art. 589 alin. (1) lit. b) CPP"
+      },
+      {
+        "style": "check",
+        "text": "Copil mai mic de un an, art. 589 alin. (1) lit. b) CPP"
+      },
+      {
+        "style": "label",
+        "text": "Durata pentru care solicit întreruperea"
+      },
+      {
+        "style": "hint",
+        "text": "[durata motivată sau până la încetarea cauzei, după caz]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Descrierea motivului"
+      },
+      {
+        "style": "hint",
+        "text": "[descriere concretă, cronologie, situația medicală ori date privind sarcina sau copilul]",
+        "rows": 10
+      },
+      {
+        "style": "body",
+        "text": "Bifează rândul următor numai dacă invoci motivul medical."
+      },
+      {
+        "style": "check",
+        "text": "Solicit obținerea evidențelor medicale și efectuarea expertizei medico-legale privind condițiile prevăzute la art. 589 alin. (1) lit. a) CPP."
+      },
+      {
+        "style": "label",
+        "text": "Unitatea care deține evidențele medicale (dacă este cazul)"
+      },
+      {
+        "style": "hint",
+        "text": "[unitatea]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Adresa pe perioada întreruperii"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Întreruperile anterioare"
+      },
+      {
+        "style": "hint",
+        "text": "[date și soluții, dacă există]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[lista documentelor relevante]",
+        "rows": 4
+      }
     ]
   },
   {
     "id": 8,
     "slug": "contestatie-prescriptie-executare",
     "title": "Contestație la executare privind prescripția executării pedepsei",
-    "paragraphs": [
-      "Către [instanța competentă]",
-      "Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în temeiul art. 598 alin. (1) lit. d) CPP și art. 161-164 Cod penal, solicit constatarea prescripției executării pedepsei principale [pedeapsa] și dispunerea măsurilor legale privind [actele de executare vizate].",
-      "Condamnarea a fost pronunțată prin [instanța, dosarul, hotărârea, fapta, data săvârșirii, data și modalitatea definitivării]. Actele de executare cunoscute sunt [mandate, date, demersuri interne și internaționale].",
-      "Consider aplicabil următorul termen [durata și temeiul]. Data de început și justificarea ei sunt [detalii]. Prezint cronologic împrejurările relevante pentru întrerupere sau suspendare și efectul pe care îl invoc [date, acte, argumente și calcul].",
-      "Solicit atașarea dosarului de executare și obținerea următoarelor informații [autoritatea, documentul, relevanța].",
-      "Anexez [lista documentelor]."
+    "blocks": [
+      {
+        "style": "body",
+        "text": "Către [instanța competentă]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Numele și prenumele contestatorului"
+      },
+      {
+        "style": "hint",
+        "text": "[nume și prenume]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Adresa și locul de deținere, dacă este cazul"
+      },
+      {
+        "style": "hint",
+        "text": "[adresa, penitenciarul]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Condamnarea"
+      },
+      {
+        "style": "hint",
+        "text": "[instanța, dosarul, hotărârea, data și modalitatea rămânerii definitive]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Fapta și data săvârșirii"
+      },
+      {
+        "style": "hint",
+        "text": "[fapta, zi/lună/an]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Pedeapsa principală"
+      },
+      {
+        "style": "hint",
+        "text": "[felul și durata]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Actele de executare cunoscute"
+      },
+      {
+        "style": "hint",
+        "text": "[mandate, date, demersuri interne și internaționale]",
+        "rows": 3
+      },
+      {
+        "style": "body",
+        "text": "Solicit constatarea prescripției executării pedepsei principale și dispunerea măsurilor legale privind actele de executare indicate, în temeiul art. 598 alin. (1) lit. d) CPP și art. 161-164 Cod penal."
+      },
+      {
+        "style": "label",
+        "text": "Durata termenului invocat"
+      },
+      {
+        "style": "hint",
+        "text": "[ani și luni]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Temeiul legal al duratei"
+      },
+      {
+        "style": "hint",
+        "text": "[articolul]",
+        "rows": 1
+      },
+      {
+        "style": "label",
+        "text": "Data de la care curge termenul"
+      },
+      {
+        "style": "hint",
+        "text": "[data și justificarea ei]",
+        "rows": 2
+      },
+      {
+        "style": "label",
+        "text": "Evenimentele ulterioare"
+      },
+      {
+        "style": "hint",
+        "text": "[cronologic, date și acte relevante pentru întrerupere sau suspendare]",
+        "rows": 8
+      },
+      {
+        "style": "label",
+        "text": "Calculul și argumentele"
+      },
+      {
+        "style": "hint",
+        "text": "[efectul fiecărui eveniment și data la care consideri că s-a împlinit termenul]",
+        "rows": 6
+      },
+      {
+        "style": "body",
+        "text": "Solicit atașarea dosarului de executare."
+      },
+      {
+        "style": "label",
+        "text": "Informațiile a căror obținere o solicit"
+      },
+      {
+        "style": "hint",
+        "text": "[autoritatea, documentul, relevanța]",
+        "rows": 3
+      },
+      {
+        "style": "label",
+        "text": "Anexe"
+      },
+      {
+        "style": "hint",
+        "text": "[lista documentelor]",
+        "rows": 4
+      }
     ]
   }
 ]

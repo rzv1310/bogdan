@@ -242,9 +242,9 @@ assert(prescriptie({...b,luni:10,start:"2023-02-30"}).manual);
 
 ## 7. Modele și generator
 
-Creează la build șapte perechi DOCX și PDF din cele șapte texte de mai jos. Sunt surse editoriale complete incluse în acest document. Generează fișierele reale, nu aștepta alte atașamente. Folosește biblioteca și sistemul de descărcări care funcționează acum pentru plângeri. Fiecare marcaj MODEL urmat de numărul paginii se înlocuiește cu „Descarcă model Word” și „Descarcă PDF”, apoi „Model orientativ. Completează rubricile dintre paranteze, elimină indicațiile și variantele care nu se aplică și verifică instanța, anexele, data și semnătura înainte de depunere.” Nu oferi formulare generice de revocare în numele persoanei condamnate.
+Creează la build șapte perechi DOCX și PDF din cele șapte texte de mai jos. Sunt surse editoriale complete incluse în acest document. Generează fișierele reale, nu aștepta alte atașamente. Folosește biblioteca și sistemul de descărcări care funcționează acum pentru plângeri. Fiecare marcaj MODEL urmat de numărul paginii se înlocuiește cu „Descarcă model Word” și „Descarcă PDF”, apoi „Model orientativ. Completează rubricile și verifică instanța, anexele, data și semnătura înainte de depunere. În Word, șterge indicațiile dintre paranteze și variantele care nu se aplică. În PDF-ul tipărit, bifează varianta aplicabilă acolo unde există căsuțe.” Nu oferi formulare generice de revocare în numele persoanei condamnate.
 
-Folosește /modele/executare/{slug}.docx și .pdf pe domeniul principal, după slugul din antetul fiecărui șablon. Denumirile fișierelor să coincidă cu aceste sluguri, fără spații, fragmente aleatorii sau parametri. Servire GET direct cu HTTP 200, fără redirect către index.html, MIME corect, Content-Disposition attachment cu numele complet, X-Robots-Tag noindex numai pe documente. Fără PDF sau DOCX în sitemap. A4, margini de 2 cm, font cu diacritice încorporat în PDF, text selectabil. Titlul din antetul șablonului apare centrat sub destinatar. Nu include numărul șablonului sau slugul în document. Modelele pe hârtie au spațiu de completare și linii suplimentare pentru cronologii. În toate documentele, după ultimul paragraf, adaugă rubricile „Data [zi/lună/an]” și „Semnătura [semnătură]”. Fără sigla instanței, date ale cabinetului, reprezentare prezumată sau afirmații factuale precompletate.
+Folosește /modele/executare/{slug}.docx și .pdf pe domeniul principal, după slugul din antetul fiecărui șablon. Denumirile fișierelor să coincidă cu aceste sluguri, fără spații, fragmente aleatorii sau parametri. Servire GET direct cu HTTP 200, fără redirect către index.html, MIME corect, Content-Disposition attachment cu numele complet, X-Robots-Tag noindex numai pe documente. Fără PDF sau DOCX în sitemap. A4, margini de 2 cm, font cu diacritice încorporat în PDF, text selectabil. Titlul din antetul șablonului apare centrat sub destinatar. Nu include numărul șablonului sau slugul în document. Modelele pe hârtie au spațiu de completare și linii suplimentare pentru cronologii. În toate documentele, după ultimul paragraf și înaintea anexelor, adaugă o singură dată rubricile „Data [zi/lună/an]” și „Semnătura [semnătură]”. Fără sigla instanței, date ale cabinetului, reprezentare prezumată sau afirmații factuale precompletate.
 
 ### GEN2 | Completează cererea de reabilitare online
 
@@ -253,120 +253,421 @@ Doar pe pagina 02, după descărcări. Titlu H3 „Completează cererea de reabi
 Reutilizează izolarea formularului de plângeri. Nicio cerere de rețea din formular, stocare persistentă, jurnalizare, telemetrie, captură de sesiune, încărcare de documente, servicii de traducere sau transmitere prin postMessage a valorilor ori documentului. Nu expune câmpurile în URL sau în analytics. Include fonturile și bibliotecile local în resursa izolată, fără CDN. Blochează conexiunile externe și trimiterea de formulare, permite doar funcțiile necesare de descărcare locală. Nu colecta CNP. Afișează „Datele rămân în acest formular până îl închizi sau îl resetezi. Fișierele descărcate rămân pe dispozitiv.” Aplică formularelor autocomplete off, spellcheck false și curățare la resetare/închidere, inclusiv la revenirea din istoricul browserului. Nu adăuga urmărire a acțiunilor pentru aceste instrumente.
 
 - Pasul 1 „Este potrivit acest model?” Doar pentru persoana condamnată care formulează în nume propriu pentru o singură condamnare la închisoare executată mai mare de 2 ani, fără regim special. Întreabă explicit asupra acestor condiții și dacă există alte condamnări sau incidente. La amendă, suspendare ori închisoare de maximum 2 ani trimite la secțiunea reabilitării de drept. Pentru situații incerte, cerere după deces, prescripție, cumul, condamnare străină ori caz special, oferă verificare individuală și modelul necompletat. Nu solicita date personale înaintea acestui pas.
-- Pasul 2 „Instanța și condamnarea”. Folosește fiecare rubrică din modelul 2, cu câmpuri distincte pentru instanță, identitate, domiciliu, număr dosar, număr și dată hotărâre, instanța de fond, definitivare, faptă, încadrare, pedeapsă și dovada executării. Bifă „Voi completa datele personale de mână, după tipărire”. Numai numele și domiciliul rămân linii necompletate la această alegere.
-- Pasul 3 „Perioade și documente”. Două liste repetabile de localități și locuri de muncă, cu intervale și perioade fără serviciu. Semnalează capăt anterior începutului, goluri în perioade și date incompatibile. Adaugă temeiuri, calculul motivat al termenului, situația altor fapte, cheltuieli judiciare și obligații civile separat, informații suplimentare, probe, anexe și data. Pentru date incomplete oferă „Salvează proiect incomplet”, cu marcaj vizibil în document și câmpurile lipsă. Nu completa automat declarații privind necomiterea unei infracțiuni sau plata.
+- Pasul 2 „Instanța și condamnarea”. Câmpuri distincte pentru instanță, identitate, domiciliu, hotărâre, definitivare, faptă, încadrare, pedeapsă, modul de executare, data încheierii și dovada executării. Bifă „Voi completa datele personale de mână, după tipărire”. Apoi întrebările calculatorului care nu au fost puse la pasul 1, fără răspuns preselectat.
+- Pasul 3 „Perioade și documente”. Data cererii este limita perioadelor și reperul pentru termen. Două liste repetabile, de localități și locuri de muncă cu adresa angajatorului. Intervalele inversate sau ulterioare cererii se resping. Golurile și suprapunerile se semnalează. Termenul se calculează cu aceeași funcție ca în CALC2. Înainte de împlinire, în ziua-limită, la date lipsă sau la o situație care nu poate fi verificată, se oferă numai un document marcat „Proiect pentru verificare”. Declarațiile rămân exact cum le scrie solicitantul.
 - Pasul 4 „Verifică cererea”. Previzualizare integrală pe baza modelului 2, editare prin revenire, „Descarcă Word”, „Descarcă PDF”, „Șterge datele”. Confirmă resetarea numai dacă există date. Textul utilizatorului se tratează ca text simplu, fără interpretare HTML. Exportul cu diacritice și paginarea trebuie să funcționeze fără internet după inițializare. Păstrează spațiul pentru semnătură, fără simularea unei semnături digitale. Nu prezenta proiectul ca verificat de avocat.
 
 ### Textele pentru fișiere
 
+Convenții: `**Rubrică**` urmată de indicația dintre paranteze; `{n}` arată câte rânduri de scris primește PDF-ul; `☐` este o căsuță de bifat; `==` este un subtitlu; `=== ` începe o anexă pe pagină nouă, după semnătură.
 
 #### MODEL1 | liberare-conditionata | Cerere de liberare condiționată
 
-Către Judecătoria [instanța de la locul de deținere]
+Către [denumirea completă a judecătoriei] {1}
 
-Subsemnatul/Subsemnata [nume], deținut(ă) în [unitatea], în executarea pedepsei de [durata] aplicate prin [instanță, hotărâre, dosar, data rămânerii definitive], mandat nr. [număr], solicit liberarea condiționată în temeiul art. 100 Cod penal și art. 587 CPP.
+**Numele și prenumele solicitantului**
+[nume și prenume] {1}
 
-La [data], conform [document], situația executării este următoarea [durata totală, perioada executată efectiv, perioade deduse, zile considerate executate suplimentar, regim]. Comisia a consemnat [proces-verbal, dată și concluzii, dacă există]. Cu privire la o cerere anterioară precizez [hotărârea, data rămânerii definitive și termenul stabilit, dacă este cazul].
+**Locul de deținere**
+[penitenciarul] {1}
 
-În susținere arăt [conduita, activitățile, recompensele, eventualele sancțiuni și evoluția, sprijinul și planul de reintegrare]. Situația obligațiilor civile este [sume, plăți și dovezi ori circumstanțele concrete ale imposibilității și probele].
+**Pedeapsa în executare**
+[durata, instanța, numărul hotărârii și al dosarului, data rămânerii definitive, numărul mandatului] {3}
 
-Solicit obținerea situației actualizate a executării și a caracterizării, dacă lipsesc, precum și administrarea următoarelor probe [lista și relevanța].
+Solicit liberarea condiționată în temeiul art. 100 Cod penal și art. 587 CPP.
 
-Anexez [lista documentelor].
+**Data și documentul din care rezultă situația executării**
+[zi/lună/an, documentul] {1}
+
+**Durata totală a pedepsei**
+[zile] {1}
+
+**Zile executate efectiv**
+[inclusiv perioadele deduse] {1}
+
+**Zile considerate executate suplimentar**
+[separat de zilele efective] {1}
+
+**Regimul de executare**
+[regimul] {1}
+
+**Procesul-verbal al comisiei**
+[numărul, data întocmirii și concluziile, dacă există] {2}
+
+**Data la care mi s-a adus la cunoștință procesul-verbal, sub semnătură (dacă este cazul)**
+[zi/lună/an] {1}
+
+**Cererea anterioară de liberare condiționată**
+[hotărârea, data rămânerii definitive și termenul stabilit pentru reînnoire, dacă este cazul] {2}
+
+**Conduita și planul de reintegrare**
+[conduita, activitățile, recompensele, eventualele sancțiuni și evoluția, sprijinul și planul de reintegrare] {8}
+
+**Situația obligațiilor civile**
+[sume, plăți și dovezi ori circumstanțele concrete ale imposibilității și probele] {4}
+
+Solicit obținerea situației actualizate a executării și a caracterizării, dacă lipsesc.
+
+**Probele solicitate**
+[lista și relevanța] {3}
+
+**Anexe**
+[lista documentelor] {4}
 
 #### MODEL2 | reabilitare-judecatoreasca | Cerere de reabilitare judecătorească
 
-Către [instanța competentă]
+Către [instanța competentă] {1}
 
-Subsemnatul/Subsemnata [nume și prenume], cu domiciliul în [adresa completă], solicit, în temeiul art. 166-168 Cod penal și art. 529-530 CPP, reabilitarea judecătorească pentru condamnarea descrisă mai jos.
+**Numele și prenumele solicitantului**
+[nume și prenume] {1}
 
-Prin [hotărârea, numărul, data, instanța și numărul dosarului], rămasă definitivă prin [modalitatea și data], am fost condamnat(ă) la [pedeapsa] pentru [fapta și încadrarea juridică].
+**Domiciliul**
+[adresa completă] {2}
 
-Executarea pedepsei principale s-a încheiat astfel [modalitatea, data și dovada]. Consider împlinit termenul de reabilitare pentru următoarele motive [temeiul, durata și calculul].
+Solicit reabilitarea judecătorească pentru condamnarea identificată mai jos, în temeiul art. 166-168 Cod penal și art. 529-530 CPP.
 
-Localitățile în care am locuit în perioada relevantă sunt [interval și localitate pentru fiecare perioadă].
+**Hotărârea de condamnare**
+[felul, numărul și data] {1}
 
-Locurile de muncă și perioadele în care nu am lucrat sunt [interval, angajator sau situație pentru fiecare perioadă].
+**Instanța și numărul dosarului**
+[instanța de fond și numărul dosarului] {1}
 
-Cu privire la condiția referitoare la săvârșirea unei alte infracțiuni precizez [situația reală și eventualele proceduri relevante].
+**Rămânerea definitivă a hotărârii**
+[modalitatea și data] {1}
 
-Cheltuielile judiciare au următoarea situație [sume, plăți și dovezi]. Pentru obligațiile civile arăt [sume, plăți, dovezi, eventuală imposibilitate justificată ori renunțarea părții civile].
+**Pedeapsa aplicată**
+[felul și durata] {1}
 
-Alte informații utile pentru identificarea dosarului și soluționarea cererii [detalii].
+**Fapta și încadrarea juridică**
+[fapta și articolul din hotărâre] {2}
 
-Solicit administrarea următoarelor probe și anexez [lista documentelor care dovedesc îndeplinirea condițiilor].
+**Modul de executare a pedepsei principale**
+[modalitatea] {1}
+
+**Data încheierii executării**
+[zi/lună/an] {1}
+
+**Dovada executării**
+[documentul] {1}
+
+Solicit instanței să verifice îndeplinirea condițiilor de reabilitare.
+
+**Temeiul legal și calculul termenului**
+[articolul, durata, data de la care curge și calculul] {4}
+
+**Localitățile în care am locuit**
+[interval și localitate, de la executarea pedepsei până la introducerea cererii] {8}
+
+**Locurile de muncă și perioadele fără serviciu**
+[interval, angajator și adresa lui sau situația, de la executarea pedepsei până la introducerea cererii] {8}
+
+**Declarația privind săvârșirea altor infracțiuni**
+[situația reală și eventualele proceduri relevante] {3}
+
+**Situația cheltuielilor judiciare**
+[sume, plăți și dovezi] {2}
+
+**Situația obligațiilor civile**
+[sume, plăți, dovezi, eventuală imposibilitate justificată ori renunțarea părții civile] {3}
+
+**Informații utile pentru identificarea dosarului și soluționarea cererii**
+[detalii] {2}
+
+**Probele solicitate**
+[probele] {2}
+
+**Anexe**
+[lista documentelor care dovedesc îndeplinirea condițiilor] {3}
+
+=== Anexa 1. Continuarea istoricului
+
+**Localitățile în care am locuit**
+[interval și localitate] {12}
+
+**Locurile de muncă și perioadele fără serviciu**
+[interval, angajator și adresa lui sau situația] {12}
 
 #### MODEL3 | contestatie-executare-penala | Contestație la executare penală
 
-Către [instanța competentă]
+Către [instanța competentă] {1}
 
-Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în calitate de [calitatea], formulez contestație privind executarea [hotărârea, instanța, dosarul, mandatul și actul contestat].
+**Numele și prenumele contestatorului**
+[nume și prenume] {1}
 
-În temeiul art. 598 alin. (1) lit. [litera aplicabilă] CPP, solicit [măsura concretă].
+**Adresa și locul de deținere, dacă este cazul**
+[adresa, penitenciarul] {2}
 
-Dispoziția relevantă a hotărârii este [pasaj]. La executare a intervenit următoarea problemă [fapte și date]. Consider că situația se încadrează în temeiul indicat deoarece [motivare și consecința asupra executării].
+**Calitatea**
+[calitatea în care formulezi contestația] {1}
 
-Solicit verificarea următoarelor acte [lista] și administrarea probelor [descriere].
+Formulez contestație la executare cu privire la hotărârea și actele de mai jos.
 
-Anexez [hotărâri, mandat și alte documente relevante].
+**Hotărârea și actele vizate**
+[hotărârea, instanța, dosarul, mandatul și actul contestat] {3}
+
+**Dispoziția relevantă a hotărârii**
+[pasaj] {3}
+
+**Împrejurările pe care se întemeiază contestația**
+[fapte și date] {8}
+
+**Motivul legal**
+[litera aplicabilă din art. 598 alin. (1) CPP, de ce situația se încadrează în acest temei și consecința asupra executării] {4}
+
+**Solicitarea concretă**
+[măsura pe care o ceri instanței] {3}
+
+**Actele a căror verificare o solicit**
+[lista] {2}
+
+**Probele solicitate**
+[descriere] {2}
+
+**Anexe**
+[hotărâri, mandat și alte documente relevante] {3}
 
 #### MODEL4 | contopire-pedepse | Cerere de contopire a pedepselor
 
-Către [instanța competentă]
+Către [instanța competentă] {1}
 
-Subsemnatul/Subsemnata [nume și adresă, loc de deținere dacă este cazul], în temeiul art. 38-40 Cod penal și art. 585 alin. (1) lit. a) CPP, solicit constatarea concursului de infracțiuni și contopirea pedepselor de mai jos.
+**Numele și prenumele solicitantului**
+[nume și prenume] {1}
 
-Prima hotărâre [instanța, dosarul, numărul, data, data definitivării, data faptei, pedepsele individuale, eventualul spor, mandatul].
+**Adresa și locul de deținere, dacă este cazul**
+[adresa, penitenciarul] {2}
 
-A doua hotărâre [aceleași informații]. Alte hotărâri [repetați pentru fiecare hotărâre relevantă].
+Solicit constatarea concursului de infracțiuni și contopirea pedepselor de mai jos, în temeiul art. 38-40 Cod penal și art. 585 alin. (1) lit. a) CPP.
 
-Motivele pentru care consider că există concurs sunt [cronologia faptelor și a condamnărilor definitive]. Solicit, după caz, repunerea pedepselor componente în individualitatea lor, stabilirea rezultantei și deducerea perioadelor prevăzute de lege [intervale, dosare, dovezi].
+== Prima hotărâre
+
+**Instanța și numărul dosarului**
+[instanța, dosarul] {1}
+
+**Numărul și data hotărârii**
+[numărul, data] {1}
+
+**Data faptei**
+[zi/lună/an] {1}
+
+**Data rămânerii definitive**
+[zi/lună/an] {1}
+
+**Pedepsele individuale și eventualul spor**
+[fiecare pedeapsă, separat] {2}
+
+**Mandatul de executare**
+[numărul, data] {1}
+
+**Perioadele executate**
+[intervale, dovezi] {2}
+
+== A doua hotărâre
+
+**Instanța și numărul dosarului**
+[instanța, dosarul] {1}
+
+**Numărul și data hotărârii**
+[numărul, data] {1}
+
+**Data faptei**
+[zi/lună/an] {1}
+
+**Data rămânerii definitive**
+[zi/lună/an] {1}
+
+**Pedepsele individuale și eventualul spor**
+[fiecare pedeapsă, separat] {2}
+
+**Mandatul de executare**
+[numărul, data] {1}
+
+**Perioadele executate**
+[intervale, dovezi] {2}
+
+== Motivele și solicitările
+
+Pentru alte hotărâri se completează anexa 1.
+
+**Motivele pentru care consider că există concurs**
+[cronologia faptelor și a condamnărilor definitive] {6}
+
+Solicit, după caz, repunerea pedepselor componente în individualitatea lor, stabilirea rezultantei și deducerea perioadelor prevăzute de lege.
+
+**Perioadele pentru care solicit deducerea**
+[intervale, dosare, dovezi] {3}
 
 Solicit măsurile corespunzătoare privind mandatele de executare și atașarea hotărârilor cu datele definitivării, precum și a situației executării.
 
-Anexez [lista documentelor].
+**Anexe**
+[lista documentelor] {4}
+
+=== Anexa 1. Altă hotărâre
+
+[Repetă această pagină pentru fiecare hotărâre suplimentară.]
+
+**Instanța și numărul dosarului**
+[instanța, dosarul] {1}
+
+**Numărul și data hotărârii**
+[numărul, data] {1}
+
+**Data faptei**
+[zi/lună/an] {1}
+
+**Data rămânerii definitive**
+[zi/lună/an] {1}
+
+**Pedepsele individuale și eventualul spor**
+[fiecare pedeapsă, separat] {2}
+
+**Mandatul de executare**
+[numărul, data] {1}
+
+**Perioadele executate**
+[intervale, dovezi] {2}
 
 #### MODEL5 | amanare-executare-pedeapsa | Cerere de amânare a executării pedepsei
 
-Către [instanța de executare, pentru motiv medical în atenția judecătorului delegat cu executarea]
+Către [denumirea instanței de executare] {1}
 
-Subsemnatul/Subsemnata [nume, domiciliu], condamnat(ă) prin [hotărâre, instanță, dosar și data definitivării] la [pedeapsa], mandat [număr, dacă este cunoscut], solicit amânarea executării în temeiul art. 589 alin. (1) lit. [a sau b] și art. 591 CPP.
+[Pentru motivul medical, cererea se depune la judecătorul delegat cu executarea din cadrul instanței de executare.]
 
-Situația executării la data cererii este [precizați]. Solicit amânarea pentru [perioada justificată sau până la încetarea cauzei, după temei].
+**Numele și prenumele solicitantului**
+[nume și prenume] {1}
 
-Motivul concret este [situația medicală, tratamentul necesar și condițiile de asigurare a acestuia ori sarcina sau situația copilului mai mic de un an]. În susținere invoc [împrejurări și dovezi specifice temeiului ales].
+**Domiciliul**
+[adresa completă] {2}
 
-Pentru motivul medical solicit efectuarea expertizei medico-legale cu privire la condițiile prevăzute la art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]
+**Hotărârea de condamnare**
+[hotărârea, instanța, dosarul și data rămânerii definitive] {2}
 
-Pe perioada solicitată voi locui la [adresă]. Anexez [înscrisuri medicale sau de stare civilă și celelalte acte relevante].
+**Pedeapsa și mandatul de executare**
+[durata, numărul mandatului, dacă este cunoscut] {1}
+
+Solicit amânarea executării pedepsei în temeiul art. 589 alin. (1) și art. 591 CPP, pentru motivul bifat mai jos.
+
+☐ Motiv medical, art. 589 alin. (1) lit. a) CPP
+
+☐ Sarcină, art. 589 alin. (1) lit. b) CPP
+
+☐ Copil mai mic de un an, art. 589 alin. (1) lit. b) CPP
+
+**Situația executării la data cererii**
+[precizați] {2}
+
+**Perioada pentru care solicit amânarea**
+[perioada justificată la motivul medical; până la încetarea cauzei la sarcină sau copil] {1}
+
+**Descrierea motivului**
+[situația medicală, tratamentul necesar și condițiile de asigurare a acestuia ori sarcina sau situația copilului] {8}
+
+**Dovezile pe care mă bazez**
+[împrejurări și dovezi specifice motivului bifat] {3}
+
+Bifează rândul următor numai dacă invoci motivul medical.
+
+☐ Solicit efectuarea expertizei medico-legale cu privire la condițiile prevăzute la art. 589 alin. (1) lit. a) CPP.
+
+**Adresa pe perioada amânării**
+[adresa] {2}
+
+**Anexe**
+[înscrisuri medicale sau de stare civilă și celelalte acte relevante] {3}
 
 #### MODEL6 | intrerupere-executare-pedeapsa | Cerere de întrerupere a executării pedepsei
 
-Către [instanța competentă de la locul de deținere]
+Către [instanța competentă de la locul de deținere] {1}
 
-Subsemnatul/Subsemnata [nume, domiciliu], deținut(ă) în [unitatea], în executarea pedepsei [durata, hotărârea, instanța, dosarul, data definitivării și mandatul], solicit întreruperea executării în temeiul art. 592-593 CPP raportat la art. 589 alin. (1) lit. [a sau b] CPP.
+[Instanța de același grad cu instanța de executare, în a cărei circumscripție se află locul de deținere.]
 
-Executarea a început la [data]. Motivul cererii este [descriere concretă, cronologie, situația medicală ori date privind sarcina sau copilul mai mic de un an]. Solicit întreruperea pentru [durata motivată sau până la încetarea cauzei, după caz].
+**Numele și prenumele solicitantului**
+[nume și prenume] {1}
 
-Pentru motivul medical solicit obținerea evidențelor medicale de la [unitatea] și efectuarea expertizei medico-legale privind condițiile art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]
+**Domiciliul și locul de deținere**
+[adresa, penitenciarul] {2}
 
-Adresa pentru perioada întreruperii este [adresă]. Precizez următoarele informații privind întreruperile anterioare [date și soluții, dacă există].
+**Pedeapsa în executare**
+[durata, hotărârea, instanța, dosarul, data rămânerii definitive și mandatul] {3}
 
-Anexez [lista documentelor relevante].
+**Data la care a început executarea**
+[zi/lună/an] {1}
+
+Solicit întreruperea executării în temeiul art. 592 și 593 CPP, coroborate cu art. 589 alin. (1) lit. [a sau b] CPP, pentru motivul bifat mai jos.
+
+☐ Motiv medical, art. 589 alin. (1) lit. a) CPP
+
+☐ Sarcină, art. 589 alin. (1) lit. b) CPP
+
+☐ Copil mai mic de un an, art. 589 alin. (1) lit. b) CPP
+
+**Durata pentru care solicit întreruperea**
+[durata motivată sau până la încetarea cauzei, după caz] {1}
+
+**Descrierea motivului**
+[descriere concretă, cronologie, situația medicală ori date privind sarcina sau copilul] {10}
+
+Bifează rândul următor numai dacă invoci motivul medical.
+
+☐ Solicit obținerea evidențelor medicale și efectuarea expertizei medico-legale privind condițiile prevăzute la art. 589 alin. (1) lit. a) CPP.
+
+**Unitatea care deține evidențele medicale (dacă este cazul)**
+[unitatea] {1}
+
+**Adresa pe perioada întreruperii**
+[adresa] {2}
+
+**Întreruperile anterioare**
+[date și soluții, dacă există] {2}
+
+**Anexe**
+[lista documentelor relevante] {4}
 
 #### MODEL8 | contestatie-prescriptie-executare | Contestație la executare privind prescripția executării pedepsei
 
-Către [instanța competentă]
+Către [instanța competentă] {1}
 
-Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în temeiul art. 598 alin. (1) lit. d) CPP și art. 161-164 Cod penal, solicit constatarea prescripției executării pedepsei principale [pedeapsa] și dispunerea măsurilor legale privind [actele de executare vizate].
+**Numele și prenumele contestatorului**
+[nume și prenume] {1}
 
-Condamnarea a fost pronunțată prin [instanța, dosarul, hotărârea, fapta, data săvârșirii, data și modalitatea definitivării]. Actele de executare cunoscute sunt [mandate, date, demersuri interne și internaționale].
+**Adresa și locul de deținere, dacă este cazul**
+[adresa, penitenciarul] {2}
 
-Consider aplicabil următorul termen [durata și temeiul]. Data de început și justificarea ei sunt [detalii]. Prezint cronologic împrejurările relevante pentru întrerupere sau suspendare și efectul pe care îl invoc [date, acte, argumente și calcul].
+**Condamnarea**
+[instanța, dosarul, hotărârea, data și modalitatea rămânerii definitive] {3}
 
-Solicit atașarea dosarului de executare și obținerea următoarelor informații [autoritatea, documentul, relevanța].
+**Fapta și data săvârșirii**
+[fapta, zi/lună/an] {1}
 
-Anexez [lista documentelor].
+**Pedeapsa principală**
+[felul și durata] {1}
+
+**Actele de executare cunoscute**
+[mandate, date, demersuri interne și internaționale] {3}
+
+Solicit constatarea prescripției executării pedepsei principale și dispunerea măsurilor legale privind actele de executare indicate, în temeiul art. 598 alin. (1) lit. d) CPP și art. 161-164 Cod penal.
+
+**Durata termenului invocat**
+[ani și luni] {1}
+
+**Temeiul legal al duratei**
+[articolul] {1}
+
+**Data de la care curge termenul**
+[data și justificarea ei] {2}
+
+**Evenimentele ulterioare**
+[cronologic, date și acte relevante pentru întrerupere sau suspendare] {8}
+
+**Calculul și argumentele**
+[efectul fiecărui eveniment și data la care consideri că s-a împlinit termenul] {6}
+
+Solicit atașarea dosarului de executare.
+
+**Informațiile a căror obținere o solicit**
+[autoritatea, documentul, relevanța] {3}
+
+**Anexe**
+[lista documentelor] {4}
 
 ## 8. Textele celor zece pagini
 
@@ -398,7 +699,7 @@ Pentru [liberarea condiționată](/servicii/liberare-conditionata) contează at�
 
 ### Există o problemă medicală gravă sau un copil mai mic de un an
 
-Dacă executarea nu a început, poate fi relevantă [amânarea executării pedepsei](/servicii/amanarea-executarii-pedepsei). Dacă persoana execută deja pedeapsa, analizăm [întreruperea executării](/servicii/intreruperea-executarii-pedepsei). Spune-mi unde se află acum și ce documente ai.
+Dacă executarea nu a început, poate fi relevantă [amânarea executării pedepsei](/servicii/amanarea-executarii-pedepsei). Dacă persoana este deja în penitenciar, verific dacă poate cere [întreruperea executării pedepsei](/servicii/intreruperea-executarii-pedepsei). Spune-mi unde se află acum și ce documente ai.
 
 ### Ai primit o pedeapsă cu suspendare
 
@@ -469,7 +770,7 @@ Pentru o pedeapsă de cel mult 10 ani, fracția obișnuită este de două treimi
 
 Când se iau în calcul zile recunoscute pentru muncă, există și un minim de executare efectivă. Pentru cele două categorii de pedepse, acesta este de o jumătate, respectiv două treimi. După împlinirea vârstei de 60 de ani, minimele sunt de o treime, respectiv o jumătate.
 
-De exemplu, la 1.800 de zile, pentru o persoană sub 60 de ani, două treimi înseamnă 1.200 de zile. Cu 800 de zile executate efectiv și 400 recunoscute suplimentar, totalul ajunge la 1.200. Până la minimul efectiv de 900 mai lipsesc însă 100 de zile.
+De exemplu, la 1.800 de zile, pentru o persoană sub 60 de ani, două treimi înseamnă 1.200 de zile. Cu 800 de zile executate efectiv și 400 recunoscute suplimentar, totalul ajunge la 1.200. Persoana a executat efectiv 800 de zile. Pentru a atinge pragul minim de 900 de zile, mai are de executat 100 de zile.
 
 ## Ce verifică instanța în afară de durată?
 
@@ -483,13 +784,17 @@ Cererea persoanei condamnate se adresează judecătoriei în raza căreia se afl
 
 {{MODEL1}}
 
+Termenul de 3 zile pentru cererea adresată judecătoriei după o evaluare nefavorabilă a comisiei curge de la data la care ți s-a adus la cunoștință, sub semnătură, procesul-verbal. Termenul de 3 zile pentru contestație curge de la comunicarea hotărârii judecătoriei.
+
 Dacă ai mai multe mandate, începem cu o [verificare a situației executării](/servicii/executarea-pedepselor).
 
 ## Întrebări frecvente
 
 ### Pot cere liberarea dacă propunerea comisiei este nefavorabilă?
 
-Persoana condamnată poate sesiza instanța. Verific procesul-verbal, data comunicării și dacă o hotărâre anterioară a stabilit deja un termen pentru reînnoirea cererii.
+Da. Dacă membrii comisiei constată că nu îndeplinești condițiile pentru liberare, poți depune o cerere la judecătoria în a cărei circumscripție se află penitenciarul. Ai 3 zile de la data la care ți s-a adus la cunoștință, sub semnătură, procesul-verbal al comisiei. Dacă o instanță ți-a respins deja o cerere, verifică și termenul stabilit pentru reînnoirea ei.
+
+Dacă ai primit deja hotărârea judecătoriei și vrei să o contești, termenul este tot de 3 zile, dar curge de la comunicarea hotărârii.
 
 ### Ce fac dacă judecătoria a respins cererea?
 
@@ -508,6 +813,7 @@ Spune-mi ce soluție s-a dat și când a fost comunicată. Verific întâi dacă
 - [Codul penal, Legea nr. 286/2009, art. 100, 106 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/109855)
 - [Codul de procedură penală, art. 587 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/120611)
 - [Art. 100 Cod penal | JURIDICE.ro](https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100)
+- [Legea nr. 254/2013, art. 97 alin. (11) | JURIDICE.ro](https://legislatie.juridice.ro/act/112b79254ff4#art-97)
 - [Art. 587 CPP | JURIDICE.ro](https://legislatie.juridice.ro/act/bd06f5a2cfba#art-587)
 - [Legea nr. 254/2013 privind executarea pedepselor și a măsurilor privative de libertate, art. 96 și 97](https://legislatie.juridice.ro/act/b99cead162f0#art-97)
 
@@ -530,7 +836,7 @@ Spune-mi ce soluție s-a dat și când a fost comunicată. Verific întâi dacă
 
 <!-- START RO 02 -->
 
-# Reabilitare și ștergere cazier judiciar. Calculator și model de cerere
+# Reabilitarea și ștergerea mențiunii din cazierul judiciar. Calculator și model de cerere
 
 Ai terminat de executat pedeapsa și condamnarea apare încă în cazier? Verifică mai întâi dacă reabilitarea intervine de drept sau trebuie cerută instanței.
 
@@ -595,7 +901,7 @@ Spune-mi ce condamnare apare în certificat, cum s-a executat pedeapsa și pân�
 ## Temeiuri legale și surse
 
 - [Codul penal, Legea nr. 286/2009, art. 165, 166, 167, 168, 169, 186 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/109855)
-- [Codul de procedură penală, art. 528, 529, 530 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/120611)
+- [Codul de procedură penală, art. 528, 529, 530, 532 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/120611)
 - [Art. 165 Cod penal | JURIDICE.ro](https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-165)
 - [Art. 528 CPP | JURIDICE.ro](https://legislatie.juridice.ro/act/bd06f5a2cfba#art-528)
 - [Legea nr. 290/2004 privind cazierul judiciar, art. 15 și 32](https://legislatie.juridice.ro/act/c4dab9a2a50f#art-32)
@@ -619,7 +925,7 @@ Spune-mi ce condamnare apare în certificat, cum s-a executat pedeapsa și pân�
 
 # Contestație la executare penală. Când poți sesiza instanța?
 
-Mandatul indică o pedeapsă diferită de cea pe care ai înțeles că trebuie să o execuți? Ai mai multe hotărâri și nu îți este clar ce a rămas în vigoare?
+Mandatul de executare indică o pedeapsă diferită de cea din hotărârea definitivă? Dacă ai mai multe hotărâri, îți explic ce pedeapsă trebuie să execuți.
 
 Ca [avocat de drept penal](/), compar dispozitivul sentinței, decizia din apel și actele de executare. Identific exact ce dispoziție trebuie lămurită și instanța care poate interveni.
 
@@ -708,7 +1014,7 @@ Introdu separat fiecare pedeapsă cu închisoarea stabilită pentru o infracțiu
 
 De exemplu, pentru 3 ani, 2 ani și 1 an, pedeapsa cea mai grea este de 3 ani. Celelalte însumează 3 ani, iar sporul este de 1 an. Rezultatul este de 4 ani. Perioadele executate se verifică separat.
 
-Dacă a doua faptă a fost comisă după prima condamnare definitivă, trebuie analizate recidiva sau pluralitatea intermediară. O condamnare anterioară cu suspendare poate ridica și problema [anulării sau revocării suspendării](/servicii/revocarea-suspendarii).
+Dacă ai comis a doua faptă după ce prima condamnare a rămas definitivă, verific dacă pedeapsa anterioară fusese deja executată sau considerată executată. În funcție de cronologie și de celelalte condiții legale, poate exista recidivă sau, înainte ca pedeapsa să fie executată ori considerată executată, pluralitate intermediară. O condamnare anterioară cu suspendare poate ridica și problema [anulării sau revocării suspendării](/servicii/revocarea-suspendarii).
 
 ## Model de cerere pentru contopirea pedepselor
 
@@ -738,7 +1044,7 @@ Spune-mi datele faptelor, pedepsele individuale și când a rămas definitivă f
 
 ## Temeiuri legale și surse
 
-- [Codul penal, Legea nr. 286/2009, art. 38, 39, 40, 186 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/109855)
+- [Codul penal, Legea nr. 286/2009, art. 38, 39, 40, 41, 44, 186 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/109855)
 - [Codul de procedură penală, art. 585 | Portalul Legislativ](https://legislatie.just.ro/Public/DetaliiDocument/120611)
 - [Art. 38 Cod penal | JURIDICE.ro](https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-38)
 - [Art. 585 CPP | JURIDICE.ro](https://legislatie.juridice.ro/act/bd06f5a2cfba#art-585)
@@ -774,7 +1080,7 @@ Ca [avocat penalist în București](/), verific dacă situația intră în cazur
 
 Instanța are nevoie de o expertiză medico-legală. Trebuie lămurit dacă boala face imposibilă executarea imediată și nu poate fi tratată în rețeaua sanitară penitenciară. Se verifică și dacă specificul bolii împiedică tratamentul într-o unitate a Ministerului Sănătății cu pază permanentă.
 
-Judecătorul evaluează și pericolul pentru ordinea publică. Legea exclude anumite situații, inclusiv sustragerea de la expertiză și provocarea propriei stări de boală în condițiile art. 589 alin. (2) CPP.
+Instanța verifică și dacă lăsarea în libertate ar prezenta un pericol pentru ordinea publică. Legea exclude anumite situații, inclusiv sustragerea de la expertiză și provocarea propriei stări de boală în condițiile art. 589 alin. (2) CPP.
 
 ### Sarcina sau un copil mai mic de un an
 
@@ -850,7 +1156,7 @@ Se aplică și celelalte condiții prevăzute pentru [amânarea executării](/se
 
 Cererea poate fi formulată de persoana condamnată sau de procuror. Pentru motivul medical o poate face și administrația penitenciarului. Familia poate pregăti actele și contacta avocatul.
 
-Este competentă instanța corespunzătoare în grad instanței de executare, din raza locului de deținere. Dacă a avut loc un transfer, precizează data și unitatea în care se afla persoana la formularea cererii.
+Cererea se adresează instanței de același grad cu instanța de executare, în a cărei circumscripție se află locul de deținere. Dacă a avut loc un transfer, precizează data și unitatea în care se afla persoana la formularea cererii.
 
 {{MODEL6}}
 
@@ -915,7 +1221,7 @@ Verific și dacă legea exclude suspendarea pentru fapta concretă. Dacă dosaru
 
 ## Ce ai de făcut după condamnarea definitivă?
 
-Termenul de supraveghere este între 2 și 4 ani, cel puțin egal cu durata pedepsei aplicate. Începe când hotărârea rămâne definitivă. Notează separat termenele pentru fiecare obligație.
+Termenul de supraveghere este de 2 până la 4 ani și nu poate fi mai scurt decât pedeapsa aplicată. Începe la data la care hotărârea rămâne definitivă. Notează separat termenele pentru fiecare obligație.
 
 - Prezintă-te la probațiune la datele stabilite și primește vizitele consilierului.
 - Anunță dinainte schimbarea locuinței și orice deplasare care depășește 5 zile. Comunică schimbarea locului de muncă.
@@ -1002,6 +1308,8 @@ Există infracțiuni pentru care executarea nu se prescrie, între care omorul �
 
 Cursul prescripției se întrerupe când începe executarea sau când persoana condamnată săvârșește o nouă infracțiune. Întreruperea poate face să curgă un termen nou. La suspendarea cursului prescripției se păstrează timpul scurs anterior și calculul se reia după încetarea cauzei.
 
+Dacă executarea a început, iar persoana condamnată se sustrage ulterior de la executare, un nou termen curge de la data sustragerii. În cazul amenzii, înlocuirea obligației de plată cu munca neremunerată în folosul comunității întrerupe și ea cursul prescripției. În aceste cazuri, termenul trebuie verificat individual.
+
 Dacă locuiești în străinătate, verific documentele privind un eventual [mandat european de arestare](/servicii/mandat-european-arestare) sau o cerere de [extrădare](/servicii/extradare), inclusiv datele transmiterii și autoritățile implicate.
 
 ## Cum invoci prescripția în fața instanței?
@@ -1069,7 +1377,9 @@ Pentru încălcările prevăzute de art. 96 alin. (1) Cod penal, instanța verif
 
 ### Nu ai achitat integral despăgubirile
 
-Verific valoarea rămasă, plățile și veniturile pe întreaga perioadă. Dacă susții că nu ai avut nicio posibilitate de plată, pregătește dovezile privind veniturile, starea de sănătate și demersurile făcute pentru a obține resurse. O plată parțială nu garantează menținerea suspendării.
+Verific suma restantă, plățile făcute și veniturile pe care le-ai avut pe durata supravegherii. Dacă susții că nu ai avut nicio posibilitate de plată, pregătește dovezile privind veniturile, starea de sănătate și demersurile făcute pentru a obține resurse. O plată parțială nu garantează menținerea suspendării.
+
+La expirarea termenului de supraveghere, dacă nu ai îndeplinit integral obligațiile civile, instanța revocă suspendarea, cu excepția cazului în care dovedești că nu ai avut nicio posibilitate să le îndeplinești.
 
 ### Există un dosar pentru o altă faptă
 

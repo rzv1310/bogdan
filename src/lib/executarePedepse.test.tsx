@@ -115,6 +115,8 @@ describe("paginile despre executarea pedepselor și reabilitare", () => {
     expect(container.textContent).toContain("Mă ocup personal de dosar");
     const profile = container.querySelector('a[href="/despre-mine"]');
     expect(norm(profile?.textContent ?? "")).toBe("Avocat Bogdan Lamatic");
+    expect(norm(profile?.closest("h2")?.textContent ?? "")).toBe("Avocat Bogdan Lamatic - drept penal, București");
+    expect(container.textContent).toContain("Avocat în Baroul București din 2007");
   });
 
   it.each(PATHS)("%s redă linkurile interne exact ca în document", (path) => {

@@ -7,6 +7,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
   CONDITII,
+  MODURI,
   MODEL_CERERE,
   PEDEPSE,
   TEXTE,
@@ -14,25 +15,33 @@ import {
   campuriLipsa,
   cerereGoala,
   compuneCerere,
+  intrebariRamase,
   perioada,
   potrivire,
   problemePerioade,
+  verificaTermen,
+  type CampText,
   type Cerere,
   type Perioada,
   type Potrivire,
 } from "@/lib/executare/cerere";
-import { MARGINE, stilDocument } from "@/lib/executare/documente";
-import { durata } from "@/lib/executare/filtre";
+import { pentruExport } from "@/lib/executare/documente";
+import { durata, type Raspuns } from "@/lib/executare/filtre";
 import { aziBucuresti } from "@/lib/plangeri/termen";
 import { buildDocx, buildPdf, download } from "@/generator/export";
 
 const PASI = ["Este potrivit acest model?", "Instanța și condamnarea", "Perioade și documente", "Verifică cererea"];
 const DANU: [string, string][] = [["da", "Da"], ["nu", "Nu"], ["nustiu", "Nu știu"]];
-const stil = stilDocument(MODEL_CERERE.title);
+/** Conditions of art. 168 Cod penal, listed for checking and never answered for the reader. */
+const CONDITII_168 = [
+  "Nu ai săvârșit o altă infracțiune în intervalul legal.",
+  "Ai achitat integral cheltuielile de judecată.",
+  "Ai îndeplinit obligațiile civile stabilite prin hotărâre.",
+  "Dacă nu ai putut plăti sau partea civilă a renunțat la despăgubiri, ai documente care dovedesc situația.",
+];
 const tell = (message: Record<string, unknown>) => window.parent?.postMessage(message, "*");
 const mergi = (value: string) => tell({ type: "reab-goto", value });
 
-type CampText = Exclude<keyof typeof TEXTE, "pedeapsa" | "localitati" | "munca">;
 const LIBER = { autoComplete: "off", autoCorrect: "off", autoCapitalize: "off", spellCheck: false } as const;
 
 export default function App() {
@@ -41,6 +50,7 @@ export default function App() {
   const [form, setForm] = useState<Cerere>(cerereGoala);
   const [incearca, setIncearca] = useState(false);
   const [arataLipsa, setArataLipsa] = useState(false);
+  const [incearca2, setIncearca2] = useState(false);
   const [confirma, setConfirma] = useState(false);
   const [busy, setBusy] = useState(false);
   const [eroare, setEroare] = useState(false);
@@ -54,6 +64,7 @@ export default function App() {
     setForm(cerereGoala());
     setIncearca(false);
     setArataLipsa(false);
+    setIncearca2(false);
     setConfirma(false);
     setEroare(false);
     setStatus("");
@@ -99,6 +110,13 @@ export default function App() {
   const pedeapsaMare = luni !== null && luni > 360;
   const lipsa = campuriLipsa(form);
   const document_ = compuneCerere(form);
+  const termen = verificaTermen(form);
+  const proiect = lipsa.length > 0 || termen.stare !== "dupa";
+  const perioade = {
+    localitati: problemePerioade(form.localitati, form.executareData, form.data, azi),
+    munca: problemePerioade(form.munca, form.executareData, form.data, azi),
+  };
+  const perioadeGresite = perioade.localitati.erori.length > 0 || perioade.munca.erori.length > 0;
 
   const text = (key: CampText, options: { hint?: string; rows?: number; label?: string } = {}) => {
     const common = {
@@ -175,7 +193,7 @@ export default function App() {
   const lista = (key: "localitati" | "munca", eticheta: string, detaliu: string, adauga: string) => {
     const change = (rand: number, patch: Partial<Perioada>) =>
       set({ [key]: form[key].map((item) => (item.id === rand ? { ...item, ...patch } : item)) });
-    const probleme = problemePerioade(form[key], form.executareData, azi);
+    const { erori, avertismente } = perioade[key];
     return (
       <div className="group">
         <h3>{TEXTE[key]}</h3>
@@ -198,7 +216,7 @@ export default function App() {
             </div>
             <label className="check">
               <input type="checkbox" checked={item.prezent} onChange={(event) => change(item.id, { prezent: event.target.checked, sfarsit: "" })} />
-              <span>Până în prezent</span>
+              <span>Până la data cererii</span>
             </label>
             {key === "munca" && (
               <label className="check">
@@ -215,10 +233,20 @@ export default function App() {
             )}
           </fieldset>
         ))}
-        {probleme.length > 0 && (
+        {erori.length > 0 && (
+          <div className="warn" role="alert" id={`${key}-erori`} tabIndex={-1}>
+            <p>Corectează perioadele pentru a continua:</p>
+            <ul>
+              {erori.map((problema) => (
+                <li key={problema}>{problema}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {avertismente.length > 0 && (
           <div className="warn" role="status">
             <ul>
-              {probleme.map((problema) => (
+              {avertismente.map((problema) => (
                 <li key={problema}>{problema}</li>
               ))}
             </ul>
@@ -236,9 +264,9 @@ export default function App() {
     setEroare(false);
     setStatus("");
     try {
-      const options = { title: MODEL_CERERE.title, margin: MARGINE, styleOf: stil };
-      const blob = format === "docx" ? await buildDocx(document_, options) : await buildPdf(document_, options);
-      download(blob, `cerere-reabilitare${lipsa.length > 0 ? "-incompleta" : ""}.${format}`);
+      const options = pentruExport(document_, MODEL_CERERE.title);
+      const blob = format === "docx" ? await buildDocx(...options) : await buildPdf(...options);
+      download(blob, `${proiect ? "proiect-pentru-verificare-" : ""}cerere-reabilitare.${format}`);
       setStatus(format === "docx" ? "Fișierul Word a fost pregătit pentru descărcare." : "Fișierul PDF a fost pregătit pentru descărcare.");
     } catch {
       // No details are logged: the text must stay in this frame.
@@ -255,9 +283,11 @@ export default function App() {
       else if (filtru.motive.length === 0 && !filtru.deDrept)
         requestAnimationFrame(() => document.querySelector<HTMLElement>("[aria-invalid=true]")?.focus());
     } else if (pas === 1) {
+      setIncearca2(true);
       if (!pedeapsaMica && !pedeapsaMare) setPas(2);
       else document.getElementById("f-ani")?.focus();
-    } else if (lipsa.length > 0) setArataLipsa(true);
+    } else if (perioadeGresite) document.getElementById(`${perioade.localitati.erori.length > 0 ? "localitati" : "munca"}-erori`)?.focus();
+    else if (lipsa.length > 0) setArataLipsa(true);
     else setPas(3);
   };
 
@@ -269,13 +299,26 @@ export default function App() {
     </ul>
   );
 
+  const mesajTermen = (
+    <div className={termen.stare === "dupa" ? "note" : "warn"} role="status">
+      <p>{termen.mesaj}</p>
+      {termen.motive.length > 0 && (
+        <ul>
+          {termen.motive.map((motiv) => (
+            <li key={motiv}>{motiv}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+
   const continut = [
     <>
       {alegere("pedeapsa", "Ce pedeapsă s-a aplicat?", PEDEPSE)}
       {CONDITII.map((item) => alegere(item.id, item.text, DANU))}
       {filtru.deDrept && (
         <div className="warn" role="status">
-          <p>Pentru această pedeapsă, reabilitarea intervine, de regulă, de drept. Modelul de cerere judecătorească nu este potrivit.</p>
+          <p>Pentru această pedeapsă, reabilitarea intervine, de regulă, de drept. Ea se produce la împlinirea termenului, dacă sunt îndeplinite condițiile, fără o cerere de reabilitare judecătorească. Modelul de cerere judecătorească nu este potrivit.</p>
           <button type="button" onClick={() => mergi("reabilitare-de-drept")}>
             Citește despre reabilitarea de drept
           </button>
@@ -312,7 +355,7 @@ export default function App() {
       {data("dataHotarare", TEXTE.dataHotarare)}
       {text("instantaFond")}
       {text("dosar")}
-      {text("definitivareMod", { hint: "De exemplu: neapelare sau decizia instanței de apel, cu numărul ei. În document apare după cuvântul „prin”." })}
+      {text("definitivareMod", { hint: "De exemplu: neapelare sau decizia instanței de apel, cu numărul ei." })}
       {data("definitivareData", TEXTE.definitivareData)}
       {text("fapta")}
       {text("incadrare", { hint: "Articolul din hotărâre." })}
@@ -336,32 +379,75 @@ export default function App() {
                 : ""}
         </p>
       </fieldset>
-      {text("executareMod", { hint: "De exemplu: executare integrală sau împlinirea termenului de supraveghere după liberarea condiționată." })}
-      {data("executareData", TEXTE.executareData)}
+      <fieldset className="choice">
+        <legend className="legend">{TEXTE.executareMod}</legend>
+        {MODURI.map(([value, label]) => (
+          <label key={value} className="check inline">
+            <input type="radio" name="mod" checked={form.mod === value} onChange={() => set({ mod: value, executareMod: "" })} />
+            <span>{label}</span>
+          </label>
+        ))}
+      </fieldset>
+      {form.mod === "alt" && text("executareMod", { label: "Descrie modul de executare" })}
+      {data(
+        "executareData",
+        TEXTE.executareData,
+        form.mod === "conditionata"
+          ? "Scrie data la care pedeapsa se consideră executată, adică expirarea termenului de supraveghere de după liberare, nu ziua ieșirii din penitenciar."
+          : "Data la care s-a încheiat executarea pedepsei. Pentru suspendarea sub supraveghere, termenul curge de la expirarea supravegherii, dar reabilitarea este de drept și acest formular nu se folosește.",
+      )}
       {form.executareData && form.definitivareData && form.executareData < form.definitivareData && (
         <div className="warn" role="status">Data încheierii executării este anterioară rămânerii definitive. Verifică documentele.</div>
       )}
-      {text("executareDovada", { hint: "Documentul care confirmă data, așa cum va apărea după cuvântul „potrivit”." })}
+      {text("executareDovada", { hint: "Documentul care confirmă data." })}
+      <div className="group">
+        <h3>Verificarea termenului</h3>
+        {intrebariRamase(form).map((item) => {
+          const gresit = incearca2 && !form.verificare[item.id];
+          return (
+            <fieldset key={item.id} className="choice" aria-describedby={gresit ? `v-${item.id}-e` : undefined}>
+              <legend className="legend">{item.text}</legend>
+              {DANU.map(([value, label]) => (
+                <label key={value} className="check inline">
+                  <input
+                    type="radio"
+                    name={`v-${item.id}`}
+                    checked={form.verificare[item.id] === value}
+                    onChange={() => set({ verificare: { ...form.verificare, [item.id]: value as Raspuns } })}
+                  />
+                  <span>{label}</span>
+                </label>
+              ))}
+              {gresit && (
+                <p className="hint" id={`v-${item.id}-e`}>
+                  Fără răspuns, termenul nu poate fi verificat.
+                </p>
+              )}
+            </fieldset>
+          );
+        })}
+      </div>
     </>,
     <>
+      {data("data", TEXTE.data, "Față de această dată se verifică termenul și perioadele de mai jos. Dacă o lași necompletată, documentul rămâne proiect pentru verificare.")}
+      {form.data && mesajTermen}
       <p className="note">Listele acoperă, de regulă, perioada de la încheierea executării până la depunerea cererii. Include și perioadele fără serviciu.</p>
       {lista("localitati", "Localitatea", "Localitatea", "Adaugă o localitate")}
-      {lista("munca", "Perioada de muncă", "Angajatorul", "Adaugă o perioadă de muncă")}
+      {lista("munca", "Perioada de muncă", "Angajatorul și adresa lui", "Adaugă o perioadă de muncă")}
       {text("temei", { hint: "De exemplu: articolul aplicabil și termenul în ani." })}
-      {text("calcul", { rows: 3, hint: "Data de la care pornește termenul și data la care consideri că s-a împlinit." })}
+      {text("calcul", { rows: 3, hint: "Data de la care pornește termenul și cum ai calculat." })}
       {text("alteFapte", { rows: 3, hint: "Scrie situația reală. Formularul nu completează nicio declarație în locul tău." })}
       {text("cheltuieli", { rows: 3, hint: "Sume, plăți și dovezi." })}
       {text("civile", { rows: 3, hint: "Sume, plăți și dovezi, imposibilitatea justificată de plată sau renunțarea părții civile." })}
       {text("informatii", { rows: 3, label: "Informații suplimentare (opțional)" })}
       {text("probe", { rows: 3 })}
       {text("anexe", { rows: 3, hint: "Enumeră documentele pe care le vei depune. Aici nu se încarcă fișiere." })}
-      {data("data", "Data cererii (opțional)", "O poți lăsa necompletată, pentru a o scrie la semnare.")}
       {arataLipsa && (
         <div className="warn" role="alert">
           <p>Mai sunt câmpuri necompletate:</p>
           {listaLipsa}
           <button type="button" onClick={() => setPas(3)}>
-            Salvează proiect incomplet
+            Continuă cu un proiect pentru verificare
           </button>
         </div>
       )}
@@ -370,20 +456,27 @@ export default function App() {
       {lipsa.length > 0 && (
         <div className="warn" role="status">
           <p>
-            <strong>Proiect incomplet.</strong> Documentul este marcat vizibil și cuprinde lista câmpurilor lipsă:
+            <strong>Proiect pentru verificare.</strong> Documentul este marcat vizibil și cuprinde lista câmpurilor lipsă:
           </p>
           {listaLipsa}
         </div>
       )}
+      {mesajTermen}
+      {proiect && lipsa.length === 0 && <p className="note">Poți descărca numai un document marcat „Proiect pentru verificare”.</p>}
+      <div className="note">
+        <p>Înainte de depunere, verifică în acte și condițiile din art. 168 Cod penal:</p>
+        <ul>
+          {CONDITII_168.map((conditie) => (
+            <li key={conditie}>{conditie}</li>
+          ))}
+        </ul>
+      </div>
       <div className="preview-box" role="region" aria-label="Previzualizarea cererii">
-        {document_.map((paragraf, index) => {
-          const fel = stil(paragraf);
-          return (
-            <p key={index} className={fel === "title" || fel === "heading" ? fel : undefined}>
-              {paragraf}
-            </p>
-          );
-        })}
+        {document_.map((bloc, index) => (
+          <p key={index} className={bloc.style === "body" ? undefined : bloc.style}>
+            {bloc.text}
+          </p>
+        ))}
       </div>
       <p className="note">Proiectul nu a fost verificat de avocat și nu a fost transmis instanței. Verifică textul, semnează-l și depune-l împreună cu anexele.</p>
       {eroare && (
@@ -432,10 +525,10 @@ export default function App() {
         ) : (
           <>
             <button type="button" className="download" disabled={busy} onClick={() => exporta("docx")}>
-              Descarcă Word
+              {proiect ? "Descarcă proiectul Word" : "Descarcă Word"}
             </button>
             <button type="button" className="download" disabled={busy} onClick={() => exporta("pdf")}>
-              Descarcă PDF
+              {proiect ? "Descarcă proiectul PDF" : "Descarcă PDF"}
             </button>
           </>
         )}

@@ -148,10 +148,10 @@
                       "to": "/servicii/amanarea-executarii-pedepsei"
                     },
                     {
-                      "text": ". Dacă persoana execută deja pedeapsa, analizăm "
+                      "text": ". Dacă persoana este deja în penitenciar, verific dacă poate cere "
                     },
                     {
-                      "text": "întreruperea executării",
+                      "text": "întreruperea executării pedepsei",
                       "to": "/servicii/intreruperea-executarii-pedepsei"
                     },
                     {
@@ -375,7 +375,7 @@
               "type": "p",
               "content": [
                 {
-                  "text": "De exemplu, la 1.800 de zile, pentru o persoană sub 60 de ani, două treimi înseamnă 1.200 de zile. Cu 800 de zile executate efectiv și 400 recunoscute suplimentar, totalul ajunge la 1.200. Până la minimul efectiv de 900 mai lipsesc însă 100 de zile."
+                  "text": "De exemplu, la 1.800 de zile, pentru o persoană sub 60 de ani, două treimi înseamnă 1.200 de zile. Cu 800 de zile executate efectiv și 400 recunoscute suplimentar, totalul ajunge la 1.200. Persoana a executat efectiv 800 de zile. Pentru a atinge pragul minim de 900 de zile, mai are de executat 100 de zile."
                 }
               ]
             }
@@ -430,6 +430,14 @@
               "type": "p",
               "content": [
                 {
+                  "text": "Termenul de 3 zile pentru cererea adresată judecătoriei după o evaluare nefavorabilă a comisiei curge de la data la care ți s-a adus la cunoștință, sub semnătură, procesul-verbal. Termenul de 3 zile pentru contestație curge de la comunicarea hotărârii judecătoriei."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
                   "text": "Dacă ai mai multe mandate, începem cu o "
                 },
                 {
@@ -450,8 +458,15 @@
           "q": "Pot cere liberarea dacă propunerea comisiei este nefavorabilă?",
           "a": [
             {
-              "text": "Persoana condamnată poate sesiza instanța. Verific procesul-verbal, data comunicării și dacă o hotărâre anterioară a stabilit deja un termen pentru reînnoirea cererii."
+              "text": "Da. Dacă membrii comisiei constată că nu îndeplinești condițiile pentru liberare, poți depune o cerere la judecătoria în a cărei circumscripție se află penitenciarul. Ai 3 zile de la data la care ți s-a adus la cunoștință, sub semnătură, procesul-verbal al comisiei. Dacă o instanță ți-a respins deja o cerere, verifică și termenul stabilit pentru reînnoirea ei."
             }
+          ],
+          "more": [
+            [
+              {
+                "text": "Dacă ai primit deja hotărârea judecătoriei și vrei să o contești, termenul este tot de 3 zile, dar curge de la comunicarea hotărârii."
+              }
+            ]
           ]
         },
         {
@@ -498,6 +513,10 @@
           "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100"
         },
         {
+          "label": "Legea nr. 254/2013, art. 97 alin. (11) | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/112b79254ff4#art-97"
+        },
+        {
           "label": "Art. 587 CPP | JURIDICE.ro",
           "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-587"
         },
@@ -539,7 +558,7 @@
       "breadcrumb": "Reabilitare și ștergere cazier judiciar",
       "title": "Reabilitare cazier judiciar - model cerere și calculator",
       "description": "Verifică termenul de reabilitare de drept sau judecătorească. Descarcă modelul de cerere în Word sau PDF ori completează-l direct în browser.",
-      "h1": "Reabilitare și ștergere cazier judiciar. Calculator și model de cerere",
+      "h1": "Reabilitarea și ștergerea mențiunii din cazierul judiciar. Calculator și model de cerere",
       "intro": [
         "Ai terminat de executat pedeapsa și condamnarea apare încă în cazier? Verifică mai întâi dacă reabilitarea intervine de drept sau trebuie cerută instanței.",
         [
@@ -756,7 +775,7 @@
           "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
         },
         {
-          "label": "Codul de procedură penală, art. 528, 529, 530 | Portalul Legislativ",
+          "label": "Codul de procedură penală, art. 528, 529, 530, 532 | Portalul Legislativ",
           "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
         },
         {
@@ -799,7 +818,7 @@
       "description": "Află când poți contesta executarea unei hotărâri penale, ce instanță verifică mandatul și cum formulezi cererea. Model în Word și PDF.",
       "h1": "Contestație la executare penală. Când poți sesiza instanța?",
       "intro": [
-        "Mandatul indică o pedeapsă diferită de cea pe care ai înțeles că trebuie să o execuți? Ai mai multe hotărâri și nu îți este clar ce a rămas în vigoare?",
+        "Mandatul de executare indică o pedeapsă diferită de cea din hotărârea definitivă? Dacă ai mai multe hotărâri, îți explic ce pedeapsă trebuie să execuți.",
         [
           {
             "text": "Ca "
@@ -1078,7 +1097,7 @@
               "type": "p",
               "content": [
                 {
-                  "text": "Dacă a doua faptă a fost comisă după prima condamnare definitivă, trebuie analizate recidiva sau pluralitatea intermediară. O condamnare anterioară cu suspendare poate ridica și problema "
+                  "text": "Dacă ai comis a doua faptă după ce prima condamnare a rămas definitivă, verific dacă pedeapsa anterioară fusese deja executată sau considerată executată. În funcție de cronologie și de celelalte condiții legale, poate exista recidivă sau, înainte ca pedeapsa să fie executată ori considerată executată, pluralitate intermediară. O condamnare anterioară cu suspendare poate ridica și problema "
                 },
                 {
                   "text": "anulării sau revocării suspendării",
@@ -1174,7 +1193,7 @@
       ],
       "resources": [
         {
-          "label": "Codul penal, Legea nr. 286/2009, art. 38, 39, 40, 186 | Portalul Legislativ",
+          "label": "Codul penal, Legea nr. 286/2009, art. 38, 39, 40, 41, 44, 186 | Portalul Legislativ",
           "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
         },
         {
@@ -1259,7 +1278,7 @@
                   "type": "p",
                   "content": [
                     {
-                      "text": "Judecătorul evaluează și pericolul pentru ordinea publică. Legea exclude anumite situații, inclusiv sustragerea de la expertiză și provocarea propriei stări de boală în condițiile art. 589 alin. (2) CPP."
+                      "text": "Instanța verifică și dacă lăsarea în libertate ar prezenta un pericol pentru ordinea publică. Legea exclude anumite situații, inclusiv sustragerea de la expertiză și provocarea propriei stări de boală în condițiile art. 589 alin. (2) CPP."
                     }
                   ]
                 }
@@ -1480,7 +1499,7 @@
               "type": "p",
               "content": [
                 {
-                  "text": "Este competentă instanța corespunzătoare în grad instanței de executare, din raza locului de deținere. Dacă a avut loc un transfer, precizează data și unitatea în care se afla persoana la formularea cererii."
+                  "text": "Cererea se adresează instanței de același grad cu instanța de executare, în a cărei circumscripție se află locul de deținere. Dacă a avut loc un transfer, precizează data și unitatea în care se afla persoana la formularea cererii."
                 }
               ]
             },
@@ -1666,7 +1685,7 @@
               "type": "p",
               "content": [
                 {
-                  "text": "Termenul de supraveghere este între 2 și 4 ani, cel puțin egal cu durata pedepsei aplicate. Începe când hotărârea rămâne definitivă. Notează separat termenele pentru fiecare obligație."
+                  "text": "Termenul de supraveghere este de 2 până la 4 ani și nu poate fi mai scurt decât pedeapsa aplicată. Începe la data la care hotărârea rămâne definitivă. Notează separat termenele pentru fiecare obligație."
                 }
               ]
             },
@@ -1941,6 +1960,14 @@
               "type": "p",
               "content": [
                 {
+                  "text": "Dacă executarea a început, iar persoana condamnată se sustrage ulterior de la executare, un nou termen curge de la data sustragerii. În cazul amenzii, înlocuirea obligației de plată cu munca neremunerată în folosul comunității întrerupe și ea cursul prescripției. În aceste cazuri, termenul trebuie verificat individual."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
                   "text": "Dacă locuiești în străinătate, verific documentele privind un eventual "
                 },
                 {
@@ -2130,7 +2157,15 @@
                   "type": "p",
                   "content": [
                     {
-                      "text": "Verific valoarea rămasă, plățile și veniturile pe întreaga perioadă. Dacă susții că nu ai avut nicio posibilitate de plată, pregătește dovezile privind veniturile, starea de sănătate și demersurile făcute pentru a obține resurse. O plată parțială nu garantează menținerea suspendării."
+                      "text": "Verific suma restantă, plățile făcute și veniturile pe care le-ai avut pe durata supravegherii. Dacă susții că nu ai avut nicio posibilitate de plată, pregătește dovezile privind veniturile, starea de sănătate și demersurile făcute pentru a obține resurse. O plată parțială nu garantează menținerea suspendării."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "La expirarea termenului de supraveghere, dacă nu ai îndeplinit integral obligațiile civile, instanța revocă suspendarea, cu excepția cazului în care dovedești că nu ai avut nicio posibilitate să le îndeplinești."
                     }
                   ]
                 }
