@@ -20,6 +20,8 @@ export interface Intrebare {
   tip?: string[];
   /** Shown only after this answer to another question. */
   dupa?: { id: string; raspuns: Raspuns };
+  /** Heading shown before the first question of a group. */
+  grup?: string;
 }
 
 const HOTARARE = "hotărârea definitivă";
@@ -353,9 +355,16 @@ export const INTREBARI: Record<Instrument, Intrebare[]> = {
   ],
 };
 
+/** A set of questions and the reason given for a "Not sure" answer; the English pages have their own. */
+export interface SetIntrebari {
+  lista: Record<Instrument, Intrebare[]>;
+  nesigur: (intrebare: string) => string;
+}
+export const SET_RO: SetIntrebari = { lista: INTREBARI, nesigur: (text) => `Ai răspuns „Nu știu” la întrebarea „${text}”` };
+
 /** The questions that apply to the chosen situation. */
-export const intrebari = (instrument: Instrument, tip: string, raspunsuri: Raspunsuri): Intrebare[] =>
-  INTREBARI[instrument].filter(
+export const intrebari = (instrument: Instrument, tip: string, raspunsuri: Raspunsuri, set = SET_RO): Intrebare[] =>
+  set.lista[instrument].filter(
     (item) => (!item.tip || item.tip.includes(tip)) && (!item.dupa || raspunsuri[item.dupa.id] === item.dupa.raspuns),
   );
 
@@ -371,13 +380,13 @@ export interface Filtru {
   simplu: boolean;
 }
 
-export function filtreaza(instrument: Instrument, tip: string, raspunsuri: Raspunsuri): Filtru {
+export function filtreaza(instrument: Instrument, tip: string, raspunsuri: Raspunsuri, set = SET_RO): Filtru {
   const lipsa: string[] = [];
   const motive: Motiv[] = [];
-  for (const item of intrebari(instrument, tip, raspunsuri)) {
+  for (const item of intrebari(instrument, tip, raspunsuri, set)) {
     const raspuns = raspunsuri[item.id];
     if (raspuns !== "da" && raspuns !== "nu" && raspuns !== "nustiu") lipsa.push(item.id);
-    else if (raspuns === "nustiu") motive.push({ id: item.id, text: `Ai răspuns „Nu știu” la întrebarea „${item.text}”`, act: item.act });
+    else if (raspuns === "nustiu") motive.push({ id: item.id, text: set.nesigur(item.text), act: item.act });
     else if (item.bun !== "oricare" && raspuns !== item.bun) motive.push({ id: item.id, text: item.stop, act: item.act });
   }
   return { lipsa, motive, simplu: lipsa.length === 0 && motive.length === 0 };

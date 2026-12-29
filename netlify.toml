@@ -145,3 +145,109 @@ for = "/modele/executare/contestatie-prescriptie-executare.pdf"
   X-Robots-Tag = "noindex"
   Content-Type = "application/pdf"
   Content-Disposition = "attachment; filename=\"contestatie-prescriptie-executare.pdf\""
+
+[[headers]]
+for = "/tools/*"
+  [headers.values]
+  X-Robots-Tag = "noindex, nofollow"
+  Referrer-Policy = "no-referrer"
+  Cache-Control = "public, max-age=0, must-revalidate"
+
+# English forms of the sentence enforcement pages, served exactly as supplied.
+[[headers]]
+for = "/forms/sentence-enforcement/combined-sentences.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"combined-sentences.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/combined-sentences.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"combined-sentences.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/criminal-record-rehabilitation.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"criminal-record-rehabilitation.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/criminal-record-rehabilitation.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"criminal-record-rehabilitation.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/interruption-of-sentence.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"interruption-of-sentence.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/interruption-of-sentence.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"interruption-of-sentence.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/parole.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"parole.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/parole.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"parole.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/postponement-of-sentence.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"postponement-of-sentence.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/postponement-of-sentence.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"postponement-of-sentence.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/sentence-enforcement-challenge.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"sentence-enforcement-challenge.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/sentence-enforcement-challenge.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"sentence-enforcement-challenge.pdf\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/sentence-enforcement-limitation.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"sentence-enforcement-limitation.docx\""
+
+[[headers]]
+for = "/forms/sentence-enforcement/sentence-enforcement-limitation.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"sentence-enforcement-limitation.pdf\""

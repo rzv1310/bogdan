@@ -18,6 +18,7 @@ import {
   AI_WHATSAPP_LABEL,
 } from "@/lib/aparareInstanta";
 import { epPillar as page, EP_BIO, EP_GROUPED_SECTION } from "@/lib/executarePedepse";
+import { roToEn } from "@/lib/routeMap";
 
 export default function ExecutareaPedepselor() {
   useServiceSEO({
@@ -26,6 +27,7 @@ export default function ExecutareaPedepselor() {
     title: page.title,
     description: page.description,
     keywords: null,
+    alternates: { ro: page.path, en: roToEn[page.path], xDefault: page.path },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });
 

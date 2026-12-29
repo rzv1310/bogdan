@@ -1,6 +1,7 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
+import sentenceEnforcement from "./schemas/sentence-enforcement-index.json";
 
 export interface ServiceCard {
   title: string;
@@ -368,6 +369,8 @@ export const enServiceGroups: ServiceGroup[] = [
         to: "/en/services/international-criminal-law",
         cta: "Explore international criminal law services",
       },
+      // Text and links of this card come from the approved document (content/sentence-enforcement/source.md).
+      sentenceEnforcement.card,
     ],
   },
   {

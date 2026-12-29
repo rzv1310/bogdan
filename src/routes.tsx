@@ -186,6 +186,16 @@ const AppealInCassationEn = lazyRoute(() => import("./pages/en/services/appeal-i
 const ChallengeForAnnulmentEn = lazyRoute(() => import("./pages/en/services/challenge-for-annulment"));
 const RevisionCriminalJudgmentEn = lazyRoute(() => import("./pages/en/services/revision-criminal-judgment"));
 const TrialInAbsentiaEn = lazyRoute(() => import("./pages/en/services/trial-in-absentia"));
+const CriminalSentenceEnforcementEn = lazyRoute(() => import("./pages/en/services/criminal-sentence-enforcement"));
+const ParoleEn = lazyRoute(() => import("./pages/en/services/parole"));
+const CriminalRecordRehabilitationEn = lazyRoute(() => import("./pages/en/services/criminal-record-rehabilitation"));
+const SentenceEnforcementChallengeEn = lazyRoute(() => import("./pages/en/services/sentence-enforcement-challenge"));
+const CombinedSentencesEn = lazyRoute(() => import("./pages/en/services/combined-sentences"));
+const PostponementOfSentenceEn = lazyRoute(() => import("./pages/en/services/postponement-of-sentence"));
+const InterruptionOfSentenceEn = lazyRoute(() => import("./pages/en/services/interruption-of-sentence"));
+const SuspendedSentenceEn = lazyRoute(() => import("./pages/en/services/suspended-sentence"));
+const SentenceEnforcementLimitationEn = lazyRoute(() => import("./pages/en/services/sentence-enforcement-limitation"));
+const RevocationOfSuspendedSentenceEn = lazyRoute(() => import("./pages/en/services/revocation-of-suspended-sentence"));
 const CompensationCalculatorEn = lazyRoute(() => import("./pages/en/compensation-calculator"));
 const AlcoolLaVolan = lazyRoute(() => import("./pages/services/alcool-la-volan"));
 const DrunkDrivingEn = lazyRoute(() => import("./pages/en/services/drunk-driving"));
@@ -392,6 +402,16 @@ export default function AppRoutes() {
           <Route path="/en/services/challenge-for-annulment" element={<ChallengeForAnnulmentEn />} />
           <Route path="/en/services/revision-criminal-judgment" element={<RevisionCriminalJudgmentEn />} />
           <Route path="/en/services/trial-in-absentia" element={<TrialInAbsentiaEn />} />
+          <Route path="/en/services/criminal-sentence-enforcement" element={<CriminalSentenceEnforcementEn />} />
+          <Route path="/en/services/parole" element={<ParoleEn />} />
+          <Route path="/en/services/criminal-record-rehabilitation" element={<CriminalRecordRehabilitationEn />} />
+          <Route path="/en/services/sentence-enforcement-challenge" element={<SentenceEnforcementChallengeEn />} />
+          <Route path="/en/services/combined-sentences" element={<CombinedSentencesEn />} />
+          <Route path="/en/services/postponement-of-sentence" element={<PostponementOfSentenceEn />} />
+          <Route path="/en/services/interruption-of-sentence" element={<InterruptionOfSentenceEn />} />
+          <Route path="/en/services/suspended-sentence" element={<SuspendedSentenceEn />} />
+          <Route path="/en/services/sentence-enforcement-limitation" element={<SentenceEnforcementLimitationEn />} />
+          <Route path="/en/services/revocation-of-suspended-sentence" element={<RevocationOfSuspendedSentenceEn />} />
           <Route path="/en/services/financial-crime" element={<FinancialCrimeEn />} />
           <Route path="/en/services/tax-evasion" element={<TaxEvasionEn />} />
           <Route path="/en/services/fraud-and-deception" element={<FraudAndDeceptionEn />} />

@@ -1,6 +1,7 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import executarePedepse from "./schemas/executare-index.json";
+import sentenceEnforcement from "./schemas/sentence-enforcement-index.json";
 import { services, servicesEn } from "./services";
 import { roToEn } from "./routeMap";
 
@@ -252,6 +253,7 @@ const extraLabelsEn: Record<string, string> = {
   "/en/services/judicial-control": "Judicial control",
   "/en/services/house-arrest": "House arrest",
   ...Object.fromEntries(criminalTrialsAppeals.pages.map((page) => [page.path, page.label])),
+  ...Object.fromEntries(sentenceEnforcement.pages.map((page) => [page.path, page.label])),
   "/en/services/extradition": "Extradition",
   "/en/services/european-arrest-warrant": "European Arrest Warrant",
   "/en/services/interpol-red-notice": "INTERPOL Red Notices",
@@ -308,11 +310,11 @@ const extraLabelsEn: Record<string, string> = {
 export type RelatedLink = { to: string; label: string };
 
 /**
- * "Related services" of the nine English court pages: the exact lists of the approved
+ * "Related services" of the English court and sentence enforcement pages: the exact lists of the approved
  * document, which differ from the lists of their Romanian pairs.
  */
 const relatedServicesEn: Record<string, RelatedLink[]> = Object.fromEntries(
-  criminalTrialsAppeals.pages.slice(1).map((page) => [page.path, page.related.map((link) => ({ to: link.to, label: link.label }))]),
+  [...criminalTrialsAppeals.pages.slice(1), ...sentenceEnforcement.pages.slice(1)].map((page) => [page.path, page.related.map((link) => ({ to: link.to, label: link.label }))]),
 );
 
 function labelRo(path: string): string | undefined {

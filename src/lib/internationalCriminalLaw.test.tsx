@@ -180,13 +180,13 @@ describe("English international criminal law pages", () => {
     const at = labels.indexOf("International criminal law");
     expect(labels[at - 1]).toBe("Criminal trials and appeals");
     expect(labels[at - 2]).toBe("Preventive measures");
-    expect(servicesEn[at + 1].to).toBe("/en/services/financial-crime");
+    expect(servicesEn[at + 1].to).toBe("/en/services/criminal-sentence-enforcement");
     expect(servicesEn.filter((item) => PATHS.includes(item.to))).toHaveLength(1);
 
     const groupIndex = enServiceGroups.findIndex((group) => group.cards.some((card) => card.title === "Detention, arrest and preventive measures"));
     const group = enServiceGroups[groupIndex];
     expect(enServiceGroups[groupIndex + 1].title).toBe("Economic crime and complex cases");
-    const card = group.cards.at(-1)!;
+    const card = group.cards.at(-2)!; // the last one is "Sentence enforcement and rehabilitation"
     expect(card.title).toBe("International criminal law");
     expect(source).toContain(card.description);
     expect(card.subServices.map((sub) => [sub.to, sub.label])).toEqual(PAIRS.slice(1).map(([, en, label]) => [en, label]));

@@ -1,6 +1,7 @@
 /**
- * Builds the two online forms, public/instrumente/generator-plangere.html (complaint) and
- * generator-reabilitare.html (rehabilitation request), each as ONE self-contained
+ * Builds the online forms, public/instrumente/generator-plangere.html (complaint),
+ * generator-reabilitare.html (rehabilitation request) and its English version,
+ * public/tools/judicial-rehabilitation.html, each as ONE self-contained
  * file (script, styles and fonts inlined) that its page loads in a sandboxed iframe. Its Content-Security-Policy allows only
  * that exact script (by hash), inline styles and no connection of any kind, so
  * nothing the reader types can leave the frame. Runs in prebuild.
@@ -15,8 +16,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FORMS = [
   { entry: "src/generator/main.tsx", file: "generator-plangere.html", title: "Formular pentru plângere penală", styles: ["src/generator/styles.css"] },
   { entry: "src/generator-reabilitare/main.tsx", file: "generator-reabilitare.html", title: "Formular pentru cererea de reabilitare", styles: ["src/generator/styles.css", "src/generator-reabilitare/styles.css"] },
+  { entry: "src/generator-rehabilitation/main.tsx", dir: "public/tools", lang: "en", file: "judicial-rehabilitation.html", title: "Judicial rehabilitation application form", styles: ["src/generator/styles.css", "src/generator-reabilitare/styles.css"] },
 ];
-for (const { entry, file, title, styles } of FORMS) {
+for (const { entry, dir = "public/instrumente", lang = "ro", file, title, styles } of FORMS) {
   const result = await build({
     entryPoints: [path.join(root, entry)],
     bundle: true,
@@ -49,7 +51,7 @@ for (const { entry, file, title, styles } of FORMS) {
     "worker-src 'none'",
   ].join("; ");
   const html = `<!doctype html>
-<html lang="ro">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="${csp}">
@@ -65,7 +67,7 @@ for (const { entry, file, title, styles } of FORMS) {
 </body>
 </html>
 `;
-  const out = path.join(root, "public/instrumente");
+  const out = path.join(root, dir);
   mkdirSync(out, { recursive: true });
   writeFileSync(path.join(out, file), html);
   console.log(`${file} written (${(html.length / 1024).toFixed(0)} KB)`);

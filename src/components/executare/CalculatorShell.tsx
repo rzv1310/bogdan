@@ -1,7 +1,7 @@
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { createContext, Fragment, useContext, useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { Info } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { filtreaza, intrebari, type Instrument, type Motiv, type Raspuns, type Raspunsuri } from "@/lib/executare/filtre";
+import { filtreaza, intrebari, SET_RO, type SetIntrebari, type Instrument, type Motiv, type Raspuns, type Raspunsuri } from "@/lib/executare/filtre";
 
 export const CALC_DISCLAIMER =
   "Rezultatul este orientativ și depinde de datele introduse. Pentru o concluzie în dosarul tău trebuie verificate hotărârea și actele de executare.";
@@ -10,12 +10,42 @@ export const CALC_NOSCRIPT =
 /** Anchor of the page's own contact section. */
 export const CONTACT_ANCHOR = "#contact";
 
-const FARA_RASPUNS = "Alege un răspuns.";
-const VARIANTE: [Raspuns, string][] = [
-  ["da", "Da"],
-  ["nu", "Nu"],
-  ["nustiu", "Nu știu"],
-];
+/** Every text of the shell, so the same component serves both languages. */
+export interface TexteCalculator {
+  set: SetIntrebari;
+  variante: [Raspuns, string][];
+  faraRaspuns: string;
+  ani: string;
+  luni: string;
+  verifica: string;
+  calculeaza: string;
+  reseteaza: string;
+  stop: string;
+  act: string;
+  contact: string;
+  avertisment: string;
+  noscript: string;
+}
+const TEXTE_RO: TexteCalculator = {
+  set: SET_RO,
+  variante: [
+    ["da", "Da"],
+    ["nu", "Nu"],
+    ["nustiu", "Nu știu"],
+  ],
+  faraRaspuns: "Alege un răspuns.",
+  ani: "Ani",
+  luni: "Luni (0-11)",
+  verifica: "Verifică dacă formula se aplică. Răspunde la fiecare întrebare.",
+  calculeaza: "Calculează",
+  reseteaza: "Resetează",
+  stop: "Calculul automat se oprește aici.",
+  act: "Document de verificat",
+  contact: "Discută cu avocatul",
+  avertisment: CALC_DISCLAIMER,
+  noscript: CALC_NOSCRIPT,
+};
+export const TexteCalc = createContext<TexteCalculator>(TEXTE_RO);
 const INPUT =
   "h-11 w-full rounded-md border border-input bg-background px-3 text-base focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 aria-[invalid=true]:border-[#b91c1c]";
 
@@ -25,6 +55,7 @@ type Stare = { tip: "stop"; motive: Motiv[] } | { tip: "rezultat"; continut: Rea
 
 /** Answers, field errors and outcome of one calculator. Everything stays in component state. */
 export function useCalculator(instrument: Instrument, tip: string) {
+  const texte = useContext(TexteCalc);
   const [raspunsuri, setRaspunsuri] = useState<Raspunsuri>({});
   const [erori, setErori] = useState<Erori>({});
   const [stare, setStare] = useState<Stare>(null);
@@ -50,13 +81,13 @@ export function useCalculator(instrument: Instrument, tip: string) {
     },
     /** `verifica` gets the internally computed `simplu`; it runs only when no answer stops the calculation. */
     calculeaza: (verifica: (simplu: boolean) => Verificare) => {
-      const filtru = filtreaza(instrument, tip, raspunsuri);
+      const filtru = filtreaza(instrument, tip, raspunsuri, texte.set);
       if (tip && filtru.motive.length > 0) {
         setErori({});
         return setStare({ tip: "stop", motive: filtru.motive });
       }
       const rezultat = verifica(filtru.simplu);
-      const lipsa = Object.fromEntries((tip ? filtru.lipsa : []).map((id) => [id, FARA_RASPUNS]));
+      const lipsa = Object.fromEntries((tip ? filtru.lipsa : []).map((id) => [id, texte.faraRaspuns]));
       const toate = { ...("erori" in rezultat ? rezultat.erori : {}), ...lipsa };
       setErori(toate);
       if (Object.keys(toate).length > 0) return setStare(null);
@@ -127,6 +158,7 @@ export function Durata({
   children?: ReactNode;
 }) {
   const id = useId();
+  const texte = useContext(TexteCalc);
   const field = (key: string, label: string, value: string, change: (value: string) => void) => (
     <div className="w-24 min-w-0">
       <label htmlFor={`${id}-${key}`} className="block text-sm">
@@ -149,8 +181,8 @@ export function Durata({
     <fieldset className="min-w-0">
       <legend className="text-sm font-medium">{legend}</legend>
       <div className="mt-1.5 flex flex-wrap items-end gap-3">
-        {field("ani", "Ani", ani, onAni)}
-        {field("luni", "Luni (0-11)", luni, onLuni)}
+        {field("ani", texte.ani, ani, onAni)}
+        {field("luni", texte.luni, luni, onLuni)}
         {children}
       </div>
       <Eroare id={`${id}-e`} text={eroare} />
@@ -208,19 +240,20 @@ export function Rand({ label, children, principal }: { label: string; children: 
 }
 
 function Oprit({ motive, extra }: { motive: Motiv[]; extra?: ReactNode }) {
+  const texte = useContext(TexteCalc);
   return (
     <div className="rounded-md bg-background p-4" data-calc="stop">
-      <p className="font-semibold">Calculul automat se oprește aici.</p>
+      <p className="font-semibold">{texte.stop}</p>
       <ul className="mt-2 list-disc space-y-2 pl-5">
         {motive.map((motiv) => (
           <li key={motiv.id}>
-            {motiv.text} {motiv.act && <>Document de verificat: {motiv.act}.</>}
+            {motiv.text} {motiv.act && <>{texte.act}: {motiv.act}.</>}
           </li>
         ))}
       </ul>
       {extra}
       <Button asChild variant="outline" className="mt-4 min-h-11">
-        <a href={CONTACT_ANCHOR}>Discută cu avocatul</a>
+        <a href={CONTACT_ANCHOR}>{texte.contact}</a>
       </Button>
     </div>
   );
@@ -242,6 +275,7 @@ export default function CalculatorShell({
   /** Shown under the stop reasons. */
   stopExtra?: ReactNode;
 }) {
+  const texte = useContext(TexteCalc);
   const form = useRef<HTMLFormElement>(null);
   // Until the page is interactive the fields stay disabled, so nothing typed can end up in a plain form request.
   const [activ, setActiv] = useState(false);
@@ -249,12 +283,12 @@ export default function CalculatorShell({
   useEffect(() => {
     if (Object.keys(calc.erori).length > 0) form.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
   }, [calc.erori]);
-  const lista = calc.tip ? intrebari(calc.instrument, calc.tip, calc.raspunsuri) : [];
+  const lista = calc.tip ? intrebari(calc.instrument, calc.tip, calc.raspunsuri, texte.set) : [];
 
   return (
     <div className="space-y-4" data-calculator={calc.instrument}>
       <noscript>
-        <p className="rounded-lg border border-border bg-muted/40 p-4 text-sm">{CALC_NOSCRIPT}</p>
+        <p className="rounded-lg border border-border bg-muted/40 p-4 text-sm">{texte.noscript}</p>
       </noscript>
       <form
         ref={form}
@@ -272,22 +306,24 @@ export default function CalculatorShell({
           {children}
           {lista.length > 0 && (
             <div className="grid min-w-0 gap-x-8 gap-y-4 border-t border-[#e8d9c5] pt-5 md:grid-cols-2">
-              <p className="text-sm font-semibold md:col-span-2">Verifică dacă formula se aplică. Răspunde la fiecare întrebare.</p>
-              {lista.map((item) => (
-                <Alegere
-                  key={item.id}
-                  legend={item.text}
-                  optiuni={VARIANTE}
-                  value={calc.raspunsuri[item.id]}
-                  onChange={(value) => calc.raspunde(item.id, value)}
-                  eroare={calc.erori[item.id]}
-                />
+              <p className="text-sm font-semibold md:col-span-2">{texte.verifica}</p>
+              {lista.map((item, index) => (
+                <Fragment key={item.id}>
+                  {item.grup && item.grup !== lista[index - 1]?.grup && <p className="text-sm font-semibold md:col-span-2">{item.grup}</p>}
+                  <Alegere
+                    legend={item.text}
+                    optiuni={texte.variante}
+                    value={calc.raspunsuri[item.id]}
+                    onChange={(value) => calc.raspunde(item.id, value)}
+                    eroare={calc.erori[item.id]}
+                  />
+                </Fragment>
               ))}
             </div>
           )}
           <div className="flex flex-wrap gap-3">
             <Button type="submit" variant="premium" className="min-h-11">
-              Calculează
+              {texte.calculeaza}
             </Button>
             <Button
               type="button"
@@ -298,7 +334,7 @@ export default function CalculatorShell({
                 calc.reset();
               }}
             >
-              Resetează
+              {texte.reseteaza}
             </Button>
           </div>
         </fieldset>
@@ -313,7 +349,7 @@ export default function CalculatorShell({
       </form>
       <div className="flex gap-3 rounded-lg border border-border bg-muted/40 p-4 text-sm leading-relaxed">
         <Info aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-primary" />
-        <p>{CALC_DISCLAIMER}</p>
+        <p>{texte.avertisment}</p>
       </div>
     </div>
   );

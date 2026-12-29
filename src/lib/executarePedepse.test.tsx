@@ -72,10 +72,10 @@ describe("paginile despre executarea pedepselor și reabilitare", () => {
     for (const page of epPages) expect(page.intro).toHaveLength(2);
   });
 
-  it("sunt publicate și există numai în română", () => {
+  it("sunt publicate și au fiecare o pereche în engleză", () => {
     for (const path of PATHS) {
       expect(ROUTES).toContain(path);
-      expect((RO_TO_EN as Record<string, string>)[path]).toBeUndefined();
+      expect((RO_TO_EN as Record<string, string>)[path]).toMatch(/^\/en\/services\//);
     }
   });
 
@@ -177,7 +177,8 @@ describe("paginile despre executarea pedepselor și reabilitare", () => {
     document.head.appendChild(tag);
     renderPage(path);
     expect(document.head.querySelectorAll('meta[name="keywords"]')).toHaveLength(0);
-    expect(document.head.querySelectorAll("link[hreflang]")).toHaveLength(0);
+    const alternates = [...document.head.querySelectorAll("link[hreflang]")].map((link) => [link.getAttribute("hreflang"), new URL(link.getAttribute("href")!).pathname]);
+    expect(alternates).toEqual([["ro", path], ["en", (RO_TO_EN as Record<string, string>)[path]], ["x-default", path]]);
   });
 
   it("instrumentele apar pe paginile cerute, cu ancorele și fișierele lor", () => {

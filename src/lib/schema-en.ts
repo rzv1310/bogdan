@@ -2,6 +2,7 @@
 // Supplied module; the firm and website names come from the shared identity constant.
 import { schemaBusinessIdentity } from "@/lib/schemas/businessIdentity";
 import criminalTrialsAppeals from "@/lib/schemas/criminal-trials-appeals.json";
+import sentenceEnforcement from "@/lib/schemas/sentence-enforcement-index.json";
 
 export type EnglishLink = readonly [path: string, label: string];
 /** Page-owned lists, in visible order; the module's own lists are the fallback. */
@@ -110,9 +111,9 @@ const lawyer = {
     "White-collar crime"
   ]
 };
-/** The ten "Criminal trials and appeals" pages: title, description and trail from the approved document. */
-const trialRoutes: Record<string, Route> = Object.fromEntries(
-  criminalTrialsAppeals.pages.map((page, index, pages) => [
+/** A group of pages taken from an approved document: title, description and trail, the first page being the pillar. */
+const documentRoutes = (group: { path: string; label: string; title: string; description: string }[]): Record<string, Route> => Object.fromEntries(
+  group.map((page, index, pages) => [
     page.path,
     {
       title: page.title,
@@ -128,7 +129,8 @@ const trialRoutes: Record<string, Route> = Object.fromEntries(
   ]),
 );
 const routes: Record<string, Route> = {
-  ...trialRoutes,
+  ...documentRoutes(criminalTrialsAppeals.pages),
+  ...documentRoutes(sentenceEnforcement.pages),
   "/en/services/international-criminal-law": {
     "title": "International Criminal Lawyer in Romania | Bogdan Lamatic",
     "description": "Facing a cross-border criminal case involving Romania? Get help with extradition, European Arrest Warrants, INTERPOL alerts and foreign sentences.",
@@ -2021,6 +2023,7 @@ const mapLinks: Link[] = [
     "Criminal defense for foreign nationals"
   ],
   ...criminalTrialsAppeals.pages.map((page): Link => [page.path, page.label]),
+  ...sentenceEnforcement.pages.map((page): Link => [page.path, page.label]),
   [
     "/",
     "Pagina Principală - Avocat Penal București"
@@ -2095,6 +2098,8 @@ const servicePaths = [
   "/en/services/prisoner-transfer-to-romania",
   "/en/services/criminal-defense-foreigners",
   "/en/services/international-criminal-law",
+  ...sentenceEnforcement.pages.slice(1).map((page) => page.path),
+  sentenceEnforcement.pages[0].path,
   "/en/services/tax-evasion",
   "/en/services/fraud-and-deception",
   "/en/services/embezzlement",

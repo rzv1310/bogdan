@@ -4,6 +4,7 @@ import type { InlineSegment } from "@/components/services/ContentBlocks";
 import type { LawyerBioText } from "@/components/services/LawyerBioBlock";
 import type { SubServicePageData } from "@/components/services/SubServicePage";
 import { AI_CONTACT_NOTE, AI_PROFILE_PATH, AI_RESOURCES_NOTE, AI_RESOURCES_TITLE, AI_WHATSAPP_LABEL, type AiPage } from "./aparareInstanta";
+import { roToEn } from "./routeMap";
 
 /**
  * The ten Romanian "Executarea pedepselor și reabilitare" pages. Their text comes only from
@@ -34,6 +35,7 @@ export function epSubService(path: string, widgets: Record<string, ReactNode> = 
   return {
     lang: "ro",
     path: page.path,
+    altPath: roToEn[page.path],
     roPath: page.path,
     title: page.title,
     h1: page.h1,

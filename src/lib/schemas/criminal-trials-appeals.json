@@ -175,6 +175,21 @@
                       "text": ", the usual time limit for the parties is 10 days from the relevant service date. Tell me immediately if you received only a short record of the decision."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the decision is already final, check the "
+                    },
+                    {
+                      "text": "rules on sentence enforcement",
+                      "to": "/en/services/criminal-sentence-enforcement"
+                    },
+                    {
+                      "text": " before choosing a remedy."
+                    }
+                  ]
                 }
               ]
             }
@@ -609,6 +624,21 @@
                       "text": "For each witness, I identify what they saw or heard personally. For technical evidence, I review the expert’s instructions, the data used and any gaps that call for clarification. We discuss whether you wish to give a statement and how to exercise your right to remain silent."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If a "
+                    },
+                    {
+                      "text": "suspended sentence",
+                      "to": "/en/services/suspended-sentence"
+                    },
+                    {
+                      "text": " is a realistic option, we can discuss the supervision obligations and the documents the court may need."
+                    }
+                  ]
                 }
               ]
             }
@@ -855,6 +885,21 @@
                   "text": "For example, if the judgment relies on one witness placing you at a meeting, I compare the exact testimony with travel records and explain why a new hearing or additional evidence could change the finding."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the final order is unclear or the wrong person is named in enforcement records, ask about a "
+                },
+                {
+                  "text": "challenge to enforcement",
+                  "to": "/en/services/sentence-enforcement-challenge"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -867,6 +912,21 @@
               "content": [
                 {
                   "text": "The court cannot make your position worse on your own appeal alone. A prosecution appeal against you can change that assessment. I check who appealed and what each appeal concerns before advising you."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If a previous judgment concerns another offense, the dates may affect "
+                },
+                {
+                  "text": "how the sentences are combined",
+                  "to": "/en/services/combined-sentences"
+                },
+                {
+                  "text": "."
                 }
               ]
             }
@@ -2110,6 +2170,21 @@
               "content": [
                 {
                   "text": "Living abroad throughout the case is only one part of that inquiry. I obtain the summons records, hearing minutes and documents showing who represented you."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A separate issue is whether "
+                },
+                {
+                  "text": "the time limit for enforcing the sentence",
+                  "to": "/en/services/sentence-enforcement-limitation"
+                },
+                {
+                  "text": " has been interrupted or suspended."
                 }
               ]
             }

@@ -700,6 +700,46 @@ const snapshot: SitemapLink[] = [
     "name": "Reopening a trial in absentia"
   },
   {
+    "href": "/en/services/criminal-sentence-enforcement",
+    "name": "Sentence enforcement and rehabilitation"
+  },
+  {
+    "href": "/en/services/parole",
+    "name": "Parole and conditional release"
+  },
+  {
+    "href": "/en/services/criminal-record-rehabilitation",
+    "name": "Criminal record rehabilitation"
+  },
+  {
+    "href": "/en/services/sentence-enforcement-challenge",
+    "name": "Challenging enforcement"
+  },
+  {
+    "href": "/en/services/combined-sentences",
+    "name": "Combining prison sentences"
+  },
+  {
+    "href": "/en/services/postponement-of-sentence",
+    "name": "Postponement of a prison sentence"
+  },
+  {
+    "href": "/en/services/interruption-of-sentence",
+    "name": "Interruption of a prison sentence"
+  },
+  {
+    "href": "/en/services/suspended-sentence",
+    "name": "Suspended sentences and probation"
+  },
+  {
+    "href": "/en/services/sentence-enforcement-limitation",
+    "name": "Time limits for enforcing a sentence"
+  },
+  {
+    "href": "/en/services/revocation-of-suspended-sentence",
+    "name": "Revocation of a suspended sentence"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
   },

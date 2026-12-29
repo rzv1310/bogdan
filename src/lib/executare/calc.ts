@@ -13,6 +13,8 @@ export const oprit = (x: object): x is Oprire => "manual" in x;
 
 const int = (x: unknown, min: number, max: number): x is number => Number.isSafeInteger(x) && (x as number) >= min && (x as number) <= max;
 const stop = (motiv: string): Oprire => ({ manual: true, motiv });
+/** The result month lacks the starting day, e.g. 29 February plus three years. */
+export const MOTIV_ZI = "Luna finală nu are ziua corespunzătoare. Verifică data individual.";
 const review = () => stop("Situația necesită verificarea actelor. Nu pot calcula automat un reper sigur.");
 
 function data(iso: string, luni: number): Oprire | { luni: number; reper: string } {
@@ -21,7 +23,7 @@ function data(iso: string, luni: number): Oprire | { luni: number; reper: string
   if (!Number.isFinite(+d) || d.toISOString().slice(0, 10) !== iso || iso < "2014-02-01" || iso > "2100-12-31") return review();
   const zi = d.getUTCDate();
   d.setUTCMonth(d.getUTCMonth() + luni);
-  if (d.getUTCDate() !== zi) return stop("Luna finală nu are ziua corespunzătoare. Verifică data individual.");
+  if (d.getUTCDate() !== zi) return stop(MOTIV_ZI);
   d.setUTCDate(zi - 1);
   return { luni, reper: d.toISOString().slice(0, 10) };
 }

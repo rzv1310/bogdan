@@ -21,6 +21,7 @@ export const servicesEn = [
   { label: "Preventive measures", to: "/en/services/preventive-measures" },
   { label: "Criminal trials and appeals", to: "/en/services/criminal-court-defense" },
   { label: "International criminal law", to: "/en/services/international-criminal-law" },
+  { label: "Sentence enforcement and rehabilitation", to: "/en/services/criminal-sentence-enforcement" },
   { label: "Economic crime", to: "/en/services/financial-crime" },
   { label: "Corruption offenses and acts related to the exercise of public office", to: "/en/services/corruption-and-public-office-offenses" },
   { label: "Investigations regarding crypto assets", to: "/en/services/crypto-asset-investigations" },

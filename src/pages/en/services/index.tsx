@@ -18,6 +18,7 @@ const MAIN_SERVICE_PATHS = new Set([
   "/en/services/preventive-measures",
   "/en/services/criminal-court-defense",
   "/en/services/international-criminal-law",
+  "/en/services/criminal-sentence-enforcement",
   "/en/services/financial-crime",
   "/en/services/corruption-and-public-office-offenses",
   "/en/services/money-laundering-and-asset-concealment",
@@ -106,13 +107,14 @@ export default function EnServicesPage() {
               </h2>
               <div className={`grid gap-5 sm:grid-cols-2 ${group.id === "urgent" ? "" : "lg:grid-cols-3"}`}>
                 {group.cards.map((card, cardIndex) => {
+                  const twoColumns = group.id === "urgent";
                   // A flagged last card that would sit alone on its row spans the row.
                   const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
                   const aloneOnTwo = isLast && group.cards.length % 2 === 1;
-                  const aloneOnThree = isLast && group.id !== "urgent" && group.cards.length % 3 === 1;
-                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : "lg:col-span-1"}`;
+                  const aloneOnThree = isLast && !twoColumns && group.cards.length % 3 === 1;
+                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : aloneOnTwo && twoColumns ? "lg:col-span-2" : "lg:col-span-1"}`;
                   const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
-                    aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo ? "lg:block lg:space-y-2.5" : ""
+                    aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo && !twoColumns ? "lg:block lg:space-y-2.5" : ""
                   }`;
                   return (
                   <GlowCard key={card.to} customSize borderPx={1} blackBg borderRunner noShadow className={`w-full h-full hover:border-accent transition-colors ${spanClass}`}>

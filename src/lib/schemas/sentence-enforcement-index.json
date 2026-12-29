@@ -1,0 +1,330 @@
+{
+  "card": {
+    "title": "Sentence enforcement and rehabilitation",
+    "description": "Has a Romanian conviction become final? Check a prison term, a probation obligation or the date when you can apply for rehabilitation.",
+    "subServices": [
+      {
+        "label": "Parole and conditional release",
+        "to": "/en/services/parole"
+      },
+      {
+        "label": "Criminal record rehabilitation",
+        "to": "/en/services/criminal-record-rehabilitation"
+      },
+      {
+        "label": "Challenging enforcement",
+        "to": "/en/services/sentence-enforcement-challenge"
+      },
+      {
+        "label": "Combining prison sentences",
+        "to": "/en/services/combined-sentences"
+      },
+      {
+        "label": "Postponement of a prison sentence",
+        "to": "/en/services/postponement-of-sentence"
+      },
+      {
+        "label": "Interruption of a prison sentence",
+        "to": "/en/services/interruption-of-sentence"
+      },
+      {
+        "label": "Suspended sentences and probation",
+        "to": "/en/services/suspended-sentence"
+      },
+      {
+        "label": "Time limits for enforcing a sentence",
+        "to": "/en/services/sentence-enforcement-limitation"
+      },
+      {
+        "label": "Revocation of a suspended sentence",
+        "to": "/en/services/revocation-of-suspended-sentence"
+      }
+    ],
+    "to": "/en/services/criminal-sentence-enforcement",
+    "cta": "Explore sentence enforcement and rehabilitation",
+    "wideWhenAlone": true
+  },
+  "pages": [
+    {
+      "path": "/en/services/criminal-sentence-enforcement",
+      "roPath": "/servicii/executarea-pedepselor",
+      "label": "Sentence enforcement and rehabilitation",
+      "title": "Criminal Sentence Enforcement in Romania | Bogdan Lamatic",
+      "description": "Received a Romanian enforcement warrant or probation notice? Find the right procedure, documents and court for a final criminal sentence.",
+      "related": []
+    },
+    {
+      "path": "/en/services/parole",
+      "roPath": "/servicii/liberare-conditionata",
+      "label": "Parole and conditional release",
+      "title": "Parole in Romania | Calculator and Application Form",
+      "description": "Check both time thresholds for conditional release, download an application and learn which three-day period applies to the document you received.",
+      "related": [
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-record-rehabilitation",
+      "roPath": "/servicii/reabilitare-cazier-judiciar",
+      "label": "Criminal record rehabilitation",
+      "title": "Criminal Record Rehabilitation in Romania | Calculator",
+      "description": "Estimate your rehabilitation date, distinguish automatic from judicial rehabilitation and prepare a draft application for a Romanian conviction.",
+      "related": [
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/sentence-enforcement-challenge",
+      "roPath": "/servicii/contestatie-executare-penala",
+      "label": "Challenging enforcement",
+      "title": "Challenge to Sentence Enforcement in Romania | Lawyer",
+      "description": "Check an enforcement warrant, identify missing custody credits or an unclear order and download a sample challenge under Article 598.",
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/combined-sentences",
+      "roPath": "/servicii/contopirea-pedepselor",
+      "label": "Combining prison sentences",
+      "title": "Combined Sentences in Romania | Prison Sentence Calculator",
+      "description": "Compare offense dates with final judgments. Calculate a combined Romanian prison term and download a sample application for concurrent offenses.",
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/postponement-of-sentence",
+      "roPath": "/servicii/amanarea-executarii-pedepsei",
+      "label": "Postponement of a prison sentence",
+      "title": "Postponing a Prison Sentence in Romania | Application",
+      "description": "Find out which medical and family circumstances can justify postponement before imprisonment starts and what evidence to provide.",
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/interruption-of-sentence",
+      "roPath": "/servicii/intreruperea-executarii-pedepsei",
+      "label": "Interruption of a prison sentence",
+      "title": "Interruption of a Prison Sentence in Romania | Application",
+      "description": "A relative is already in prison in Romania. Check the grounds for a temporary interruption, the competent court and the medical evidence needed.",
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/suspended-sentence",
+      "roPath": "/servicii/suspendarea-executarii-pedepsei",
+      "label": "Suspended sentences and probation",
+      "title": "Suspended Sentences and Probation in Romania | Lawyer",
+      "description": "Understand supervision, travel abroad, compensation deadlines and what to do if you miss a probation appointment in Romania.",
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/sentence-enforcement-limitation",
+      "roPath": "/servicii/prescriptia-executarii-pedepsei",
+      "label": "Time limits for enforcing a sentence",
+      "title": "Romanian Sentence Enforcement Time Limits | Calculator",
+      "description": "Estimate the basic limitation period for enforcing a Romanian criminal sentence. Check which events could change it before relying on a date.",
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/revocation-of-suspended-sentence",
+      "roPath": "/servicii/revocarea-suspendarii",
+      "label": "Revocation of a suspended sentence",
+      "title": "Revocation of a Suspended Sentence in Romania | Lawyer",
+      "description": "Received a court summons about probation, unpaid compensation or a new offense? Check the dates, evidence and possible consequences in Romania.",
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        }
+      ]
+    }
+  ]
+}

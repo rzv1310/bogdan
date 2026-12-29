@@ -164,6 +164,8 @@ Find out whether the police mentioned an [INTERPOL Red Notice](/en/services/inte
 
 If you were extradited to Romania after a conviction in your absence, the date you received the judgment after your return can affect the [deadline to request a retrial](/en/services/trial-in-absentia).
 
+If the request concerns an old Romanian sentence, obtain the records needed to [check the enforcement limitation period](/en/services/sentence-enforcement-limitation).
+
 ## How can I oppose extradition from Romania?
 
 I read the request against the applicable treaty and Romanian Law No. 302/2004. The documents we need depend on the objection.
@@ -244,6 +246,8 @@ Your lawyer in the country of arrest handles the surrender hearing there. I can 
 Tell me whether you were shown an EAW or told about an [INTERPOL Red Notice](/en/services/interpol-red-notice). I check which file each relates to. If the request falls outside the EAW system, you may need advice on [extradition](/en/services/extradition).
 
 If Romania seeks your surrender to serve a sentence imposed in your absence, keep the papers needed to assess [reopening the Romanian trial](/en/services/trial-in-absentia).
+
+If Romania issued the warrant after conviction, I can also review [the underlying sentence and enforcement documents](/en/services/criminal-sentence-enforcement).
 
 ## What can you raise at the hearing?
 
@@ -421,6 +425,8 @@ Suppose a prison certificate starts on the day of conviction, but police detaine
 
 Where Article 147(3) applies, the foreign state must confirm that the sentence was served in full or is treated as served. The actual period spent in detention matters for the deduction.
 
+If an eligible period is missing from the Romanian record, I can check the procedure for [challenging enforcement](/en/services/sentence-enforcement-challenge).
+
 ## Which documents should you gather?
 
 Start with the complete judgment, any appeal decision, confirmation of finality and the prison or release records. Before paying to translate a long file, ask a [criminal defense lawyer in Romania](/en) which parts the authority needs.
@@ -501,11 +507,15 @@ If another country is seeking the person's return to face charges, you may need 
 
 If you only have a prison reference, a [criminal lawyer in Bucharest](/en) can help you identify which authority holds the missing records.
 
+If a serious illness prevents continued imprisonment in Romania, ask what evidence is needed for [a temporary interruption](/en/services/interruption-of-sentence).
+
 ## How much time would remain?
 
 I check the total sentence against detention already served in connection with it. In EU cases I also review whether any adaptation of the sentence is legally possible. A foreign estimate of early release may change under the rules applicable after transfer.
 
 [Recognition of the foreign judgment](/en/services/recognition-foreign-criminal-judgments) and the physical move between prisons happen at different stages. Once the court has ruled, I check who is responsible for arranging the handover.
+
+Once the Romanian prison has updated the record, use its figures to [estimate the parole thresholds](/en/services/parole).
 
 ## Frequently asked questions
 

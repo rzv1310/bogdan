@@ -45,6 +45,8 @@ export interface SubServiceSection {
   h2: string;
   /** Optional DOM id, used as in-page anchor target. */
   id?: string;
+  /** Optional DOM id of the heading itself, which also receives the focus when its anchor is followed. */
+  headingId?: string;
   /** Ordered content blocks, rendered before the other fields. */
   blocks?: ContentBlock[];
   paragraphs?: (string | { text: string; bold?: boolean; to?: string; href?: string }[])[];
@@ -155,6 +157,8 @@ export interface SubServicePageData {
   contactCallLabel?: string;
   /** Shows the email button with this label, next to the WhatsApp CTA when both are set. */
   contactEmailLabel?: string;
+  /** Shows a button to this internal contact page after the others. */
+  contactPage?: { label: string; to: string };
   /** Replaces the line under the hero call button. */
   heroNote?: string;
   /** Links the lawyer's name in the profile block to this internal page. */
@@ -509,7 +513,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         <LawyerBioBlock path={data.path} lang={data.lang} profileTo={data.bioProfileTo} text={data.bioText} />
 
         {data.jumpLinks && (
-          <nav aria-label="În această pagină" className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+          <nav aria-label={isEn ? "On this page" : "În această pagină"} className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
             {data.jumpLinks.map((link) => (
               <a key={link.to} href={link.to} className="inline-flex min-h-9 items-center text-primary underline underline-offset-2 hover:text-primary/80">
                 {link.label}
@@ -525,7 +529,13 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         <Card id={section.id} className={`${sectionIndex === 0 ? "mt-12 md:mt-14" : "mt-8"} border-accent scroll-mt-24 ${section.cardClassName ?? ""}`}>
 
           <CardHeader>
-            <h2 className="text-2xl font-semibold leading-none tracking-tight">{section.h2}</h2>
+            <h2
+              id={section.headingId}
+              tabIndex={section.headingId ? -1 : undefined}
+              className={`text-2xl font-semibold leading-none tracking-tight${section.headingId ? " scroll-mt-24 focus:outline-none" : ""}`}
+            >
+              {section.h2}
+            </h2>
           </CardHeader>
 
           <CardContent className="text-base leading-relaxed space-y-3">
@@ -642,6 +652,11 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
             {data.contactWhatsApp && data.contactEmailLabel && (
               <Button asChild variant="outline">
                 <a href="mailto:contact@avocatpenalbucuresti.ro">{data.contactEmailLabel}</a>
+              </Button>
+            )}
+            {data.contactPage && (
+              <Button asChild variant="outline">
+                <Link to={data.contactPage.to}>{data.contactPage.label}</Link>
               </Button>
             )}
           </div>

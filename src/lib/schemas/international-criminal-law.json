@@ -306,6 +306,21 @@
                       "text": "."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the request concerns an old Romanian sentence, obtain the records needed to "
+                    },
+                    {
+                      "text": "check the enforcement limitation period",
+                      "to": "/en/services/sentence-enforcement-limitation"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
                 }
               ]
             }
@@ -547,6 +562,21 @@
                     {
                       "text": "reopening the Romanian trial",
                       "to": "/en/services/trial-in-absentia"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If Romania issued the warrant after conviction, I can also review "
+                    },
+                    {
+                      "text": "the underlying sentence and enforcement documents",
+                      "to": "/en/services/criminal-sentence-enforcement"
                     },
                     {
                       "text": "."
@@ -1103,6 +1133,21 @@
                   "text": "Where Article 147(3) applies, the foreign state must confirm that the sentence was served in full or is treated as served. The actual period spent in detention matters for the deduction."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If an eligible period is missing from the Romanian record, I can check the procedure for "
+                },
+                {
+                  "text": "challenging enforcement",
+                  "to": "/en/services/sentence-enforcement-challenge"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1327,6 +1372,21 @@
                   "text": " can help you identify which authority holds the missing records."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If a serious illness prevents continued imprisonment in Romania, ask what evidence is needed for "
+                },
+                {
+                  "text": "a temporary interruption",
+                  "to": "/en/services/interruption-of-sentence"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1351,6 +1411,21 @@
                 },
                 {
                   "text": " and the physical move between prisons happen at different stages. Once the court has ruled, I check who is responsible for arranging the handover."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Once the Romanian prison has updated the record, use its figures to "
+                },
+                {
+                  "text": "estimate the parole thresholds",
+                  "to": "/en/services/parole"
+                },
+                {
+                  "text": "."
                 }
               ]
             }

@@ -1,0 +1,2261 @@
+{
+  "card": {
+    "title": "Sentence enforcement and rehabilitation",
+    "description": "Has a Romanian conviction become final? Check a prison term, a probation obligation or the date when you can apply for rehabilitation.",
+    "subServices": [
+      {
+        "label": "Parole and conditional release",
+        "to": "/en/services/parole"
+      },
+      {
+        "label": "Criminal record rehabilitation",
+        "to": "/en/services/criminal-record-rehabilitation"
+      },
+      {
+        "label": "Challenging enforcement",
+        "to": "/en/services/sentence-enforcement-challenge"
+      },
+      {
+        "label": "Combining prison sentences",
+        "to": "/en/services/combined-sentences"
+      },
+      {
+        "label": "Postponement of a prison sentence",
+        "to": "/en/services/postponement-of-sentence"
+      },
+      {
+        "label": "Interruption of a prison sentence",
+        "to": "/en/services/interruption-of-sentence"
+      },
+      {
+        "label": "Suspended sentences and probation",
+        "to": "/en/services/suspended-sentence"
+      },
+      {
+        "label": "Time limits for enforcing a sentence",
+        "to": "/en/services/sentence-enforcement-limitation"
+      },
+      {
+        "label": "Revocation of a suspended sentence",
+        "to": "/en/services/revocation-of-suspended-sentence"
+      }
+    ],
+    "to": "/en/services/criminal-sentence-enforcement",
+    "cta": "Explore sentence enforcement and rehabilitation",
+    "wideWhenAlone": true
+  },
+  "pages": [
+    {
+      "path": "/en/services/criminal-sentence-enforcement",
+      "roPath": "/servicii/executarea-pedepselor",
+      "label": "Sentence enforcement and rehabilitation",
+      "title": "Criminal Sentence Enforcement in Romania | Bogdan Lamatic",
+      "description": "Received a Romanian enforcement warrant or probation notice? Find the right procedure, documents and court for a final criminal sentence.",
+      "h1": "Criminal sentence enforcement and rehabilitation in Romania",
+      "intro": [
+        [
+          {
+            "text": "Have you received a Romanian warrant, a probation notice or a court summons after a conviction? Tell me the title of the document, when you received it and whether the sentence has started."
+          }
+        ],
+        [
+          {
+            "text": "I’m "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can compare the court order with the enforcement records and explain which application, if any, fits your case."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which document do you have?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "A warrant to serve a prison sentence",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Look for the words "
+                    },
+                    {
+                      "text": "mandat de executare a pedepsei închisorii",
+                      "lang": "ro"
+                    },
+                    {
+                      "text": ". Write down the issuing court, judgment number and sentence. If the warrant names the wrong person or the order is unclear, I will check the grounds for "
+                    },
+                    {
+                      "text": "challenging enforcement",
+                      "to": "/en/services/sentence-enforcement-challenge"
+                    },
+                    {
+                      "text": ". If two judgments cover offenses committed before either conviction became final, ask about "
+                    },
+                    {
+                      "text": "combining the sentences",
+                      "to": "/en/services/combined-sentences"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A letter from a Romanian prison",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "A commission report about "
+                    },
+                    {
+                      "text": "conditional release",
+                      "to": "/en/services/parole"
+                    },
+                    {
+                      "text": " may require action within days. Keep the date the person signed for it. If the immediate concern is a serious illness, tell me where the person is receiving treatment. The procedure for "
+                    },
+                    {
+                      "text": "interrupting a sentence already in progress",
+                      "to": "/en/services/interruption-of-sentence"
+                    },
+                    {
+                      "text": " differs from "
+                    },
+                    {
+                      "text": "postponing the start of imprisonment",
+                      "to": "/en/services/postponement-of-sentence"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A notice from probation",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Check the next reporting date and any restrictions on leaving Romania. I can explain the "
+                    },
+                    {
+                      "text": "conditions of a suspended sentence",
+                      "to": "/en/services/suspended-sentence"
+                    },
+                    {
+                      "text": " or prepare your response if the court is considering "
+                    },
+                    {
+                      "text": "revocation",
+                      "to": "/en/services/revocation-of-suspended-sentence"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "An old conviction has come up abroad",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you have learned of an outstanding warrant, I will check what happened after the judgment became final. The "
+                },
+                {
+                  "text": "enforcement limitation period",
+                  "to": "/en/services/sentence-enforcement-limitation"
+                },
+                {
+                  "text": " can change because of later events. If the sentence has already been served and an entry still appears on a Romanian certificate, start with "
+                },
+                {
+                  "text": "criminal record rehabilitation",
+                  "to": "/en/services/criminal-record-rehabilitation"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a sentence imposed outside Romania, the first question may instead be "
+                },
+                {
+                  "text": "whether Romania has recognized the foreign judgment",
+                  "to": "/en/services/recognition-foreign-criminal-judgments"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What should I have ready?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Keep the operative part of the judgment, any appeal decision, proof of service and the latest record from the prison or probation office. If a date is missing, tell me which documents you have. You can call before collecting the rest."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I call for someone in prison?",
+          "a": [
+            {
+              "text": "Yes. Tell me the prison and the next known hearing date. I will explain what I can discuss with you and what I need to confirm directly with the person concerned."
+            }
+          ]
+        },
+        {
+          "q": "Can a final conviction still be challenged?",
+          "a": [
+            {
+              "text": "An error in enforcement and a challenge to the conviction follow different procedures. I need to see the judgment and the specific reason you believe it is wrong before advising on available remedies."
+            }
+          ]
+        },
+        {
+          "q": "Can you review documents while I am abroad?",
+          "a": [
+            {
+              "text": "Yes. Start with the country where you are, the issuing authority and any deadline. I will tell you which pages I need and how to provide them."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Have you received a document you cannot read?",
+      "contact": [
+        {
+          "text": "Tell me the Romanian heading and the date of receipt. I can help you identify the next step."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 100, 162, 165 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 585, 587, 598 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-585"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/en/services/parole",
+      "roPath": "/servicii/liberare-conditionata",
+      "label": "Parole and conditional release",
+      "title": "Parole in Romania | Calculator and Application Form",
+      "description": "Check both time thresholds for conditional release, download an application and learn which three-day period applies to the document you received.",
+      "h1": "Parole in Romania. Conditional release calculator and application",
+      "intro": [
+        [
+          {
+            "text": "A prison report may show enough credited days for parole even though the person still has to serve more time. Check both thresholds below. If the commission has already issued a report, check the date of notification first."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review the prison calculation and present the application to the court."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which three-day period applies?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the prison commission finds that the conditions have not been met, the prisoner can apply to the district court covering the prison within "
+                },
+                {
+                  "text": "3 days of being informed of the report against signature",
+                  "bold": true
+                },
+                {
+                  "text": ". Record that date separately from the date printed on the report. Check any earlier court order restricting when an application may be renewed."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the district court has already ruled, a separate "
+                },
+                {
+                  "text": "3-day period from communication of the court decision",
+                  "bold": true
+                },
+                {
+                  "text": " applies to a challenge before the competent tribunal. Keep both documents."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Romanian parole calculator",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use the figures on the prison record. Enter credited custody only once. Additional days credited for qualifying activities belong in a separate field."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC1"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How much of the sentence must be served?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a fixed term of up to 10 years, the ordinary threshold is two thirds. Above 10 years it is three quarters, subject to the statutory 20-year cap. For someone aged 60 or over, the respective thresholds are one half and two thirds."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "When additional days count, the ordinary minimum actually served is one half or two thirds respectively. For a person aged 60 or over it is one third or one half. Life imprisonment has separate rules."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For example, on a sentence of 1,800 days, 800 days served plus 400 extra days reach 1,200. A prisoner under 60 still needs 100 actual days to reach the minimum of 900. A disputed deduction may require a "
+                },
+                {
+                  "text": "challenge to enforcement",
+                  "to": "/en/services/sentence-enforcement-challenge"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What else does the court examine?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court considers the open or semi-open regime, civil obligations or proof of inability to meet them, and evidence of rehabilitation and prospects for reintegration. Bring the conduct report, work and program records, payment evidence and a realistic plan for housing and work."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample application for conditional release",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does the commission decide who leaves prison?",
+          "a": [
+            {
+              "text": "The court decides. Even a favorable proposal does not guarantee release."
+            }
+          ]
+        },
+        {
+          "q": "Can I apply again after refusal?",
+          "a": [
+            {
+              "text": "Read the decision. The court sets a renewal period of up to one year running from the date the refusal becomes final."
+            }
+          ]
+        },
+        {
+          "q": "Does the release date start the rehabilitation period?",
+          "a": [
+            {
+              "text": "Usually the remaining term must first expire and the sentence must be deemed served. Check the "
+            },
+            {
+              "text": "rehabilitation calculation",
+              "to": "/en/services/criminal-record-rehabilitation"
+            },
+            {
+              "text": " against the release decision and subsequent history."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Has the commission issued its report?",
+      "contact": [
+        {
+          "text": "Tell me the prison, the date of signed notification and whether there was a previous refusal. I can check the "
+        },
+        {
+          "text": "enforcement record",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": " before the next deadline."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 100, 106 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 587, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-587"
+        },
+        {
+          "label": "Law 254/2013, Article 97(11) (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/112b79254ff4#art-97"
+        }
+      ],
+      "related": [
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/parole.docx",
+        "pdf": "/forms/sentence-enforcement/parole.pdf",
+        "ro": "/servicii/liberare-conditionata#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/criminal-record-rehabilitation",
+      "roPath": "/servicii/reabilitare-cazier-judiciar",
+      "label": "Criminal record rehabilitation",
+      "title": "Criminal Record Rehabilitation in Romania | Calculator",
+      "description": "Estimate your rehabilitation date, distinguish automatic from judicial rehabilitation and prepare a draft application for a Romanian conviction.",
+      "h1": "Criminal record rehabilitation in Romania. Calculator and application",
+      "intro": [
+        [
+          {
+            "text": "Does a completed Romanian sentence still appear on your criminal record certificate? Start with the type of sentence and the date it was served. The conviction date alone may give you the wrong answer."
+          }
+        ],
+        [
+          {
+            "text": "I’m "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can check whether rehabilitation takes effect by law, whether you need a court application or whether the record itself needs correcting."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Romanian rehabilitation calculator",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use the final judgment and proof of completion. For a criminal fine, locate the record of full payment. For a suspended sentence, find the end of supervision."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC2"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When does rehabilitation take effect automatically?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a criminal fine, imprisonment of up to 2 years or a sentence suspended under supervision, the usual period is 3 years without another offense during that interval. For "
+                },
+                {
+                  "text": "a suspended sentence",
+                  "to": "/en/services/suspended-sentence"
+                },
+                {
+                  "text": ", it runs from the end of supervision. For "
+                },
+                {
+                  "text": "conditional release",
+                  "to": "/en/services/parole"
+                },
+                {
+                  "text": ", check when the sentence was legally deemed served."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If an entry remains, obtain a recent certificate and compare it with the judgment and proof of completion. Incorrect data may require a correction request to the police authority. A judicial rehabilitation application is a different procedure."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When do you need a court decision?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a single fixed prison term served under the current rules, the usual waiting periods are:"
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "More than 2 years and up to 5 years - 4 years."
+                  }
+                ],
+                [
+                  {
+                    "text": "More than 5 years and up to 10 years - 5 years."
+                  }
+                ],
+                [
+                  {
+                    "text": "More than 10 years - 7 years."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Life sentences and special situations need individual review. With successive convictions, the most severe sentence and the date the last sentence was served matter. If enforcement may have "
+                },
+                {
+                  "text": "become time-barred",
+                  "to": "/en/services/sentence-enforcement-limitation"
+                },
+                {
+                  "text": ", the starting date and any evasion of enforcement need separate examination."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court checks for further offenses and examines court costs and civil obligations. If payment was impossible or the civil party waived compensation, provide the relevant evidence. A premature application can be rejected and submitted again once the period has elapsed."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample application for judicial rehabilitation",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Prepare your application online",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Gather the judgment, proof of completion, places of residence, employers and their addresses, periods without work, and proof of payment. Include periods spent outside Romania."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "GEN"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The draft is in English. It is not filed with the court. You will need to review the facts and prepare the Romanian text separately."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Where do I apply?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court that heard the case at first instance or the corresponding court for your domicile may have jurisdiction. If you live abroad, identify the original court and check jurisdiction before filing. The court named on an appeal decision may be different."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Will this clear a UK or US background check?",
+          "a": [
+            {
+              "text": "This procedure concerns a Romanian conviction. Foreign disclosure, visa and employment questions depend on the rules and wording used by the authority asking."
+            }
+          ]
+        },
+        {
+          "q": "Do I need the certificate or the judgment?",
+          "a": [
+            {
+              "text": "The certificate shows the entry. The judgment and enforcement records establish the sentence, dates and obligations. Bring both if available."
+            }
+          ]
+        },
+        {
+          "q": "Can I apply if I changed jobs several times?",
+          "a": [
+            {
+              "text": "Yes. List each employer, address and period in order. Account for gaps, including unemployment or work abroad."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Is an old conviction delaying a job application?",
+      "contact": [
+        {
+          "text": "Tell me what appears on the certificate and when the sentence ended. I can review the "
+        },
+        {
+          "text": "Romanian enforcement documents",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": " and explain which procedure applies."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 165, 166, 167, 168, 169, 186 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-165"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 528, 529, 530, 532, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-528"
+        },
+        {
+          "label": "Criminal records legislation, Law 290/2004 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/c4dab9a2a50f#art-32"
+        }
+      ],
+      "related": [
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/criminal-record-rehabilitation.docx",
+        "pdf": "/forms/sentence-enforcement/criminal-record-rehabilitation.pdf",
+        "ro": "/servicii/reabilitare-cazier-judiciar#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/sentence-enforcement-challenge",
+      "roPath": "/servicii/contestatie-executare-penala",
+      "label": "Challenging enforcement",
+      "title": "Challenge to Sentence Enforcement in Romania | Lawyer",
+      "description": "Check an enforcement warrant, identify missing custody credits or an unclear order and download a sample challenge under Article 598.",
+      "h1": "How to challenge enforcement of a criminal sentence in Romania",
+      "intro": [
+        [
+          {
+            "text": "Does the warrant show a different term from the final judgment? Is a period of detention missing from the calculation? Put the two documents side by side and mark the exact discrepancy."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can identify the ground for a "
+          },
+          {
+            "text": "contestație la executare",
+            "lang": "ro"
+          },
+          {
+            "text": " and the court that should hear it."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What can you challenge under Article 598?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "An order is being enforced before it has become final."
+                  }
+                ],
+                [
+                  {
+                    "text": "Enforcement is directed against someone other than the person named in the decision."
+                  }
+                ],
+                [
+                  {
+                    "text": "The order is unclear or there is an obstacle to enforcement."
+                  }
+                ],
+                [
+                  {
+                    "text": "Amnesty, "
+                  },
+                  {
+                    "text": "a limitation period",
+                    "to": "/en/services/sentence-enforcement-limitation"
+                  },
+                  {
+                    "text": ", a pardon or another legal ground may extinguish or reduce the sentence."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you already have a first-instance enforcement ruling, check the date of service immediately. Under Article 597(7), the usual period for challenging that ruling is 3 days from communication. This is separate from filing the initial application."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the issue is whether a witness told the truth at trial, I will first check the judgment and any "
+                },
+                {
+                  "text": "criminal appeal",
+                  "to": "/en/services/criminal-appeal"
+                },
+                {
+                  "text": ". An enforcement challenge does not ordinarily reopen the evidence on guilt."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which court should receive the challenge?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If an order needs clarification, identify the court that issued the disputed provision. Where the wording comes from the appellate decision, check that decision first. Other grounds may fall to the enforcement court or the corresponding court for the place of detention. Include any recent prison transfer."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How to document missing time",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "List each period with start and end dates, the authority and case number. For detention abroad, explain the connection to the Romanian warrant. If the record contains several judgments, I will check whether "
+                },
+                {
+                  "text": "the sentences need to be combined",
+                  "to": "/en/services/combined-sentences"
+                },
+                {
+                  "text": " before addressing the deduction."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample enforcement challenge",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does filing stop enforcement?",
+          "a": [
+            {
+              "text": "Do not assume it does. Check whether a separate order has been made before changing any arrangements."
+            }
+          ]
+        },
+        {
+          "q": "Can I use this form to challenge a debt collector?",
+          "a": [
+            {
+              "text": "A civil enforcement dispute follows different rules. Identify who issued the document and which obligation it concerns."
+            }
+          ]
+        },
+        {
+          "q": "Can a missing period affect parole?",
+          "a": [
+            {
+              "text": "Yes. A correction can affect the figures used in the "
+            },
+            {
+              "text": "parole calculation",
+              "to": "/en/services/parole"
+            },
+            {
+              "text": ". Keep the original and updated records."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Which line in the warrant looks wrong?",
+      "contact": [
+        {
+          "text": "Tell me the court, the sentence in the judgment and the figure used for "
+        },
+        {
+          "text": "enforcement",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 162 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-162"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 597, 598, 599, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-597"
+        }
+      ],
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/sentence-enforcement-challenge.docx",
+        "pdf": "/forms/sentence-enforcement/sentence-enforcement-challenge.pdf",
+        "ro": "/servicii/contestatie-executare-penala#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/combined-sentences",
+      "roPath": "/servicii/contopirea-pedepselor",
+      "label": "Combining prison sentences",
+      "title": "Combined Sentences in Romania | Prison Sentence Calculator",
+      "description": "Compare offense dates with final judgments. Calculate a combined Romanian prison term and download a sample application for concurrent offenses.",
+      "h1": "Combining prison sentences in Romania",
+      "intro": [
+        [
+          {
+            "text": "Two prison terms in separate judgments do not tell you how much time will be served. First compare the dates of the offenses with the date the first conviction became final."
+          }
+        ],
+        [
+          {
+            "text": "I’m a "
+          },
+          {
+            "text": "criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ". I can reconstruct the chronology, separate earlier combined terms and identify time already served."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When can the court combine sentences?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A common example is two offenses committed before either conviction became final. The judgments may have been delivered years apart. If the second offense occurred after a final conviction, I need to check the earlier term, whether it had been served or deemed served, and the rules on repeat offending or intermediate plurality."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Where one conviction involved supervision, the court may also have to examine "
+                },
+                {
+                  "text": "annulment or revocation of the suspension",
+                  "to": "/en/services/revocation-of-suspended-sentence"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Combined prison sentence calculator",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Enter the individual prison terms for qualifying offenses. If a judgment already combines several terms, find the individual sentences before using this tool."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC4"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How the one-third rule works",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For qualifying prison terms of 3 years, 2 years and 1 year, start with 3 years. The other terms total 3 years. One third adds 1 year, giving a combined term of 4 years before deductions."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Two separate terms, one of 2 years and one of 11 months, give 2 years, 3 months and 20 days. The calculation uses one third of the separate 11-month sentence."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What should accompany the application?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Provide each judgment, its finality date, all warrants and records of detention or time served. Identify overlapping periods. The court may need to obtain records from other courts or prisons. A dispute about an existing warrant may instead call for "
+                },
+                {
+                  "text": "an enforcement challenge",
+                  "to": "/en/services/sentence-enforcement-challenge"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample application to combine sentences",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can the court combine sentences after both decisions are final?",
+          "a": [
+            {
+              "text": "Yes, where the statutory conditions are met. Article 585 provides a procedure for modifying a sentence during enforcement in the cases it covers."
+            }
+          ]
+        },
+        {
+          "q": "Should I enter a fine as months?",
+          "a": [
+            {
+              "text": "No. Mixed penalties require a separate calculation."
+            }
+          ]
+        },
+        {
+          "q": "Does the result show a release date?",
+          "a": [
+            {
+              "text": "It gives the combined term before deductions. Use the updated prison record for "
+            },
+            {
+              "text": "conditional release",
+              "to": "/en/services/parole"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Do you have two warrants?",
+      "contact": [
+        {
+          "text": "Give me the offense dates and the date each conviction became final. I will check which "
+        },
+        {
+          "text": "sentence enforcement procedure",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": " fits."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 38, 39, 40, 186 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-38"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 585, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-585"
+        }
+      ],
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/combined-sentences.docx",
+        "pdf": "/forms/sentence-enforcement/combined-sentences.pdf",
+        "ro": "/servicii/contopirea-pedepselor#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/postponement-of-sentence",
+      "roPath": "/servicii/amanarea-executarii-pedepsei",
+      "label": "Postponement of a prison sentence",
+      "title": "Postponing a Prison Sentence in Romania | Application",
+      "description": "Find out which medical and family circumstances can justify postponement before imprisonment starts and what evidence to provide.",
+      "h1": "Postponing the start of a prison sentence in Romania",
+      "intro": [
+        [
+          {
+            "text": "Has a Romanian court issued a warrant while you are seriously ill, pregnant or caring for a child under one year old? Tell me whether imprisonment has already begun. The answer determines which application to consider."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review the warrant, identify the available ground and prepare an application to the enforcement court."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which medical circumstances qualify?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A diagnosis alone does not establish that imprisonment must be postponed. A forensic medical assessment must address whether the illness makes immediate enforcement impossible, whether the prison health service can treat it and whether treatment in the Ministry of Health system is possible under permanent guard."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The court also assesses danger to public order. Avoiding the assessment or deliberately causing the condition in the circumstances specified by Article 589(2) can exclude this ground."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Pregnancy or a child under one year old",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Provide confirmation of pregnancy or the child’s birth certificate. Identify the convicted person and explain the relationship to the child. The court can postpone enforcement until the reason ceases. For a medical postponement the court sets a defined period."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What to do before reporting",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Keep the warrant, hospital records, treatment schedule and contact details of the treating unit. The convicted person or the prosecutor may apply. A medical application goes to the judge responsible for enforcement at the enforcement court. If imprisonment starts, tell me immediately so I can check the procedure for "
+                },
+                {
+                  "text": "interrupting a sentence",
+                  "to": "/en/services/interruption-of-sentence"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample request for postponement",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I wait at home after filing?",
+          "a": [
+            {
+              "text": "Filing alone does not authorize you to disregard the warrant. Check the actual court order."
+            }
+          ]
+        },
+        {
+          "q": "Can work or financial hardship justify postponement?",
+          "a": [
+            {
+              "text": "Those circumstances alone are not among the grounds in Article 589."
+            }
+          ]
+        },
+        {
+          "q": "Is this a suspended sentence?",
+          "a": [
+            {
+              "text": "No. "
+            },
+            {
+              "text": "Suspension under supervision",
+              "to": "/en/services/suspended-sentence"
+            },
+            {
+              "text": " is a sentencing decision. Postponement concerns when enforcement starts."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "When is enforcement due to start?",
+      "contact": [
+        {
+          "text": "Tell me when you received the warrant and which supporting document is available. I will check the "
+        },
+        {
+          "text": "enforcement procedure",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": " and the court to contact."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 589, 590, 591, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-589"
+        }
+      ],
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/postponement-of-sentence.docx",
+        "pdf": "/forms/sentence-enforcement/postponement-of-sentence.pdf",
+        "ro": "/servicii/amanarea-executarii-pedepsei#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/interruption-of-sentence",
+      "roPath": "/servicii/intreruperea-executarii-pedepsei",
+      "label": "Interruption of a prison sentence",
+      "title": "Interruption of a Prison Sentence in Romania | Application",
+      "description": "A relative is already in prison in Romania. Check the grounds for a temporary interruption, the competent court and the medical evidence needed.",
+      "h1": "Temporary interruption of a prison sentence in Romania",
+      "intro": [
+        [
+          {
+            "text": "If a relative is already in a Romanian prison and their health has deteriorated, ask which unit is treating them and when they were last examined. In a medical emergency, alert prison staff immediately."
+          }
+        ],
+        [
+          {
+            "text": "I’m "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can speak with the person in custody, identify the medical records needed and present the request to the court."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What must the medical evidence show?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A specialist letter helps explain the treatment required. A forensic medical assessment must address whether the illness prevents continued imprisonment and whether treatment is possible in the prison system or in a Ministry of Health facility under permanent guard. The court also considers public safety."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The statutory grounds for "
+                },
+                {
+                  "text": "postponement before imprisonment",
+                  "to": "/en/services/postponement-of-sentence"
+                },
+                {
+                  "text": " apply correspondingly, including pregnancy or having a child under one year old. Tell me which ground applies so that the application asks for the right evidence."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which court deals with the request?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Identify the prison where the sentence is being served when the request is made. The competent court is the court for that location corresponding in level to the enforcement court. If there has been a transfer, include the dates and names of both institutions."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What happens during an interruption?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Time spent on interruption does not count towards the prison term. A request to extend an existing interruption goes to the court that granted it. Read the decision for the duration, reporting requirements, restrictions and arrangements for returning to custody. If your records show different dates, ask about "
+                },
+                {
+                  "text": "challenging enforcement",
+                  "to": "/en/services/sentence-enforcement-challenge"
+                },
+                {
+                  "text": ". Keep proof of treatment and notify the relevant authority of changes as required. Check the revised sentence record before estimating "
+                },
+                {
+                  "text": "parole eligibility",
+                  "to": "/en/services/parole"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample application for interruption",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I file for my relative?",
+          "a": [
+            {
+              "text": "You can help collect documents. The sentenced person or prosecutor may apply, and the prison administration may also apply on medical grounds. I will confirm who can act in the particular case."
+            }
+          ]
+        },
+        {
+          "q": "Is a hospital transfer the same as an interruption?",
+          "a": [
+            {
+              "text": "No. Treatment under guard can take place while the sentence continues."
+            }
+          ]
+        },
+        {
+          "q": "What if an earlier interruption has ended?",
+          "a": [
+            {
+              "text": "Provide the previous decision, dates and evidence of what has changed. A new request does not extend an expired order."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Is a family member receiving treatment in prison?",
+      "contact": [
+        {
+          "text": "Tell me where the person is held and what treatment has been recommended. I can check the medical evidence alongside the "
+        },
+        {
+          "text": "enforcement file",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 589, 592, 593, 594, 595, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-589"
+        }
+      ],
+      "related": [
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        },
+        {
+          "label": "Revocation of a suspended sentence",
+          "to": "/en/services/revocation-of-suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/interruption-of-sentence.docx",
+        "pdf": "/forms/sentence-enforcement/interruption-of-sentence.pdf",
+        "ro": "/servicii/intreruperea-executarii-pedepsei#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/suspended-sentence",
+      "roPath": "/servicii/suspendarea-executarii-pedepsei",
+      "label": "Suspended sentences and probation",
+      "title": "Suspended Sentences and Probation in Romania | Lawyer",
+      "description": "Understand supervision, travel abroad, compensation deadlines and what to do if you miss a probation appointment in Romania.",
+      "h1": "Suspended sentences and probation in Romania",
+      "intro": [
+        [
+          {
+            "text": "A Romanian judgment may allow you to remain in the community while serving a period of supervision. Look for "
+          },
+          {
+            "text": "suspendarea executării pedepsei sub supraveghere",
+            "lang": "ro"
+          },
+          {
+            "text": " and the list of obligations in the final order."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Romania",
+            "to": "/en"
+          },
+          {
+            "text": ", I can go through that list with you in English and explain what to do before a trip, change of address or missed appointment."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "How long does supervision last?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The supervision period runs from the date the judgment becomes final. It lasts 2 to 4 years and cannot be shorter than the prison term imposed. A two-year prison sentence can therefore carry three years of supervision."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A prison term of up to 3 years meets only one of the conditions for suspension. Prior convictions, statutory exclusions, consent to community work and the court’s assessment also matter. If the judgment is still open to "
+                },
+                {
+                  "text": "appeal",
+                  "to": "/en/services/criminal-appeal"
+                },
+                {
+                  "text": ", check the deadline immediately."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Your probation checklist",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Attend scheduled meetings and receive visits from the probation officer."
+                  }
+                ],
+                [
+                  {
+                    "text": "Give advance notice of a change of residence or a trip lasting more than 5 days. Report a change of employment."
+                  }
+                ],
+                [
+                  {
+                    "text": "Provide documents showing how you support yourself."
+                  }
+                ],
+                [
+                  {
+                    "text": "Follow the community work schedule and any court-ordered programs or treatment."
+                  }
+                ],
+                [
+                  {
+                    "text": "Meet civil obligations in full no later than 3 months before supervision ends. Keep receipts."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Can I leave Romania?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Check whether the judgment requires prior court permission to leave Romania. If it does, notifying probation alone is insufficient even for a short trip. If work requires a move abroad, ask for a review before making arrangements."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "What if I miss a meeting?",
+          "a": [
+            {
+              "text": "Contact your officer promptly, explain the reason and keep proof. If you have a "
+            },
+            {
+              "text": "revocation hearing",
+              "to": "/en/services/revocation-of-suspended-sentence"
+            },
+            {
+              "text": ", bring the notice and correspondence."
+            }
+          ]
+        },
+        {
+          "q": "Can obligations change?",
+          "a": [
+            {
+              "text": "The court can modify or end certain obligations in the circumstances covered by Article 95. Continue complying until the relevant decision takes effect."
+            }
+          ]
+        },
+        {
+          "q": "Will the conviction disappear when supervision ends?",
+          "a": [
+            {
+              "text": "The end of supervision and "
+            },
+            {
+              "text": "automatic rehabilitation",
+              "to": "/en/services/criminal-record-rehabilitation"
+            },
+            {
+              "text": " are separate milestones. Check the applicable waiting period."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Are you planning to travel?",
+      "contact": [
+        {
+          "text": "Tell me when you intend to leave, for how long and what your order says. I can check the restrictions in your "
+        },
+        {
+          "text": "enforcement documents",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 91, 92, 93, 95, 96, 98 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-91"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 583 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-583"
+        }
+      ],
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Time limits for enforcing a sentence",
+          "to": "/en/services/sentence-enforcement-limitation"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/sentence-enforcement-limitation",
+      "roPath": "/servicii/prescriptia-executarii-pedepsei",
+      "label": "Time limits for enforcing a sentence",
+      "title": "Romanian Sentence Enforcement Time Limits | Calculator",
+      "description": "Estimate the basic limitation period for enforcing a Romanian criminal sentence. Check which events could change it before relying on a date.",
+      "h1": "Time limits for enforcing a criminal sentence in Romania",
+      "intro": [
+        [
+          {
+            "text": "An old Romanian conviction has surfaced during a border check or a background inquiry. Before relying on the year of conviction, find out whether enforcement started, stopped or was pursued abroad."
+          }
+        ],
+        [
+          {
+            "text": "I’m "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can examine the judgment, enforcement file and international correspondence to see whether a limitation argument is available."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Sentence enforcement limitation calculator",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This estimates the basic period after conviction. It cannot confirm whether a warrant is active. Do not make travel decisions based on this estimate."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC8"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which time limit applies?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For an adult individual and a principal sentence subject to limitation, the ordinary periods are:"
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Criminal fine - 3 years."
+                  }
+                ],
+                [
+                  {
+                    "text": "Imprisonment of up to 15 years - 5 years plus the term to be enforced, capped at 15 years."
+                  }
+                ],
+                [
+                  {
+                    "text": "Imprisonment exceeding 15 years or life imprisonment - 20 years."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A 4-year term gives a basic period of 9 years. A term of exactly 15 years stays within the cap. Some offenses, including murder and aggravated murder, are subject to rules excluding limitation. Check the applicable law over time. Ancillary consequences and safety measures need separate review."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which events change the calculation?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The ordinary starting point is the final judgment. After "
+                },
+                {
+                  "text": "revocation of a suspension",
+                  "to": "/en/services/revocation-of-suspended-sentence"
+                },
+                {
+                  "text": ", check when the revocation decision became final. Starting enforcement or committing another offense interrupts the period. If someone evades enforcement after it has begun, a fresh period runs from evasion. Replacing a criminal fine with unpaid community work also interrupts the period."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A suspension of the limitation clock preserves time already elapsed. Obtain the documents showing when the cause began and ended. For a "
+                },
+                {
+                  "text": "European Arrest Warrant",
+                  "to": "/en/services/european-arrest-warrant"
+                },
+                {
+                  "text": " or "
+                },
+                {
+                  "text": "extradition request",
+                  "to": "/en/services/extradition"
+                },
+                {
+                  "text": ", check where, when and how it was transmitted."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Sample challenge based on limitation",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this English template to organize the facts. Court documents in Romanian criminal proceedings are drawn up in Romanian. Prepare the Romanian text before filing and check the court, deadline, supporting evidence and signature. This sample is not a certified translation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can the court confirm that enforcement is time-barred?",
+          "a": [
+            {
+              "text": "The issue can be raised through a "
+            },
+            {
+              "text": "challenge to enforcement",
+              "to": "/en/services/sentence-enforcement-challenge"
+            },
+            {
+              "text": ". Include the chronology and identify the records the court should obtain."
+            }
+          ]
+        },
+        {
+          "q": "Is this the deadline for prosecuting an offense?",
+          "a": [
+            {
+              "text": "No. This calculation concerns enforcement of a final sentence. The rules governing prosecution address a different stage."
+            }
+          ]
+        },
+        {
+          "q": "Will my record be cleared automatically on this date?",
+          "a": [
+            {
+              "text": "Do not assume that. "
+            },
+            {
+              "text": "Rehabilitation",
+              "to": "/en/services/criminal-record-rehabilitation"
+            },
+            {
+              "text": " has separate rules, including special considerations where enforcement became time-barred."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Do you have a warrant number but no judgment?",
+      "contact": [
+        {
+          "text": "Tell me the issuing authority and where you learned of the warrant. I can identify which "
+        },
+        {
+          "text": "enforcement records",
+          "to": "/en/services/criminal-sentence-enforcement"
+        },
+        {
+          "text": " to request."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 161, 162, 163, 164, 186 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-161"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 598, 12 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-598"
+        }
+      ],
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Combining prison sentences",
+          "to": "/en/services/combined-sentences"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        },
+        {
+          "label": "Suspended sentences and probation",
+          "to": "/en/services/suspended-sentence"
+        }
+      ],
+      "form": {
+        "docx": "/forms/sentence-enforcement/sentence-enforcement-limitation.docx",
+        "pdf": "/forms/sentence-enforcement/sentence-enforcement-limitation.pdf",
+        "ro": "/servicii/prescriptia-executarii-pedepsei#model-cerere"
+      }
+    },
+    {
+      "path": "/en/services/revocation-of-suspended-sentence",
+      "roPath": "/servicii/revocarea-suspendarii",
+      "label": "Revocation of a suspended sentence",
+      "title": "Revocation of a Suspended Sentence in Romania | Lawyer",
+      "description": "Received a court summons about probation, unpaid compensation or a new offense? Check the dates, evidence and possible consequences in Romania.",
+      "h1": "Revocation of a suspended sentence in Romania",
+      "intro": [
+        [
+          {
+            "text": "If your summons says "
+          },
+          {
+            "text": "revocarea suspendării",
+            "lang": "ro"
+          },
+          {
+            "text": ", check the hearing date and the reason given. The documents needed for a missed meeting differ from the evidence needed to explain unpaid compensation or a new criminal case."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review the probation referral and prepare your response for the hearing."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What triggered the hearing?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Missing appointments or breaching an obligation",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For breaches under Article 96(1), the court examines bad faith. If you were in hospital, bring admission and discharge dates, messages to the probation officer and any request to rearrange the meeting. Compare them with your "
+                    },
+                    {
+                      "text": "supervision obligations",
+                      "to": "/en/services/suspended-sentence"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Unpaid civil obligations",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Payment is due no later than 3 months before supervision ends. At expiry, if civil obligations remain unmet, the court revokes suspension unless you prove that you had no possibility of meeting them. Show your income, health, assets, payments and efforts to obtain funds throughout supervision. Partial payment alone does not settle the issue."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A further offense",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Check when it was committed and discovered, whether it was negligent and what sentence was imposed. For an intentional offense committed during supervision and discovered before it ends, a prison sentence can trigger mandatory revocation even if imposed later. For negligent offending, the court may maintain or revoke suspension."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Revocation or annulment?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the other offense predates the final suspended sentence, annulment may be the relevant issue. Check discovery during supervision and any later prison sentence. The chronology also affects "
+                },
+                {
+                  "text": "how the sentences are combined",
+                  "to": "/en/services/combined-sentences"
+                },
+                {
+                  "text": ". Do not simply add the two terms."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a probation officer order imprisonment?",
+          "a": [
+            {
+              "text": "The court decides. Ask to see the referral so you can address the specific allegations."
+            }
+          ]
+        },
+        {
+          "q": "Does opening another investigation automatically revoke suspension?",
+          "a": [
+            {
+              "text": "An investigation alone does not establish the conditions for revocation based on a further conviction. Continue complying with the order."
+            }
+          ]
+        },
+        {
+          "q": "What if the court has already ruled?",
+          "a": [
+            {
+              "text": "Keep the decision and proof of communication. I will check the available challenge and the effect on "
+            },
+            {
+              "text": "sentence enforcement",
+              "to": "/en/services/criminal-sentence-enforcement"
+            },
+            {
+              "text": ", including any "
+            },
+            {
+              "text": "limitation issue",
+              "to": "/en/services/sentence-enforcement-limitation"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "When is the hearing?",
+      "contact": [
+        {
+          "text": "Tell me the date, which court sent the notice and whether it mentions a missed obligation, money owed or another case."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 93, 96, 97 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-93"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 583 (in Romanian)",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-583"
+        }
+      ],
+      "related": [
+        {
+          "label": "Parole and conditional release",
+          "to": "/en/services/parole"
+        },
+        {
+          "label": "Criminal record rehabilitation",
+          "to": "/en/services/criminal-record-rehabilitation"
+        },
+        {
+          "label": "Challenging enforcement",
+          "to": "/en/services/sentence-enforcement-challenge"
+        },
+        {
+          "label": "Postponement of a prison sentence",
+          "to": "/en/services/postponement-of-sentence"
+        },
+        {
+          "label": "Interruption of a prison sentence",
+          "to": "/en/services/interruption-of-sentence"
+        }
+      ]
+    }
+  ]
+}

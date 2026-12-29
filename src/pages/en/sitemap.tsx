@@ -89,6 +89,16 @@ const services = [
   { url: "/en/services/challenge-for-annulment", title: "Challenge for annulment" },
   { url: "/en/services/revision-criminal-judgment", title: "Revision of a criminal judgment" },
   { url: "/en/services/trial-in-absentia", title: "Reopening a trial in absentia" },
+  { url: "/en/services/criminal-sentence-enforcement", title: "Sentence enforcement and rehabilitation" },
+  { url: "/en/services/parole", title: "Parole and conditional release" },
+  { url: "/en/services/criminal-record-rehabilitation", title: "Criminal record rehabilitation" },
+  { url: "/en/services/sentence-enforcement-challenge", title: "Challenging enforcement" },
+  { url: "/en/services/combined-sentences", title: "Combining prison sentences" },
+  { url: "/en/services/postponement-of-sentence", title: "Postponement of a prison sentence" },
+  { url: "/en/services/interruption-of-sentence", title: "Interruption of a prison sentence" },
+  { url: "/en/services/suspended-sentence", title: "Suspended sentences and probation" },
+  { url: "/en/services/sentence-enforcement-limitation", title: "Time limits for enforcing a sentence" },
+  { url: "/en/services/revocation-of-suspended-sentence", title: "Revocation of a suspended sentence" },
 ];
 
 const romanianPages = [

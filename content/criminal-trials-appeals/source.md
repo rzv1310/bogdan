@@ -148,6 +148,8 @@ During the investigation, you may be offered a [plea agreement](/en/services/ple
 
 Look at the last paragraph for the words *cu drept de apel*. If the judgment allows a [criminal appeal](/en/services/criminal-appeal), the usual time limit for the parties is 10 days from the relevant service date. Tell me immediately if you received only a short record of the decision.
 
+If the decision is already final, check the [rules on sentence enforcement](/en/services/criminal-sentence-enforcement) before choosing a remedy.
+
 ## What if the decision says “definitivă”?
 
 A final decision sharply limits the issues a court can examine. The reason you want to challenge it determines which documents I need.
@@ -285,6 +287,8 @@ If the papers still refer to the [preliminary chamber](/en/services/preliminary-
 
 For each witness, I identify what they saw or heard personally. For technical evidence, I review the expert’s instructions, the data used and any gaps that call for clarification. We discuss whether you wish to give a statement and how to exercise your right to remain silent.
 
+If a [suspended sentence](/en/services/suspended-sentence) is a realistic option, we can discuss the supervision obligations and the documents the court may need.
+
 ## What happens when the court reads the charge?
 
 The judge explains the accusation and your rights. Before the court starts examining evidence, you may have to decide whether to request a [simplified procedure based on admitting the facts](/en/services/simplified-criminal-procedure). A disagreement about your role can be crucial even if you accept several parts of the account.
@@ -361,9 +365,13 @@ The notice goes to the court that delivered the judgment under challenge. I conf
 
 For example, if the judgment relies on one witness placing you at a meeting, I compare the exact testimony with travel records and explain why a new hearing or additional evidence could change the finding.
 
+If the final order is unclear or the wrong person is named in enforcement records, ask about a [challenge to enforcement](/en/services/sentence-enforcement-challenge).
+
 ## Can the appeal court increase the sentence?
 
 The court cannot make your position worse on your own appeal alone. A prosecution appeal against you can change that assessment. I check who appealed and what each appeal concerns before advising you.
+
+If a previous judgment concerns another offense, the dates may affect [how the sentences are combined](/en/services/combined-sentences).
 
 ## Frequently asked questions
 
@@ -776,6 +784,8 @@ As a [criminal defense lawyer in Romania](/en), I check whether you qualify for 
 I check whether you were summoned and whether you received official notice of the trial in another way. If you knew about the trial, I examine whether you had a justified reason for being absent and were unable to notify the court.
 
 Living abroad throughout the case is only one part of that inquiry. I obtain the summons records, hearing minutes and documents showing who represented you.
+
+A separate issue is whether [the time limit for enforcing the sentence](/en/services/sentence-enforcement-limitation) has been interrupted or suspended.
 
 ## When does the one-month period begin?
 
