@@ -104,3 +104,9 @@
 
 - [x] Build the 10 English "Sentence enforcement and rehabilitation" pages from the approved archive: verbatim texts, four calculators, isolated application form, 14 supplied Word/PDF files, card, menu, footer, language pairs, sitemaps, JSON-LD and ten links in the older pages; tests, full build (199 routes) and browser checks at 390/1440 px pass, all other pages unchanged.
 - [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the 10 pages (H1 and content, not only 200), 20 language switches, calculators, form, 28 downloads with headers and bytes, the three sitemaps (86/198/105/199), Schema.org Validator and Google Rich Results Test. Waits on the deploy that starts after this turn ends.
+
+# Rehabilitation PDF pagination
+- [ ] Reproduce EN and RO exports with fictitious data; preserve Word and static-file baselines.
+- [ ] Implement measured PDF pagination, grouped final block, orphan/widow rules; keep other exports unchanged.
+- [ ] Run regression tests, full build, visual PDF inspection and desktop/mobile/offline browser checks.
+- [ ] Verify the corrected version on avocatpenalbucuresti.ro after the existing Netlify flow publishes it; attach standard and draft PDFs.

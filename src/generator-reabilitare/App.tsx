@@ -1,3 +1,4 @@
+import { buildRehabilitationPdf } from "@/generator/rehabilitation-pdf";
 /**
  * Online rehabilitation request. It runs alone inside a sandboxed frame: no network, no
  * storage, no analytics. The answers live only in memory and are wiped on reset, when the
@@ -28,7 +29,7 @@ import {
 import { pentruExport } from "@/lib/executare/documente";
 import { durata, type Raspuns } from "@/lib/executare/filtre";
 import { aziBucuresti } from "@/lib/plangeri/termen";
-import { buildDocx, buildPdf, download } from "@/generator/export";
+import { buildDocx, download } from "@/generator/export";
 
 const PASI = ["Este potrivit acest model?", "Instanța și condamnarea", "Perioade și documente", "Verifică cererea"];
 const DANU: [string, string][] = [["da", "Da"], ["nu", "Nu"], ["nustiu", "Nu știu"]];
@@ -265,7 +266,7 @@ export default function App() {
     setStatus("");
     try {
       const options = pentruExport(document_, MODEL_CERERE.title);
-      const blob = format === "docx" ? await buildDocx(...options) : await buildPdf(...options);
+      const blob = format === "docx" ? await buildDocx(...options) : await buildRehabilitationPdf(options[0], { ...options[1], rehabilitation: "ro" });
       download(blob, `${proiect ? "proiect-pentru-verificare-" : ""}cerere-reabilitare.${format}`);
       setStatus(format === "docx" ? "Fișierul Word a fost pregătit pentru descărcare." : "Fișierul PDF a fost pregătit pentru descărcare.");
     } catch {

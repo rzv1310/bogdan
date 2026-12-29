@@ -1,3 +1,4 @@
+import { buildRehabilitationPdf } from "@/generator/rehabilitation-pdf";
 /**
  * English rehabilitation application, on the same isolation rules as the Romanian form
  * (src/generator-reabilitare): it runs alone in a sandboxed frame, with no network, storage or
@@ -30,7 +31,7 @@ import {
 } from "@/lib/executare/application-en";
 import { pentruExport } from "@/lib/executare/documente";
 import { aziBucuresti } from "@/lib/plangeri/termen";
-import { buildDocx, buildPdf, download } from "@/generator/export";
+import { buildDocx, download } from "@/generator/export";
 
 const STEPS = ["Is this the right form?", "Court and conviction", "History and supporting documents", "Review your application"];
 const YES_NO: [string, Exclude<Answer, undefined>][] = [
@@ -272,7 +273,7 @@ export default function App() {
     setStatus("");
     try {
       const options = pentruExport(blocks, TITLE);
-      const blob = format === "docx" ? await buildDocx(...options) : await buildPdf(...options);
+      const blob = format === "docx" ? await buildDocx(...options) : await buildRehabilitationPdf(options[0], { ...options[1], rehabilitation: "en" });
       download(blob, `${fileName(result.status)}.${format}`);
       setStatus(format === "docx" ? "The Word file is ready to download." : "The PDF file is ready to download.");
     } catch {
