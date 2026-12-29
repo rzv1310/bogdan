@@ -1,4 +1,5 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
+import executarePedepse from "./schemas/executare-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 
 export interface ServiceCard {
@@ -63,6 +64,8 @@ export const roServiceGroups: ServiceGroup[] = [
         to: "/servicii/drept-penal-international",
         cta: "Vezi pagina de drept penal internațional",
       },
+      // Text and links of this card come from the approved document (content/executare-pedepse/sursa.md).
+      executarePedepse.card,
       {
         title: "Audiere la Poliție sau Parchet",
         description: "Asistență la declarație, ca suspect, inculpat sau martor, pregătită împreună înainte de audiere.",
@@ -521,6 +524,7 @@ const RO_INDEX_CARD_PATHS = new Set([
   "/servicii/spalare-de-bani-si-ascundere-de-bunuri",
   "/servicii/investigatii-privind-activele-cripto",
   "/servicii/drept-penal-international",
+  "/servicii/executarea-pedepselor",
   "/servicii/cauze-penale-privind-droguri",
   "/servicii/infractiuni-rutiere-cu-victime",
   "/servicii/infractiuni-contra-persoanei",

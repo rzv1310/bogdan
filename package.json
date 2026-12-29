@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "build:client": "vite build",
     "predev": "node scripts/generate-sitemap.mjs",
-    "prebuild": "node scripts/build-generator.mjs && node scripts/generate-sitemap.mjs"
+    "prebuild": "node scripts/build-generator.mjs && node scripts/build-modele-executare.mjs && node scripts/generate-sitemap.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

@@ -176,7 +176,7 @@ describe("paginile de apărare în instanță și căi de atac", () => {
     expect(alternate("x-default")).toBe(path);
   });
 
-  it("primul grup din /servicii are cele patru casete în ordinea cerută", () => {
+  it("primul grup din /servicii are casetele în ordinea cerută", () => {
     const group = roServiceIndexGroups[0];
     expect(group.id).toBe("urgent");
     expect(group.title).toBe("Asistență și apărare în dosare penale");
@@ -185,6 +185,7 @@ describe("paginile de apărare în instanță și căi de atac", () => {
       "Reținere, arest și măsuri preventive",
       "Apărare în instanță și căi de atac",
       "Drept penal internațional",
+      "Executarea pedepselor și reabilitare",
     ]);
     const card = group.cards[2];
     expect(card.description).toBe(

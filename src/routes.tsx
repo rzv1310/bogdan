@@ -61,6 +61,16 @@ const RecursInCasatie = lazyRoute(() => import("./pages/services/recurs-in-casat
 const ContestatieInAnulare = lazyRoute(() => import("./pages/services/contestatie-in-anulare"));
 const RevizuirePenala = lazyRoute(() => import("./pages/services/revizuire-penala"));
 const RedeschidereaProcesuluiPenal = lazyRoute(() => import("./pages/services/redeschiderea-procesului-penal"));
+const ExecutareaPedepselor = lazyRoute(() => import("./pages/services/executarea-pedepselor"));
+const LiberareConditionata = lazyRoute(() => import("./pages/services/liberare-conditionata"));
+const ReabilitareCazierJudiciar = lazyRoute(() => import("./pages/services/reabilitare-cazier-judiciar"));
+const ContestatieExecutarePenala = lazyRoute(() => import("./pages/services/contestatie-executare-penala"));
+const ContopireaPedepselor = lazyRoute(() => import("./pages/services/contopirea-pedepselor"));
+const AmanareaExecutariiPedepsei = lazyRoute(() => import("./pages/services/amanarea-executarii-pedepsei"));
+const IntrerupereaExecutariiPedepsei = lazyRoute(() => import("./pages/services/intreruperea-executarii-pedepsei"));
+const SuspendareaExecutariiPedepsei = lazyRoute(() => import("./pages/services/suspendarea-executarii-pedepsei"));
+const PrescriptiaExecutariiPedepsei = lazyRoute(() => import("./pages/services/prescriptia-executarii-pedepsei"));
+const RevocareaSuspendarii = lazyRoute(() => import("./pages/services/revocarea-suspendarii"));
 const DreptPenalInternational = lazyRoute(() => import("./pages/services/drept-penal-international"));
 const Extradare = lazyRoute(() => import("./pages/services/extradare"));
 const MandatEuropeanArestare = lazyRoute(() => import("./pages/services/mandat-european-arestare"));
@@ -272,6 +282,16 @@ export default function AppRoutes() {
           <Route path="/servicii/recunoastere-hotarari-penale-straine" element={<RecunoastereHotarariPenaleStraine />} />
           <Route path="/servicii/transfer-persoane-condamnate" element={<TransferPersoaneCondamnate />} />
           <Route path="/servicii/avocat-cetateni-straini" element={<AvocatCetateniStraini />} />
+          <Route path="/servicii/executarea-pedepselor" element={<ExecutareaPedepselor />} />
+          <Route path="/servicii/liberare-conditionata" element={<LiberareConditionata />} />
+          <Route path="/servicii/reabilitare-cazier-judiciar" element={<ReabilitareCazierJudiciar />} />
+          <Route path="/servicii/contestatie-executare-penala" element={<ContestatieExecutarePenala />} />
+          <Route path="/servicii/contopirea-pedepselor" element={<ContopireaPedepselor />} />
+          <Route path="/servicii/amanarea-executarii-pedepsei" element={<AmanareaExecutariiPedepsei />} />
+          <Route path="/servicii/intreruperea-executarii-pedepsei" element={<IntrerupereaExecutariiPedepsei />} />
+          <Route path="/servicii/suspendarea-executarii-pedepsei" element={<SuspendareaExecutariiPedepsei />} />
+          <Route path="/servicii/prescriptia-executarii-pedepsei" element={<PrescriptiaExecutariiPedepsei />} />
+          <Route path="/servicii/revocarea-suspendarii" element={<RevocareaSuspendarii />} />
           <Route path="/servicii/criminalitate-economica" element={<CriminalitateEconomica />} />
           <Route path="/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" element={<CoruptieSiFunctiePublica />} />
           <Route path="/servicii/investigatii-privind-activele-cripto" element={<InvestigatiiCripto />} />

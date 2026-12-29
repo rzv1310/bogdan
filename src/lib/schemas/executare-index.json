@@ -1,0 +1,330 @@
+{
+  "card": {
+    "title": "Executarea pedepselor și reabilitare",
+    "description": "Ai primit un mandat de executare sau vrei să afli când poți cere liberarea condiționată ori reabilitarea? Verific hotărârea, termenele și actele de care ai nevoie.",
+    "subServices": [
+      {
+        "label": "Liberare condiționată",
+        "to": "/servicii/liberare-conditionata"
+      },
+      {
+        "label": "Reabilitare și ștergere cazier judiciar",
+        "to": "/servicii/reabilitare-cazier-judiciar"
+      },
+      {
+        "label": "Contestație la executare penală",
+        "to": "/servicii/contestatie-executare-penala"
+      },
+      {
+        "label": "Contopirea pedepselor",
+        "to": "/servicii/contopirea-pedepselor"
+      },
+      {
+        "label": "Amânarea executării pedepsei",
+        "to": "/servicii/amanarea-executarii-pedepsei"
+      },
+      {
+        "label": "Întreruperea executării pedepsei",
+        "to": "/servicii/intreruperea-executarii-pedepsei"
+      },
+      {
+        "label": "Suspendarea executării pedepsei sub supraveghere",
+        "to": "/servicii/suspendarea-executarii-pedepsei"
+      },
+      {
+        "label": "Prescripția executării pedepsei",
+        "to": "/servicii/prescriptia-executarii-pedepsei"
+      },
+      {
+        "label": "Revocarea suspendării executării pedepsei",
+        "to": "/servicii/revocarea-suspendarii"
+      }
+    ],
+    "to": "/servicii/executarea-pedepselor",
+    "cta": "Vezi toate serviciile privind executarea pedepselor și reabilitarea",
+    "wideWhenAlone": true
+  },
+  "pages": [
+    {
+      "path": "/servicii/executarea-pedepselor",
+      "slug": "executarea-pedepselor",
+      "breadcrumb": "Executarea pedepselor și reabilitare",
+      "title": "Avocat executarea pedepselor și reabilitare București",
+      "description": "Ai un mandat de executare, o citație sau o condamnare în cazier? Verific ce procedură poți folosi și ce acte sunt necesare în cazul tău.",
+      "related": []
+    },
+    {
+      "path": "/servicii/liberare-conditionata",
+      "slug": "liberare-conditionata",
+      "breadcrumb": "Liberare condiționată",
+      "title": "Liberare condiționată - calculator și model de cerere",
+      "description": "Calculează fracția și minimul de zile executate efectiv. Descarcă modelul de cerere și află cum poți contesta respingerea liberării condiționate.",
+      "related": [
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/reabilitare-cazier-judiciar",
+      "slug": "reabilitare-cazier-judiciar",
+      "breadcrumb": "Reabilitare și ștergere cazier judiciar",
+      "title": "Reabilitare cazier judiciar - model cerere și calculator",
+      "description": "Verifică termenul de reabilitare de drept sau judecătorească. Descarcă modelul de cerere în Word sau PDF ori completează-l direct în browser.",
+      "related": [
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/contestatie-executare-penala",
+      "slug": "contestatie-executare-penala",
+      "breadcrumb": "Contestație la executare penală",
+      "title": "Contestație la executare penală - model și art. 598 CPP",
+      "description": "Află când poți contesta executarea unei hotărâri penale, ce instanță verifică mandatul și cum formulezi cererea. Model în Word și PDF.",
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/contopirea-pedepselor",
+      "slug": "contopirea-pedepselor",
+      "breadcrumb": "Contopirea pedepselor",
+      "title": "Contopirea pedepselor - calculator și model de cerere",
+      "description": "Verifică dacă faptele sunt concurente, cum se calculează sporul de o treime și ce acte îți trebuie pentru contopire. Descarcă modelul de cerere.",
+      "related": [
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/amanarea-executarii-pedepsei",
+      "slug": "amanarea-executarii-pedepsei",
+      "breadcrumb": "Amânarea executării pedepsei",
+      "title": "Amânarea executării pedepsei - condiții și model de cerere",
+      "description": "Află când poți cere amânarea înainte de încarcerare, ce documente medicale sunt utile și unde se depune cererea. Model în Word și PDF.",
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/intreruperea-executarii-pedepsei",
+      "slug": "intreruperea-executarii-pedepsei",
+      "breadcrumb": "Întreruperea executării pedepsei",
+      "title": "Întreruperea executării pedepsei - cerere și acte necesare",
+      "description": "O persoană apropiată este în penitenciar? Vezi cine poate solicita întreruperea, ce acte sunt necesare și cum se stabilește instanța competentă.",
+      "related": [
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/suspendarea-executarii-pedepsei",
+      "slug": "suspendarea-executarii-pedepsei",
+      "breadcrumb": "Suspendarea executării pedepsei sub supraveghere",
+      "title": "Închisoare cu suspendare - termen și obligații la probațiune",
+      "description": "Ai primit o pedeapsă cu suspendare? Verifică durata supravegherii, regulile pentru deplasări, obligațiile civile și ce faci dacă ai lipsit de la probațiune.",
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/prescriptia-executarii-pedepsei",
+      "slug": "prescriptia-executarii-pedepsei",
+      "breadcrumb": "Prescripția executării pedepsei",
+      "title": "Prescripția executării pedepsei - calculator și termene",
+      "description": "Calculează termenul de bază pentru amendă penală sau închisoare. Vezi ce poate schimba data și cum invoci prescripția prin contestație la executare.",
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/revocarea-suspendarii",
+      "slug": "revocarea-suspendarii",
+      "breadcrumb": "Revocarea suspendării executării pedepsei",
+      "title": "Revocarea suspendării sub supraveghere - art. 96 Cod penal",
+      "description": "Ai primit citație pentru revocarea suspendării? Află ce probe poți prezenta pentru absențe, obligații civile neplătite sau o nouă acuzație.",
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    }
+  ]
+}

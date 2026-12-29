@@ -19,7 +19,7 @@ const RESOURCES_TITLE = "Temeiuri legale și surse";
 const RELATED_TITLE = "Servicii conexe";
 
 const fail = (page, message) => {
-  throw new Error(`aparare-instanta ${page}: ${message}`);
+  throw new Error(`${page}: ${message}`);
 };
 
 const chunksOf = (text) =>
@@ -28,8 +28,11 @@ const chunksOf = (text) =>
     .map((chunk) => chunk.split("\n").map((line) => line.trimEnd()).filter(Boolean))
     .filter((lines) => lines.length && !(lines.length === 1 && lines[0] === "---"));
 
-function toBlock(label, lines) {
+function toBlock(label, lines, widgets) {
   const first = lines[0];
+  // {{NAME}} on its own line: an interactive block the page mounts there.
+  const widget = widgets && lines.length === 1 && first.match(/^\{\{([A-Z]+\d)\}\}$/);
+  if (widget) return { type: "widget", name: widget[1] };
   if (lines.every((line) => line.startsWith("- "))) return { type: "ul", items: lines.map((line) => parseInline(line.slice(2))) };
   if (lines.every((line) => /^\d+\. /.test(line))) return { type: "ol", items: lines.map((line) => parseInline(line.replace(/^\d+\. /, ""))) };
   if (lines.length === 1 && !/^[#>|-]/.test(first)) return { type: "p", content: parseInline(first) };
@@ -45,7 +48,11 @@ const linkList = (label, block, internal) => {
   });
 };
 
-function parsePage(id, breadcrumb, config, text) {
+/**
+ * One page of an approved document. Options: `widgets` accepts {{NAME}} blocks, `richIntro` keeps
+ * links in the intro paragraphs, `relatedOptional` allows a page without "Servicii conexe".
+ */
+export function parsePage(id, breadcrumb, config, text, { widgets = false, richIntro = false, relatedOptional = false } = {}) {
   const label = `RO ${id}`;
   const meta = {};
   for (const [key, name] of [["path", "URL"], ["title", "Title tag"], ["description", "Meta description"]]) {
@@ -103,8 +110,11 @@ function parsePage(id, breadcrumb, config, text) {
       } else fail(label, `unexpected H3 "${h3}"`);
       continue;
     }
-    const block = toBlock(label, lines);
-    if (mode === "intro") {
+    const block = toBlock(label, lines, widgets);
+    if (mode === "intro" && richIntro) {
+      if (block.type !== "p") fail(label, "intro must be paragraphs");
+      page.intro.push(block.content.length === 1 && !block.content[0].to ? block.content[0].text : block.content);
+    } else if (mode === "intro") {
       if (block.type !== "p" || block.content.length !== 1 || block.content[0].bold) fail(label, "intro must be plain paragraphs");
       page.intro.push(block.content[0].text);
     } else if (mode === "body") (sub ?? section).blocks.push(block);
@@ -124,7 +134,7 @@ function parsePage(id, breadcrumb, config, text) {
   if (page.faq.length < 1 || page.faq.some((item) => !item.a)) fail(label, "incomplete FAQ");
   if (!page.contact || !page.contactTitle) fail(label, "missing contact section");
   if (page.resources.length < 1) fail(label, "missing sources");
-  if (page.related.length < 1) fail(label, "missing related services");
+  if (page.related.length < 1 && !relatedOptional) fail(label, "missing related services");
   return page;
 }
 

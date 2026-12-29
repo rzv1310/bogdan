@@ -78,7 +78,7 @@ export default function ServiciiPage() {
         {/* Service groups */}
         <div className="space-y-14 md:space-y-20">
           {filteredGroups.map((group, groupIndex) => {
-            // The first group shows its four categories two per row on desktop.
+            // The first group shows its categories two per row on desktop; a last one alone spans the row.
             const twoColumns = group.id === "urgent";
             return (
             <section key={group.id}>
@@ -91,9 +91,9 @@ export default function ServiciiPage() {
                   const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
                   const aloneOnTwo = isLast && group.cards.length % 2 === 1;
                   const aloneOnThree = isLast && !twoColumns && group.cards.length % 3 === 1;
-                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : "lg:col-span-1"}`;
+                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : aloneOnTwo && twoColumns ? "lg:col-span-2" : "lg:col-span-1"}`;
                   const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
-                    aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo ? "lg:block lg:space-y-2.5" : ""
+                    aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo && !twoColumns ? "lg:block lg:space-y-2.5" : ""
                   }`;
                   return (
                   <GlowCard key={card.to} customSize borderPx={1} blackBg borderRunner noShadow className={`w-full h-full hover:border-accent transition-colors ${spanClass}`}>

@@ -305,6 +305,8 @@ Dacă România a emis mandatul pentru executarea unei condamnări pronunțate î
 
 Dacă ai și un dosar penal în România în care s-a dispus [arestarea preventivă](/servicii/arest-preventiv), verific în ce măsură această situație poate influența momentul predării către statul emitent.
 
+Dacă România solicită predarea pentru o pedeapsă mai veche, verific separat actele care pot influența [prescripția executării pedepsei](/servicii/prescriptia-executarii-pedepsei).
+
 ## Ce să pregătești pentru prima discuție
 
 - Copia mandatului și traducerea primită, dacă sunt disponibile.
@@ -521,6 +523,8 @@ De exemplu, o adeverință de penitenciar poate indica numai ziua încarcerării
 
 În cazul art. 147 alin. (3), statul străin trebuie să confirme că pedeapsa a fost executată integral sau este considerată executată. Pentru deducere contează perioada efectiv executată. Verific și temeiul pentru care perioada poate fi dedusă în dosarul tău.
 
+Dacă ai nevoie de un certificat de cazier pentru angajare, verific și ce efect are condamnarea din străinătate asupra [reabilitării](/servicii/reabilitare-cazier-judiciar).
+
 ## Întrebări frecvente
 
 ### O traducere autorizată este suficientă pentru recunoaștere?
@@ -603,6 +607,8 @@ Dacă nu ai acces la actele din penitenciar, spune-mi ce a primit persoana conda
 
 Dacă un membru al familiei tale execută o pedeapsă în străinătate, mă poți contacta direct, [avocat Bogdan Lamatic](/), pentru a discuta despre posibilitatea transferului și documentele pe care le poți obține din România.
 
+Dacă persoana execută deja pedeapsa în România și are o problemă medicală gravă, verific dacă actele disponibile pot susține o [cerere de întrerupere a executării](/servicii/intreruperea-executarii-pedepsei).
+
 {{WA}}
 
 ## Cum se stabilește cât mai rămâne de executat?
@@ -612,6 +618,8 @@ Compar durata pedepsei cu perioadele de detenție confirmate de autoritatea str�
 În procedura europeană, perioada de privare de libertate executată în legătură cu pedeapsa respectivă se deduce din durata totală. Dacă natura sau durata sancțiunii ridică o problemă de compatibilitate cu legea română, verific limitele în care instanța o poate adapta.
 
 [Recunoașterea hotărârii penale străine](/servicii/recunoastere-hotarari-penale-straine) și deplasarea efectivă între penitenciare sunt etape distincte. După soluția instanței verific ce mai trebuie transmis pentru organizarea transferului.
+
+După transfer, pentru [liberarea condiționată](/servicii/liberare-conditionata) verific situația actualizată a zilelor executate și modul în care au fost luate în calcul perioadele din străinătate.
 
 ## Întrebări frecvente
 

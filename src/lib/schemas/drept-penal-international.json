@@ -784,6 +784,21 @@
                   "text": ", verific în ce măsură această situație poate influența momentul predării către statul emitent."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă România solicită predarea pentru o pedeapsă mai veche, verific separat actele care pot influența "
+                },
+                {
+                  "text": "prescripția executării pedepsei",
+                  "to": "/servicii/prescriptia-executarii-pedepsei"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1451,6 +1466,21 @@
                   "text": "În cazul art. 147 alin. (3), statul străin trebuie să confirme că pedeapsa a fost executată integral sau este considerată executată. Pentru deducere contează perioada efectiv executată. Verific și temeiul pentru care perioada poate fi dedusă în dosarul tău."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai nevoie de un certificat de cazier pentru angajare, verific și ce efect are condamnarea din străinătate asupra "
+                },
+                {
+                  "text": "reabilitării",
+                  "to": "/servicii/reabilitare-cazier-judiciar"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1670,6 +1700,21 @@
                   "text": ", pentru a discuta despre posibilitatea transferului și documentele pe care le poți obține din România."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă persoana execută deja pedeapsa în România și are o problemă medicală gravă, verific dacă actele disponibile pot susține o "
+                },
+                {
+                  "text": "cerere de întrerupere a executării",
+                  "to": "/servicii/intreruperea-executarii-pedepsei"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": [],
@@ -1703,6 +1748,21 @@
                 },
                 {
                   "text": " și deplasarea efectivă între penitenciare sunt etape distincte. După soluția instanței verific ce mai trebuie transmis pentru organizarea transferului."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "După transfer, pentru "
+                },
+                {
+                  "text": "liberarea condiționată",
+                  "to": "/servicii/liberare-conditionata"
+                },
+                {
+                  "text": " verific situația actualizată a zilelor executate și modul în care au fost luate în calcul perioadele din străinătate."
                 }
               ]
             }

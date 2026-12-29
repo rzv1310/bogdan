@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "slug": "liberare-conditionata",
+    "title": "Cerere de liberare condiționată",
+    "paragraphs": [
+      "Către Judecătoria [instanța de la locul de deținere]",
+      "Subsemnatul/Subsemnata [nume], deținut(ă) în [unitatea], în executarea pedepsei de [durata] aplicate prin [instanță, hotărâre, dosar, data rămânerii definitive], mandat nr. [număr], solicit liberarea condiționată în temeiul art. 100 Cod penal și art. 587 CPP.",
+      "La [data], conform [document], situația executării este următoarea [durata totală, perioada executată efectiv, perioade deduse, zile considerate executate suplimentar, regim]. Comisia a consemnat [proces-verbal, dată și concluzii, dacă există]. Cu privire la o cerere anterioară precizez [hotărârea, data rămânerii definitive și termenul stabilit, dacă este cazul].",
+      "În susținere arăt [conduita, activitățile, recompensele, eventualele sancțiuni și evoluția, sprijinul și planul de reintegrare]. Situația obligațiilor civile este [sume, plăți și dovezi ori circumstanțele concrete ale imposibilității și probele].",
+      "Solicit obținerea situației actualizate a executării și a caracterizării, dacă lipsesc, precum și administrarea următoarelor probe [lista și relevanța].",
+      "Anexez [lista documentelor]."
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "reabilitare-judecatoreasca",
+    "title": "Cerere de reabilitare judecătorească",
+    "paragraphs": [
+      "Către [instanța competentă]",
+      "Subsemnatul/Subsemnata [nume și prenume], cu domiciliul în [adresa completă], solicit, în temeiul art. 166-168 Cod penal și art. 529-530 CPP, reabilitarea judecătorească pentru condamnarea descrisă mai jos.",
+      "Prin [hotărârea, numărul, data, instanța și numărul dosarului], rămasă definitivă prin [modalitatea și data], am fost condamnat(ă) la [pedeapsa] pentru [fapta și încadrarea juridică].",
+      "Executarea pedepsei principale s-a încheiat astfel [modalitatea, data și dovada]. Consider împlinit termenul de reabilitare pentru următoarele motive [temeiul, durata și calculul].",
+      "Localitățile în care am locuit în perioada relevantă sunt [interval și localitate pentru fiecare perioadă].",
+      "Locurile de muncă și perioadele în care nu am lucrat sunt [interval, angajator sau situație pentru fiecare perioadă].",
+      "Cu privire la condiția referitoare la săvârșirea unei alte infracțiuni precizez [situația reală și eventualele proceduri relevante].",
+      "Cheltuielile judiciare au următoarea situație [sume, plăți și dovezi]. Pentru obligațiile civile arăt [sume, plăți, dovezi, eventuală imposibilitate justificată ori renunțarea părții civile].",
+      "Alte informații utile pentru identificarea dosarului și soluționarea cererii [detalii].",
+      "Solicit administrarea următoarelor probe și anexez [lista documentelor care dovedesc îndeplinirea condițiilor]."
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "contestatie-executare-penala",
+    "title": "Contestație la executare penală",
+    "paragraphs": [
+      "Către [instanța competentă]",
+      "Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în calitate de [calitatea], formulez contestație privind executarea [hotărârea, instanța, dosarul, mandatul și actul contestat].",
+      "În temeiul art. 598 alin. (1) lit. [litera aplicabilă] CPP, solicit [măsura concretă].",
+      "Dispoziția relevantă a hotărârii este [pasaj]. La executare a intervenit următoarea problemă [fapte și date]. Consider că situația se încadrează în temeiul indicat deoarece [motivare și consecința asupra executării].",
+      "Solicit verificarea următoarelor acte [lista] și administrarea probelor [descriere].",
+      "Anexez [hotărâri, mandat și alte documente relevante]."
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "contopire-pedepse",
+    "title": "Cerere de contopire a pedepselor",
+    "paragraphs": [
+      "Către [instanța competentă]",
+      "Subsemnatul/Subsemnata [nume și adresă, loc de deținere dacă este cazul], în temeiul art. 38-40 Cod penal și art. 585 alin. (1) lit. a) CPP, solicit constatarea concursului de infracțiuni și contopirea pedepselor de mai jos.",
+      "Prima hotărâre [instanța, dosarul, numărul, data, data definitivării, data faptei, pedepsele individuale, eventualul spor, mandatul].",
+      "A doua hotărâre [aceleași informații]. Alte hotărâri [repetați pentru fiecare hotărâre relevantă].",
+      "Motivele pentru care consider că există concurs sunt [cronologia faptelor și a condamnărilor definitive]. Solicit, după caz, repunerea pedepselor componente în individualitatea lor, stabilirea rezultantei și deducerea perioadelor prevăzute de lege [intervale, dosare, dovezi].",
+      "Solicit măsurile corespunzătoare privind mandatele de executare și atașarea hotărârilor cu datele definitivării, precum și a situației executării.",
+      "Anexez [lista documentelor]."
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "amanare-executare-pedeapsa",
+    "title": "Cerere de amânare a executării pedepsei",
+    "paragraphs": [
+      "Către [instanța de executare, pentru motiv medical în atenția judecătorului delegat cu executarea]",
+      "Subsemnatul/Subsemnata [nume, domiciliu], condamnat(ă) prin [hotărâre, instanță, dosar și data definitivării] la [pedeapsa], mandat [număr, dacă este cunoscut], solicit amânarea executării în temeiul art. 589 alin. (1) lit. [a sau b] și art. 591 CPP.",
+      "Situația executării la data cererii este [precizați]. Solicit amânarea pentru [perioada justificată sau până la încetarea cauzei, după temei].",
+      "Motivul concret este [situația medicală, tratamentul necesar și condițiile de asigurare a acestuia ori sarcina sau situația copilului mai mic de un an]. În susținere invoc [împrejurări și dovezi specifice temeiului ales].",
+      "Pentru motivul medical solicit efectuarea expertizei medico-legale cu privire la condițiile prevăzute la art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]",
+      "Pe perioada solicitată voi locui la [adresă]. Anexez [înscrisuri medicale sau de stare civilă și celelalte acte relevante]."
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "intrerupere-executare-pedeapsa",
+    "title": "Cerere de întrerupere a executării pedepsei",
+    "paragraphs": [
+      "Către [instanța competentă de la locul de deținere]",
+      "Subsemnatul/Subsemnata [nume, domiciliu], deținut(ă) în [unitatea], în executarea pedepsei [durata, hotărârea, instanța, dosarul, data definitivării și mandatul], solicit întreruperea executării în temeiul art. 592-593 CPP raportat la art. 589 alin. (1) lit. [a sau b] CPP.",
+      "Executarea a început la [data]. Motivul cererii este [descriere concretă, cronologie, situația medicală ori date privind sarcina sau copilul mai mic de un an]. Solicit întreruperea pentru [durata motivată sau până la încetarea cauzei, după caz].",
+      "Pentru motivul medical solicit obținerea evidențelor medicale de la [unitatea] și efectuarea expertizei medico-legale privind condițiile art. 589 alin. (1) lit. a) CPP. [Eliminați acest paragraf dacă invocați numai lit. b).]",
+      "Adresa pentru perioada întreruperii este [adresă]. Precizez următoarele informații privind întreruperile anterioare [date și soluții, dacă există].",
+      "Anexez [lista documentelor relevante]."
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "contestatie-prescriptie-executare",
+    "title": "Contestație la executare privind prescripția executării pedepsei",
+    "paragraphs": [
+      "Către [instanța competentă]",
+      "Subsemnatul/Subsemnata [nume, adresă, loc de deținere dacă este cazul], în temeiul art. 598 alin. (1) lit. d) CPP și art. 161-164 Cod penal, solicit constatarea prescripției executării pedepsei principale [pedeapsa] și dispunerea măsurilor legale privind [actele de executare vizate].",
+      "Condamnarea a fost pronunțată prin [instanța, dosarul, hotărârea, fapta, data săvârșirii, data și modalitatea definitivării]. Actele de executare cunoscute sunt [mandate, date, demersuri interne și internaționale].",
+      "Consider aplicabil următorul termen [durata și temeiul]. Data de început și justificarea ei sunt [detalii]. Prezint cronologic împrejurările relevante pentru întrerupere sau suspendare și efectul pe care îl invoc [date, acte, argumente și calcul].",
+      "Solicit atașarea dosarului de executare și obținerea următoarelor informații [autoritatea, documentul, relevanța].",
+      "Anexez [lista documentelor]."
+    ]
+  }
+]

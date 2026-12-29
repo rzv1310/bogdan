@@ -154,6 +154,8 @@ Pentru fiecare dintre situațiile de mai jos am nevoie de hotărârea definitiv�
 - Dacă ai descoperit o împrejurare pe care instanța nu a cunoscut-o, verific dacă poți cere [revizuirea hotărârii penale](/servicii/revizuire-penala).
 - Dacă ai aflat despre condamnare după ce ai fost oprit în străinătate, verific în ce condiții poți solicita [redeschiderea procesului penal](/servicii/redeschiderea-procesului-penal).
 
+Dacă hotărârea este clară, dar ai întrebări despre mandat, durata pedepsei sau cazier, vezi ce pot verifica în etapa de [executare a pedepselor](/servicii/executarea-pedepselor).
+
 ## Cum pregătesc apărarea în instanță?
 
 Pornesc de la ce trebuie dovedit pentru fiecare acuzație. Pentru o operațiune bancară, de exemplu, verific separat cine a autorizat plata, cine a avut acces la cont și ce știa fiecare persoană despre destinația banilor.
@@ -325,6 +327,8 @@ Aceleași fapte pot primi o altă încadrare juridică în cursul judecății. D
 
 Dacă ești persoana prejudiciată, discutăm din timp despre [constituirea ca parte civilă](/servicii/reprezentarea-victimelor-in-procese-penale). Potrivit art. 20 alin. (1) din Codul de procedură penală, aceasta se poate face până la începerea cercetării judecătorești.
 
+Când legea permite [suspendarea executării pedepsei sub supraveghere](/servicii/suspendarea-executarii-pedepsei), îți explic ce documente pot susține această solicitare și ce obligații ar urma.
+
 ## Întrebări frecvente
 
 ### Cât durează un proces penal în primă instanță?
@@ -407,6 +411,8 @@ Compar suma acordată cu pretențiile formulate și probele administrate la [jud
 
 Instanța poate respinge apelul sau îl poate admite și desființa sentința în tot ori în parte. Poate pronunța o nouă hotărâre sau, în cazurile prevăzute de lege, dispune rejudecarea. Pot cere readministrarea unor probe ori administrarea unor probe noi, explicând ce ar putea schimba în soluție.
 
+Dacă decizia este definitivă și apare o nelămurire la punerea ei în aplicare, verific dacă poți formula o [contestație la executare penală](/servicii/contestatie-executare-penala). În cazul unei condamnări cu executare, o problemă medicală gravă poate impune verificarea condițiilor pentru [amânarea executării](/servicii/amanarea-executarii-pedepsei) înainte de încarcerare.
+
 ## Întrebări frecvente
 
 ### Pot primi o pedeapsă mai mare dacă declar apel?
@@ -481,6 +487,8 @@ Conform art. 480 din Codul de procedură penală, legea trebuie să prevadă pen
 ### Prejudiciul și bunurile tale
 
 Verific ce sume au fost plătite și dacă există o tranzacție sau un acord de mediere privind despăgubirile. Discutăm separat despre confiscare și despre bunurile indisponibilizate.
+
+Dacă propunerea include suspendarea sub supraveghere, e important să știi în ce împrejurări poți ajunge la [revocarea suspendării](/servicii/revocarea-suspendarii).
 
 ## Cu cât se reduc limitele de pedeapsă?
 
@@ -562,6 +570,8 @@ Dacă cererea este admisă, judecata se bazează pe probele administrate în urm
 În condițiile art. 396 alin. (10), pentru un inculpat major, limitele închisorii se reduc cu o treime, iar limitele amenzii cu o pătrime.
 
 **Exemplu de calcul.** Dacă limitele aplicabile sunt între 3 și 9 ani de închisoare, după reducerea cu o treime limitele devin 2 și 6 ani, presupunând că nu intervin alte cauze de modificare. Instanța stabilește pedeapsa concretă. Exemplul nu anticipează soluția unui dosar.
+
+Dacă dosarul privește mai multe infracțiuni concurente, reducerea limitelor pentru fiecare faptă și [calculul sporului la contopire](/servicii/contopirea-pedepselor) sunt operațiuni diferite.
 
 ## Care este diferența față de acordul de recunoaștere a vinovăției?
 

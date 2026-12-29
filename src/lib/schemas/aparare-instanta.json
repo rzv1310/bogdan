@@ -212,6 +212,21 @@
                   }
                 ]
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă hotărârea este clară, dar ai întrebări despre mandat, durata pedepsei sau cazier, vezi ce pot verifica în etapa de "
+                },
+                {
+                  "text": "executare a pedepselor",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -738,6 +753,21 @@
                   "text": ". Potrivit art. 20 alin. (1) din Codul de procedură penală, aceasta se poate face până la începerea cercetării judecătorești."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Când legea permite "
+                },
+                {
+                  "text": "suspendarea executării pedepsei sub supraveghere",
+                  "to": "/servicii/suspendarea-executarii-pedepsei"
+                },
+                {
+                  "text": ", îți explic ce documente pot susține această solicitare și ce obligații ar urma."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -973,6 +1003,28 @@
                   "text": "Instanța poate respinge apelul sau îl poate admite și desființa sentința în tot ori în parte. Poate pronunța o nouă hotărâre sau, în cazurile prevăzute de lege, dispune rejudecarea. Pot cere readministrarea unor probe ori administrarea unor probe noi, explicând ce ar putea schimba în soluție."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă decizia este definitivă și apare o nelămurire la punerea ei în aplicare, verific dacă poți formula o "
+                },
+                {
+                  "text": "contestație la executare penală",
+                  "to": "/servicii/contestatie-executare-penala"
+                },
+                {
+                  "text": ". În cazul unei condamnări cu executare, o problemă medicală gravă poate impune verificarea condițiilor pentru "
+                },
+                {
+                  "text": "amânarea executării",
+                  "to": "/servicii/amanarea-executarii-pedepsei"
+                },
+                {
+                  "text": " înainte de încarcerare."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -1173,6 +1225,21 @@
                   "content": [
                     {
                       "text": "Verific ce sume au fost plătite și dacă există o tranzacție sau un acord de mediere privind despăgubirile. Discutăm separat despre confiscare și despre bunurile indisponibilizate."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă propunerea include suspendarea sub supraveghere, e important să știi în ce împrejurări poți ajunge la "
+                    },
+                    {
+                      "text": "revocarea suspendării",
+                      "to": "/servicii/revocarea-suspendarii"
+                    },
+                    {
+                      "text": "."
                     }
                   ]
                 }
@@ -1416,6 +1483,21 @@
                 },
                 {
                   "text": " Dacă limitele aplicabile sunt între 3 și 9 ani de închisoare, după reducerea cu o treime limitele devin 2 și 6 ani, presupunând că nu intervin alte cauze de modificare. Instanța stabilește pedeapsa concretă. Exemplul nu anticipează soluția unui dosar."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă dosarul privește mai multe infracțiuni concurente, reducerea limitelor pentru fiecare faptă și "
+                },
+                {
+                  "text": "calculul sporului la contopire",
+                  "to": "/servicii/contopirea-pedepselor"
+                },
+                {
+                  "text": " sunt operațiuni diferite."
                 }
               ]
             }

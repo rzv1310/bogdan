@@ -1,3 +1,4 @@
+import { Fragment, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 
 export type InlineSegment = {
@@ -12,6 +13,8 @@ export type InlineSegment = {
 export type ContentBlock =
   | { type: "p"; content: InlineSegment[] }
   | { type: "ul" | "ol"; items: InlineSegment[][] }
+  /** An interactive block mounted at this place, looked up by name in `widgets`. */
+  | { type: "widget"; name: string }
   | { type: "quote"; content: InlineSegment[]; /** Language of the quoted text when it differs from the page. */ lang?: string };
 
 const LINK_CLASS = "text-primary underline hover:text-primary/80";
@@ -50,11 +53,15 @@ export function Inline({ segments }: { segments: InlineSegment[] }) {
 }
 
 /** Ordered content blocks (paragraphs, lists, quotes) in the service page style. */
-export default function ContentBlocks({ blocks }: { blocks?: ContentBlock[] }) {
+export default function ContentBlocks({ blocks, widgets }: { blocks?: ContentBlock[]; widgets?: Record<string, ReactNode> }) {
   if (!blocks || blocks.length === 0) return null;
   return (
     <>
       {blocks.map((block, index) => {
+        if (block.type === "widget") {
+          if (!widgets?.[block.name]) throw new Error(`Missing content block: ${block.name}`);
+          return <Fragment key={index}>{widgets[block.name]}</Fragment>;
+        }
         if (block.type === "p") {
           return (
             <p key={index}>

@@ -3,6 +3,7 @@ export const services = [
   { label: "Măsuri preventive", to: "/servicii/masuri-preventive" },
   { label: "Apărare în instanță și căi de atac", to: "/servicii/aparare-instanta-penala" },
   { label: "Drept penal internațional", to: "/servicii/drept-penal-international" },
+  { label: "Executarea pedepselor și reabilitare", to: "/servicii/executarea-pedepselor" },
   { label: "Criminalitate economică", to: "/servicii/criminalitate-economica" },
   { label: "Infracțiuni de corupție", to: "/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" },
   { label: "Investigații criptomonede", to: "/servicii/investigatii-privind-activele-cripto" },

@@ -7,14 +7,24 @@ import { PDFDocument, rgb, type PDFFont } from "pdf-lib";
 import fontkit from "@pdf-lib/fontkit";
 import regularBase64 from "../../public/fonts/NotoSans-Regular.ttf";
 import boldBase64 from "./NotoSans-Bold-latin.ttf";
-import { styleOf } from "@/lib/plangeri/compose";
+import { styleOf as complaintStyle, type ParagraphStyle } from "@/lib/plangeri/compose";
+
+/** Document title, margin in points and paragraph styles; the defaults are those of the complaint. */
+export interface DocumentOptions {
+  title?: string;
+  margin?: number;
+  styleOf?: (paragraph: string, index: number) => ParagraphStyle;
+}
+const TITLE = "Plângere penală";
 
 const bytes = (base64: string) => Uint8Array.from(atob(base64), (char) => char.charCodeAt(0));
 // Control characters never reach the files; tabs become spaces.
 // eslint-disable-next-line no-control-regex
 const safe = (text: string) => text.replace(/\t/g, "    ").replace(/[\u0000-\u0008\u000B-\u001F\u007F]/g, "");
 
-export async function buildDocx(paragraphs: string[]): Promise<Blob> {
+export async function buildDocx(paragraphs: string[], { title = TITLE, margin, styleOf = complaintStyle }: DocumentOptions = {}): Promise<Blob> {
+  // Twips (1/20 pt); 1418 = 2.5 cm.
+  const edge = margin === undefined ? 1418 : Math.round(margin * 20);
   const children = paragraphs.map((paragraph, index) => {
     const style = styleOf(paragraph, index);
     const bold = style === "title" || style === "heading";
@@ -30,25 +40,24 @@ export async function buildDocx(paragraphs: string[]): Promise<Blob> {
   const document = new Document({
     creator: "",
     lastModifiedBy: "",
-    title: "Plângere penală",
+    title,
     description: "",
-    sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1418, bottom: 1418, left: 1418, right: 1418 } } }, children }],
+    sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: edge, bottom: edge, left: edge, right: edge } } }, children }],
   });
   return Packer.toBlob(document);
 }
 
 const A4 = { width: 595.28, height: 841.89 };
-const MARGIN = 70;
-const MAX_WIDTH = A4.width - MARGIN * 2;
+const DEFAULT_MARGIN = 70;
 
 /** Wraps one logical line; a word wider than the page is broken between characters. */
-function wrapLine(line: string, font: PDFFont, size: number): string[] {
+function wrapLine(line: string, font: PDFFont, size: number, maxWidth: number): string[] {
   const width = (text: string) => font.widthOfTextAtSize(text, size);
   const out: string[] = [];
   let current = "";
   for (const token of line.split(/(\s+)/)) {
     if (!token) continue;
-    if (width(current + token) <= MAX_WIDTH) {
+    if (width(current + token) <= maxWidth) {
       current += token;
       continue;
     }
@@ -57,7 +66,7 @@ function wrapLine(line: string, font: PDFFont, size: number): string[] {
     if (/^\s+$/.test(token)) continue;
     let piece = "";
     for (const char of Array.from(token)) {
-      if (width(piece + char) > MAX_WIDTH && piece) {
+      if (width(piece + char) > maxWidth && piece) {
         out.push(piece);
         piece = "";
       }
@@ -69,12 +78,15 @@ function wrapLine(line: string, font: PDFFont, size: number): string[] {
   return out;
 }
 
-export async function buildPdf(paragraphs: string[]): Promise<Blob> {
+export async function buildPdf(
+  paragraphs: string[],
+  { title = TITLE, margin: MARGIN = DEFAULT_MARGIN, styleOf = complaintStyle }: DocumentOptions = {},
+): Promise<Blob> {
   const pdf = await PDFDocument.create();
   pdf.registerFontkit(fontkit);
   const regular = await pdf.embedFont(bytes(regularBase64), { subset: true });
   const bold = await pdf.embedFont(bytes(boldBase64), { subset: true });
-  pdf.setTitle("Plângere penală");
+  pdf.setTitle(title);
   pdf.setAuthor("");
   pdf.setCreator("");
   pdf.setProducer("");
@@ -102,7 +114,7 @@ export async function buildPdf(paragraphs: string[]): Promise<Blob> {
     const lineHeight = size * 1.45;
     // The bold face is a Latin subset: text outside it keeps the regular face.
     const font = (style === "title" || style === "heading") && /^[\u0020-\u024F\u2010-\u202F]*$/.test(paragraph) ? bold : regular;
-    const lines = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size));
+    const lines = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size, A4.width - MARGIN * 2));
     y -= style === "heading" ? 10 : style === "signature" ? 26 : 0;
     // Headings stay with their first lines; the signature line is never split from its space.
     const keep = style === "signature" ? lineHeight * lines.length + 40 : style === "heading" ? lineHeight * 3 : lineHeight;

@@ -1,0 +1,2301 @@
+{
+  "card": {
+    "title": "Executarea pedepselor și reabilitare",
+    "description": "Ai primit un mandat de executare sau vrei să afli când poți cere liberarea condiționată ori reabilitarea? Verific hotărârea, termenele și actele de care ai nevoie.",
+    "subServices": [
+      {
+        "label": "Liberare condiționată",
+        "to": "/servicii/liberare-conditionata"
+      },
+      {
+        "label": "Reabilitare și ștergere cazier judiciar",
+        "to": "/servicii/reabilitare-cazier-judiciar"
+      },
+      {
+        "label": "Contestație la executare penală",
+        "to": "/servicii/contestatie-executare-penala"
+      },
+      {
+        "label": "Contopirea pedepselor",
+        "to": "/servicii/contopirea-pedepselor"
+      },
+      {
+        "label": "Amânarea executării pedepsei",
+        "to": "/servicii/amanarea-executarii-pedepsei"
+      },
+      {
+        "label": "Întreruperea executării pedepsei",
+        "to": "/servicii/intreruperea-executarii-pedepsei"
+      },
+      {
+        "label": "Suspendarea executării pedepsei sub supraveghere",
+        "to": "/servicii/suspendarea-executarii-pedepsei"
+      },
+      {
+        "label": "Prescripția executării pedepsei",
+        "to": "/servicii/prescriptia-executarii-pedepsei"
+      },
+      {
+        "label": "Revocarea suspendării executării pedepsei",
+        "to": "/servicii/revocarea-suspendarii"
+      }
+    ],
+    "to": "/servicii/executarea-pedepselor",
+    "cta": "Vezi toate serviciile privind executarea pedepselor și reabilitarea",
+    "wideWhenAlone": true
+  },
+  "pages": [
+    {
+      "path": "/servicii/executarea-pedepselor",
+      "slug": "executarea-pedepselor",
+      "breadcrumb": "Executarea pedepselor și reabilitare",
+      "title": "Avocat executarea pedepselor și reabilitare București",
+      "description": "Ai un mandat de executare, o citație sau o condamnare în cazier? Verific ce procedură poți folosi și ce acte sunt necesare în cazul tău.",
+      "h1": "Avocat pentru executarea pedepselor și reabilitare în București",
+      "intro": [
+        "Ai primit un mandat de executare, o citație de la instanță sau o adresă de la probațiune? Spune-mi ce scrie în document, când l-ai primit și dacă executarea pedepsei a început.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". Verific hotărârea definitivă și actele de executare. Îți explic ce poți cere instanței, cine poate face cererea și ce documente îți lipsesc."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce ai nevoie să rezolvi?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai primit o hotărâre și vrei să știi ce urmează",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Caută în ultima parte a hotărârii mențiunea despre calea de atac. Dacă sentința poate fi atacată, verific mai întâi termenul pentru "
+                    },
+                    {
+                      "text": "apel penal",
+                      "to": "/servicii/apel-penal"
+                    },
+                    {
+                      "text": ". Dacă a rămas definitivă, citesc separat dispozițiile privind pedeapsa, despăgubirile și eventualele interdicții."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă mandatul indică o altă persoană sau nu se înțelege ce trebuie executat, verific dacă este cazul să formulezi o "
+                    },
+                    {
+                      "text": "contestație la executare penală",
+                      "to": "/servicii/contestatie-executare-penala"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "O persoană apropiată este în penitenciar",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru "
+                    },
+                    {
+                      "text": "liberarea condiționată",
+                      "to": "/servicii/liberare-conditionata"
+                    },
+                    {
+                      "text": " contează atât timpul executat, cât și conduita, regimul de executare și obligațiile civile. Dacă există mai multe condamnări, verific întâi dacă sunt îndeplinite condițiile pentru "
+                    },
+                    {
+                      "text": "contopirea pedepselor",
+                      "to": "/servicii/contopirea-pedepselor"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Există o problemă medicală gravă sau un copil mai mic de un an",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă executarea nu a început, poate fi relevantă "
+                    },
+                    {
+                      "text": "amânarea executării pedepsei",
+                      "to": "/servicii/amanarea-executarii-pedepsei"
+                    },
+                    {
+                      "text": ". Dacă persoana execută deja pedeapsa, analizăm "
+                    },
+                    {
+                      "text": "întreruperea executării",
+                      "to": "/servicii/intreruperea-executarii-pedepsei"
+                    },
+                    {
+                      "text": ". Spune-mi unde se află acum și ce documente ai."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai primit o pedeapsă cu suspendare",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "În hotărâre sunt trecute separat pedeapsa și termenul de supraveghere. Îți explic ce ai de făcut în perioada de "
+                    },
+                    {
+                      "text": "suspendare sub supraveghere",
+                      "to": "/servicii/suspendarea-executarii-pedepsei"
+                    },
+                    {
+                      "text": ". Dacă ai primit o citație pentru "
+                    },
+                    {
+                      "text": "revocarea suspendării",
+                      "to": "/servicii/revocarea-suspendarii"
+                    },
+                    {
+                      "text": ", verific motivul sesizării și actele cu care poți răspunde."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Condamnarea este mai veche",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă pedeapsa a rămas neexecutată, refacem cronologia pentru a verifica "
+                    },
+                    {
+                      "text": "prescripția executării pedepsei",
+                      "to": "/servicii/prescriptia-executarii-pedepsei"
+                    },
+                    {
+                      "text": ". Dacă ai terminat de executat pedeapsa și ai nevoie de cazier pentru angajare, verificăm condițiile pentru "
+                    },
+                    {
+                      "text": "reabilitare și ștergerea mențiunii din cazier",
+                      "to": "/servicii/reabilitare-cazier-judiciar"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce documente să pregătești pentru prima discuție?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Sentința și, dacă a existat apel, decizia din apel."
+                  }
+                ],
+                [
+                  {
+                    "text": "Mandatul de executare, citația ori adresa primită, cu data comunicării."
+                  }
+                ],
+                [
+                  {
+                    "text": "Documentele privind perioadele de detenție, plățile sau obligațiile despre care vrei să discutăm."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă îți lipsește un act, începe cu numărul dosarului și instanța. Pot identifica documentul de care avem nevoie înainte să faci alte demersuri."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot să sun pentru un membru al familiei?",
+          "a": [
+            {
+              "text": "Da. Spune-mi unde este deținut și când are termen. Îți explic ce poți pregăti și cum pot lua legătura cu el. Discut detaliile confidențiale ale dosarului în limitele mandatului primit."
+            }
+          ]
+        },
+        {
+          "q": "Pot contesta din nou condamnarea?",
+          "a": [
+            {
+              "text": "Dacă problema privește vinovăția, verific separat "
+            },
+            {
+              "text": "căile de atac disponibile după judecată",
+              "to": "/servicii/aparare-instanta-penala"
+            },
+            {
+              "text": ". În procedura de executare, instanța are atribuții limitate la situațiile prevăzute de lege."
+            }
+          ]
+        },
+        {
+          "q": "Cât costă asistența?",
+          "a": [
+            {
+              "text": "Pot analiza actele, redacta cererea sau asigura și reprezentarea la termen. Îți spun ce include onorariul înainte să hotărăști dacă lucrăm împreună."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce act ai primit?",
+      "contact": [
+        {
+          "text": "Spune-mi titlul documentului și data următorului termen. Dacă persoana condamnată este în penitenciar, precizează și unitatea în care se află."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 100, 162, 165 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 585, 587, 598 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 100 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100"
+        },
+        {
+          "label": "Art. 585 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-585"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/servicii/liberare-conditionata",
+      "slug": "liberare-conditionata",
+      "breadcrumb": "Liberare condiționată",
+      "title": "Liberare condiționată - calculator și model de cerere",
+      "description": "Calculează fracția și minimul de zile executate efectiv. Descarcă modelul de cerere și află cum poți contesta respingerea liberării condiționate.",
+      "h1": "Liberare condiționată. Calculator și model de cerere",
+      "intro": [
+        "Vrei să afli câte zile mai are de executat cineva apropiat până la împlinirea fracției? Ai nevoie de trei cifre din evidența penitenciarului. Le poți verifica mai jos.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", pot analiza procesul-verbal al comisiei, pregăti cererea și susține în instanță de ce se justifică liberarea."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Calculator de liberare condiționată",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Folosește durata totală în zile, zilele executate efectiv și zilele recunoscute suplimentar. Dacă ai un total care include deja zilele câștigate, cere defalcarea înainte să completezi formularul. Altfel, riști să le numeri de două ori."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC1"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce fracție trebuie executată?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru o pedeapsă de cel mult 10 ani, fracția obișnuită este de două treimi. Peste 10 ani, fracția este de trei pătrimi, cu plafonul de 20 de ani. Pentru persoana care a împlinit 60 de ani, fracțiile sunt de o jumătate, respectiv două treimi."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Când se iau în calcul zile recunoscute pentru muncă, există și un minim de executare efectivă. Pentru cele două categorii de pedepse, acesta este de o jumătate, respectiv două treimi. După împlinirea vârstei de 60 de ani, minimele sunt de o treime, respectiv o jumătate."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, la 1.800 de zile, pentru o persoană sub 60 de ani, două treimi înseamnă 1.200 de zile. Cu 800 de zile executate efectiv și 400 recunoscute suplimentar, totalul ajunge la 1.200. Până la minimul efectiv de 900 mai lipsesc însă 100 de zile."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce verifică instanța în afară de durată?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific dacă persoana se află în regim deschis sau semideschis, dacă a îndeplinit obligațiile civile ori poate dovedi că nu a avut nicio posibilitate să le îndeplinească. Instanța trebuie să fie convinsă și că persoana s-a îndreptat și se poate reintegra în societate."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pot fi utile evaluările din penitenciar, activitățile urmate, dovezile plăților și o ofertă reală de muncă. Dacă între timp a intervenit "
+                },
+                {
+                  "text": "contopirea pedepselor",
+                  "to": "/servicii/contopirea-pedepselor"
+                },
+                {
+                  "text": ", cer situația actualizată a executării."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de cerere de liberare condiționată",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Cererea persoanei condamnate se adresează judecătoriei în raza căreia se află locul de deținere la data formulării. Completează numai împrejurările pe care le poți susține."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL1"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai mai multe mandate, începem cu o "
+                },
+                {
+                  "text": "verificare a situației executării",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot cere liberarea dacă propunerea comisiei este nefavorabilă?",
+          "a": [
+            {
+              "text": "Persoana condamnată poate sesiza instanța. Verific procesul-verbal, data comunicării și dacă o hotărâre anterioară a stabilit deja un termen pentru reînnoirea cererii."
+            }
+          ]
+        },
+        {
+          "q": "Ce fac dacă judecătoria a respins cererea?",
+          "a": [
+            {
+              "text": "Hotărârea poate fi contestată în 3 zile de la comunicare. Dacă rămâne definitivă soluția de respingere, verifică termenul stabilit pentru o nouă cerere. Acesta nu poate depăși un an și curge de la rămânerea definitivă."
+            }
+          ]
+        },
+        {
+          "q": "Termenul de reabilitare începe în ziua liberării?",
+          "a": [
+            {
+              "text": "De regulă, trebuie să identifici data la care pedeapsa se consideră executată. Pentru "
+            },
+            {
+              "text": "calculul termenului de reabilitare",
+              "to": "/servicii/reabilitare-cazier-judiciar"
+            },
+            {
+              "text": ", contează și restul rămas la liberare."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai procesul-verbal al comisiei sau hotărârea judecătoriei?",
+      "contact": [
+        {
+          "text": "Spune-mi ce soluție s-a dat și când a fost comunicată. Verific întâi dacă mai poți formula contestație."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 100, 106 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 587 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 100 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-100"
+        },
+        {
+          "label": "Art. 587 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-587"
+        },
+        {
+          "label": "Legea nr. 254/2013 privind executarea pedepselor și a măsurilor privative de libertate, art. 96 și 97",
+          "href": "https://legislatie.juridice.ro/act/b99cead162f0#art-97"
+        }
+      ],
+      "related": [
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/reabilitare-cazier-judiciar",
+      "slug": "reabilitare-cazier-judiciar",
+      "breadcrumb": "Reabilitare și ștergere cazier judiciar",
+      "title": "Reabilitare cazier judiciar - model cerere și calculator",
+      "description": "Verifică termenul de reabilitare de drept sau judecătorească. Descarcă modelul de cerere în Word sau PDF ori completează-l direct în browser.",
+      "h1": "Reabilitare și ștergere cazier judiciar. Calculator și model de cerere",
+      "intro": [
+        "Ai terminat de executat pedeapsa și condamnarea apare încă în cazier? Verifică mai întâi dacă reabilitarea intervine de drept sau trebuie cerută instanței.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist",
+            "to": "/"
+          },
+          {
+            "text": ". Pot verifica data de la care curge termenul, actele privind despăgubirile și instanța căreia îi poți adresa cererea."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Calculator pentru termenul de reabilitare",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Alege pedeapsa din hotărârea definitivă. Dacă ai avut suspendare, pregătește data la care s-a împlinit termenul de supraveghere. Dacă ai fost liberat condiționat, verifică data la care pedeapsa s-a considerat executată."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC2"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de cerere de reabilitare judecătorească pentru cazierul judiciar",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Poți descărca modelul necompletat sau îl poți completa aici, direct în browser. Cererea se folosește pentru reabilitarea judecătorească. Dacă situația ta intră la reabilitarea de drept, citește mai întâi ce poți face când mențiunea apare încă în cazier."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL2"
+            },
+            {
+              "type": "widget",
+              "name": "GEN2"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "După cât timp se șterge condamnarea din cazier?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Reabilitarea de drept",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "În cazul amenzii penale, al închisorii de cel mult 2 ani sau al "
+                    },
+                    {
+                      "text": "închisorii cu suspendare sub supraveghere",
+                      "to": "/servicii/suspendarea-executarii-pedepsei"
+                    },
+                    {
+                      "text": ", termenul este de 3 ani. Condiția este să nu fi săvârșit o altă infracțiune în acest interval."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru amendă contează momentul achitării integrale sau al stingerii executării în alt mod. Pentru suspendare contează împlinirea termenului de supraveghere. La închisoarea executată, verific data terminării executării, inclusiv ce s-a întâmplat după "
+                    },
+                    {
+                      "text": "liberarea condiționată",
+                      "to": "/servicii/liberare-conditionata"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "De exemplu, dacă supravegherea s-a încheiat la 15 martie 2023, termenul de 3 ani se împlinește la 14 martie 2026, în ipoteza simplă descrisă mai sus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Reabilitarea judecătorească",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru o pedeapsă cu închisoarea executată, termenele obișnuite sunt de 4 ani pentru mai mult de 2 ani și cel mult 5 ani, de 5 ani pentru mai mult de 5 ani și cel mult 10 ani și de 7 ani pentru o pedeapsă mai mare de 10 ani."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Instanța verifică și dacă ai săvârșit o altă infracțiune în intervalul legal, dacă ai achitat cheltuielile de judecată și dacă ai îndeplinit obligațiile civile. Dacă nu ai putut plăti sau partea civilă a renunțat la despăgubiri, trebuie să poți dovedi situația pe care o invoci."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Unde depui cererea și ce acte pregătești?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Poți sesiza instanța care a judecat cauza în primă instanță sau instanța corespunzătoare de la domiciliu. Dacă locuiești în străinătate, verific și ultimul domiciliu din țară."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pregătește hotărârile, dovada executării, documentele privind plățile și o listă cronologică a localităților în care ai locuit și a locurilor de muncă. Include perioadele fără serviciu. Dacă a intervenit "
+                },
+                {
+                  "text": "prescripția executării",
+                  "to": "/servicii/prescriptia-executarii-pedepsei"
+                },
+                {
+                  "text": ", istoricul pentru cerere începe de la rămânerea definitivă a hotărârii."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu ai dovada datei la care s-a încheiat pedeapsa, începem cu "
+                },
+                {
+                  "text": "actele de executare",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ce fac dacă am dreptul la reabilitare de drept, dar mențiunea apare în certificat?",
+          "a": [
+            {
+              "text": "Ștergerea mențiunii se face din oficiu dacă sunt îndeplinite condițiile. Compar certificatul recent cu hotărârea și dovada executării. Dacă datele sunt greșite, verific procedura de rectificare la unitatea de poliție care a emis certificatul."
+            }
+          ]
+        },
+        {
+          "q": "Am două condamnări. Calculez separat?",
+          "a": [
+            {
+              "text": "Pentru condamnări succesive, termenul se stabilește în raport cu pedeapsa cea mai grea și curge de la executarea ultimei pedepse. Am nevoie de toate hotărârile, inclusiv de o eventuală hotărâre de "
+            },
+            {
+              "text": "contopire",
+              "to": "/servicii/contopirea-pedepselor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Reabilitarea șterge și obligația de a plăti despăgubiri?",
+          "a": [
+            {
+              "text": "Nu. Dacă ai o chitanță, un ordin de plată sau o declarație de renunțare, păstrează documentul pentru a stabili ce obligații mai există."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai nevoie de cazier pentru angajare?",
+      "contact": [
+        {
+          "text": "Spune-mi ce condamnare apare în certificat, cum s-a executat pedeapsa și până când ai nevoie de document."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 165, 166, 167, 168, 169, 186 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 528, 529, 530 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 165 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-165"
+        },
+        {
+          "label": "Art. 528 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-528"
+        },
+        {
+          "label": "Legea nr. 290/2004 privind cazierul judiciar, art. 15 și 32",
+          "href": "https://legislatie.juridice.ro/act/c4dab9a2a50f#art-32"
+        }
+      ],
+      "related": [
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/contestatie-executare-penala",
+      "slug": "contestatie-executare-penala",
+      "breadcrumb": "Contestație la executare penală",
+      "title": "Contestație la executare penală - model și art. 598 CPP",
+      "description": "Află când poți contesta executarea unei hotărâri penale, ce instanță verifică mandatul și cum formulezi cererea. Model în Word și PDF.",
+      "h1": "Contestație la executare penală. Când poți sesiza instanța?",
+      "intro": [
+        "Mandatul indică o pedeapsă diferită de cea pe care ai înțeles că trebuie să o execuți? Ai mai multe hotărâri și nu îți este clar ce a rămas în vigoare?",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal",
+            "to": "/"
+          },
+          {
+            "text": ", compar dispozitivul sentinței, decizia din apel și actele de executare. Identific exact ce dispoziție trebuie lămurită și instanța care poate interveni."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Când poți face contestație la executare potrivit art. 598 CPP?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "A început executarea unei hotărâri care nu era definitivă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Executarea privește o altă persoană decât cea condamnată."
+                  }
+                ],
+                [
+                  {
+                    "text": "Există o nelămurire privind hotărârea executată sau un obstacol la executare."
+                  }
+                ],
+                [
+                  {
+                    "text": "Invoci amnistia, "
+                  },
+                  {
+                    "text": "prescripția executării pedepsei",
+                    "to": "/servicii/prescriptia-executarii-pedepsei"
+                  },
+                  {
+                    "text": ", grațierea ori o altă cauză de stingere sau de micșorare a pedepsei."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă susții că martorii au descris greșit fapta, verific ce "
+                },
+                {
+                  "text": "căi de atac",
+                  "to": "/servicii/aparare-instanta-penala"
+                },
+                {
+                  "text": " ar putea fi disponibile. Dacă două condamnări definitive privesc fapte concurente, poate fi necesară o "
+                },
+                {
+                  "text": "cerere de contopire",
+                  "to": "/servicii/contopirea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "La ce instanță depui contestația?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru o nelămurire privind hotărârea, contează instanța care a pronunțat dispoziția respectivă. Dacă formularea neclară apare în decizia din apel, verific acea decizie înainte să adresez cererea primei instanțe."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru celelalte cazuri, competența poate reveni instanței de executare sau instanței corespunzătoare în grad de la locul de deținere, după situație."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de contestație la executare penală",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Transcrie pasajul relevant, precizează în ce constă problema și arată ce soluție ceri. Anexează documentul care permite verificarea diferenței semnalate."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL3"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru alte demersuri, vezi "
+                },
+                {
+                  "text": "procedurile privind executarea pedepselor",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot cere să mi se scadă o perioadă de arest?",
+          "a": [
+            {
+              "text": "Verific dacă acea perioadă a fost deja dedusă, la ce dosar se referă și cum s-a reflectat în mandat. O perioadă petrecută în alt stat poate impune verificarea unor "
+            },
+            {
+              "text": "hotărâri penale străine",
+              "to": "/servicii/recunoastere-hotarari-penale-straine"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Depunerea cererii oprește executarea?",
+          "a": [
+            {
+              "text": "Simpla depunere nu suspendă automat executarea. Respectă dispozițiile în vigoare până când primești o soluție care le modifică."
+            }
+          ]
+        },
+        {
+          "q": "Este aceeași procedură ca la poprirea contului?",
+          "a": [
+            {
+              "text": "O poprire instituită de executorul judecătoresc pentru recuperarea unei datorii ridică o problemă diferită. Spune-mi cine a emis actul înainte să folosești modelul."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce diferență ai observat între hotărâre și mandat?",
+      "contact": [
+        {
+          "text": "Spune-mi numărul dosarului, instanța și pasajul care îți ridică probleme. Dacă ai mai formulat o contestație, am nevoie și de soluția primită."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 162 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 597, 598, 599 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 162 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-162"
+        },
+        {
+          "label": "Art. 597 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-597"
+        }
+      ],
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/contopirea-pedepselor",
+      "slug": "contopirea-pedepselor",
+      "breadcrumb": "Contopirea pedepselor",
+      "title": "Contopirea pedepselor - calculator și model de cerere",
+      "description": "Verifică dacă faptele sunt concurente, cum se calculează sporul de o treime și ce acte îți trebuie pentru contopire. Descarcă modelul de cerere.",
+      "h1": "Contopirea pedepselor. Calculator și model de cerere",
+      "intro": [
+        "Ai două condamnări definitive în dosare diferite? Începe cu datele faptelor și cu data primei condamnări definitive. Ordinea în care s-au judecat dosarele poate fi diferită de ordinea faptelor.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". Verific dacă infracțiunile sunt concurente, ce pedepse intră în calcul și ce perioade au fost deja executate."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Calculator pentru contopirea pedepselor",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Introdu separat fiecare pedeapsă cu închisoarea stabilită pentru o infracțiune. Dacă una dintre hotărâri conține deja un spor, caută pedepsele individuale din dispozitiv înainte să completezi calculatorul."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC4"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum se calculează sporul de o treime?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În cazul obișnuit al unui concurs de infracțiuni sancționate numai cu închisoare, pornești de la pedeapsa cea mai grea. Adaugi o treime din suma celorlalte pedepse."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, pentru 3 ani, 2 ani și 1 an, pedeapsa cea mai grea este de 3 ani. Celelalte însumează 3 ani, iar sporul este de 1 an. Rezultatul este de 4 ani. Perioadele executate se verifică separat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă a doua faptă a fost comisă după prima condamnare definitivă, trebuie analizate recidiva sau pluralitatea intermediară. O condamnare anterioară cu suspendare poate ridica și problema "
+                },
+                {
+                  "text": "anulării sau revocării suspendării",
+                  "to": "/servicii/revocarea-suspendarii"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de cerere pentru contopirea pedepselor",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În procedura de după condamnare verific instanța de executare a ultimei hotărâri. Dacă persoana este deținută, contează instanța corespunzătoare de la locul de deținere. În cerere identific toate hotărârile și perioadele pentru care solicit deducerea."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL4"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă una dintre pedepse a fost deja pusă în executare, verificăm și "
+                },
+                {
+                  "text": "situația mandatelor",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dacă am două pedepse egale, una dispare?",
+          "a": [
+            {
+              "text": "Nu. De exemplu, la două pedepse de câte 12 luni, una formează baza, iar din cealaltă se adaugă 4 luni, în ipoteza de calcul de mai sus."
+            }
+          ]
+        },
+        {
+          "q": "Pot include o condamnare din străinătate?",
+          "a": [
+            {
+              "text": "Trebuie verificat dacă și în ce condiții hotărârea poate produce efecte în România. Pentru început am nevoie de hotărâre, dovada caracterului definitiv și actele privind "
+            },
+            {
+              "text": "recunoașterea condamnării",
+              "to": "/servicii/recunoastere-hotarari-penale-straine"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Se schimbă data liberării condiționate?",
+          "a": [
+            {
+              "text": "O pedeapsă rezultantă diferită poate schimba fracția sau numărul de zile necesare. Pentru "
+            },
+            {
+              "text": "calculul liberării condiționate",
+              "to": "/servicii/liberare-conditionata"
+            },
+            {
+              "text": ", folosește situația actualizată de penitenciar."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai hotărârile din toate dosarele?",
+      "contact": [
+        {
+          "text": "Spune-mi datele faptelor, pedepsele individuale și când a rămas definitivă fiecare condamnare. Dacă ai doar mandatele, putem începe cu acestea."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 38, 39, 40, 186 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 585 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 38 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-38"
+        },
+        {
+          "label": "Art. 585 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-585"
+        }
+      ],
+      "related": [
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/amanarea-executarii-pedepsei",
+      "slug": "amanarea-executarii-pedepsei",
+      "breadcrumb": "Amânarea executării pedepsei",
+      "title": "Amânarea executării pedepsei - condiții și model de cerere",
+      "description": "Află când poți cere amânarea înainte de încarcerare, ce documente medicale sunt utile și unde se depune cererea. Model în Word și PDF.",
+      "h1": "Amânarea executării pedepsei cu închisoarea",
+      "intro": [
+        "Ai primit un mandat de executare și există o problemă medicală gravă, o sarcină sau un copil mai mic de un an? Spune-mi dacă persoana condamnată se află încă în libertate și ce acte sunt disponibile.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific dacă situația intră în cazurile de amânare, pregătesc cererea și te asist în fața instanței de executare."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "În ce situații poți solicita amânarea?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "O boală care împiedică executarea imediată",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Instanța are nevoie de o expertiză medico-legală. Trebuie lămurit dacă boala face imposibilă executarea imediată și nu poate fi tratată în rețeaua sanitară penitenciară. Se verifică și dacă specificul bolii împiedică tratamentul într-o unitate a Ministerului Sănătății cu pază permanentă."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Judecătorul evaluează și pericolul pentru ordinea publică. Legea exclude anumite situații, inclusiv sustragerea de la expertiză și provocarea propriei stări de boală în condițiile art. 589 alin. (2) CPP."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Sarcina sau un copil mai mic de un an",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific documentele medicale ori certificatul de naștere și situația persoanei condamnate. În acest caz, amânarea poate dura până la încetarea cauzei care a determinat-o. Spune-mi data nașterii copilului, chiar dacă ai menționat deja vârsta lui."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Unde depui cererea de amânare a executării pedepsei?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Cererea poate fi formulată de persoana condamnată sau de procuror. Competența aparține instanței de executare. Pentru motivul medical, cererea se depune la judecătorul delegat cu executarea, împreună cu înscrisurile medicale."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL5"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă executarea a început între timp, spune-mi imediat. Verific ce demers este necesar pentru "
+                },
+                {
+                  "text": "întreruperea executării pedepsei",
+                  "to": "/servicii/intreruperea-executarii-pedepsei"
+                },
+                {
+                  "text": " și unde se află persoana deținută."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu știi ce fel de act ai primit, consultă "
+                },
+                {
+                  "text": "ghidul pentru executarea pedepselor",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot amâna executarea pentru a termina un proiect sau a-mi organiza familia?",
+          "a": [
+            {
+              "text": "Aceste motive nu constituie, singure, cazuri de amânare potrivit art. 589 CPP. Spune-mi dacă există o împrejurare medicală sau familială dintre cele prevăzute de lege."
+            }
+          ]
+        },
+        {
+          "q": "Pot aștepta acasă după ce am depus cererea?",
+          "a": [
+            {
+              "text": "Depunerea nu oprește mandatul. Respectă obligațiile de prezentare și dispozițiile autorităților. Dacă instanța admite cererea, verifică perioada și obligațiile din hotărâre."
+            }
+          ]
+        },
+        {
+          "q": "Este același lucru cu amânarea aplicării pedepsei?",
+          "a": [
+            {
+              "text": "Nu. Amânarea aplicării pedepsei se discută la soluționarea acuzației. Aici există o pedeapsă de executat. Și "
+            },
+            {
+              "text": "suspendarea sub supraveghere",
+              "to": "/servicii/suspendarea-executarii-pedepsei"
+            },
+            {
+              "text": " are alte condiții și efecte."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai primit deja mandatul?",
+      "contact": [
+        {
+          "text": "Spune-mi data hotărârii definitive, dacă executarea a început și care este ultimul document medical sau de stare civilă pe care îl ai."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 589, 590, 591 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 589 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-589"
+        }
+      ],
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/intreruperea-executarii-pedepsei",
+      "slug": "intreruperea-executarii-pedepsei",
+      "breadcrumb": "Întreruperea executării pedepsei",
+      "title": "Întreruperea executării pedepsei - cerere și acte necesare",
+      "description": "O persoană apropiată este în penitenciar? Vezi cine poate solicita întreruperea, ce acte sunt necesare și cum se stabilește instanța competentă.",
+      "h1": "Întreruperea executării pedepsei cu închisoarea",
+      "intro": [
+        "O persoană apropiată este în penitenciar și starea ei de sănătate s-a agravat? Pentru început, spune-mi în ce unitate se află, ce tratament primește și ce investigații recente există.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat de drept penal",
+            "to": "/"
+          },
+          {
+            "text": ". Pot discuta cu persoana condamnată, pregăti documentele pentru expertiză și susține cererea de întrerupere în fața instanței."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce trebuie dovedit când motivul este medical?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Scrisoarea medicală poate arăta ce tratament este necesar. Pentru instanță contează și unde poate fi administrat, în ce condiții și dacă boala împiedică executarea pedepsei."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Expertiza medico-legală trebuie să lămurească posibilitățile de tratament în sistemul penitenciar și într-o unitate a Ministerului Sănătății cu pază permanentă. Instanța verifică și pericolul pentru ordinea publică. Într-o urgență medicală, cere imediat asistență personalului unității."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Se aplică și celelalte condiții prevăzute pentru "
+                },
+                {
+                  "text": "amânarea executării",
+                  "to": "/servicii/amanarea-executarii-pedepsei"
+                },
+                {
+                  "text": ", inclusiv cele privind sarcina sau existența unui copil mai mic de un an. Diferența este că persoana a început deja executarea."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cine poate cere întreruperea și la ce instanță?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Cererea poate fi formulată de persoana condamnată sau de procuror. Pentru motivul medical o poate face și administrația penitenciarului. Familia poate pregăti actele și contacta avocatul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Este competentă instanța corespunzătoare în grad instanței de executare, din raza locului de deținere. Dacă a avut loc un transfer, precizează data și unitatea în care se afla persoana la formularea cererii."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL6"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce se întâmplă dacă instanța admite cererea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verificăm durata, obligațiile stabilite și data revenirii la penitenciar. Contestația procurorului suspendă executarea hotărârii de întrerupere. Perioada întreruperii nu se socotește ca pedeapsă executată."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Poți verifica și celelalte "
+                },
+                {
+                  "text": "demersuri pe durata executării pedepsei",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot folosi acte medicale anterioare încarcerării?",
+          "a": [
+            {
+              "text": "Da, pot arăta evoluția bolii. Sunt utile și documentele recente din penitenciar, mai ales dacă tratamentul a fost schimbat sau amânat."
+            }
+          ]
+        },
+        {
+          "q": "Pot rămâne acasă dacă tratamentul continuă după termen?",
+          "a": [
+            {
+              "text": "Respectă data de revenire din hotărâre. Dacă problema persistă, trebuie analizată din timp posibilitatea unei noi cereri. Continuarea tratamentului nu prelungește automat întreruperea."
+            }
+          ]
+        },
+        {
+          "q": "Întreruperea schimbă calculul liberării condiționate?",
+          "a": [
+            {
+              "text": "Da. Pentru "
+            },
+            {
+              "text": "liberarea condiționată",
+              "to": "/servicii/liberare-conditionata"
+            },
+            {
+              "text": " trebuie folosite zilele din evidența actualizată. Dacă există o diferență între acte, verific dacă este necesară o "
+            },
+            {
+              "text": "contestație la executare",
+              "to": "/servicii/contestatie-executare-penala"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce s-a schimbat de la ultima evaluare medicală?",
+      "contact": [
+        {
+          "text": "Spune-mi unde se află persoana, când a fost consultată și dacă s-a efectuat deja o expertiză medico-legală."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 589, 592, 593, 594 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 589 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-589"
+        }
+      ],
+      "related": [
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        },
+        {
+          "label": "Revocarea suspendării executării pedepsei",
+          "to": "/servicii/revocarea-suspendarii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/suspendarea-executarii-pedepsei",
+      "slug": "suspendarea-executarii-pedepsei",
+      "breadcrumb": "Suspendarea executării pedepsei sub supraveghere",
+      "title": "Închisoare cu suspendare - termen și obligații la probațiune",
+      "description": "Ai primit o pedeapsă cu suspendare? Verifică durata supravegherii, regulile pentru deplasări, obligațiile civile și ce faci dacă ai lipsit de la probațiune.",
+      "h1": "Închisoare cu suspendare. Ce obligații ai sub supraveghere?",
+      "intro": [
+        "Dacă în hotărâre apar 2 ani de închisoare și 3 ani de supraveghere, pe care dintre cele două perioade trebuie să o urmărești? Pedeapsa este de 2 ani, iar obligațiile de supraveghere se întind, în acest exemplu, pe 3 ani.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", te pot ajuta să înțelegi hotărârea, să pregătești documentele pentru probațiune sau să ceri modificarea unei obligații când situația ta s-a schimbat."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Când poate instanța să dispună suspendarea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pedeapsa aplicată, inclusiv cea rezultată dintr-un "
+                },
+                {
+                  "text": "concurs de infracțiuni",
+                  "to": "/servicii/contopirea-pedepselor"
+                },
+                {
+                  "text": ", trebuie să fie de cel mult 3 ani de închisoare. Instanța verifică antecedentele, acordul pentru munca în folosul comunității, conduita și posibilitățile de îndreptare."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific și dacă legea exclude suspendarea pentru fapta concretă. Dacă dosarul este încă în "
+                },
+                {
+                  "text": "judecată în primă instanță",
+                  "to": "/servicii/judecata-prima-instanta"
+                },
+                {
+                  "text": ", putem pregăti dovezile privind locul de muncă, responsabilitățile familiale și eforturile de reparare a prejudiciului."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce ai de făcut după condamnarea definitivă?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Termenul de supraveghere este între 2 și 4 ani, cel puțin egal cu durata pedepsei aplicate. Începe când hotărârea rămâne definitivă. Notează separat termenele pentru fiecare obligație."
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Prezintă-te la probațiune la datele stabilite și primește vizitele consilierului."
+                  }
+                ],
+                [
+                  {
+                    "text": "Anunță dinainte schimbarea locuinței și orice deplasare care depășește 5 zile. Comunică schimbarea locului de muncă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Furnizează documentele cerute pentru verificarea mijloacelor de existență."
+                  }
+                ],
+                [
+                  {
+                    "text": "Verifică programul de muncă în folosul comunității și obligațiile individuale din hotărâre."
+                  }
+                ],
+                [
+                  {
+                    "text": "Îndeplinește integral obligațiile civile cel târziu cu 3 luni înainte de sfârșitul supravegherii. Păstrează dovezile plăților."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Poți pleca la muncă în străinătate?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Citește exact ce a dispus instanța. Anunțarea deplasării și obținerea acordului instanței pentru a părăsi România sunt lucruri diferite. Dacă hotărârea impune acordul instanței, discutăm înainte să cumperi biletele."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru alte aspecte ale hotărârii, vezi ce presupune "
+                },
+                {
+                  "text": "executarea pedepselor penale",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Am lipsit de la o întâlnire. Ce fac?",
+          "a": [
+            {
+              "text": "Contactează consilierul, explică motivul și păstrează dovada. Dacă ai primit o citație pentru "
+            },
+            {
+              "text": "revocarea suspendării",
+              "to": "/servicii/revocarea-suspendarii"
+            },
+            {
+              "text": ", verificăm ce anume ți se reproșează."
+            }
+          ]
+        },
+        {
+          "q": "Pot cere schimbarea unei obligații?",
+          "a": [
+            {
+              "text": "Când apar motive noi, instanța poate modifica obligațiile în condițiile art. 95 Cod penal. Pregătește actele privind schimbarea și respectă în continuare hotărârea în vigoare."
+            }
+          ]
+        },
+        {
+          "q": "Când se șterge condamnarea din cazier?",
+          "a": [
+            {
+              "text": "Dacă suspendarea s-a încheiat fără incidente care să schimbe situația, verifică "
+            },
+            {
+              "text": "termenul pentru reabilitarea de drept",
+              "to": "/servicii/reabilitare-cazier-judiciar"
+            },
+            {
+              "text": " pornind de la data încheierii supravegherii."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai o obligație pe care nu o mai poți respecta?",
+      "contact": [
+        {
+          "text": "Spune-mi cum este formulată în hotărâre, ce s-a schimbat și când trebuie să te prezinți la probațiune."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 91, 92, 93, 95, 96, 98 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 583 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 91 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-91"
+        },
+        {
+          "label": "Art. 583 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-583"
+        }
+      ],
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Contestație la executare penală",
+          "to": "/servicii/contestatie-executare-penala"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/prescriptia-executarii-pedepsei",
+      "slug": "prescriptia-executarii-pedepsei",
+      "breadcrumb": "Prescripția executării pedepsei",
+      "title": "Prescripția executării pedepsei - calculator și termene",
+      "description": "Calculează termenul de bază pentru amendă penală sau închisoare. Vezi ce poate schimba data și cum invoci prescripția prin contestație la executare.",
+      "h1": "Prescripția executării pedepsei. Cum se calculează termenul?",
+      "intro": [
+        "Ai o condamnare definitivă în România și ai aflat că există încă un mandat de executare? Anul condamnării, luat separat, nu îți spune dacă pedeapsa mai poate fi executată.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist",
+            "to": "/"
+          },
+          {
+            "text": ". Verific hotărârea și actele ulterioare care ar fi putut întrerupe sau suspenda cursul prescripției."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Calculator pentru prescripția executării pedepsei",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Calculatorul pornește de la regulile generale pentru persoane fizice. Dacă nu știi ce măsuri au fost luate după condamnare, consultă termenele generale de mai jos. Nu lua decizii de călătorie pe baza lui."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC8"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "În cât timp se prescrie executarea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru o pedeapsă principală supusă prescripției, art. 162 Cod penal prevede următoarele termene de bază."
+                }
+              ]
+            },
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Amendă penală, 3 ani."
+                  }
+                ],
+                [
+                  {
+                    "text": "Închisoare de cel mult 15 ani, 5 ani plus durata pedepsei care trebuie executată, cu un plafon de 15 ani."
+                  }
+                ],
+                [
+                  {
+                    "text": "Închisoare mai mare de 15 ani sau detențiune pe viață, 20 de ani."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, pentru 4 ani de închisoare, termenul de bază este de 9 ani. Pentru 12 ani, suma ar fi 17 ani, dar se aplică plafonul de 15 ani. Pentru exact 15 ani de închisoare rămâne aplicabil plafonul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Există infracțiuni pentru care executarea nu se prescrie, între care omorul și omorul calificat, cu verificarea regulilor aplicabile în timp. Pedepsele complementare și măsurile de siguranță au regim distinct."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce poate schimba calculul?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În situația obișnuită, termenul pornește de la rămânerea definitivă a hotărârii. După "
+                },
+                {
+                  "text": "revocarea suspendării",
+                  "to": "/servicii/revocarea-suspendarii"
+                },
+                {
+                  "text": " trebuie verificată data rămânerii definitive a hotărârii de revocare."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Cursul prescripției se întrerupe când începe executarea sau când persoana condamnată săvârșește o nouă infracțiune. Întreruperea poate face să curgă un termen nou. La suspendarea cursului prescripției se păstrează timpul scurs anterior și calculul se reia după încetarea cauzei."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă locuiești în străinătate, verific documentele privind un eventual "
+                },
+                {
+                  "text": "mandat european de arestare",
+                  "to": "/servicii/mandat-european-arestare"
+                },
+                {
+                  "text": " sau o cerere de "
+                },
+                {
+                  "text": "extrădare",
+                  "to": "/servicii/extradare"
+                },
+                {
+                  "text": ", inclusiv datele transmiterii și autoritățile implicate."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum invoci prescripția în fața instanței?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pot formula o "
+                },
+                {
+                  "text": "contestație la executare",
+                  "to": "/servicii/contestatie-executare-penala"
+                },
+                {
+                  "text": " în care prezint cronologia și ce rezultă din fiecare document. Înainte de a folosi modelul, verifică dacă ai toate actele relevante."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "MODEL8"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit și alte acte, vezi cum le deosebești în "
+                },
+                {
+                  "text": "ghidul privind executarea pedepselor",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prescripția răspunderii penale este același lucru?",
+          "a": [
+            {
+              "text": "Nu. Aceasta privește tragerea la răspundere pentru faptă. Aici discutăm despre executarea unei pedepse stabilite printr-o hotărâre definitivă."
+            }
+          ]
+        },
+        {
+          "q": "Pot verifica un mandat numai cu numărul dosarului?",
+          "a": [
+            {
+              "text": "Numărul ajută la identificarea hotărârii. Pentru situația actuală pot fi necesare informații din dosarul de executare și de la autoritățile implicate."
+            }
+          ]
+        },
+        {
+          "q": "Dispare automat și mențiunea din cazier?",
+          "a": [
+            {
+              "text": "Prescripția executării și "
+            },
+            {
+              "text": "reabilitarea",
+              "to": "/servicii/reabilitare-cazier-judiciar"
+            },
+            {
+              "text": " au efecte și termene distincte. Trebuie stabilit mai întâi dacă și când s-a prescris executarea."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce s-a întâmplat după condamnare?",
+      "contact": [
+        {
+          "text": "Spune-mi când a rămas definitivă hotărârea, dacă executarea a început și ce document ai primit cel mai recent, în România sau în străinătate."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 161, 162, 163, 164, 186 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 598 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 161 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-161"
+        },
+        {
+          "label": "Art. 598 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-598"
+        }
+      ],
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Contopirea pedepselor",
+          "to": "/servicii/contopirea-pedepselor"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Suspendarea executării pedepsei sub supraveghere",
+          "to": "/servicii/suspendarea-executarii-pedepsei"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/revocarea-suspendarii",
+      "slug": "revocarea-suspendarii",
+      "breadcrumb": "Revocarea suspendării executării pedepsei",
+      "title": "Revocarea suspendării sub supraveghere - art. 96 Cod penal",
+      "description": "Ai primit citație pentru revocarea suspendării? Află ce probe poți prezenta pentru absențe, obligații civile neplătite sau o nouă acuzație.",
+      "h1": "Revocarea suspendării executării pedepsei sub supraveghere",
+      "intro": [
+        "Ai primit o citație pentru revocarea suspendării? Caută în document instanța, data termenului și motivul sesizării. O absență de la probațiune, neplata despăgubirilor și o nouă faptă se analizează diferit.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific sesizarea, discut cu tine fiecare incident și pregătesc înscrisurile pe care le putem prezenta instanței."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "De ce a fost sesizată instanța?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai lipsit de la probațiune sau nu ai respectat o obligație",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru încălcările prevăzute de art. 96 alin. (1) Cod penal, instanța verifică reaua-credință. Dacă ai fost internat, contează perioada exactă, când ai putut anunța consilierul și ce ai făcut după externare. Păstrează inclusiv mesajele prin care ai cerut reprogramarea."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Nu ai achitat integral despăgubirile",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific valoarea rămasă, plățile și veniturile pe întreaga perioadă. Dacă susții că nu ai avut nicio posibilitate de plată, pregătește dovezile privind veniturile, starea de sănătate și demersurile făcute pentru a obține resurse. O plată parțială nu garantează menținerea suspendării."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Există un dosar pentru o altă faptă",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific data săvârșirii, data descoperirii, forma de vinovăție și soluția. Pentru o infracțiune comisă în perioada de supraveghere și descoperită până la împlinirea ei, o condamnare la închisoare poate atrage revocarea chiar dacă intervine ulterior. Pentru fapta din culpă, instanța poate menține sau revoca suspendarea."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Care este diferența dintre revocare și anulare?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă fapta a fost comisă înainte de rămânerea definitivă a hotărârii prin care s-a dispus "
+                },
+                {
+                  "text": "suspendarea sub supraveghere",
+                  "to": "/servicii/suspendarea-executarii-pedepsei"
+                },
+                {
+                  "text": ", verific condițiile anulării. Contează inclusiv dacă fapta a fost descoperită în termenul de supraveghere și dacă s-a aplicat închisoarea."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În funcție de cronologie, pot deveni relevante regulile privind "
+                },
+                {
+                  "text": "contopirea pedepselor",
+                  "to": "/servicii/contopirea-pedepselor"
+                },
+                {
+                  "text": ", recidiva sau pluralitatea intermediară. Nu aduna singur pedepsele din cele două sentințe."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum pregătim apărarea la termen?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pun în ordine hotărârea inițială, calendarul probațiunii și actele referitoare la fiecare incident. Dacă lipsesc documente relevante, identific instituția de la care le putem solicita. În instanță răspund punctual motivelor sesizării."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă instanța a dispus deja executarea, verificăm și "
+                },
+                {
+                  "text": "ce urmează după o condamnare definitivă",
+                  "to": "/servicii/executarea-pedepselor"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Citația înseamnă că voi merge la penitenciar?",
+          "a": [
+            {
+              "text": "Citația arată că instanța urmează să examineze sesizarea. Citește și orice alt act primit odată cu ea, mai ales dacă apare o măsură distinctă."
+            }
+          ]
+        },
+        {
+          "q": "Sesizarea consilierului de probațiune decide revocarea?",
+          "a": [
+            {
+              "text": "Nu. Instanța decide. Poți prezenta explicații și înscrisuri privind împrejurările menționate în sesizare."
+            }
+          ]
+        },
+        {
+          "q": "Am primit deja hotărârea. Mai pot face ceva?",
+          "a": [
+            {
+              "text": "Păstrează dovada comunicării. Verific imediat calea de atac indicată și termenul. O "
+            },
+            {
+              "text": "contestație la executare",
+              "to": "/servicii/contestatie-executare-penala"
+            },
+            {
+              "text": " are un obiect diferit de atacarea hotărârii de revocare."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Când ai termen pentru revocare?",
+      "contact": [
+        {
+          "text": "Spune-mi data ședinței, ce obligație apare în sesizare și dacă ai primit și raportul serviciului de probațiune."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, Legea nr. 286/2009, art. 93, 96, 97 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/109855"
+        },
+        {
+          "label": "Codul de procedură penală, art. 583 | Portalul Legislativ",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Art. 93 Cod penal | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/a22fa8e1cbc2#art-93"
+        },
+        {
+          "label": "Art. 583 CPP | JURIDICE.ro",
+          "href": "https://legislatie.juridice.ro/act/bd06f5a2cfba#art-583"
+        }
+      ],
+      "related": [
+        {
+          "label": "Liberare condiționată",
+          "to": "/servicii/liberare-conditionata"
+        },
+        {
+          "label": "Reabilitare și ștergere cazier judiciar",
+          "to": "/servicii/reabilitare-cazier-judiciar"
+        },
+        {
+          "label": "Amânarea executării pedepsei",
+          "to": "/servicii/amanarea-executarii-pedepsei"
+        },
+        {
+          "label": "Întreruperea executării pedepsei",
+          "to": "/servicii/intreruperea-executarii-pedepsei"
+        },
+        {
+          "label": "Prescripția executării pedepsei",
+          "to": "/servicii/prescriptia-executarii-pedepsei"
+        }
+      ]
+    }
+  ]
+}

@@ -38,11 +38,110 @@ for = "/documente/plangeri/*"
   [headers.values]
   X-Robots-Tag = "noindex"
 
-# Self-contained online complaint form, loaded only in a sandboxed iframe by
-# /blog/plangere-penala. It is not a page of its own: no index, no connections.
+# Self-contained online forms, loaded only in a sandboxed iframe by /blog/plangere-penala
+# and /servicii/reabilitare-cazier-judiciar. Neither is not a page of its own: no index, no connections.
 [[headers]]
 for = "/instrumente/*"
   [headers.values]
   X-Robots-Tag = "noindex, nofollow"
   Referrer-Policy = "no-referrer"
   Cache-Control = "public, max-age=0, must-revalidate"
+
+# Models of the sentence enforcement pages: downloaded with their full name, kept out of the index.
+[[headers]]
+for = "/modele/executare/liberare-conditionata.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"liberare-conditionata.docx\""
+
+[[headers]]
+for = "/modele/executare/liberare-conditionata.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"liberare-conditionata.pdf\""
+
+[[headers]]
+for = "/modele/executare/reabilitare-judecatoreasca.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"reabilitare-judecatoreasca.docx\""
+
+[[headers]]
+for = "/modele/executare/reabilitare-judecatoreasca.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"reabilitare-judecatoreasca.pdf\""
+
+[[headers]]
+for = "/modele/executare/contestatie-executare-penala.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"contestatie-executare-penala.docx\""
+
+[[headers]]
+for = "/modele/executare/contestatie-executare-penala.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"contestatie-executare-penala.pdf\""
+
+[[headers]]
+for = "/modele/executare/contopire-pedepse.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"contopire-pedepse.docx\""
+
+[[headers]]
+for = "/modele/executare/contopire-pedepse.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"contopire-pedepse.pdf\""
+
+[[headers]]
+for = "/modele/executare/amanare-executare-pedeapsa.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"amanare-executare-pedeapsa.docx\""
+
+[[headers]]
+for = "/modele/executare/amanare-executare-pedeapsa.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"amanare-executare-pedeapsa.pdf\""
+
+[[headers]]
+for = "/modele/executare/intrerupere-executare-pedeapsa.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"intrerupere-executare-pedeapsa.docx\""
+
+[[headers]]
+for = "/modele/executare/intrerupere-executare-pedeapsa.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"intrerupere-executare-pedeapsa.pdf\""
+
+[[headers]]
+for = "/modele/executare/contestatie-prescriptie-executare.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"contestatie-prescriptie-executare.docx\""
+
+[[headers]]
+for = "/modele/executare/contestatie-prescriptie-executare.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"contestatie-prescriptie-executare.pdf\""

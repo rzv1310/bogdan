@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Phone } from "lucide-react";
-import { useMemo } from "react";
+import { useMemo, type ReactNode } from "react";
 import { useSEO } from "@/hooks/useSEO";
 import { serviceGraph } from "@/lib/schema-servicii";
 import { englishGraph } from "@/lib/schema-en";
@@ -19,6 +19,8 @@ import ContentBlocks, { Inline, type ContentBlock, type InlineSegment } from "@/
 
 export interface SubServiceSubsection {
   h3: string;
+  /** Optional DOM id, used as in-page anchor target. */
+  id?: string;
   /** Ordered content blocks, rendered before the other fields. */
   blocks?: ContentBlock[];
   paragraphs?: (string | { text: string; bold?: boolean; to?: string; href?: string }[])[];
@@ -124,6 +126,12 @@ export interface SubServicePageData {
   faqTitle?: string;
   /** Shows the questions as an accordion (answers stay in the markup while closed). */
   faqAccordion?: boolean;
+  /** Compact line of in-page links under the profile block. */
+  jumpLinks?: { label: string; to: string }[];
+  /** Interactive blocks mounted where the text has a block of type "widget". */
+  widgets?: Record<string, ReactNode>;
+  /** Optional DOM id of the contact card, used as in-page anchor target. */
+  contactId?: string;
   /** Optional title of the resources card. */
   resourcesTitle?: string;
   /** A resource with an empty `text` renders as a plain link. */
@@ -197,7 +205,7 @@ function collectContextualPaths(data: SubServicePageData): string[] {
   const fromBlocks = (blocks?: ContentBlock[]) =>
     blocks?.forEach((block) => {
       if ("items" in block) block.items.forEach(fromSegments);
-      else fromSegments(block.content);
+      else if ("content" in block) fromSegments(block.content);
     });
 
   data.sections.forEach((section) => {
@@ -495,6 +503,16 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
         <ServiceHeroCta lang={data.lang} ariaLabel={`${heroCallLabel} - ${data.serviceName}`} note={data.heroNote} reviews={data.heroReviews} />
 
         <LawyerBioBlock path={data.path} lang={data.lang} profileTo={data.bioProfileTo} />
+
+        {data.jumpLinks && (
+          <nav aria-label="În această pagină" className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+            {data.jumpLinks.map((link) => (
+              <a key={link.to} href={link.to} className="inline-flex min-h-9 items-center text-primary underline underline-offset-2 hover:text-primary/80">
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        )}
       </div>
 
 
@@ -507,7 +525,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
           </CardHeader>
 
           <CardContent className="text-base leading-relaxed space-y-3">
-            <ContentBlocks blocks={section.blocks} />
+            <ContentBlocks blocks={section.blocks} widgets={data.widgets} />
             <SectionContent
               paragraphs={section.paragraphs}
               bullets={section.bullets}
@@ -528,9 +546,9 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
             {section.subsections && section.subsections.length > 0 && (
               <div className="space-y-6 pt-2">
                 {section.subsections.map((sub) => (
-                  <div key={sub.h3} className="space-y-3">
+                  <div key={sub.h3} id={sub.id} className={`space-y-3${sub.id ? " scroll-mt-24" : ""}`}>
                     <h3 className="text-xl font-semibold leading-snug tracking-tight">{sub.h3}</h3>
-                    <ContentBlocks blocks={sub.blocks} />
+                    <ContentBlocks blocks={sub.blocks} widgets={data.widgets} />
                     <SectionContent
                       paragraphs={sub.paragraphs}
                       bullets={sub.bullets}
@@ -582,7 +600,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
       />
 
 
-      <Card className="mt-8 border-accent">
+      <Card id={data.contactId} className={`mt-8 border-accent${data.contactId ? " scroll-mt-24" : ""}`}>
         <CardHeader>
           <ContactTitle className="text-xl font-semibold leading-none tracking-tight">
             {data.contactTitle ?? (isEn ? "Contact | Free initial assessment" : "Contact | Evaluare inițială gratuită")}

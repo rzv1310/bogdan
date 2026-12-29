@@ -30,6 +30,16 @@ const RO_ONLY = new Set([
   "/servicii/urmarire-penala",
   "/servicii/masuri-preventive",
   "/servicii/infractiuni-contra-persoanei",
+  "/servicii/executarea-pedepselor",
+  "/servicii/liberare-conditionata",
+  "/servicii/reabilitare-cazier-judiciar",
+  "/servicii/contestatie-executare-penala",
+  "/servicii/contopirea-pedepselor",
+  "/servicii/amanarea-executarii-pedepsei",
+  "/servicii/intreruperea-executarii-pedepsei",
+  "/servicii/suspendarea-executarii-pedepsei",
+  "/servicii/prescriptia-executarii-pedepsei",
+  "/servicii/revocarea-suspendarii",
 ]);
 
 const errors = [];

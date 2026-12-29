@@ -99,6 +99,16 @@ const services = [
   { url: "/servicii/recunoastere-hotarari-penale-straine", title: "Recunoașterea hotărârilor penale străine" },
   { url: "/servicii/transfer-persoane-condamnate", title: "Transferul persoanelor condamnate" },
   { url: "/servicii/avocat-cetateni-straini", title: "Asistență penală pentru cetățeni străini" },
+  { url: "/servicii/executarea-pedepselor", title: "Executarea pedepselor și reabilitare" },
+  { url: "/servicii/liberare-conditionata", title: "Liberare condiționată" },
+  { url: "/servicii/reabilitare-cazier-judiciar", title: "Reabilitare și ștergere cazier judiciar" },
+  { url: "/servicii/contestatie-executare-penala", title: "Contestație la executare penală" },
+  { url: "/servicii/contopirea-pedepselor", title: "Contopirea pedepselor" },
+  { url: "/servicii/amanarea-executarii-pedepsei", title: "Amânarea executării pedepsei" },
+  { url: "/servicii/intreruperea-executarii-pedepsei", title: "Întreruperea executării pedepsei" },
+  { url: "/servicii/suspendarea-executarii-pedepsei", title: "Suspendarea executării pedepsei sub supraveghere" },
+  { url: "/servicii/prescriptia-executarii-pedepsei", title: "Prescripția executării pedepsei" },
+  { url: "/servicii/revocarea-suspendarii", title: "Revocarea suspendării executării pedepsei" },
 ];
 
 const legalPages = [
