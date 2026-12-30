@@ -2,7 +2,7 @@
 
 ## Ce se va vedea
 
-**Zece pagini noi în română**, cu textele exact ca în document: categoria „Infracțiuni contra patrimoniului” și cele nouă pagini (furt, furt în scop de folosință, tâlhărie, abuz de încredere, tăinuire, distrugere, tulburare de posesie, însușirea bunului găsit, gestiune frauduloasă).
+**Zece pagini noi în română**, cu textele exact ca în document, în afara celor două corecturi de mai jos: categoria „Infracțiuni contra patrimoniului” și cele nouă pagini (furt, furt în scop de folosință, tâlhărie, abuz de încredere, tăinuire, distrugere, tulburare de posesie, însușirea bunului găsit, gestiune frauduloasă).
 
 - Structura celor din „Executarea pedepselor și reabilitare”: introducere, butonul de apel, profil, secțiuni, întrebări deschise, contact, temeiuri legale, servicii conexe.
 - Pe pagina principală, situațiile apar grupate în casete, ca la „Apărare în instanță”.
@@ -34,10 +34,16 @@
 - Cele patru fișiere se deschid, au câte trei pagini, fără pagini goale sau text tăiat.
 - Limitele de pedeapsă și regulile principale corespund Codului penal în forma din 26 decembrie 2026.
 
-## De semnalat lui Bogdan, fără să schimb textul
+## Două corecturi față de document
 
-1. Linkul către Codul penal din document deschide forma inițială din 2009. Acolo nu apar art. 256¹, art. 253 alin. (2¹), art. 231 alin. (2), art. 234 alin. (1) lit. g) și art. 158 alin. (4), pe care textele le folosesc. Îl public exact cum este dat. Forma din 26 decembrie 2026 are altă adresă și îl pot înlocui dacă aprobă.
-2. La „Furt din magazin” textul discută doar art. 229 alin. (1) lit. e). Există și Decizia ÎCCJ nr. 36/2024: un spațiu comercial care este punct de lucru al unei firme poate fi sediu profesional, relevant pentru alin. (2) lit. b), dacă acolo se desfășoară o viață privată societară.
+1. **Linkul către Codul penal**, pe toate cele zece pagini noi, duce la forma în vigoare din 26 decembrie 2026, nu la cea inițială din 2009: `https://legislatie.just.ro/Public/DetaliiDocument/317405`. Textul linkului și articolele enumerate rămân la fel. Adresa este a formei de la acea dată; la o nouă modificare a Codului va trebui actualizată.
+2. **La „Furt din magazin la prima abatere”**, după paragraful despre Decizia nr. 6/2020, se adaugă:
+
+   > Dacă se susține că ai intrat fără drept într-un magazin sau ai rămas acolo după închidere, verific și acuzația de furt prin violare de sediu profesional, prevăzută de art. 229 alin. (2) lit. b). Prin Decizia nr. 36/2024, Înalta Curte a stabilit că spațiul comercial care constituie punct de lucru al unei persoane juridice este sediu profesional, dacă în cadrul lui se desfășoară o viață privată societară.
+
+   La „Temeiuri legale și surse”, pe pagina „Furt”, se adaugă: [Înalta Curte de Casație și Justiție, Decizia nr. 36/2024 privind noțiunea de sediu profesional](https://legislatie.just.ro/Public/DetaliiDocument/286647).
+
+Paragraful este formularea mea, pe baza deciziei publicate, și trebuie confirmat de Bogdan. Restul textelor rămân exact ca în document.
 
 ## Verificări și publicare
 
@@ -49,7 +55,7 @@ Raportul final separă rezultatele locale de cele live și numește orice verifi
 
 ## Detalii tehnice
 
-- `content/patrimoniu/sursa.md` (copie exactă) + `scripts/build-patrimoniu.mjs`, care generează textele complete și un index ușor pentru meniuri și schema. Parserul comun primește tabele, `{{CALC}}` / `{{GHID}}` și formatul de configurare al documentului.
+- `content/patrimoniu/sursa.md` (copia documentului, cu cele două corecturi) + `scripts/build-patrimoniu.mjs`, care generează textele complete și un index ușor pentru meniuri și schema. Parserul comun primește tabele, `{{CALC}}` / `{{GHID}}` și formatul de configurare al documentului.
 - `patrimoniu.mjs` și testul se păstrează neschimbate în proiect; interfața le importă printr-un strat cu tipuri. Test de identitate cu arhiva.
 - Instrumentele reutilizează stilul și câmpurile din `CalculatorShell`, cu `fieldset`/`legend`, `aria-live="polite"` și textul permanent cerut. Fără H2 suplimentar.
 - `ServiceCard` primește descriere și CTA opționale și titlu cu link; celelalte casete nu se schimbă.
