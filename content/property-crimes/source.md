@@ -228,6 +228,8 @@ If a product did not appear on the receipt, keep the receipt, payment record and
 
 I would ask for footage covering the scanning process as well as the exit. If a security tag was removed or broken, I check the device and how it was attached. Romania’s High Court addressed that method of theft in Decision 6/2020 under Article 229(1)(e).
 
+If it is alleged that you entered a shop unlawfully or remained there after closing, I also examine the allegation of theft involving unlawful entry into professional premises, under Article 229(2)(b). In Decision 36/2024, the High Court of Cassation and Justice held that commercial premises serving as a place of business of a legal entity are professional premises if corporate private life is conducted there.
+
 Having no prior convictions does not guarantee a fine or dismissal. Before [police questioning](/en/services/police-prosecutor-questioning), check the exact allegation and request an interpreter if needed.
 
 ## When might a different offense apply?
@@ -265,6 +267,7 @@ Tell me the article number, the date of the next interview and whether a recordi
 - [Romanian Criminal Code, Articles 158, 159, 183, 228, 229, 230, 231, 232, 256¹ (Romanian)](https://legislatie.just.ro/Public/DetaliiDocument/317405)
 - [Romanian Code of Criminal Procedure, Articles 12, 289, 295, 296 (Romanian)](https://legislatie.just.ro/Public/DetaliiDocument/120611)
 - [High Court of Cassation and Justice, Decision 6/2020 on security devices (Romanian)](https://justify.ro/jurisprudenta/ril/6-2020)
+- [High Court of Cassation and Justice, Decision 36/2024 on the concept of professional premises (Romanian)](https://legislatie.just.ro/Public/DetaliiDocument/286647)
 
 ## Related services
 

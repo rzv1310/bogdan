@@ -542,6 +542,14 @@
               "type": "p",
               "content": [
                 {
+                  "text": "If it is alleged that you entered a shop unlawfully or remained there after closing, I also examine the allegation of theft involving unlawful entry into professional premises, under Article 229(2)(b). In Decision 36/2024, the High Court of Cassation and Justice held that commercial premises serving as a place of business of a legal entity are professional premises if corporate private life is conducted there."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
                   "text": "Having no prior convictions does not guarantee a fine or dismissal. Before "
                 },
                 {
@@ -669,6 +677,10 @@
         {
           "label": "High Court of Cassation and Justice, Decision 6/2020 on security devices (Romanian)",
           "href": "https://justify.ro/jurisprudenta/ril/6-2020"
+        },
+        {
+          "label": "High Court of Cassation and Justice, Decision 36/2024 on the concept of professional premises (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/286647"
         }
       ],
       "related": [
