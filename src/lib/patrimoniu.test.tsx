@@ -95,10 +95,11 @@ describe("infracțiuni contra patrimoniului", () => {
     expect(total).toBe(90);
   });
 
-  it("sunt publicate numai în română, cu traseul și datele structurate cerute", () => {
+  it("sunt publicate și legate de perechea în engleză, cu traseul și datele structurate cerute", () => {
     for (const page of patPages) {
       expect(ROUTES).toContain(page.path);
-      expect((RO_TO_EN as Record<string, string>)[page.path]).toBeUndefined();
+      const en = (RO_TO_EN as Record<string, string>)[page.path];
+      expect(ROUTES).toContain(en);
       const graph = serviceGraph(page.path)!["@graph"] as unknown as Record<string, unknown>[];
       const service = graph.find((node) => node["@type"] === "Service")!;
       const trail = graph.find((node) => node["@type"] === "BreadcrumbList") as { itemListElement: { name: string }[] };
@@ -108,7 +109,11 @@ describe("infracțiuni contra patrimoniului", () => {
       );
       renderPage(page.path);
       expect(document.title).toBe(page.title);
-      expect(document.querySelector('link[rel="alternate"][hreflang]')).toBeNull();
+      expect([...document.querySelectorAll("link[hreflang]")].map((link) => [link.getAttribute("hreflang"), new URL(link.getAttribute("href")!).pathname])).toEqual([
+        ["ro", page.path],
+        ["en", en],
+        ["x-default", page.path],
+      ]);
       cleanup();
     }
   });

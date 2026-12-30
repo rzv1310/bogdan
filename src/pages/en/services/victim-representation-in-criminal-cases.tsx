@@ -88,6 +88,9 @@ export default function VictimRepresentationEn() {
               </Link>{" "}
               for the steps we can take before you travel.
             </p>
+            <p>
+              If a fence was taken down and someone occupied part of your plot, document the <Link to="/en/services/criminal-damage" className="text-primary underline hover:text-primary/80">damage to the fence</Link> separately from the <Link to="/en/services/disturbance-of-possession" className="text-primary underline hover:text-primary/80">occupation of the land</Link>.
+            </p>
           </CardContent>
         </Card>
 
@@ -132,6 +135,9 @@ export default function VictimRepresentationEn() {
             </div>
             <p>
               If the court awards less than you claimed, I check the ruling and your right to <Link to="/en/services/criminal-appeal" className="text-primary underline hover:text-primary/80">appeal the civil part of the judgment</Link>.
+            </p>
+            <p>
+              If someone refuses to return an item you entrusted to them, the <Link to="/en/services/breach-of-trust" className="text-primary underline hover:text-primary/80">breach of trust complaint form</Link> can help you organize the dates and supporting records.
             </p>
           </CardContent>
         </Card>

@@ -1,0 +1,2456 @@
+{
+  "card": {
+    "title": "Property crimes",
+    "description": "Check the allegation, preserve evidence and find English complaint forms for incidents involving property in Romania.",
+    "subServices": [
+      {
+        "label": "Theft and aggravated theft",
+        "to": "/en/services/theft"
+      },
+      {
+        "label": "Taking a vehicle without consent",
+        "to": "/en/services/unauthorized-use-of-a-vehicle"
+      },
+      {
+        "label": "Robbery and aggravated robbery",
+        "to": "/en/services/robbery"
+      },
+      {
+        "label": "Criminal breach of trust",
+        "to": "/en/services/breach-of-trust"
+      },
+      {
+        "label": "Receiving stolen goods",
+        "to": "/en/services/receiving-stolen-goods"
+      },
+      {
+        "label": "Criminal damage to property",
+        "to": "/en/services/criminal-damage"
+      },
+      {
+        "label": "Unlawful occupation of land",
+        "to": "/en/services/disturbance-of-possession"
+      },
+      {
+        "label": "Keeping found property",
+        "to": "/en/services/keeping-found-property"
+      },
+      {
+        "label": "Fraudulent management of assets",
+        "to": "/en/services/fraudulent-management"
+      }
+    ],
+    "to": "/en/services/property-crimes",
+    "fullRow": true
+  },
+  "pages": [
+    {
+      "path": "/en/services/property-crimes",
+      "roPath": "/servicii/infractiuni-contra-patrimoniului",
+      "label": "Property crimes",
+      "title": "Property crime lawyer in Bucharest, Romania - Bogdan Lamatic",
+      "description": "Facing a Romanian property investigation or reporting a loss from abroad? Find the right procedure, evidence to preserve and English complaint templates.",
+      "h1": "Property crime lawyer in Bucharest, Romania",
+      "intro": [
+        [
+          {
+            "text": "A phone goes missing in a hotel. A customer keeps a rental car. A company director sells equipment below its book value. The first question I ask in each case is who had control of the property and what they were allowed to do with it."
+          }
+        ],
+        [
+          {
+            "text": "I’m "
+          },
+          {
+            "text": "Bogdan Lamatic, a criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can review a Romanian summons with you in English, prepare you for questioning or help you report a loss and seek compensation."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which situation describes yours?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Property was taken without permission",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If someone took an item from a bag, shop or building, start with "
+                    },
+                    {
+                      "text": "theft and aggravated theft",
+                      "to": "/en/services/theft"
+                    },
+                    {
+                      "text": ". Keep the receipt or serial number and identify the shortest possible time window for checking security footage."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the allegation is that someone took a car just to drive it, see "
+                    },
+                    {
+                      "text": "taking a vehicle without consent",
+                      "to": "/en/services/unauthorized-use-of-a-vehicle"
+                    },
+                    {
+                      "text": ". If an item was lost or delivered to the wrong address, the rules on "
+                    },
+                    {
+                      "text": "keeping found property",
+                      "to": "/en/services/keeping-found-property"
+                    },
+                    {
+                      "text": " may apply instead."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Someone used force or made a threat",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Tell me what happened immediately before and after the item changed hands. Even force used to escape after taking property can be relevant to "
+                    },
+                    {
+                      "text": "robbery",
+                      "to": "/en/services/robbery"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "You handed the item over voluntarily",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you lent someone equipment and they refused to return it, check "
+                    },
+                    {
+                      "text": "criminal breach of trust",
+                      "to": "/en/services/breach-of-trust"
+                    },
+                    {
+                      "text": ". If you transferred money because someone misrepresented a fact, keep the statements made before payment for a possible "
+                    },
+                    {
+                      "text": "fraud investigation",
+                      "to": "/en/services/fraud-and-deception"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Where a person responsible for managing or safeguarding assets caused a loss, I examine their duties and the transaction for possible "
+                    },
+                    {
+                      "text": "fraudulent management",
+                      "to": "/en/services/fraudulent-management"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Your property was damaged or someone occupied your land",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For "
+                    },
+                    {
+                      "text": "criminal damage",
+                      "to": "/en/services/criminal-damage"
+                    },
+                    {
+                      "text": ", preserve evidence of the condition before repairs. If a neighbor moved boundary markers and took over part of your plot, read about "
+                    },
+                    {
+                      "text": "unlawful occupation of land",
+                      "to": "/en/services/disturbance-of-possession"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Police traced an item to you",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you bought the item secondhand, save the listing and the seller’s messages. Romanian law classifies "
+                    },
+                    {
+                      "text": "receiving stolen goods",
+                      "to": "/en/services/receiving-stolen-goods"
+                    },
+                    {
+                      "text": " as an offense against the administration of justice. I cover it here because the purchase often comes to light during a theft investigation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What should you do before leaving Romania?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Get the name of the police unit, the reference number and a reliable address for future correspondence. If a hotel or store holds footage, ask promptly for its preservation. The operator may have to provide it directly to investigators."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you have a summons, check whether you are listed as a witness, injured party, suspect or defendant. Before a "
+                },
+                {
+                  "text": "police or prosecutor interview",
+                  "to": "/en/services/police-prosecutor-questioning"
+                },
+                {
+                  "text": ", I can explain what that role means and help you request an interpreter."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How do you claim compensation?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Keep separate records of the property recovered and any remaining loss. To "
+                },
+                {
+                  "text": "claim compensation in criminal proceedings",
+                  "to": "/en/services/victim-representation-in-criminal-cases"
+                },
+                {
+                  "text": ", identify the type and amount of the claim, reasons and evidence. Under Article 20, the usual deadline to join as a civil party is before the trial court begins the judicial inquiry. Mentioning a loss in a police report may be insufficient."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I report a crime in English?",
+          "a": [
+            {
+              "text": "If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. When filing, you can also request a translation of any summons."
+            }
+          ]
+        },
+        {
+          "q": "Do I have three months to report every property crime?",
+          "a": [
+            {
+              "text": "No. The three-month rule generally applies when the law specifically requires a prior complaint from the injured party. It usually starts when that person learns of the act. Special rules apply in some cases."
+            }
+          ]
+        },
+        {
+          "q": "Can you help if I am already abroad?",
+          "a": [
+            {
+              "text": "I can review a notice, check what the authority requires and explain which steps can be taken through a representative. Do not assume that appointing a lawyer excuses personal attendance."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What document or deadline are you dealing with?",
+      "contact": [
+        {
+          "text": "Tell me where the incident happened, what property is involved and whether anyone has given you a date to attend. I can then explain what needs attention first."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 228, 229, 230, 231, 233, 238, 242, 243, 244, 253, 256, 270 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 20, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/en/services/theft",
+      "roPath": "/servicii/furt",
+      "label": "Theft and aggravated theft",
+      "title": "Theft lawyer in Romania - Theft penalties and calculator",
+      "description": "Check Romanian theft and aggravated theft penalties, shoplifting allegations and security tags. Use the sentencing range calculator or download a complaint form.",
+      "h1": "Theft and aggravated theft lawyer in Romania",
+      "intro": [
+        [
+          {
+            "text": "Were you stopped at a self-checkout in Bucharest or asked to explain why an item was in your luggage? Check whether the police paperwork mentions Article 228 or a specific paragraph of Article 229. The distinction affects the sentencing range."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review the accusation and the evidence before your first statement. If an item was taken from you, there is an English complaint template below."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What makes theft aggravated in Romania?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 228 concerns taking movable property from another person’s possession or custody without consent, intending to appropriate it unlawfully. I look at what the person believed they were entitled to take, who controlled the item and whether anyone gave permission."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 229 covers specific circumstances. An inexpensive product can be the subject of aggravated theft. A high price alone does not establish an aggravating circumstance under Article 229."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What are the penalties for theft?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                [
+                  {
+                    "text": "Romanian Criminal Code"
+                  }
+                ],
+                [
+                  {
+                    "text": "Examples"
+                  }
+                ],
+                [
+                  {
+                    "text": "Basic penalty"
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    {
+                      "text": "Article 228"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Theft without an Article 229 circumstance"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "6 months to 3 years in prison or a criminal fine"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Article 229(1)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "At night, on public transport, by breaking in or by disabling a security system"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "1 to 5 years in prison"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Article 229(2)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Through unlawful entry into a home or professional premises, or while carrying a weapon"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "2 to 7 years in prison"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Article 229(3)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Certain infrastructure assets, including specified components of electricity networks"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "3 to 10 years in prison"
+                    }
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "These examples are not exhaustive. For Articles 228 and 229, material loss exceeding RON 2,000,000 increases the statutory limits by half under Articles 183 and 256¹. The calculator excludes that situation."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Theft sentencing range calculator",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use the paragraph shown in the document. If it cites Article 228 together with Article 229, select the relevant paragraph of Article 229. If Article 230(1) also appears, use the "
+                },
+                {
+                  "text": "vehicle calculator",
+                  "to": "/en/services/unauthorized-use-of-a-vehicle"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Is it theft or aggravated theft?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Answer using the facts you know. This guide identifies questions to check against the evidence. It cannot determine guilt or select the charge for you."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "GUIDE"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "First shoplifting allegation in Romania",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If a product did not appear on the receipt, keep the receipt, payment record and any message from the checkout terminal. The position of the item in the cart, the sequence of scans and what you did when the machine gave an error may help explain the omission."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I would ask for footage covering the scanning process as well as the exit. If a security tag was removed or broken, I check the device and how it was attached. Romania’s High Court addressed that method of theft in Decision 6/2020 under Article 229(1)(e)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Having no prior convictions does not guarantee a fine or dismissal. Before "
+                },
+                {
+                  "text": "police questioning",
+                  "to": "/en/services/police-prosecutor-questioning"
+                },
+                {
+                  "text": ", check the exact allegation and request an interpreter if needed."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When might a different offense apply?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Force used to keep the item or escape can raise a "
+                },
+                {
+                  "text": "robbery",
+                  "to": "/en/services/robbery"
+                },
+                {
+                  "text": " issue. Where the item was handed over for a particular purpose, check "
+                },
+                {
+                  "text": "breach of trust",
+                  "to": "/en/services/breach-of-trust"
+                },
+                {
+                  "text": ". A genuinely lost object may fall under the rules on "
+                },
+                {
+                  "text": "found property",
+                  "to": "/en/services/keeping-found-property"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "English theft complaint template",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "List the serial number, last confirmed location and who had access. If the person is unknown, say so. Where Article 231 applies, check the prior complaint requirement promptly."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This English template does not file a complaint for you. If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. You can request a translation of any summons when you file."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I steal something I own?",
+          "a": [
+            {
+              "text": "Yes. Article 228(2) can apply even to a wholly or partly owned item if another person lawfully possesses or holds it. Taking back a rented car without permission is one situation worth reviewing."
+            }
+          ]
+        },
+        {
+          "q": "Does paying the store end the case?",
+          "a": [
+            {
+              "text": "Payment and legal reconciliation have different effects. Article 231(2) permits reconciliation for Articles 228 and 230 subject to Article 159. It does not list Article 229. Withdrawal of a required prior complaint is a separate question."
+            }
+          ]
+        },
+        {
+          "q": "What if the allegation involves family or a houseguest?",
+          "a": [
+            {
+              "text": "Article 231(1) covers specified family, guardianship, shared household and hosting arrangements. A prior complaint may be required. The usual three months run from learning of the act, subject to special rules."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What did the police or store give you?",
+      "contact": [
+        {
+          "text": "Tell me the article number, the date of the next interview and whether a recording exists. I can check the allegation against the other "
+        },
+        {
+          "text": "property offenses under Romanian law",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 158, 159, 183, 228, 229, 230, 231, 232, 256¹ (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "High Court of Cassation and Justice, Decision 6/2020 on security devices (Romanian)",
+          "href": "https://justify.ro/jurisprudenta/ril/6-2020"
+        }
+      ],
+      "related": [
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ],
+      "form": {
+        "docx": "/documente/plangeri/en/theft-complaint.docx",
+        "pdf": "/documente/plangeri/en/theft-complaint.pdf"
+      }
+    },
+    {
+      "path": "/en/services/unauthorized-use-of-a-vehicle",
+      "roPath": "/servicii/furt-in-scop-de-folosinta",
+      "label": "Taking a vehicle without consent",
+      "title": "Taking a vehicle without consent in Romania - Article 230",
+      "description": "Check the Romanian rules on taking a vehicle for temporary use, how permission is proved and how the one-third reduction affects prison terms.",
+      "h1": "Taking a vehicle without consent in Romania",
+      "intro": [
+        [
+          {
+            "text": "Someone gives you the keys to move a car across a parking lot. You drive it to another town and return it that evening. The keys show you had access. The messages about the trip may show how far permission extended."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I check what was agreed before the vehicle moved, who could authorize its use and what the person intended at that point."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What does Article 230(1) cover?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The Romanian term is furt în scop de folosință. The allegation is that a vehicle was taken for unauthorized use. The prosecution must still establish the underlying taking. A plan to bring the vehicle back may explain the purpose without making the journey lawful."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Where the alleged intention was to keep or sell the vehicle, I examine the evidence for "
+                },
+                {
+                  "text": "theft or aggravated theft",
+                  "to": "/en/services/theft"
+                },
+                {
+                  "text": ". Where possession was already entrusted under a rental or loan agreement, "
+                },
+                {
+                  "text": "breach of trust",
+                  "to": "/en/services/breach-of-trust"
+                },
+                {
+                  "text": " may be relevant. A late rental return alone does not settle the issue."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How can you show permission?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Keep the entire conversation about the keys, including any later change of plan."
+                  }
+                ],
+                [
+                  {
+                    "text": "Identify who was authorized to approve trips under the rental contract or employer’s policy."
+                  }
+                ],
+                [
+                  {
+                    "text": "Preserve pickup and return records, GPS data you can lawfully access, toll receipts and fuel purchases."
+                  }
+                ],
+                [
+                  {
+                    "text": "Record when the owner asked for the car back and what happened next."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a company vehicle, I compare the written policy with earlier trips authorized by the same manager. For a family car, I check the actual living arrangements and whether Article 231 requires a prior complaint."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Calculate the prison term range under Article 230(1)",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The law reduces both limits of the underlying range by one third. For Article 228 the result is 4 months to 2 years, with a criminal fine also possible. For Article 229(1), the result is 8 months to 3 years and 4 months."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Select the underlying article cited alongside Article 230(1). If the document only mentions Article 230, ask which provision applies before using this tool."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What if there was a collision or a license issue?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I check where the vehicle was driven, the driver’s entitlement and the records of any damage. "
+                },
+                {
+                  "text": "Driving without a valid license",
+                  "to": "/en/services/driving-without-a-licence"
+                },
+                {
+                  "text": " requires a separate assessment. An accident also needs to be distinguished from "
+                },
+                {
+                  "text": "criminal damage",
+                  "to": "/en/services/criminal-damage"
+                },
+                {
+                  "text": ". The calculator does not combine offenses."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is returning the car a defense?",
+          "a": [
+            {
+              "text": "The time and manner of return may support your account of the original purpose. They do not prove that the owner consented."
+            }
+          ]
+        },
+        {
+          "q": "Is this the same as a UK taking-without-consent charge?",
+          "a": [
+            {
+              "text": "The English wording describes the situation. The Romanian authority must apply the requirements of Romanian law. Check the articles in your paperwork before relying on advice about another country."
+            }
+          ]
+        },
+        {
+          "q": "Why does my notice mention a communications device?",
+          "a": [
+            {
+              "text": "Article 230(2) also covers unauthorized use of another person’s communications terminal or use of a terminal unlawfully connected to a network, where loss results. The vehicle calculator excludes this situation."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Who authorized the journey?",
+      "contact": [
+        {
+          "text": "Tell me what the person handing over the keys said and whether any restrictions were recorded. I can review the trip in the context of a Romanian "
+        },
+        {
+          "text": "property crime investigation",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 159, 228, 229, 230, 231, 238, 335 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/robbery",
+      "roPath": "/servicii/talharie",
+      "label": "Robbery and aggravated robbery",
+      "title": "Robbery lawyer in Bucharest - Romanian robbery penalties",
+      "description": "Find out when force after a theft can lead to robbery charges in Romania, which evidence matters and what to do before a police interview.",
+      "h1": "Robbery and aggravated robbery lawyer in Bucharest",
+      "intro": [
+        [
+          {
+            "text": "A store employee says a customer pushed past them after taking goods. The defense says the customer had already put the goods down and was trying to leave. A few seconds of footage may change how the incident is understood."
+          }
+        ],
+        [
+          {
+            "text": "I’m a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I help people accused of robbery and people injured during a taking understand what evidence to secure and what to expect at questioning."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When does theft become robbery?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Under Article 233, robbery involves "
+                },
+                {
+                  "text": "theft",
+                  "to": "/en/services/theft"
+                },
+                {
+                  "text": " using violence, threats or a means of rendering the victim unconscious or unable to defend themselves. The same methods used after a theft can also qualify when used to retain the property, remove traces or escape."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I reconstruct three moments. Who had the item before the confrontation? What words or physical actions followed? What was the purpose of that conduct? An argument near the scene does not by itself establish the required connection."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How serious is the allegation?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Article 233 carries 2 to 7 years in prison."
+                  }
+                ],
+                [
+                  {
+                    "text": "Article 234(1) carries 3 to 10 years. Examples include using a weapon, acting at night or exploiting the victim’s obvious vulnerability."
+                  }
+                ],
+                [
+                  {
+                    "text": "Article 234(2) and (3) carry 5 to 12 years, including specified infrastructure property and bodily injury in the statutory sense."
+                  }
+                ],
+                [
+                  {
+                    "text": "Under Article 236, robbery resulting in death carries 7 to 18 years."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "These penalties also include disqualification from certain rights. For Articles 233 and 234, material loss exceeding RON 2,000,000 increases the statutory limits by half."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What if several people were present?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I separate each person’s movements and words. Someone who drove the group, someone who used force and someone who later received an item may face very different allegations. The timing of an agreement can distinguish participation from "
+                },
+                {
+                  "text": "receiving stolen goods",
+                  "to": "/en/services/receiving-stolen-goods"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the prosecutor seeks "
+                },
+                {
+                  "text": "pre-trial detention",
+                  "to": "/en/services/pre-trial-detention"
+                },
+                {
+                  "text": ", tell me the hearing time and court immediately. I can review the grounds relied on for detention separately from the evidence about the incident."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What if you were attacked?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Get to safety and seek medical care. If there is immediate danger in Romania, call 112. Once safe, note the route, camera locations, missing items and witnesses. Keep medical records and receipts for a possible "
+                },
+                {
+                  "text": "compensation claim",
+                  "to": "/en/services/victim-representation-in-criminal-cases"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is a weapon necessary?",
+          "a": [
+            {
+              "text": "No. A threat alone can be relevant if used for one of the purposes in Article 233. Tell me the words used and what happened immediately afterward."
+            }
+          ]
+        },
+        {
+          "q": "Is every injury aggravated robbery?",
+          "a": [
+            {
+              "text": "No. Article 234(3) requires the legally defined consequence. Medical records, forensic findings and causation matter."
+            }
+          ]
+        },
+        {
+          "q": "Does returning the property close the case?",
+          "a": [
+            {
+              "text": "No automatic closure follows. The return may affect the outstanding loss. The allegation about force still needs separate investigation."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Is someone in custody?",
+      "contact": [
+        {
+          "text": "Give me the police unit, the time the person was taken into custody and any hearing details. I can explain the immediate steps and how the case differs from other "
+        },
+        {
+          "text": "property crime cases",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 183, 194, 233, 234, 236, 237, 256¹ (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 20, 81, 289 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/breach-of-trust",
+      "roPath": "/servicii/abuz-de-incredere",
+      "label": "Criminal breach of trust",
+      "title": "Criminal breach of trust in Romania - Article 238",
+      "description": "Was a vehicle or another item entrusted to someone who now refuses to return it? Check the complaint deadline and download an English template.",
+      "h1": "Criminal breach of trust in Romania",
+      "intro": [
+        [
+          {
+            "text": "You left equipment with a contractor in Bucharest. The job ended, but the contractor says the equipment will stay there until a disputed invoice is paid. Before deciding whether to complain, I would check the handover agreement and the reason given for keeping it."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I review both the evidence of entrustment and the explanation for what happened afterward. If you have received a demand for return, preserve it together with your reply."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What does Article 238 require?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The Romanian offense of abuz de încredere concerns movable property belonging to another person, entrusted under a legal arrangement for a specific purpose. It covers unlawful appropriation, use or disposal of the item, as well as a refusal to return it. The penalty is 3 months to 2 years in prison or a criminal fine."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A dispute over a loan of money can be different from a dispute over an identifiable item. I check whether the agreement required return of the very same object, whether a right to retain it is claimed and when the duty to return arose."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How did the person obtain the item?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "If someone took it without permission, check "
+                  },
+                  {
+                    "text": "theft",
+                    "to": "/en/services/theft"
+                  },
+                  {
+                    "text": ". For a vehicle taken only for temporary use, see "
+                  },
+                  {
+                    "text": "Article 230",
+                    "to": "/en/services/unauthorized-use-of-a-vehicle"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "If an untrue statement induced the handover, preserve the communications from before it for a possible "
+                  },
+                  {
+                    "text": "fraud case",
+                    "to": "/en/services/fraud-and-deception"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "If the person was responsible for managing or safeguarding assets, the issue may be "
+                  },
+                  {
+                    "text": "fraudulent management",
+                    "to": "/en/services/fraudulent-management"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When should you make a prior complaint?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 238 requires a prior complaint from the injured party. The usual period is three months from learning of the act. Record the agreed return date, each demand, the first clear refusal and any earlier discovery of a sale or misuse. Sending another demand does not automatically restart the period."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you are abroad, keep the full message history with dates and time zones. Check the deadline before waiting for a courier receipt or another round of negotiations."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "English breach of trust complaint template",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Identify the item, purpose of the handover, permitted use, return arrangements and response. Quote exact words where possible. If no demand was made, describe the conduct you actually discovered."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This English template does not file a complaint for you. If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. You can request a translation of any summons when you file."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I complain without a written contract?",
+          "a": [
+            {
+              "text": "Messages, delivery records and witnesses may help establish the arrangement. Identify who heard the terms and who saw the handover."
+            }
+          ]
+        },
+        {
+          "q": "Does a missed return date prove a refusal?",
+          "a": [
+            {
+              "text": "A delay may have several explanations. I review any extension, request for collection, dispute over charges and the person’s ability to return the item."
+            }
+          ]
+        },
+        {
+          "q": "What if I have already returned the property?",
+          "a": [
+            {
+              "text": "Keep a dated acknowledgment of receipt, photographs of its condition and any record of outstanding claims. Return does not automatically end the proceedings."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What was the item entrusted for?",
+      "contact": [
+        {
+          "text": "Tell me what was agreed at handover and what changed. I can check the complaint deadline and whether another "
+        },
+        {
+          "text": "property offense",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": " better fits the facts."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 158, 238, 244 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        }
+      ],
+      "form": {
+        "docx": "/documente/plangeri/en/breach-of-trust-complaint.docx",
+        "pdf": "/documente/plangeri/en/breach-of-trust-complaint.pdf"
+      }
+    },
+    {
+      "path": "/en/services/receiving-stolen-goods",
+      "roPath": "/servicii/tainuire",
+      "label": "Receiving stolen goods",
+      "title": "Receiving stolen goods in Romania - Article 270 defense",
+      "description": "Police traced a phone or vehicle to you after a purchase? Learn what Romanian investigators look for and which records to preserve before questioning.",
+      "h1": "Receiving stolen goods in Romania",
+      "intro": [
+        [
+          {
+            "text": "Police contact you about the serial number of a laptop you bought through a marketplace. You have the payment receipt, but the listing is gone. The first records I would look for are the original listing notification, seller profile and messages from before payment."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I help establish what you knew when you received the item and whether anything you did later needs a separate explanation."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What does tăinuire mean?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 270 covers receiving, acquiring or transforming an item, or helping someone dispose of it, where the person knew or foresaw from the concrete circumstances that it came from conduct prohibited by criminal law. Knowing the exact underlying act is unnecessary."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Although it often arises in "
+                },
+                {
+                  "text": "property crime investigations",
+                  "to": "/en/services/property-crimes"
+                },
+                {
+                  "text": ", Romanian law classifies this as an offense against the administration of justice. The underlying offense may be "
+                },
+                {
+                  "text": "theft",
+                  "to": "/en/services/theft"
+                },
+                {
+                  "text": ", robbery or another criminal act."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What did you know when you bought the item?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A low price is one piece of evidence. A damaged device sold below retail with photographs of the defect presents different questions from a sealed device with an altered serial number and an unexplained demand for immediate cash."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I compare the price with similar listings at the time, the seller’s explanation, any invoice or warranty, and whether the identifiers matched. Keep the original file rather than relying exclusively on a cropped screenshot."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you later learned of a possible theft, preserve the message and record what you did next. Do not remove identifiers or arrange a resale while the item’s status is disputed."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When can an earlier promise change the charge?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A promise made before or during the original offense to conceal the goods can amount to complicity under Article 48(2), even if the promise was never fulfilled. I check the timing of the first contact with the seller and what was actually agreed."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the allegation concerns a chain of transfers intended to disguise criminal proceeds, I review the separate requirements for "
+                },
+                {
+                  "text": "money laundering",
+                  "to": "/en/services/money-laundering-and-asset-concealment"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "What penalty does Article 270 carry?",
+          "a": [
+            {
+              "text": "The range is 1 to 5 years in prison or a criminal fine. The sentence imposed cannot exceed the penalty provided by law for the underlying perpetrator’s act."
+            }
+          ]
+        },
+        {
+          "q": "What if the seller is a family member?",
+          "a": [
+            {
+              "text": "Article 270(3) provides that a family member’s act of receiving or concealing the property is not punishable. I check the statutory family relationship with the original offender and whether any separate participation is alleged."
+            }
+          ]
+        },
+        {
+          "q": "Can I be questioned even if I am an innocent buyer?",
+          "a": [
+            {
+              "text": "Yes. Ask what procedural role you have before the "
+            },
+            {
+              "text": "police interview",
+              "to": "/en/services/police-prosecutor-questioning"
+            },
+            {
+              "text": ". If the item is taken, request a record showing its condition and identifiers."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "When did you first hear the item might be stolen?",
+      "contact": [
+        {
+          "text": "Tell me the purchase date, payment method and date of the first warning. Those three points help separate the circumstances of purchase from later events."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 48, 177, 270 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 83, 108, 289 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-damage",
+      "roPath": "/servicii/distrugere",
+      "label": "Criminal damage to property",
+      "title": "Criminal damage to property in Romania - Lawyer and forms",
+      "description": "Check the distinction between an accident, intentional damage and a dangerous fire under Romanian law. Download an English complaint in Word or PDF.",
+      "h1": "Criminal damage to property in Romania",
+      "intro": [
+        [
+          {
+            "text": "A rental company sends you photographs of a scratched car after you have flown home. The invoice may establish a claimed repair cost. It does not show who caused the scratch, when it happened or whether anyone acted intentionally."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I compare the condition of the property before and after the incident. I can review a complaint against you or help document damage you have suffered."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What does Article 253 cover?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Destroying, damaging or making another person’s property unusable can fall under Article 253(1). The provision also covers obstructing efforts to preserve or save it and removing measures taken for that purpose. The basic penalty is 3 months to 2 years in prison or a criminal fine."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 253(2) covers destruction of a privately signed document belonging at least partly to another person that proves a financial or property right, where loss results. The range is 6 months to 3 years or a criminal fine."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If property was taken as well as damaged, preserve evidence of how entry was gained for a possible "
+                },
+                {
+                  "text": "theft investigation",
+                  "to": "/en/services/theft"
+                },
+                {
+                  "text": ". Where a fence was destroyed, record whether someone also "
+                },
+                {
+                  "text": "occupied part of the land",
+                  "to": "/en/services/disturbance-of-possession"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Fire, accidental damage and serious consequences",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A dent caused while parking does not automatically meet the conditions for negligent criminal damage. Article 255 addresses particular dangerous methods, such as a fire or explosion capable of endangering other people or property. The basic negligent form carries 3 months to 1 year in prison or a fine."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Intentional damage by a similarly dangerous method under Article 253(4) carries 2 to 7 years and can involve the person’s own property. Cultural heritage property has separate protection under Article 253(3)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 254 requires a legally defined disaster, including death or bodily injury to at least two people in the circumstances specified by law. It carries 7 to 15 years and disqualification from certain rights. An expensive repair alone does not meet that test."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When is a prior complaint necessary?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 253(6) requires one for paragraphs (1) and (2). The usual period is three months from learning of the act. Do not wait for a final repair quotation if time is short. Other forms have different rules."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "English criminal damage complaint template",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Include dated photographs, the inspection report and an explanation of how the item was used before the incident. If urgent repairs are necessary, record the original condition first when safe."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This English template does not file a complaint for you. If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. You can request a translation of any summons when you file."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I repair the property before the case ends?",
+          "a": [
+            {
+              "text": "Safety comes first. Where possible, check whether investigators need to inspect it. Keep photographs, invoices and any replaced parts that can safely be retained."
+            }
+          ]
+        },
+        {
+          "q": "Can I request compensation for loss of use?",
+          "a": [
+            {
+              "text": "Document the period, reason and actual replacement costs. I can assess which losses to include in a "
+            },
+            {
+              "text": "civil claim in the criminal case",
+              "to": "/en/services/victim-representation-in-criminal-cases"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "What if the only record is a rental inspection form?",
+          "a": [
+            {
+              "text": "Check who signed it, when the photographs were taken and whether anyone used the item after return. Ask for the original files and the next inspection record."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What changed between the two inspections?",
+      "contact": [
+        {
+          "text": "Tell me when the damage was first recorded and who had access in the meantime. I can check what evidence matters in a Romanian "
+        },
+        {
+          "text": "property crime case",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 253, 254, 255 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 20, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ],
+      "form": {
+        "docx": "/documente/plangeri/en/criminal-damage-complaint.docx",
+        "pdf": "/documente/plangeri/en/criminal-damage-complaint.pdf"
+      }
+    },
+    {
+      "path": "/en/services/disturbance-of-possession",
+      "roPath": "/servicii/tulburare-de-posesie",
+      "label": "Unlawful occupation of land",
+      "title": "Land encroachment in Romania - Disturbance of possession",
+      "description": "A neighbor moved the boundary markers on your Romanian land? Check when occupation may be criminal and download an Article 256 complaint template.",
+      "h1": "Land encroachment and disturbance of possession in Romania",
+      "intro": [
+        [
+          {
+            "text": "You return to a property in Romania and find that the fence has moved. Your neighbor now uses a strip of land that you maintained for years. The key evidence may be an older photograph showing the boundary marker and who had access before the work."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I check whether the facts support a complaint under Article 256 or point to a civil boundary or possession dispute."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When does occupation become a criminal matter?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 256 concerns unauthorized occupation of all or part of real property in another person’s possession, using violence or threats, or removing or relocating boundary markers. The penalty is 1 to 5 years in prison or a criminal fine."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I check three points separately. Who actually possessed the area? What part did the other person take over without a right to do so? How did the alleged violence, threat or change to a marker enable that occupation?"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "An incorrect cadastral line or a disagreement over a survey does not establish all these elements. A damaged fence may raise a separate "
+                },
+                {
+                  "text": "criminal damage",
+                  "to": "/en/services/criminal-damage"
+                },
+                {
+                  "text": " issue. If there was an "
+                },
+                {
+                  "text": "assault",
+                  "to": "/en/services/assault-and-bodily-injury"
+                },
+                {
+                  "text": ", keep the medical records as well."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What can you collect from abroad?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Ask the person caring for the property to preserve dated images taken from a safe, lawful position. Identify fixed reference points such as a building corner, a gate or an existing post. Obtain the land register extract, cadastral plan and earlier surveys."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Record who held the keys, maintained the plot, rented it or used the access road. If a surveyor attended, ask for the field notes and the date of the measurements. Avoid moving the markers yourself before their position is documented."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When does the complaint period begin?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 256 requires a prior complaint. The usual period is three months from learning of the act. Record when you first heard of the occupation, when you received photographs and when you saw the survey. Do not assume the period starts again each day the fence remains in place."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "English prior complaint template for disturbance of possession",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Specify the area occupied and the means used. A land registry number helps identify the plot, but the account should also explain possession immediately before the incident."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This English template does not file a complaint for you. If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. You can request a translation of any summons when you file."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is trespassing the same offense?",
+          "a": [
+            {
+              "text": "No. Brief entry and taking control of land are different factual situations. Entry into a home can raise separate legal issues."
+            }
+          ]
+        },
+        {
+          "q": "Can a tenant be affected?",
+          "a": [
+            {
+              "text": "Possession matters independently of the title deed. I review the lease, handover documents and the area the tenant actually controlled."
+            }
+          ]
+        },
+        {
+          "q": "Will a criminal complaint settle the boundary?",
+          "a": [
+            {
+              "text": "A criminal investigation addresses the alleged conduct. Establishing a disputed boundary or recovering possession may require a separate civil procedure with its own deadlines."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "When did you first see evidence of occupation?",
+      "contact": [
+        {
+          "text": "Tell me who used the land, what marker changed and when you learned of it. I can check whether this belongs among the "
+        },
+        {
+          "text": "property offenses",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": " investigated by Romanian authorities."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 256 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Theft and aggravated theft",
+          "to": "/en/services/theft"
+        },
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ],
+      "form": {
+        "docx": "/documente/plangeri/en/disturbance-of-possession-complaint.docx",
+        "pdf": "/documente/plangeri/en/disturbance-of-possession-complaint.pdf"
+      }
+    },
+    {
+      "path": "/en/services/keeping-found-property",
+      "roPath": "/servicii/insusirea-bunului-gasit",
+      "label": "Keeping found property",
+      "title": "Keeping found property in Romania - The 10-day rule",
+      "description": "Found a phone or received something by mistake in Romania? Check when the 10 days start, what counts as appropriation and how to document a return.",
+      "h1": "Keeping found property in Romania and the 10-day rule",
+      "intro": [
+        [
+          {
+            "text": "You find a phone in a taxi or receive a parcel meant for somebody else. What you do next matters. The 10-day period is especially easy to misunderstand if you are leaving Romania tomorrow."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I check whether the item was genuinely lost, when you knew it belonged to someone else and what record exists of your attempts to return it."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "When do the 10 days start?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For an item you find, Article 243(1) covers failure to hand it to the authorities or the person who lost it within 10 days of finding it. It also covers disposing of the item as your own. Selling a phone the next morning can therefore matter even though 10 days have not passed."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For someone else’s movable property that reaches you by mistake or by chance, Article 243(2) covers wrongful appropriation as well as failure to return it within 10 days of learning that it does not belong to you."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How do you document a handover?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Record the time, location and distinguishing features of the item. If you hand it to the police, ask for a dated record identifying the item and receiving unit. If someone claims it directly, ask them to identify a feature you have not disclosed. Keep confirmation of the return."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If an unexpected transfer appears in your bank account, contact your bank through an official channel. Ask it to verify the transaction and keep the case reference. Avoid sending money to a different account supplied by a stranger. A payment notification alone cannot establish criminal liability."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Was the item still in somebody’s possession?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A customer who steps outside a restaurant may leave a phone at a table with friends. The phone being unattended for a moment does not necessarily mean possession was lost. Taking it may raise a "
+                },
+                {
+                  "text": "theft",
+                  "to": "/en/services/theft"
+                },
+                {
+                  "text": " allegation."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the phone was delivered to you for repair, check the handover and any obligation to return it under the rules on "
+                },
+                {
+                  "text": "breach of trust",
+                  "to": "/en/services/breach-of-trust"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the penalty for keeping found property?",
+          "a": [
+            {
+              "text": "Both forms under Article 243 carry 1 to 3 months in prison or a criminal fine."
+            }
+          ]
+        },
+        {
+          "q": "Does returning the item end the case?",
+          "a": [
+            {
+              "text": "Returning property and legal reconciliation are separate. Article 243(3) allows reconciliation subject to Article 159. The timing and content of the parties’ statements matter."
+            }
+          ]
+        },
+        {
+          "q": "Can I report a missing item without naming anyone?",
+          "a": [
+            {
+              "text": "Yes. Give the last confirmed location, identifying details and possible sources of footage. Explain what you observed without assuming someone stole it."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Have you already handed the item over?",
+      "contact": [
+        {
+          "text": "Tell me when you found it, how the owner was identified and who acknowledged receipt. I can check the timeline against the relevant "
+        },
+        {
+          "text": "Romanian property crime provisions",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 159, 228, 243 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 289 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/fraudulent-management",
+      "roPath": "/servicii/gestiune-frauduloasa",
+      "label": "Fraudulent management of assets",
+      "title": "Fraudulent management of assets in Romania - Article 242",
+      "description": "Check a manager’s authority, the loss and who may sign for a company. Compare fraudulent management with embezzlement and download a complaint template.",
+      "h1": "Fraudulent management of assets in Romania",
+      "intro": [
+        [
+          {
+            "text": "A Romanian subsidiary sells machinery below its original purchase price. The parent company discovers the transaction during an audit. To assess the allegation, I would first ask what the machinery was actually worth on the sale date and who had authority to approve the sale."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I review the manager’s duties, the available information at the time and the evidence of a loss. I can also advise an injured company on the steps for making a prior complaint."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What must be established under Article 242?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Gestiune frauduloasă concerns loss caused while managing or safeguarding another person’s assets by someone responsible, or required to be responsible, for them. A job title alone says little about which assets the person controlled."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For the machinery sale, I would compare contemporaneous offers, service history, storage costs, approval limits and possible links to the buyer. An accounting loss alone does not establish criminal intent or prove what caused the loss."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "How does it differ from embezzlement?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For "
+                },
+                {
+                  "text": "embezzlement",
+                  "to": "/en/services/embezzlement"
+                },
+                {
+                  "text": ", I check the required legal capacity and whether the person appropriated, used or traded assets under their control for their own or another person’s benefit."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For "
+                },
+                {
+                  "text": "breach of trust",
+                  "to": "/en/services/breach-of-trust"
+                },
+                {
+                  "text": ", the starting point is an identifiable movable item entrusted for a particular purpose. Under Article 242, I focus on the management or safeguarding duty and how its exercise caused the loss."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What penalties apply?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "The basic form carries 6 months to 3 years in prison or a criminal fine."
+                  }
+                ],
+                [
+                  {
+                    "text": "For a judicial administrator, liquidator of a debtor’s estate or their representative or agent, the range is 1 to 5 years."
+                  }
+                ],
+                [
+                  {
+                    "text": "Where the purpose was to obtain a financial or other material benefit, the range is 2 to 7 years."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Material loss exceeding RON 2,000,000 increases the statutory limits by half under Articles 183 and 256¹."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "English prior complaint template for fraudulent management",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 242(4) requires a prior complaint. The usual three months run from the injured party learning of the act. Do not assume that signing the final audit report starts the period. Establish who learned what, when and in what corporate capacity."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "FORM"
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "This English template does not file a complaint for you. If you do not speak or understand Romanian, Article 289(11) allows you to make a complaint in a language you understand. You can request a translation of any summons when you file."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Identify the source of the duty, the disputed decision or omission and the calculation of loss. Mark provisional figures clearly and list the records needed to refine them."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a shareholder sign on behalf of the company?",
+          "a": [
+            {
+              "text": "Share ownership alone does not establish authority to sign. Check the company’s representation rules, the identity of the injured party and any conflict involving the current representative."
+            }
+          ]
+        },
+        {
+          "q": "What should an accused manager preserve?",
+          "a": [
+            {
+              "text": "Keep the appointment documents, delegated limits, bids, original correspondence and records of dissent. Preserve only records you can lawfully access. Do not alter the original approval trail."
+            }
+          ]
+        },
+        {
+          "q": "Should the company wait for an independent valuation?",
+          "a": [
+            {
+              "text": "A completed private valuation is not a general prerequisite to filing. Identify the transaction and available evidence promptly. Expert evidence can be requested during the investigation."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Which transaction is under review?",
+      "contact": [
+        {
+          "text": "Tell me who authorized it, when the loss was first identified and whether a director or auditor raised concerns earlier. I can assess which "
+        },
+        {
+          "text": "Romanian property crime rules",
+          "to": "/en/services/property-crimes"
+        },
+        {
+          "text": " may apply."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Criminal Code, Articles 183, 242, 256¹, 295, 308 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 12, 20, 289, 295, 296 (Romanian)",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Theft and aggravated theft",
+          "to": "/en/services/theft"
+        },
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        }
+      ],
+      "form": {
+        "docx": "/documente/plangeri/en/fraudulent-management-complaint.docx",
+        "pdf": "/documente/plangeri/en/fraudulent-management-complaint.pdf"
+      }
+    }
+  ]
+}

@@ -35,7 +35,7 @@ export interface SePage {
   resources: { label: string; href: string }[];
   related: { label: string; to: string }[];
   /** Addresses of the sample application and of its Romanian version. */
-  form?: { docx: string; pdf: string; ro: string };
+  form?: { docx: string; pdf: string; ro?: string };
 }
 
 export const sePages = data.pages as unknown as SePage[];

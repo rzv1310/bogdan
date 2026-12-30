@@ -23,7 +23,7 @@ export const indexOf = ({ card, pages }) => ({
 const FAQ_TITLE = "Frequently asked questions";
 const RESOURCES_TITLE = "Legal sources";
 const RELATED_TITLE = "Related services";
-const FORM_LINE = /^\[Download Word\]\((\S+\.docx)\) · \[Download PDF\]\((\S+\.pdf)\) · \[Romanian version\]\((\S+)\)$/;
+const FORM_LINE = /^\[Download Word\]\((\S+\.docx)\) · \[Download PDF\]\((\S+\.pdf)\)(?: · \[Romanian version\]\((\S+)\))?$/;
 
 const fail = (page, message) => {
   throw new Error(`sentence-enforcement ${page}: ${message}`);
@@ -40,7 +40,16 @@ const linkList = (id, lines, internal) =>
     return internal ? { label: match[1], to: match[2] } : { label: match[1], href: match[2] };
   });
 
-function parsePage(id, sheet, text, pair) {
+/** Rows of a Markdown table, or nothing when the lines are not one. */
+function tableBlock(id, lines) {
+  if (lines.length < 3 || !lines.every((line) => /^\|.*\|$/.test(line)) || !/^[|-]+$/.test(lines[1])) return undefined;
+  const [head, , ...rows] = lines.map((line) => line.slice(1, -1).split("|").map((cell) => parseInline(cell.trim())));
+  if (rows.some((row) => row.length !== head.length)) fail(id, "uneven table rows");
+  return { type: "table", head, rows };
+}
+
+/** One page of an approved English document: its data sheet, its text and its row of the route table. */
+export function parsePage(id, sheet, text, pair) {
   const meta = (name) => sheet.match(new RegExp(`^- ${name}: (.+?)\\s*$`, "m"))?.[1] ?? fail(id, `missing ${name}`);
   if (!pair || pair.en !== meta("URL")) fail(id, "the URL is missing from the route table");
   const page = {
@@ -94,12 +103,14 @@ function parsePage(id, sheet, text, pair) {
       } else fail(id, `unexpected H3 "${heading[2]}"`);
     } else if (mode === "resources" || mode === "related") page[mode].push(...linkList(id, lines, mode === "related"));
     else if (mode === "body") {
-      const widget = lines.length === 1 && first.match(/^\{\{(CALC\d|GEN)\}\}$/);
+      const widget = lines.length === 1 && first.match(/^\{\{(CALC\d?|GEN|GUIDE)\}\}$/);
       const form = lines.length === 1 && first.match(FORM_LINE);
-      if (widget) target.blocks.push({ type: "widget", name: widget[1] });
+      const table = tableBlock(id, lines);
+      if (table) target.blocks.push(table);
+      else if (widget) target.blocks.push({ type: "widget", name: widget[1] });
       else if (form) {
         if (page.form) fail(id, "more than one form");
-        page.form = { docx: form[1], pdf: form[2], ro: form[3] };
+        page.form = { docx: form[1], pdf: form[2], ...(form[3] && { ro: form[3] }) };
         target.blocks.push({ type: "widget", name: "FORM" });
       } else if (lines.every((line) => line.startsWith("- "))) target.blocks.push({ type: "ul", items: lines.map((line) => parseInline(line.slice(2))) });
       else if (lines.length === 1 && !/^[#>|{-]/.test(first)) target.blocks.push({ type: "p", content: parseInline(first) });

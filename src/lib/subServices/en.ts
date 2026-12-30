@@ -88,6 +88,16 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
           { text: ", bring a copy of your earlier statement and flag any translation you disputed." },
         ],
       ],
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If police ask how an item came into your hands, check the differences between " },
+            { text: "property crimes in Romania", to: "/en/services/property-crimes" },
+            { text: " before the interview." },
+          ],
+        },
+      ],
     },
   ],
   faq: [
@@ -517,6 +527,16 @@ export const policeCustody24HoursEn: SubServicePageData = {
         "whether you know when the questioning or the hearing before the judge takes place.",
       ],
       callout: "You do not need to have all the documents in order to contact me.",
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If the allegation involves " },
+            { text: "robbery", to: "/en/services/robbery" },
+            { text: ", tell me whether anyone was injured and where the incident was recorded." },
+          ],
+        },
+      ],
     },
     {
       h2: "What happens after the 24 hours",
@@ -607,6 +627,16 @@ export const preTrialDetentionEn: SubServicePageData = {
         "Depending on the case, the aim of the defence can be the rejection of the request, judicial control, house arrest or another solution permitted by law.",
       ],
       cta: "Detention is being requested - Call now",
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "In an " },
+            { text: "aggravated theft case", to: "/en/services/theft" },
+            { text: ", I review the circumstances relied on for the charge separately from the reasons given for detention." },
+          ],
+        },
+      ],
     },
     {
       h2: "How long pre-trial detention can last",
@@ -1213,6 +1243,16 @@ export const fraudAndDeceptionEn: SubServicePageData = {
         "How the damage was calculated and the civil claims filed.",
         "The precautionary measures ordered over accounts or assets.",
       ],
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If the item was handed over for a specific purpose and the dispute arose later, I check whether " },
+            { text: "criminal breach of trust", to: "/en/services/breach-of-trust" },
+            { text: " is relevant." },
+          ],
+        },
+      ],
     },
     {
       h2: "What documents you should send me",
@@ -1231,6 +1271,16 @@ export const fraudAndDeceptionEn: SubServicePageData = {
       calloutAfterBulletsCta: "Call anyway",
       ctaWhatsApp: true,
       ctaWhatsAppLabel: "Send me the documents on WhatsApp",
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If money reached your account unexpectedly, keep the bank’s response and check the rules on " },
+            { text: "property received by mistake", to: "/en/services/keeping-found-property" },
+            { text: "." },
+          ],
+        },
+      ],
     },
     {
       h2: "What the offense of deception is",
@@ -1429,6 +1479,16 @@ export const embezzlementEn: SubServicePageData = {
         "How the damage was calculated and whether an expert report is needed.",
         "The precautionary measures ordered over your assets.",
       ],
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If the alleged loss arose from a management decision, I also examine the duties relevant to " },
+            { text: "fraudulent management of assets", to: "/en/services/fraudulent-management" },
+            { text: "." },
+          ],
+        },
+      ],
     },
     {
       h2: "What documents you should send me",
@@ -1456,6 +1516,16 @@ export const embezzlementEn: SubServicePageData = {
       calloutAfterSubsectionsCta: "Call anyway",
       ctaWhatsApp: true,
       ctaWhatsAppLabel: "Send me the documents on WhatsApp",
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "For other " },
+            { text: "property crime allegations", to: "/en/services/property-crimes" },
+            { text: ", keep any records showing who controlled the assets and when responsibility changed." },
+          ],
+        },
+      ],
     },
     {
       h2: "What embezzlement is",
@@ -6430,6 +6500,16 @@ export const drivingWithoutLicenceEn: SubServicePageData = {
       ],
       cta: "☎ Call me now - +40 745 506 443",
       ctaIcon: false,
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If the owner also disputes permission to use the vehicle, I check the separate allegation of " },
+            { text: "taking a vehicle without consent", to: "/en/services/unauthorized-use-of-a-vehicle" },
+            { text: "." },
+          ],
+        },
+      ],
     },
     {
       h2: "What you should send me",
@@ -7166,6 +7246,16 @@ export const assaultAndBodilyInjuryEn: SubServicePageData = {
       ],
       cta: "☎ Call now - +40 745 506 443",
       ctaIcon: false,
+      closingBlocks: [
+        {
+          type: "p",
+          content: [
+            { text: "If someone took property during the incident, the timing and purpose of the force can matter to a possible " },
+            { text: "robbery charge", to: "/en/services/robbery" },
+            { text: "." },
+          ],
+        },
+      ],
     },
     {
       h2: "The forensic certificate is not the only evidence",

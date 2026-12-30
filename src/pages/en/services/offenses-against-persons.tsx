@@ -164,6 +164,9 @@ export default function OffensesAgainstPersons() {
             <li><strong>Trespassing and violation of private life (art. 224-227 Criminal Code).</strong> I defend people accused of unlawfully entering a home or violating another person's private life.</li>
           </ol>
           <CallCta />
+          <p>
+            A threat used to keep an item or escape after taking it can also raise a question of <Link to="/en/services/robbery" className="text-primary underline underline-offset-2">robbery</Link>.
+          </p>
         </CardContent>
       </Card>
 

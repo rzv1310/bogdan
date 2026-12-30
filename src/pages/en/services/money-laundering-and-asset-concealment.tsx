@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Phone, Mail } from "lucide-react";
@@ -142,6 +143,9 @@ export default function MoneyLaunderingEn() {
 
             <p>
               When concealing assets/taxable sources aims to avoid taxes, it may constitute tax evasion and, later, a predicate to laundering. Detailed analysis of economic activity and accounting records is essential.
+            </p>
+            <p>
+              For a secondhand purchase, the circumstances at the time of payment can be central to an allegation of <Link to="/en/services/receiving-stolen-goods" className="text-primary underline underline-offset-2">receiving stolen goods</Link>.
             </p>
           </CardContent>
         </Card>

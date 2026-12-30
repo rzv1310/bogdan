@@ -2,6 +2,7 @@ import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
 import patrimoniu from "./schemas/patrimoniu-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
+import propertyCrimes from "./schemas/property-crimes-index.json";
 import sentenceEnforcement from "./schemas/sentence-enforcement-index.json";
 
 export interface ServiceCard {
@@ -478,6 +479,8 @@ export const enServiceGroups: ServiceGroup[] = [
         to: "/en/services/offenses-against-persons",
         cta: "See the Violent Crime Defense page",
       },
+      // Text and links of this card come from the approved document (content/property-crimes/source.md).
+      propertyCrimes.card,
       {
         title: "Professional negligence and malpractice",
         description: "Representation in professional negligence and medical malpractice cases, including criminal liability of medical staff.",

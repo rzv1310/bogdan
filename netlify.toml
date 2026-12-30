@@ -99,6 +99,66 @@ for = "/documente/plangeri/gestiune-frauduloasa.pdf"
   Content-Type = "application/pdf"
   Content-Disposition = "attachment; filename=\"gestiune-frauduloasa.pdf\""
 
+[[headers]]
+for = "/documente/plangeri/en/theft-complaint.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"theft-complaint.docx\""
+
+[[headers]]
+for = "/documente/plangeri/en/theft-complaint.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"theft-complaint.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/en/breach-of-trust-complaint.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"breach-of-trust-complaint.docx\""
+
+[[headers]]
+for = "/documente/plangeri/en/breach-of-trust-complaint.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"breach-of-trust-complaint.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/en/criminal-damage-complaint.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"criminal-damage-complaint.docx\""
+
+[[headers]]
+for = "/documente/plangeri/en/criminal-damage-complaint.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"criminal-damage-complaint.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/en/disturbance-of-possession-complaint.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"disturbance-of-possession-complaint.docx\""
+
+[[headers]]
+for = "/documente/plangeri/en/disturbance-of-possession-complaint.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"disturbance-of-possession-complaint.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/en/fraudulent-management-complaint.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"fraudulent-management-complaint.docx\""
+
+[[headers]]
+for = "/documente/plangeri/en/fraudulent-management-complaint.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"fraudulent-management-complaint.pdf\""
+
 # Self-contained online forms, loaded only in a sandboxed iframe by /blog/plangere-penala
 # and /servicii/reabilitare-cazier-judiciar. Neither is not a page of its own: no index, no connections.
 [[headers]]

@@ -33,6 +33,7 @@ export const servicesEn = [
   { label: "Criminal liability for incidents at the workplace", to: "/en/services/workplace-criminal-liability" },
   { label: "Representation of victims in criminal proceedings", to: "/en/services/victim-representation-in-criminal-cases" },
   { label: "Violent Crime Defense Lawyer", to: "/en/services/offenses-against-persons" },
+  { label: "Property crimes", to: "/en/services/property-crimes" },
 ] as const;
 
 /** Pages under a menu category that is highlighted for all of them (kept in step with the approved document by a test). */
@@ -47,6 +48,17 @@ const CATEGORY_PAGES: Record<string, string[]> = {
     "/servicii/tulburare-de-posesie",
     "/servicii/insusirea-bunului-gasit",
     "/servicii/gestiune-frauduloasa",
+  ],
+  "/en/services/property-crimes": [
+    "/en/services/theft",
+    "/en/services/unauthorized-use-of-a-vehicle",
+    "/en/services/robbery",
+    "/en/services/breach-of-trust",
+    "/en/services/receiving-stolen-goods",
+    "/en/services/criminal-damage",
+    "/en/services/disturbance-of-possession",
+    "/en/services/keeping-found-property",
+    "/en/services/fraudulent-management",
   ],
 };
 

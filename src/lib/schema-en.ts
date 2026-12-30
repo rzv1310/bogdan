@@ -2,6 +2,7 @@
 // Supplied module; the firm and website names come from the shared identity constant.
 import { schemaBusinessIdentity } from "@/lib/schemas/businessIdentity";
 import criminalTrialsAppeals from "@/lib/schemas/criminal-trials-appeals.json";
+import propertyCrimes from "@/lib/schemas/property-crimes-index.json";
 import sentenceEnforcement from "@/lib/schemas/sentence-enforcement-index.json";
 
 export type EnglishLink = readonly [path: string, label: string];
@@ -131,6 +132,7 @@ const documentRoutes = (group: { path: string; label: string; title: string; des
 const routes: Record<string, Route> = {
   ...documentRoutes(criminalTrialsAppeals.pages),
   ...documentRoutes(sentenceEnforcement.pages),
+  ...documentRoutes(propertyCrimes.pages),
   "/en/services/international-criminal-law": {
     "title": "International Criminal Lawyer in Romania | Bogdan Lamatic",
     "description": "Facing a cross-border criminal case involving Romania? Get help with extradition, European Arrest Warrants, INTERPOL alerts and foreign sentences.",
@@ -2024,6 +2026,7 @@ const mapLinks: Link[] = [
   ],
   ...criminalTrialsAppeals.pages.map((page): Link => [page.path, page.label]),
   ...sentenceEnforcement.pages.map((page): Link => [page.path, page.label]),
+  ...propertyCrimes.pages.map((page): Link => [page.path, page.label]),
   [
     "/",
     "Pagina Principală - Avocat Penal București"
@@ -2136,6 +2139,7 @@ const servicePaths = [
   "/en/services/rape-and-sexual-assault",
   "/en/services/homicide-and-manslaughter",
   "/en/services/offenses-against-persons",
+  ...propertyCrimes.pages.map((page) => page.path),
   "/en/services/medical-malpractice-compensation",
   "/en/services/doctor-criminal-liability",
   "/en/services/malpractice-committee",

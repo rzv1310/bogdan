@@ -99,6 +99,16 @@ const services = [
   { url: "/en/services/suspended-sentence", title: "Suspended sentences and probation" },
   { url: "/en/services/sentence-enforcement-limitation", title: "Time limits for enforcing a sentence" },
   { url: "/en/services/revocation-of-suspended-sentence", title: "Revocation of a suspended sentence" },
+  { url: "/en/services/property-crimes", title: "Property crimes" },
+  { url: "/en/services/theft", title: "Theft and aggravated theft" },
+  { url: "/en/services/unauthorized-use-of-a-vehicle", title: "Taking a vehicle without consent" },
+  { url: "/en/services/robbery", title: "Robbery and aggravated robbery" },
+  { url: "/en/services/breach-of-trust", title: "Criminal breach of trust" },
+  { url: "/en/services/receiving-stolen-goods", title: "Receiving stolen goods" },
+  { url: "/en/services/criminal-damage", title: "Criminal damage to property" },
+  { url: "/en/services/disturbance-of-possession", title: "Unlawful occupation of land" },
+  { url: "/en/services/keeping-found-property", title: "Keeping found property" },
+  { url: "/en/services/fraudulent-management", title: "Fraudulent management of assets" },
 ];
 
 const romanianPages = [

@@ -740,6 +740,46 @@ const snapshot: SitemapLink[] = [
     "name": "Revocation of a suspended sentence"
   },
   {
+    "href": "/en/services/property-crimes",
+    "name": "Property crimes"
+  },
+  {
+    "href": "/en/services/theft",
+    "name": "Theft and aggravated theft"
+  },
+  {
+    "href": "/en/services/unauthorized-use-of-a-vehicle",
+    "name": "Taking a vehicle without consent"
+  },
+  {
+    "href": "/en/services/robbery",
+    "name": "Robbery and aggravated robbery"
+  },
+  {
+    "href": "/en/services/breach-of-trust",
+    "name": "Criminal breach of trust"
+  },
+  {
+    "href": "/en/services/receiving-stolen-goods",
+    "name": "Receiving stolen goods"
+  },
+  {
+    "href": "/en/services/criminal-damage",
+    "name": "Criminal damage to property"
+  },
+  {
+    "href": "/en/services/disturbance-of-possession",
+    "name": "Unlawful occupation of land"
+  },
+  {
+    "href": "/en/services/keeping-found-property",
+    "name": "Keeping found property"
+  },
+  {
+    "href": "/en/services/fraudulent-management",
+    "name": "Fraudulent management of assets"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
   },

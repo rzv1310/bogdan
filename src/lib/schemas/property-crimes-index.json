@@ -1,0 +1,349 @@
+{
+  "card": {
+    "title": "Property crimes",
+    "description": "Check the allegation, preserve evidence and find English complaint forms for incidents involving property in Romania.",
+    "subServices": [
+      {
+        "label": "Theft and aggravated theft",
+        "to": "/en/services/theft"
+      },
+      {
+        "label": "Taking a vehicle without consent",
+        "to": "/en/services/unauthorized-use-of-a-vehicle"
+      },
+      {
+        "label": "Robbery and aggravated robbery",
+        "to": "/en/services/robbery"
+      },
+      {
+        "label": "Criminal breach of trust",
+        "to": "/en/services/breach-of-trust"
+      },
+      {
+        "label": "Receiving stolen goods",
+        "to": "/en/services/receiving-stolen-goods"
+      },
+      {
+        "label": "Criminal damage to property",
+        "to": "/en/services/criminal-damage"
+      },
+      {
+        "label": "Unlawful occupation of land",
+        "to": "/en/services/disturbance-of-possession"
+      },
+      {
+        "label": "Keeping found property",
+        "to": "/en/services/keeping-found-property"
+      },
+      {
+        "label": "Fraudulent management of assets",
+        "to": "/en/services/fraudulent-management"
+      }
+    ],
+    "to": "/en/services/property-crimes",
+    "fullRow": true
+  },
+  "pages": [
+    {
+      "path": "/en/services/property-crimes",
+      "roPath": "/servicii/infractiuni-contra-patrimoniului",
+      "label": "Property crimes",
+      "title": "Property crime lawyer in Bucharest, Romania - Bogdan Lamatic",
+      "description": "Facing a Romanian property investigation or reporting a loss from abroad? Find the right procedure, evidence to preserve and English complaint templates.",
+      "related": []
+    },
+    {
+      "path": "/en/services/theft",
+      "roPath": "/servicii/furt",
+      "label": "Theft and aggravated theft",
+      "title": "Theft lawyer in Romania - Theft penalties and calculator",
+      "description": "Check Romanian theft and aggravated theft penalties, shoplifting allegations and security tags. Use the sentencing range calculator or download a complaint form.",
+      "related": [
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/unauthorized-use-of-a-vehicle",
+      "roPath": "/servicii/furt-in-scop-de-folosinta",
+      "label": "Taking a vehicle without consent",
+      "title": "Taking a vehicle without consent in Romania - Article 230",
+      "description": "Check the Romanian rules on taking a vehicle for temporary use, how permission is proved and how the one-third reduction affects prison terms.",
+      "related": [
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/robbery",
+      "roPath": "/servicii/talharie",
+      "label": "Robbery and aggravated robbery",
+      "title": "Robbery lawyer in Bucharest - Romanian robbery penalties",
+      "description": "Find out when force after a theft can lead to robbery charges in Romania, which evidence matters and what to do before a police interview.",
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/breach-of-trust",
+      "roPath": "/servicii/abuz-de-incredere",
+      "label": "Criminal breach of trust",
+      "title": "Criminal breach of trust in Romania - Article 238",
+      "description": "Was a vehicle or another item entrusted to someone who now refuses to return it? Check the complaint deadline and download an English template.",
+      "related": [
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/receiving-stolen-goods",
+      "roPath": "/servicii/tainuire",
+      "label": "Receiving stolen goods",
+      "title": "Receiving stolen goods in Romania - Article 270 defense",
+      "description": "Police traced a phone or vehicle to you after a purchase? Learn what Romanian investigators look for and which records to preserve before questioning.",
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-damage",
+      "roPath": "/servicii/distrugere",
+      "label": "Criminal damage to property",
+      "title": "Criminal damage to property in Romania - Lawyer and forms",
+      "description": "Check the distinction between an accident, intentional damage and a dangerous fire under Romanian law. Download an English complaint in Word or PDF.",
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/disturbance-of-possession",
+      "roPath": "/servicii/tulburare-de-posesie",
+      "label": "Unlawful occupation of land",
+      "title": "Land encroachment in Romania - Disturbance of possession",
+      "description": "A neighbor moved the boundary markers on your Romanian land? Check when occupation may be criminal and download an Article 256 complaint template.",
+      "related": [
+        {
+          "label": "Theft and aggravated theft",
+          "to": "/en/services/theft"
+        },
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Criminal breach of trust",
+          "to": "/en/services/breach-of-trust"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/keeping-found-property",
+      "roPath": "/servicii/insusirea-bunului-gasit",
+      "label": "Keeping found property",
+      "title": "Keeping found property in Romania - The 10-day rule",
+      "description": "Found a phone or received something by mistake in Romania? Check when the 10 days start, what counts as appropriation and how to document a return.",
+      "related": [
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Fraudulent management of assets",
+          "to": "/en/services/fraudulent-management"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/fraudulent-management",
+      "roPath": "/servicii/gestiune-frauduloasa",
+      "label": "Fraudulent management of assets",
+      "title": "Fraudulent management of assets in Romania - Article 242",
+      "description": "Check a manager’s authority, the loss and who may sign for a company. Compare fraudulent management with embezzlement and download a complaint template.",
+      "related": [
+        {
+          "label": "Theft and aggravated theft",
+          "to": "/en/services/theft"
+        },
+        {
+          "label": "Taking a vehicle without consent",
+          "to": "/en/services/unauthorized-use-of-a-vehicle"
+        },
+        {
+          "label": "Robbery and aggravated robbery",
+          "to": "/en/services/robbery"
+        },
+        {
+          "label": "Receiving stolen goods",
+          "to": "/en/services/receiving-stolen-goods"
+        },
+        {
+          "label": "Criminal damage to property",
+          "to": "/en/services/criminal-damage"
+        },
+        {
+          "label": "Unlawful occupation of land",
+          "to": "/en/services/disturbance-of-possession"
+        },
+        {
+          "label": "Keeping found property",
+          "to": "/en/services/keeping-found-property"
+        }
+      ]
+    }
+  ]
+}

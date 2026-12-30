@@ -206,6 +206,16 @@ const InterruptionOfSentenceEn = lazyRoute(() => import("./pages/en/services/int
 const SuspendedSentenceEn = lazyRoute(() => import("./pages/en/services/suspended-sentence"));
 const SentenceEnforcementLimitationEn = lazyRoute(() => import("./pages/en/services/sentence-enforcement-limitation"));
 const RevocationOfSuspendedSentenceEn = lazyRoute(() => import("./pages/en/services/revocation-of-suspended-sentence"));
+const PropertyCrimesEn = lazyRoute(() => import("./pages/en/services/property-crimes"));
+const TheftEn = lazyRoute(() => import("./pages/en/services/theft"));
+const UnauthorizedUseOfAVehicleEn = lazyRoute(() => import("./pages/en/services/unauthorized-use-of-a-vehicle"));
+const RobberyEn = lazyRoute(() => import("./pages/en/services/robbery"));
+const BreachOfTrustEn = lazyRoute(() => import("./pages/en/services/breach-of-trust"));
+const ReceivingStolenGoodsEn = lazyRoute(() => import("./pages/en/services/receiving-stolen-goods"));
+const CriminalDamageEn = lazyRoute(() => import("./pages/en/services/criminal-damage"));
+const DisturbanceOfPossessionEn = lazyRoute(() => import("./pages/en/services/disturbance-of-possession"));
+const KeepingFoundPropertyEn = lazyRoute(() => import("./pages/en/services/keeping-found-property"));
+const FraudulentManagementEn = lazyRoute(() => import("./pages/en/services/fraudulent-management"));
 const CompensationCalculatorEn = lazyRoute(() => import("./pages/en/compensation-calculator"));
 const AlcoolLaVolan = lazyRoute(() => import("./pages/services/alcool-la-volan"));
 const DrunkDrivingEn = lazyRoute(() => import("./pages/en/services/drunk-driving"));
@@ -432,6 +442,16 @@ export default function AppRoutes() {
           <Route path="/en/services/suspended-sentence" element={<SuspendedSentenceEn />} />
           <Route path="/en/services/sentence-enforcement-limitation" element={<SentenceEnforcementLimitationEn />} />
           <Route path="/en/services/revocation-of-suspended-sentence" element={<RevocationOfSuspendedSentenceEn />} />
+          <Route path="/en/services/property-crimes" element={<PropertyCrimesEn />} />
+          <Route path="/en/services/theft" element={<TheftEn />} />
+          <Route path="/en/services/unauthorized-use-of-a-vehicle" element={<UnauthorizedUseOfAVehicleEn />} />
+          <Route path="/en/services/robbery" element={<RobberyEn />} />
+          <Route path="/en/services/breach-of-trust" element={<BreachOfTrustEn />} />
+          <Route path="/en/services/receiving-stolen-goods" element={<ReceivingStolenGoodsEn />} />
+          <Route path="/en/services/criminal-damage" element={<CriminalDamageEn />} />
+          <Route path="/en/services/disturbance-of-possession" element={<DisturbanceOfPossessionEn />} />
+          <Route path="/en/services/keeping-found-property" element={<KeepingFoundPropertyEn />} />
+          <Route path="/en/services/fraudulent-management" element={<FraudulentManagementEn />} />
           <Route path="/en/services/financial-crime" element={<FinancialCrimeEn />} />
           <Route path="/en/services/tax-evasion" element={<TaxEvasionEn />} />
           <Route path="/en/services/fraud-and-deception" element={<FraudAndDeceptionEn />} />

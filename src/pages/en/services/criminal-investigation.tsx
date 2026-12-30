@@ -165,6 +165,9 @@ export default function CriminalInvestigation() {
             </li>
           </ol>
           <CallCta />
+          <p>
+            In a <Link to="/en/services/theft" className="text-primary underline underline-offset-2">theft investigation</Link>, I can request footage covering the period before the item disappeared as well as the minutes that followed.
+          </p>
         </CardContent>
       </Card>
 

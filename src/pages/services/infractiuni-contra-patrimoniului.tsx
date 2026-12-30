@@ -17,6 +17,7 @@ import {
   AI_WHATSAPP_LABEL,
 } from "@/lib/aparareInstanta";
 import { EP_BIO } from "@/lib/executarePedepse";
+import { roToEn } from "@/lib/routeMap";
 import { PAT_GROUPED_SECTION, PAT_RESOURCES_NOTE, patPillar as page } from "@/lib/patrimoniu";
 
 export default function InfractiuniContraPatrimoniului() {
@@ -26,6 +27,7 @@ export default function InfractiuniContraPatrimoniului() {
     title: page.title,
     description: page.description,
     keywords: null,
+    alternates: { ro: page.path, en: roToEn[page.path], xDefault: page.path },
     robotsDirectives: "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   });
 

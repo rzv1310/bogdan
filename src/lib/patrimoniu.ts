@@ -2,11 +2,12 @@ import type { ReactNode } from "react";
 import data from "./schemas/patrimoniu.json";
 import type { SubServicePageData } from "@/components/services/SubServicePage";
 import { AI_CONTACT_NOTE, AI_PROFILE_PATH, AI_RESOURCES_TITLE, AI_WHATSAPP_LABEL } from "./aparareInstanta";
+import { roToEn } from "./routeMap";
 import type { EpPage } from "./executarePedepse";
 import type { LawyerBioText } from "@/components/services/LawyerBioBlock";
 
 /**
- * The ten "Infracțiuni contra patrimoniului" pages, in Romanian only. Their text comes only from
+ * The ten "Infracțiuni contra patrimoniului" pages. Their text comes only from
  * content/patrimoniu/sursa.md through scripts/build-patrimoniu.mjs.
  */
 export const patPages = data.pages as unknown as EpPage[];
@@ -25,6 +26,7 @@ export function patSubService(path: string, widgets?: Record<string, ReactNode>)
   return {
     lang: "ro",
     path: page.path,
+    altPath: roToEn[page.path],
     roPath: page.path,
     title: page.title,
     h1: page.h1,
