@@ -23,7 +23,7 @@
 
 **Meniu și footer**: doar pagina principală a categoriei, după „Infracțiuni contra persoanei”. În meniu, categoria este evidențiată pe toate cele zece pagini.
 
-**Paginile existente**: 12 fraze cu 15 linkuri, în 10 pagini, exact în locurile indicate. Restul textului rămâne la fel.
+**Paginile existente**: 12 fraze cu 15 linkuri, în 9 pagini, exact în locurile indicate. Restul textului rămâne la fel.
 
 **Engleza rămâne neschimbată.** Paginile noi nu au pereche, așa că butonul EN duce la prima pagină în engleză, ca acum la celelalte pagini fără traducere.
 
@@ -36,7 +36,7 @@
 
 ## De semnalat lui Bogdan, fără să schimb textul
 
-1. Linkul către Codul penal din document deschide forma inițială din 2009. Acolo nu apar art. 256¹, art. 253 alin. (2¹), art. 234 alin. (1) lit. g) și art. 158 alin. (4), pe care textele le folosesc. Îl public exact cum este dat. Forma din 26 decembrie 2026 are altă adresă și îl pot înlocui dacă aprobă.
+1. Linkul către Codul penal din document deschide forma inițială din 2009. Acolo nu apar art. 256¹, art. 253 alin. (2¹), art. 231 alin. (2), art. 234 alin. (1) lit. g) și art. 158 alin. (4), pe care textele le folosesc. Îl public exact cum este dat. Forma din 26 decembrie 2026 are altă adresă și îl pot înlocui dacă aprobă.
 2. La „Furt din magazin” textul discută doar art. 229 alin. (1) lit. e). Există și Decizia ÎCCJ nr. 36/2024: un spațiu comercial care este punct de lucru al unei firme poate fi sediu profesional, relevant pentru alin. (2) lit. b), dacă acolo se desfășoară o viață privată societară.
 
 ## Verificări și publicare
