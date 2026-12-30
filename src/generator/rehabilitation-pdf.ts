@@ -69,36 +69,36 @@ export async function buildRehabilitationPdf(
     active = null;
   };
 
-    const finalParagraph = rehabilitation === "en" ? paragraphs.length - 4 : paragraphs.length - 1;
-    const measured: MeasuredParagraph[] = paragraphs.map((paragraph, index) => {
-      const style = styleOf(paragraph, index);
-      const size = style === "title" ? 14 : style === "hint" ? 9 : 11;
-      const isBold = (style === "title" || style === "heading" || style === "label") && /^[\u0020-\u024F\u2010-\u202F]*$/.test(paragraph);
-      const font = isBold ? bold : regular;
-      const wrapped = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size, A4.width - MARGIN * 2));
-      return {
-        label: style === "label" || style === "heading",
-        lines: wrapped.map((text, at) => ({
-          text, paragraph: index, size, lineHeight: size * 1.45, bold: isBold, centered: style === "title",
-          before: at === 0 ? style === "signature" || (rehabilitation === "en" && index === paragraphs.length - 2) ? 26 : style === "heading" ? 10 : 0 : 0,
-          after: at === wrapped.length - 1 ? style === "title" ? 16 : style === "label" ? 1 : 8 : 0,
-        })),
-      };
-    });
-    const planned = paginateRehabilitation(measured, A4.height - MARGIN * 2, finalParagraph);
-    planned.forEach((plannedPage, index) => {
-      if (index) newPage();
-      plannedPage.forEach((line) => {
-        y -= line.before + line.lineHeight;
-        const font = line.bold ? bold : regular;
-        selectFont(font);
-        if (line.text) page.drawText(line.text, {
-          x: line.centered ? (A4.width - font.widthOfTextAtSize(line.text, line.size)) / 2 : MARGIN,
-          y, size: line.size, color: rgb(0, 0, 0),
-        });
-        y -= line.after;
+  const finalParagraph = rehabilitation === "en" ? paragraphs.length - 4 : paragraphs.length - 1;
+  const measured: MeasuredParagraph[] = paragraphs.map((paragraph, index) => {
+    const style = styleOf(paragraph, index);
+    const size = style === "title" ? 14 : style === "hint" ? 9 : 11;
+    const isBold = (style === "title" || style === "heading" || style === "label") && /^[\u0020-\u024F\u2010-\u202F]*$/.test(paragraph);
+    const font = isBold ? bold : regular;
+    const wrapped = safe(paragraph).split("\n").flatMap((line) => wrapLine(line, font, size, A4.width - MARGIN * 2));
+    return {
+      label: style === "label" || style === "heading",
+      lines: wrapped.map((text, at) => ({
+        text, paragraph: index, size, lineHeight: size * 1.45, bold: isBold, centered: style === "title",
+        before: at === 0 ? style === "signature" || (rehabilitation === "en" && index === paragraphs.length - 2) ? 26 : style === "heading" ? 10 : 0 : 0,
+        after: at === wrapped.length - 1 ? style === "title" ? 16 : style === "label" ? 1 : 8 : 0,
+      })),
+    };
+  });
+  const planned = paginateRehabilitation(measured, A4.height - MARGIN * 2, finalParagraph);
+  planned.forEach((plannedPage, index) => {
+    if (index) newPage();
+    plannedPage.forEach((line) => {
+      y -= line.before + line.lineHeight;
+      const font = line.bold ? bold : regular;
+      selectFont(font);
+      if (line.text) page.drawText(line.text, {
+        x: line.centered ? (A4.width - font.widthOfTextAtSize(line.text, line.size)) / 2 : MARGIN,
+        y, size: line.size, color: rgb(0, 0, 0),
       });
+      y -= line.after;
     });
+  });
   const pages = pdf.getPages();
   pages.forEach((current, index) => {
     const label = `${index + 1} / ${pages.length}`;

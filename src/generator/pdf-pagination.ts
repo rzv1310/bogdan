@@ -24,6 +24,15 @@ export function paginateRehabilitation(paragraphs: MeasuredParagraph[], capacity
     const count = paragraph.lines.length;
     // A split leaves at least two lines at both ends; shorter paragraphs stay whole.
     for (let j = 1; j < count; j++) if (j < 2 || count - j < 2) forbidden.add(start + j);
+    // Blank lines delimit user-written paragraphs. Their short nonempty fragments
+    // must stay whole too, even in the middle of a much longer field value.
+    let segment = 0;
+    for (let j = 0; j <= count; j++) {
+      if (j < count && paragraph.lines[j].text.trim()) continue;
+      for (let k = segment + 1; k < j; k++) if (k - segment < 2 || j - k < 2) forbidden.add(start + k);
+      if (j < count && j > segment) forbidden.add(start + j); // keep the separator after its text
+      segment = j + 1;
+    }
     if (paragraph.label && paragraphs[i + 1]) {
       // All label lines stay with two lines of the value (or its entire shorter value).
       const end = start + count + Math.min(2, paragraphs[i + 1].lines.length);
@@ -36,7 +45,13 @@ export function paginateRehabilitation(paragraphs: MeasuredParagraph[], capacity
   // split, but its last fragment contains at least two lines and therefore real application text.
   const previous = paragraphs[finalParagraph - 1];
   const carry = previous ? Math.min(2, previous.lines.length) : 0;
-  for (let j = finalStart - carry + 1; j < lines.length; j++) forbidden.add(j);
+  // Prefer carrying two complete substantive rubrics when they and the final block fit
+  // a page. For a very long final value, carry only its last two lines instead.
+  const lastRubrics = Math.max(0, finalParagraph - 4);
+  const tailStart = offsets[lastRubrics];
+  const tailHeight = lines.slice(tailStart).reduce((n, line) => n + line.before + line.lineHeight + line.after, 0);
+  const togetherStart = tailHeight <= capacity ? tailStart : finalStart - carry;
+  for (let j = togetherStart + 1; j < lines.length; j++) forbidden.add(j);
   const pages: PdfLine[][] = [];
   let start = 0;
   while (start < lines.length) {
@@ -49,7 +64,11 @@ export function paginateRehabilitation(paragraphs: MeasuredParagraph[], capacity
       if (next > capacity + 0.001) break;
       height = next;
       end++;
-      if (!forbidden.has(end)) lastBreak = end;
+      // A continuation fragment must also have two lines on this page, not just at
+      // the global start/end of the paragraph (important across three or more pages).
+      const partial = end < lines.length && lines[end - 1].paragraph === lines[end].paragraph;
+      const fragmentStart = Math.max(start, offsets[lines[end - 1].paragraph]);
+      if (!forbidden.has(end) && (!partial || end - fragmentStart >= 2)) lastBreak = end;
     }
     if (end === lines.length) lastBreak = end;
     if (lastBreak === start) throw new Error('An indivisible PDF block exceeds the printable page');

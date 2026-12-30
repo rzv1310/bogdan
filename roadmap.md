@@ -106,7 +106,7 @@
 - [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the 10 pages (H1 and content, not only 200), 20 language switches, calculators, form, 28 downloads with headers and bytes, the three sitemaps (86/198/105/199), Schema.org Validator and Google Rich Results Test. Waits on the deploy that starts after this turn ends.
 
 # Rehabilitation PDF pagination
-- [ ] Reproduce EN and RO exports with fictitious data; preserve Word and static-file baselines.
-- [ ] Implement measured PDF pagination, grouped final block, orphan/widow rules; keep other exports unchanged.
-- [ ] Run regression tests, full build, visual PDF inspection and desktop/mobile/offline browser checks.
-- [ ] Verify the corrected version on avocatpenalbucuresti.ro after the existing Netlify flow publishes it; attach standard and draft PDFs.
+- [x] Reproduce EN and RO exports with fictitious data; both could put only the final date/signature on page 3. Preserve Word and static-file baselines.
+- [x] Implement isolated measured PDF pagination, grouped date/signature plus substantive tail, orphan/widow rules including blank-line paragraph separators; Word, complaint form and 28 static files unchanged.
+- [x] Regression tests and full build pass (503 tests, 199 routes, 0 SEO errors); real PDFs inspected, Word/text parity checked for all 24 real browser exports and desktop/mobile/offline browser scenarios pass. Full-repository lint has 49 pre-existing errors; changed-file lint passes.
+- [ ] Verify final planner byte-for-byte on avocatpenalbucuresti.ro after the existing Netlify flow publishes the final commit. The currently live version passed 12 standard/draft/long exports on desktop/mobile/offline; all 28 static downloads return 200 with the same text (EN files and RO PDFs byte-identical; RO DOCX packaging differs), but its generator differs from the final local version; no connected Netlify service can trigger the final deploy during this turn. Standard and draft sample PDFs prepared with fictional data.

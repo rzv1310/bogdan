@@ -35,3 +35,24 @@ describe('rehabilitation PDF pagination',()=>{
   expect(pages).toHaveLength(count); expect(pages.every(p=>p.length>0)).toBe(true);
  });
 });
+
+it('never isolates a one-line middle fragment when spacing nearly fills a continuation page',()=>{
+ const paragraphs=[p(30,0),p(1,1,true),p(1,2),p(2,3)];
+ paragraphs[0].lines[10].before=75;
+ const pages=paginateRehabilitation(paragraphs,100,3);
+ for(const page of pages) {
+  const middle=page.filter(l=>l.paragraph===0);
+  if(middle.length) expect(middle.length).toBeGreaterThanOrEqual(2);
+ }
+ expect(pages.flat()).toEqual(paragraphs.flatMap(p=>p.lines));
+});
+
+it('keeps short user paragraphs whole across blank-line separators',()=>{
+ const body=p(9,1); body.lines[2].text='';body.lines[5].text='';
+ const paragraphs=[p(5,0),body,p(1,2,true),p(1,3),p(2,4)];
+ const pages=paginateRehabilitation(paragraphs,100,4);
+ for(const pair of [['1:0','1:1'],['1:3','1:4'],['1:6','1:7','1:8']]) {
+  const where=pages.findIndex(page=>page.some(line=>line.text===pair[0]));
+  expect(pages[where].map(line=>line.text)).toEqual(expect.arrayContaining(pair));
+ }
+});
