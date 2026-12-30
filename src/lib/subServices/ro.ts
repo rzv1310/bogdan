@@ -2329,6 +2329,11 @@ export const inselaciuneFraudaRo: SubServicePageData = {
           { text: "avocat cu experiență în drept penal", to: "/" },
           { text: " te poate ajuta să înțelegi dacă faptele reclamate pot atrage răspunderea penală." },
         ],
+        [
+          { text: "Dacă bunul a fost predat pentru un anumit scop și disputa a apărut abia la restituire, verific dacă este vorba despre " },
+          { text: "abuz de încredere", to: "/servicii/abuz-de-incredere" },
+          { text: "." },
+        ],
       ],
     },
     {
@@ -2348,6 +2353,13 @@ export const inselaciuneFraudaRo: SubServicePageData = {
       calloutAfterBulletsCta: "Sună oricum",
       ctaWhatsApp: true,
       ctaWhatsAppLabel: "Trimite-mi actele pe WhatsApp",
+      closingBlocks: [
+        { type: "p", content: [
+          { text: "Dacă ai cumpărat un obiect despre care afli că ar proveni dintr-o infracțiune, păstrează anunțul și conversațiile cu vânzătorul. Pot conta într-un dosar de " },
+          { text: "tăinuire", to: "/servicii/tainuire" },
+          { text: "." },
+        ] },
+      ],
     },
     {
       h2: "Ce este infracțiunea de înșelăciune",
@@ -2585,6 +2597,11 @@ export const delapidareRo: SubServicePageData = {
           { text: "Dacă angajatorul îți impută o lipsă în gestiune și te acuză de delapidare, discută cu un " },
           { text: "avocat pentru dosare penale", to: "/" },
           { text: " înainte de a semna un angajament de plată sau de a da explicații scrise." },
+        ],
+        [
+          { text: "Dacă acuzația privește o decizie de administrare care ar fi provocat o pagubă, verific și în ce măsură poate fi vorba despre " },
+          { text: "gestiune frauduloasă", to: "/servicii/gestiune-frauduloasa" },
+          { text: "." },
         ],
       ],
     },
@@ -7899,6 +7916,13 @@ export const conducereFaraPermisRo: SubServicePageData = {
         "eventualele acuzații conexe reținute în același dosar;",
         "antecedentele și conduita, pentru individualizarea pedepsei.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă proprietarul susține că ai luat mașina fără acordul lui, analizăm separat și un posibil " },
+          { text: "furt în scop de folosință", to: "/servicii/furt-in-scop-de-folosinta" },
+          { text: "." },
+        ],
+      ],
       cta: "☎ Sună-mă acum - +40 745 506 443",
       ctaIcon: false,
     },
@@ -8739,6 +8763,11 @@ export const loviriVatamareCorporalaRo: SubServicePageData = {
           { text: "infracțiuni contra persoanei", to: "/servicii/infractiuni-contra-persoanei" },
           { text: "." },
         ],
+        [
+          { text: "Dacă agresiunea a avut legătură cu luarea sau păstrarea unui bun, verific și condițiile în care poate exista " },
+          { text: "tâlhărie", to: "/servicii/talharie" },
+          { text: "." },
+        ],
       ],
       cta: "☎ Sună-mă acum - +40 745 506 443",
       ctaIcon: false,
@@ -9168,6 +9197,11 @@ export const santajHartuireRo: SubServicePageData = {
           { text: "Dacă primești mesaje prin care cineva îți cere bani în schimbul păstrării confidențialității unor informații personale, poți apela la un " },
           { text: "avocat penalist din Capitală", to: "/" },
           { text: " pentru a analiza situația și probele disponibile." },
+        ],
+        [
+          { text: "Dacă amenințarea a fost folosită pentru a lua un bun pe loc, trebuie analizată și diferența față de " },
+          { text: "tâlhărie", to: "/servicii/talharie" },
+          { text: "." },
         ],
       ],
     },

@@ -59,6 +59,8 @@ Dacă ți-a dispărut un bun din locuință, descrie cine stătea acolo și în 
 
 Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și descrie leziunile pe care le-ai suferit, în măsura în care le cunoști la momentul depunerii plângerii. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului.
 
+Găsești modele de plângere prealabilă și pentru [tulburare de posesie](/servicii/tulburare-de-posesie) și [gestiune frauduloasă](/servicii/gestiune-frauduloasa).
+
 ## Cine poate depune plângerea prealabilă? {#cine}
 
 O poți formula personal sau prin mandatar cu mandat special. Procura se atașează plângerii. Dacă îți dorești ca un avocat să depună documentul, precizează acest lucru când stabiliți mandatul.

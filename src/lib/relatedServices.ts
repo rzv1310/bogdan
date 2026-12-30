@@ -1,6 +1,7 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import executarePedepse from "./schemas/executare-index.json";
+import patrimoniu from "./schemas/patrimoniu-index.json";
 import sentenceEnforcement from "./schemas/sentence-enforcement-index.json";
 import { services, servicesEn } from "./services";
 import { roToEn } from "./routeMap";
@@ -10,6 +11,7 @@ export const relatedServices: Record<string, string[]> = {
   // "Servicii conexe" of the ten court defence pages: the exact lists of the approved document.
   ...Object.fromEntries(aparareInstanta.pages.map((page) => [page.path, page.related.map((link) => link.to)])),
   ...Object.fromEntries(executarePedepse.pages.slice(1).map((page) => [page.path, page.related.map((link) => link.to)])),
+  ...Object.fromEntries(patrimoniu.pages.slice(1).map((page) => [page.path, page.related.map((link) => link.to)])),
   "/servicii/drept-penal-international": [
     "/servicii/masuri-preventive",
     "/servicii/urmarire-penala",
@@ -98,6 +100,7 @@ export const relatedServices: Record<string, string[]> = {
 export const subServiceGroups: Record<string, string[]> = {
   [aparareInstanta.pages[0].path]: aparareInstanta.pages.slice(1).map((page) => page.path),
   [executarePedepse.pages[0].path]: executarePedepse.pages.slice(1).map((page) => page.path),
+  [patrimoniu.pages[0].path]: patrimoniu.pages.slice(1).map((page) => page.path),
   "/servicii/urmarire-penala": [
     "/servicii/audiere-politie-parchet",
     "/servicii/perchezitie-domiciliara",
@@ -182,6 +185,7 @@ function subServiceTargets(roPath: string): string[] {
 const extraLabelsRo: Record<string, string> = {
   ...Object.fromEntries(aparareInstanta.pages.map((page) => [page.path, page.breadcrumb])),
   ...Object.fromEntries(executarePedepse.pages.map((page) => [page.path, page.breadcrumb])),
+  ...Object.fromEntries(patrimoniu.pages.map((page) => [page.path, page.breadcrumb])),
   "/servicii/audiere-politie-parchet": "Audiere Poliție și Parchet",
   "/servicii/perchezitie-domiciliara": "Percheziție domiciliară",
   "/servicii/perchezitie-informatica": "Percheziție informatică",

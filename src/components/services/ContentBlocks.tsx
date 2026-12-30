@@ -13,6 +13,7 @@ export type InlineSegment = {
 export type ContentBlock =
   | { type: "p"; content: InlineSegment[] }
   | { type: "ul" | "ol"; items: InlineSegment[][] }
+  | { type: "table"; head: InlineSegment[][]; rows: InlineSegment[][][] }
   /** An interactive block mounted at this place, looked up by name in `widgets`. */
   | { type: "widget"; name: string }
   | { type: "quote"; content: InlineSegment[]; /** Language of the quoted text when it differs from the page. */ lang?: string };
@@ -25,6 +26,13 @@ export function Inline({ segments }: { segments: InlineSegment[] }) {
     <>
       {segments.map((segment, index) => {
         const text = segment.bold ? <strong>{segment.text}</strong> : segment.text;
+        if (segment.to?.startsWith("/documente/")) {
+          return (
+            <a key={index} href={segment.to} download={segment.to.split("/").pop()} className={`${LINK_CLASS} inline-block py-1`}>
+              {text}
+            </a>
+          );
+        }
         if (segment.to) {
           return (
             <Link key={index} to={segment.to} className={LINK_CLASS}>
@@ -74,6 +82,41 @@ export default function ContentBlocks({ blocks, widgets }: { blocks?: ContentBlo
             <blockquote key={index} lang={block.lang} className="rounded-lg border border-accent bg-[#faf0e6] px-5 py-4 text-foreground">
               <Inline segments={block.content} />
             </blockquote>
+          );
+        }
+        if (block.type === "table") {
+          return (
+            // The table scrolls inside its own box on narrow screens, also with the keyboard.
+            <div key={index} role="region" aria-label={block.head.map((cell) => cell.map((segment) => segment.text).join("")).join(", ")} tabIndex={0} className="overflow-x-auto rounded-lg border border-border">
+              <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                <thead className="bg-[#faf0e6]">
+                  <tr>
+                    {block.head.map((cell, cellIndex) => (
+                      <th key={cellIndex} scope="col" className="p-3 font-semibold align-top">
+                        <Inline segments={cell} />
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, rowIndex) => (
+                    <tr key={rowIndex} className="border-t border-border">
+                      {row.map((cell, cellIndex) =>
+                        cellIndex === 0 ? (
+                          <th key={cellIndex} scope="row" className="p-3 font-medium align-top">
+                            <Inline segments={cell} />
+                          </th>
+                        ) : (
+                          <td key={cellIndex} className="p-3 align-top">
+                            <Inline segments={cell} />
+                          </td>
+                        ),
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           );
         }
         const List = block.type;

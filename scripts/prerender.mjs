@@ -19,7 +19,7 @@ const root = path.resolve(__dirname, "..");
 const distDir = path.join(root, "dist");
 
 // Safety net for publish output limits - keep well below platform caps.
-const MAX_PRERENDER_PAGES = 200;
+const MAX_PRERENDER_PAGES = 500;
 
 const AUTHOR_OVERRIDES = { "/": "Avocat Penal Bucuresti Bogdan Lamatic" };
 

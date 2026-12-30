@@ -71,6 +71,16 @@ const IntrerupereaExecutariiPedepsei = lazyRoute(() => import("./pages/services/
 const SuspendareaExecutariiPedepsei = lazyRoute(() => import("./pages/services/suspendarea-executarii-pedepsei"));
 const PrescriptiaExecutariiPedepsei = lazyRoute(() => import("./pages/services/prescriptia-executarii-pedepsei"));
 const RevocareaSuspendarii = lazyRoute(() => import("./pages/services/revocarea-suspendarii"));
+const InfractiuniContraPatrimoniului = lazyRoute(() => import("./pages/services/infractiuni-contra-patrimoniului"));
+const Furt = lazyRoute(() => import("./pages/services/furt"));
+const FurtInScopDeFolosinta = lazyRoute(() => import("./pages/services/furt-in-scop-de-folosinta"));
+const Talharie = lazyRoute(() => import("./pages/services/talharie"));
+const AbuzDeIncredere = lazyRoute(() => import("./pages/services/abuz-de-incredere"));
+const Tainuire = lazyRoute(() => import("./pages/services/tainuire"));
+const Distrugere = lazyRoute(() => import("./pages/services/distrugere"));
+const TulburareDePosesie = lazyRoute(() => import("./pages/services/tulburare-de-posesie"));
+const InsusireaBunuluiGasit = lazyRoute(() => import("./pages/services/insusirea-bunului-gasit"));
+const GestiuneFrauduloasa = lazyRoute(() => import("./pages/services/gestiune-frauduloasa"));
 const DreptPenalInternational = lazyRoute(() => import("./pages/services/drept-penal-international"));
 const Extradare = lazyRoute(() => import("./pages/services/extradare"));
 const MandatEuropeanArestare = lazyRoute(() => import("./pages/services/mandat-european-arestare"));
@@ -302,6 +312,16 @@ export default function AppRoutes() {
           <Route path="/servicii/suspendarea-executarii-pedepsei" element={<SuspendareaExecutariiPedepsei />} />
           <Route path="/servicii/prescriptia-executarii-pedepsei" element={<PrescriptiaExecutariiPedepsei />} />
           <Route path="/servicii/revocarea-suspendarii" element={<RevocareaSuspendarii />} />
+          <Route path="/servicii/infractiuni-contra-patrimoniului" element={<InfractiuniContraPatrimoniului />} />
+          <Route path="/servicii/furt" element={<Furt />} />
+          <Route path="/servicii/furt-in-scop-de-folosinta" element={<FurtInScopDeFolosinta />} />
+          <Route path="/servicii/talharie" element={<Talharie />} />
+          <Route path="/servicii/abuz-de-incredere" element={<AbuzDeIncredere />} />
+          <Route path="/servicii/tainuire" element={<Tainuire />} />
+          <Route path="/servicii/distrugere" element={<Distrugere />} />
+          <Route path="/servicii/tulburare-de-posesie" element={<TulburareDePosesie />} />
+          <Route path="/servicii/insusirea-bunului-gasit" element={<InsusireaBunuluiGasit />} />
+          <Route path="/servicii/gestiune-frauduloasa" element={<GestiuneFrauduloasa />} />
           <Route path="/servicii/criminalitate-economica" element={<CriminalitateEconomica />} />
           <Route path="/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" element={<CoruptieSiFunctiePublica />} />
           <Route path="/servicii/investigatii-privind-activele-cripto" element={<InvestigatiiCripto />} />

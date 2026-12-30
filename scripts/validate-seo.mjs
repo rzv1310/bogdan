@@ -18,6 +18,16 @@ const distDir = path.join(root, "dist");
 
 /** Routes that intentionally exist only in Romanian (no hreflang pair). */
 const RO_ONLY = new Set([
+  "/servicii/infractiuni-contra-patrimoniului",
+  "/servicii/furt",
+  "/servicii/furt-in-scop-de-folosinta",
+  "/servicii/talharie",
+  "/servicii/abuz-de-incredere",
+  "/servicii/tainuire",
+  "/servicii/distrugere",
+  "/servicii/tulburare-de-posesie",
+  "/servicii/insusirea-bunului-gasit",
+  "/servicii/gestiune-frauduloasa",
   "/cazuri-reprezentative",
   "/calculator-despagubiri",
   "/te-cheama-politia-prin-telefon",

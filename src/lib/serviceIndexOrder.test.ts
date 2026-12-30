@@ -9,9 +9,12 @@ type Entry = { "@type": string; position: number; item: { "@id": string; "@type"
 describe("/servicii ItemList follows the visible service links", () => {
   const graph = serviceGraph("/servicii")!["@graph"] as unknown as Record<string, unknown>[];
   const list = graph.find((node) => node["@type"] === "ItemList") as { numberOfItems: number; itemListElement: Entry[] };
-  // Every link the cards render, in DOM order: sub-service links first, then the card's own link.
+  // Every link the cards render, in DOM order: sub-service links first, then the card's own link; a linked title comes first.
   const visible = roServiceIndexGroups.flatMap((group) =>
-    group.cards.flatMap((card) => [...card.subServices.flatMap((sub) => (sub.to ? [sub.to] : [])), card.to]),
+    group.cards.flatMap((card) => {
+      const links = card.subServices.flatMap((sub) => (sub.to ? [sub.to] : []));
+      return card.cta ? [...links, card.to] : [card.to, ...links];
+    }),
   );
 
   it("lists the same URLs in the same order as the page", () => {

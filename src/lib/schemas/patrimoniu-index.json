@@ -1,0 +1,348 @@
+{
+  "card": {
+    "title": "Infracțiuni contra patrimoniului",
+    "subServices": [
+      {
+        "label": "Furt și furt calificat",
+        "to": "/servicii/furt"
+      },
+      {
+        "label": "Furt în scop de folosință",
+        "to": "/servicii/furt-in-scop-de-folosinta"
+      },
+      {
+        "label": "Tâlhărie și tâlhărie calificată",
+        "to": "/servicii/talharie"
+      },
+      {
+        "label": "Abuz de încredere",
+        "to": "/servicii/abuz-de-incredere"
+      },
+      {
+        "label": "Tăinuire",
+        "to": "/servicii/tainuire"
+      },
+      {
+        "label": "Distrugere",
+        "to": "/servicii/distrugere"
+      },
+      {
+        "label": "Tulburare de posesie",
+        "to": "/servicii/tulburare-de-posesie"
+      },
+      {
+        "label": "Însușirea bunului găsit",
+        "to": "/servicii/insusirea-bunului-gasit"
+      },
+      {
+        "label": "Gestiune frauduloasă",
+        "to": "/servicii/gestiune-frauduloasa"
+      }
+    ],
+    "to": "/servicii/infractiuni-contra-patrimoniului",
+    "fullRow": true
+  },
+  "pages": [
+    {
+      "path": "/servicii/infractiuni-contra-patrimoniului",
+      "slug": "infractiuni-contra-patrimoniului",
+      "breadcrumb": "Infracțiuni contra patrimoniului",
+      "title": "Avocat infracțiuni contra patrimoniului București - Bogdan Lamatic",
+      "description": "Ai fost acuzat de furt, tâlhărie sau distrugere? Află ce probe contează, când este necesară plângerea prealabilă și cum poți cere despăgubiri.",
+      "related": []
+    },
+    {
+      "path": "/servicii/furt",
+      "slug": "furt",
+      "breadcrumb": "Furt și furt calificat",
+      "title": "Avocat furt și furt calificat București - Pedepse și calculator",
+      "description": "Verifică diferența dintre furt simplu și calificat, limitele de pedeapsă și ce contează la prima abatere. Descarcă modelul de plângere pentru furt.",
+      "related": [
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/furt-in-scop-de-folosinta",
+      "slug": "furt-in-scop-de-folosinta",
+      "breadcrumb": "Furt în scop de folosință",
+      "title": "Furt în scop de folosință - Avocat București, art. 230",
+      "description": "Ai luat o mașină fără acord și ai restituit-o? Vezi ce relevanță au intenția, permisiunea anterioară și traseul. Calculează limitele din art. 230.",
+      "related": [
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/talharie",
+      "slug": "talharie",
+      "breadcrumb": "Tâlhărie și tâlhărie calificată",
+      "title": "Avocat tâlhărie și tâlhărie calificată în București",
+      "description": "Află când furtul urmat de violență poate deveni tâlhărie, ce pedepse prevede legea și ce înregistrări trebuie păstrate înainte de audiere.",
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/abuz-de-incredere",
+      "slug": "abuz-de-incredere",
+      "breadcrumb": "Abuz de încredere",
+      "title": "Abuz de încredere - Avocat București și model de plângere",
+      "description": "Ai împrumutat o mașină sau un bun și nu îl mai primești înapoi? Verifică art. 238, termenul plângerii prealabile și probele. Model Word și PDF.",
+      "related": [
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/tainuire",
+      "slug": "tainuire",
+      "breadcrumb": "Tăinuire",
+      "title": "Avocat tăinuire București - Ce prevede art. 270 Cod penal",
+      "description": "Ai cumpărat un telefon sau o mașină și poliția spune că bunul provine dintr-o infracțiune? Vezi ce contează la audiere și ce dovezi să păstrezi.",
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/distrugere",
+      "slug": "distrugere",
+      "breadcrumb": "Distrugere",
+      "title": "Distrugere - Avocat București, art. 253 și model de plângere",
+      "description": "Mașină zgâriată, geam spart sau incendiu? Vezi când este necesară plângerea prealabilă, ce probe contează și cum documentezi paguba. Word și PDF.",
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/tulburare-de-posesie",
+      "slug": "tulburare-de-posesie",
+      "breadcrumb": "Tulburare de posesie",
+      "title": "Tulburare de posesie - Avocat și model de plângere, art. 256",
+      "description": "Vecinul a mutat gardul sau a ocupat o parte din teren? Află când poate fi vorba despre o infracțiune și descarcă modelul de plângere prealabilă.",
+      "related": [
+        {
+          "label": "Furt și furt calificat",
+          "to": "/servicii/furt"
+        },
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/insusirea-bunului-gasit",
+      "slug": "insusirea-bunului-gasit",
+      "breadcrumb": "Însușirea bunului găsit",
+      "title": "Însușirea bunului găsit - Termenul de 10 zile și art. 243",
+      "description": "Ai găsit un telefon sau ai primit bani din greșeală? Află ce înseamnă termenul de 10 zile, de când curge și cum poți dovedi predarea bunului.",
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/gestiune-frauduloasa",
+      "slug": "gestiune-frauduloasa",
+      "breadcrumb": "Gestiune frauduloasă",
+      "title": "Avocat gestiune frauduloasă București - Art. 242 Cod penal",
+      "description": "Verifică atribuțiile administratorului, paguba și diferența față de delapidare. Descarcă modelul de plângere prealabilă în Word sau PDF.",
+      "related": [
+        {
+          "label": "Furt și furt calificat",
+          "to": "/servicii/furt"
+        },
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        }
+      ]
+    }
+  ]
+}

@@ -159,6 +159,9 @@ export default function ReprezentareaVictimelor() {
               Calculator despăgubiri
             </Link>
           </p>
+          <p>
+            În dosarele privind <Link to="/servicii/infractiuni-contra-patrimoniului" className="text-primary underline underline-offset-2">infracțiuni contra patrimoniului</Link>, separăm valoarea bunurilor recuperate de pierderea pe care o mai ai de acoperit.
+          </p>
         </CardContent>
       </Card>
 

@@ -38,6 +38,67 @@ for = "/documente/plangeri/*"
   [headers.values]
   X-Robots-Tag = "noindex"
 
+# Complaint models linked from the property offence pages: downloaded with their full name (noindex comes from the rule above).
+[[headers]]
+for = "/documente/plangeri/furt.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"furt.docx\""
+
+[[headers]]
+for = "/documente/plangeri/furt.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"furt.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/abuz-incredere.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"abuz-incredere.docx\""
+
+[[headers]]
+for = "/documente/plangeri/abuz-incredere.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"abuz-incredere.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/distrugere.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"distrugere.docx\""
+
+[[headers]]
+for = "/documente/plangeri/distrugere.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"distrugere.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/tulburare-de-posesie.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"tulburare-de-posesie.docx\""
+
+[[headers]]
+for = "/documente/plangeri/tulburare-de-posesie.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"tulburare-de-posesie.pdf\""
+
+[[headers]]
+for = "/documente/plangeri/gestiune-frauduloasa.docx"
+  [headers.values]
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"gestiune-frauduloasa.docx\""
+
+[[headers]]
+for = "/documente/plangeri/gestiune-frauduloasa.pdf"
+  [headers.values]
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"gestiune-frauduloasa.pdf\""
+
 # Self-contained online forms, loaded only in a sandboxed iframe by /blog/plangere-penala
 # and /servicii/reabilitare-cazier-judiciar. Neither is not a page of its own: no index, no connections.
 [[headers]]

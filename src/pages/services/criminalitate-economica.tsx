@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { useServiceSEO } from "@/hooks/useServiceSEO";
 import { Card, CardHeader, CardContent } from "@/components/ui/card";
@@ -114,6 +115,9 @@ export default function CriminalitateEconomica() {
                 </div>
               </li>
             </ul>
+            <p className="mt-4">
+              Dacă dosarul privește administrarea ori restituirea unor bunuri, verific și regulile privind <Link to="/servicii/infractiuni-contra-patrimoniului" className="text-primary underline underline-offset-2">infracțiunile contra patrimoniului</Link>.
+            </p>
           </section>
 
           <figure className="py-4">

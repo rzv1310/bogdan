@@ -434,6 +434,28 @@
     ]
    },
    {
+    "type": "p",
+    "text": [
+     {
+      "t": "Dacă un obiect a dispărut, împrejurările în care l-ai văzut ultima dată pot ajuta la diferențierea între "
+     },
+     {
+      "t": "furt",
+      "href": "/servicii/furt"
+     },
+     {
+      "t": " și "
+     },
+     {
+      "t": "însușirea bunului găsit",
+      "href": "/servicii/insusirea-bunului-gasit"
+     },
+     {
+      "t": "."
+     }
+    ]
+   },
+   {
     "type": "marker",
     "kind": "FILE",
     "key": "furt"
@@ -547,6 +569,28 @@
     ]
    },
    {
+    "type": "p",
+    "text": [
+     {
+      "t": "Dacă paguba a apărut după mutarea unui gard, descrie separat deteriorarea bunului și ocuparea terenului. Pot fi relevante atât "
+     },
+     {
+      "t": "distrugerea",
+      "href": "/servicii/distrugere"
+     },
+     {
+      "t": ", cât și "
+     },
+     {
+      "t": "tulburarea de posesie",
+      "href": "/servicii/tulburare-de-posesie"
+     },
+     {
+      "t": "."
+     }
+    ]
+   },
+   {
     "type": "marker",
     "kind": "FILE",
     "key": "distrugere"
@@ -626,6 +670,21 @@
     "text": [
      {
       "t": "Arată în ce scop ai încredințat bunul și ce drept avea persoana să îl folosească. Anexează dovada predării și solicitările de restituire, împreună cu răspunsurile primite."
+     }
+    ]
+   },
+   {
+    "type": "p",
+    "text": [
+     {
+      "t": "Vezi ce trebuie să poți dovedi într-un dosar de "
+     },
+     {
+      "t": "abuz de încredere",
+      "href": "/servicii/abuz-de-incredere"
+     },
+     {
+      "t": " despre scopul predării și obligația de restituire."
      }
     ]
    },
@@ -2070,6 +2129,28 @@
     "text": [
      {
       "t": "Când este necesară plângerea prealabilă, se aplică regula celor 3 luni. Dacă ai fost rănit într-un accident, semnalează fapta și descrie leziunile pe care le-ai suferit, în măsura în care le cunoști la momentul depunerii plângerii. Nu presupune că termenul începe doar după obținerea certificatului medico-legal sau după terminarea tratamentului."
+     }
+    ]
+   },
+   {
+    "type": "p",
+    "text": [
+     {
+      "t": "Găsești modele de plângere prealabilă și pentru "
+     },
+     {
+      "t": "tulburare de posesie",
+      "href": "/servicii/tulburare-de-posesie"
+     },
+     {
+      "t": " și "
+     },
+     {
+      "t": "gestiune frauduloasă",
+      "href": "/servicii/gestiune-frauduloasa"
+     },
+     {
+      "t": "."
      }
     ]
    },

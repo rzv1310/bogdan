@@ -86,6 +86,8 @@ export interface SubServiceSection {
   calloutAfterSubsections?: string;
   /** Optional inline phone CTA button rendered inside the after-subsections callout. */
   calloutAfterSubsectionsCta?: string;
+  /** Content shown last in the section. */
+  closingBlocks?: ContentBlock[];
   /** Optional main CTA rendered after the subsections block. */
   ctaAfterSubsections?: string;
 }
@@ -228,6 +230,7 @@ function collectContextualPaths(data: SubServicePageData): string[] {
       fromBlocks(sub.blocks);
     });
     fromBlocks(section.blocks);
+    fromBlocks(section.closingBlocks);
   });
 
   const hrefPattern = /href="((?:\/en)?\/serv[^"]+)"/g;
@@ -586,6 +589,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
                 ctaIcon={false}
               />
             )}
+            <ContentBlocks blocks={section.closingBlocks} />
           </CardContent>
         </Card>
         {data.reviewAfterSection === sectionIndex && (

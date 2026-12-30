@@ -1,5 +1,6 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
+import patrimoniu from "./schemas/patrimoniu-index.json";
 /** JSON-LD pentru rutele românești de servicii. Funcționează și la prerandare. */
 import { schemaBusinessIdentity } from "./schemas/businessIdentity";
 import { roServiceIndexPaths } from "./serviceGroups";
@@ -1255,8 +1256,8 @@ const pages: Record<string,PageData> = {
   }
 };
 // "Apărare în instanță și căi de atac": names, titles and trails come from the approved document.
-// The same holds for "Executarea pedepselor și reabilitare".
-for (const [pillar, item] of [aparareInstanta, executarePedepse].flatMap(({ pages: list }) => list.map((page) => [list[0], page] as const))) {
+// The same holds for "Executarea pedepselor și reabilitare" and "Infracțiuni contra patrimoniului".
+for (const [pillar, item] of [aparareInstanta, executarePedepse, patrimoniu].flatMap(({ pages: list }) => list.map((page) => [list[0], page] as const))) {
   rows.push([item.slug, item.breadcrumb]);
   pages[item.slug] = {
     title: item.title,

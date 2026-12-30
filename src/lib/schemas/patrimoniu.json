@@ -1,0 +1,2638 @@
+{
+  "card": {
+    "title": "Infracțiuni contra patrimoniului",
+    "subServices": [
+      {
+        "label": "Furt și furt calificat",
+        "to": "/servicii/furt"
+      },
+      {
+        "label": "Furt în scop de folosință",
+        "to": "/servicii/furt-in-scop-de-folosinta"
+      },
+      {
+        "label": "Tâlhărie și tâlhărie calificată",
+        "to": "/servicii/talharie"
+      },
+      {
+        "label": "Abuz de încredere",
+        "to": "/servicii/abuz-de-incredere"
+      },
+      {
+        "label": "Tăinuire",
+        "to": "/servicii/tainuire"
+      },
+      {
+        "label": "Distrugere",
+        "to": "/servicii/distrugere"
+      },
+      {
+        "label": "Tulburare de posesie",
+        "to": "/servicii/tulburare-de-posesie"
+      },
+      {
+        "label": "Însușirea bunului găsit",
+        "to": "/servicii/insusirea-bunului-gasit"
+      },
+      {
+        "label": "Gestiune frauduloasă",
+        "to": "/servicii/gestiune-frauduloasa"
+      }
+    ],
+    "to": "/servicii/infractiuni-contra-patrimoniului",
+    "fullRow": true
+  },
+  "pages": [
+    {
+      "path": "/servicii/infractiuni-contra-patrimoniului",
+      "slug": "infractiuni-contra-patrimoniului",
+      "breadcrumb": "Infracțiuni contra patrimoniului",
+      "title": "Avocat infracțiuni contra patrimoniului București - Bogdan Lamatic",
+      "description": "Ai fost acuzat de furt, tâlhărie sau distrugere? Află ce probe contează, când este necesară plângerea prealabilă și cum poți cere despăgubiri.",
+      "h1": "Avocat pentru infracțiuni contra patrimoniului în București",
+      "intro": [
+        "Cine avea bunul înainte să dispară? Îl primise pentru a-l folosi, trebuia să îl păstreze sau l-a luat fără permisiune? Răspunsurile mă ajută să înțeleg ce s-a întâmplat, chiar dacă nu cunoști denumirea infracțiunii.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". Dacă ai primit o citație, verific în ce calitate ești chemat. Dacă ai suferit o pagubă, îți explic ce probe merită păstrate imediat și în ce termen poți depune plângerea."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Care dintre situații se apropie de a ta?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Un bun a dispărut sau a fost luat fără acord",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă lipsește un obiect din locuință, magazin sau mașină, notează când l-ai văzut ultima dată și cine avea acces la el. Pentru "
+                    },
+                    {
+                      "text": "furt și furt calificat",
+                      "to": "/servicii/furt"
+                    },
+                    {
+                      "text": " contează inclusiv locul, momentul și modul în care a fost luat bunul."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă este vorba despre un vehicul luat pentru o deplasare și apoi restituit, verific dacă există indicii de "
+                    },
+                    {
+                      "text": "furt în scop de folosință",
+                      "to": "/servicii/furt-in-scop-de-folosinta"
+                    },
+                    {
+                      "text": ". Dacă persoana a primit obiectul din greșeală sau l-a găsit, se aplică reguli distincte privind "
+                    },
+                    {
+                      "text": "însușirea bunului găsit",
+                      "to": "/servicii/insusirea-bunului-gasit"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Au existat amenințări sau violențe",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Spune-mi în ce ordine s-au petrecut lucrurile. Violența poate fi relevantă pentru "
+                    },
+                    {
+                      "text": "tâlhărie",
+                      "to": "/servicii/talharie"
+                    },
+                    {
+                      "text": " chiar și după luarea bunului, de exemplu dacă persoana a folosit-o pentru a scăpa."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai predat bunul sau ai încredințat cuiva administrarea lui",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Un autoturism dat temporar și nerestituit poate ridica problema unui "
+                    },
+                    {
+                      "text": "abuz de încredere",
+                      "to": "/servicii/abuz-de-incredere"
+                    },
+                    {
+                      "text": ". Dacă paguba s-a produs în cursul administrării bunurilor tale, verific atribuțiile persoanei și condițiile în care poate exista "
+                    },
+                    {
+                      "text": "gestiune frauduloasă",
+                      "to": "/servicii/gestiune-frauduloasa"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă ai făcut plata pe baza unei informații false, păstrează oferta și conversațiile anterioare transferului. Acestea mă ajută să verific dacă există indicii de "
+                    },
+                    {
+                      "text": "înșelăciune",
+                      "to": "/servicii/inselaciune-frauda"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Bunul a fost deteriorat sau terenul a fost ocupat",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru o acuzație de "
+                    },
+                    {
+                      "text": "distrugere",
+                      "to": "/servicii/distrugere"
+                    },
+                    {
+                      "text": ", compar starea bunului înainte și după incident. Pentru "
+                    },
+                    {
+                      "text": "tulburare de posesie",
+                      "to": "/servicii/tulburare-de-posesie"
+                    },
+                    {
+                      "text": ", mă interesează cine folosea efectiv imobilul și cum s-a produs ocuparea."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai cumpărat un bun căutat de poliție",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Păstrează anunțul, dovada plății și discuțiile cu vânzătorul. "
+                    },
+                    {
+                      "text": "Tăinuirea",
+                      "to": "/servicii/tainuire"
+                    },
+                    {
+                      "text": " este o infracțiune contra înfăptuirii justiției. O prezint aici pentru că poate apărea în același dosar cu furtul bunului."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce verific înainte de prima audiere?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Ce scrie în citație, cine a emis-o și când trebuie să te prezinți."
+                  }
+                ],
+                [
+                  {
+                    "text": "Care este ultimul moment asupra căruia persoanele implicate sunt de acord."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce se poate verifica independent prin acte, plăți, imagini sau martori."
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce înregistrări riscă să fie suprascrise și cui îi putem cere păstrarea lor."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ești chemat la "
+                },
+                {
+                  "text": "audiere la poliție sau la parchet",
+                  "to": "/servicii/audiere-politie-parchet"
+                },
+                {
+                  "text": ", îți explic drepturile pe care le ai în calitatea comunicată și pregătim documentele pe care le poți prezenta."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum ceri recuperarea prejudiciului?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Separăm bunurile pe care le poți identifica și solicita înapoi de pierderile pentru care ceri bani. Pentru fiecare sumă îți cer documentul din care rezultă și explicația legăturii cu fapta."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă vrei despăgubiri în procesul penal, discutăm "
+                },
+                {
+                  "text": "constituirea ca parte civilă",
+                  "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+                },
+                {
+                  "text": ". În principiu, o poți face până la începerea cercetării judecătorești. Trebuie să indici natura și întinderea pretențiilor, motivele și probele. Simpla menționare a pagubei într-o sesizare poate fi insuficientă."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot face plângere dacă nu știu cine este autorul?",
+          "a": [
+            {
+              "text": "Da. Descrie fapta, ce ai observat și ce probe cunoști. Poți folosi un "
+            },
+            {
+              "text": "model de plângere penală",
+              "to": "/blog/plangere-penala"
+            },
+            {
+              "text": " și poți preciza că autorul este necunoscut."
+            }
+          ]
+        },
+        {
+          "q": "Am întotdeauna 3 luni ca să depun plângerea?",
+          "a": [
+            {
+              "text": "Termenul de 3 luni privește "
+            },
+            {
+              "text": "plângerea prealabilă",
+              "to": "/blog/plangere-prealabila"
+            },
+            {
+              "text": " și curge, de regulă, din ziua în care ai aflat despre săvârșirea faptei. Regula se aplică doar când legea cere această plângere. Există și situații speciale privind persoana de la care începe să curgă termenul."
+            }
+          ]
+        },
+        {
+          "q": "Ce se întâmplă dacă bunul a fost restituit?",
+          "a": [
+            {
+              "text": "Verific dacă a rămas o pagubă, ce s-a declarat la predare și ce efect poate avea înțelegerea dintre părți. Restituirea bunului nu închide automat dosarul."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai o citație sau vrei să reclami o faptă?",
+      "contact": [
+        {
+          "text": "Spune-mi ce bun este implicat, când ai aflat ce s-a întâmplat și dacă ai primit un document de la poliție ori de la parchet."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 228, 231, 233, 238, 242, 243, 244, 253, 256, 270",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 20, 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/servicii/furt",
+      "slug": "furt",
+      "breadcrumb": "Furt și furt calificat",
+      "title": "Avocat furt și furt calificat București - Pedepse și calculator",
+      "description": "Verifică diferența dintre furt simplu și calificat, limitele de pedeapsă și ce contează la prima abatere. Descarcă modelul de plângere pentru furt.",
+      "h1": "Avocat pentru furt și furt calificat în București",
+      "intro": [
+        "Ai fost oprit la ieșirea dintr-un magazin sau ai primit o citație pentru furt? Dacă ai documentul la îndemână, caută numărul articolului și alineatul. Diferența dintre art. 228 și art. 229 poate schimba semnificativ limitele de pedeapsă.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific ce arată înregistrarea integrală, ce s-a consemnat la fața locului și ce susține fiecare persoană despre momentul luării bunului."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Care este diferența dintre furt simplu și furt calificat?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru furt, art. 228 cere luarea unui bun mobil aflat în posesia sau detenția altcuiva, fără acordul acelei persoane, cu scopul de a ți-l însuși pe nedrept. Dacă se dovedește și una dintre împrejurările prevăzute de art. 229, fapta poate constitui furt calificat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Valoarea redusă a bunului nu exclude o faptă calificată. Un obiect scump poate face obiectul unui furt simplu, iar modul în care a fost luat un obiect ieftin poate schimba încadrarea."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce pedeapsă prevede Codul penal pentru furt?",
+          "blocks": [
+            {
+              "type": "table",
+              "head": [
+                [
+                  {
+                    "text": "Încadrare"
+                  }
+                ],
+                [
+                  {
+                    "text": "Exemple"
+                  }
+                ],
+                [
+                  {
+                    "text": "Limite de bază"
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    {
+                      "text": "Art. 228"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Furt simplu"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "6 luni până la 3 ani de închisoare sau amendă"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Art. 229 alin. (1)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Noaptea, în transportul în comun, prin efracție sau prin scoaterea din funcțiune a alarmei"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "1 până la 5 ani de închisoare"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Art. 229 alin. (2)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Prin violare de domiciliu ori de sediu profesional sau având asupra sa o armă"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "2 până la 7 ani de închisoare"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Art. 229 alin. (3)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Anumite componente ale rețelelor electrice sau ale sistemelor de irigații"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "3 până la 10 ani de închisoare"
+                    }
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Exemplele nu acoperă toate ipotezele. Pentru o pagubă materială mai mare de 2.000.000 de lei, verific separat majorarea limitelor cu jumătate prevăzută de art. 256¹, raportat la art. 183."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Calculator orientativ pentru limitele de pedeapsă la furt",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Selectează încadrarea din actul primit. Dacă documentul menționează art. 228 raportat la art. 229, selectează alineatul din art. 229. Dacă nu îl cunoști, poți începe cu întrebările de mai jos."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Furt simplu sau calificat? Verifică împrejurările",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Răspunde doar pe baza informațiilor pe care le ai. Rezultatul îți arată ce trebuie clarificat și nu stabilește vinovăția unei persoane."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "GHID"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Furt din magazin la prima abatere",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai trecut de casa de marcat cu un produs neachitat, mă interesează ce s-a întâmplat și înainte de acel moment. Într-un magazin cu autoscanare, bonul, istoricul scanărilor și imaginile pot lămuri dacă produsul a fost scanat, dacă aparatul a semnalat o eroare și cum ai reacționat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă se susține că ai scos sau ai rupt sistemul de siguranță montat pe produs, verific dispozitivul și probele referitoare la el. Înalta Curte a stabilit prin Decizia nr. 6/2020 că un furt comis în acest mod intră sub incidența art. 229 alin. (1) lit. e)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă se susține că ai intrat fără drept într-un magazin sau ai rămas acolo după închidere, verific și acuzația de furt prin violare de sediu profesional, prevăzută de art. 229 alin. (2) lit. b). Prin Decizia nr. 36/2024, Înalta Curte a stabilit că spațiul comercial care constituie punct de lucru al unei persoane juridice este sediu profesional, dacă în cadrul lui se desfășoară o viață privată societară."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Lipsa antecedentelor și recuperarea bunului contează la evaluarea situației tale. Ele nu garantează o anumită soluție. Solicit, când este util, păstrarea secvențelor care surprind întreaga deplasare prin magazin, inclusiv zona caselor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Când poate fi vorba despre altă faptă?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Dacă scopul era doar folosirea unui vehicul, verific "
+                  },
+                  {
+                    "text": "furtul în scop de folosință",
+                    "to": "/servicii/furt-in-scop-de-folosinta"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă ai primit bunul cu acordul titularului pentru un anumit scop, analizăm "
+                  },
+                  {
+                    "text": "abuzul de încredere",
+                    "to": "/servicii/abuz-de-incredere"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă au existat violențe pentru a păstra bunul sau a scăpa, trebuie verificată și acuzația de "
+                  },
+                  {
+                    "text": "tâlhărie",
+                    "to": "/servicii/talharie"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă obiectul fusese pierdut, contează diferența dintre furt și "
+                  },
+                  {
+                    "text": "însușirea bunului găsit",
+                    "to": "/servicii/insusirea-bunului-gasit"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de plângere penală pentru furt",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Notează seria, elementele distinctive, ultima dată când ai avut bunul și intervalul în care a dispărut. Dacă ai imagini cu obiectul sau dovada cumpărării, păstrează-le. Spune unde se află camerele care ar putea surprinde incidentul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descarcă Word",
+                  "to": "/documente/plangeri/furt.docx"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Descarcă PDF",
+                  "to": "/documente/plangeri/furt.pdf"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Vezi modelul pentru completare online",
+                  "to": "/blog/plangere-penala#model-furt"
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Îmi pot fura propria mașină?",
+          "a": [
+            {
+              "text": "Da, în condițiile art. 228 alin. (2). Chiar dacă mașina îți aparține, trebuie verificat dacă altcineva o deținea legitim, de exemplu în baza unei închirieri, și dacă sunt îndeplinite celelalte condiții ale furtului."
+            }
+          ]
+        },
+        {
+          "q": "Când trebuie depusă plângerea prealabilă pentru furt?",
+          "a": [
+            {
+              "text": "Art. 231 alin. (1) privește faptele între membri de familie, cele comise de un minor în paguba tutorelui sau de cel care locuiește împreună cu persoana vătămată ori este găzduit de aceasta. Verifică "
+            },
+            {
+              "text": "termenul plângerii prealabile",
+              "to": "/blog/plangere-prealabila#calcul"
+            },
+            {
+              "text": " chiar dacă încă se discută restituirea."
+            }
+          ]
+        },
+        {
+          "q": "Dacă ne împăcăm, dosarul se închide?",
+          "a": [
+            {
+              "text": "Art. 231 alin. (2) permite împăcarea pentru faptele de la art. 228 și 230, în condițiile art. 159. Textul nu include furtul calificat prevăzut de art. 229. Dacă legea cere plângere prealabilă, verificăm separat regulile privind retragerea ei."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce scrie în actul pe care l-ai primit?",
+      "contact": [
+        {
+          "text": "Spune-mi articolul, alineatul și data audierii. Dacă sesizarea privește mai multe "
+        },
+        {
+          "text": "infracțiuni contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": ", precizează ce bun corespunde fiecărei acuzații."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 158, 159, 183, 228, 229, 230, 231, 232, 256¹",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Înalta Curte de Casație și Justiție, Decizia nr. 6/2020 privind sistemul de siguranță al bunului",
+          "href": "https://justify.ro/jurisprudenta/ril/6-2020"
+        },
+        {
+          "label": "Înalta Curte de Casație și Justiție, Decizia nr. 36/2024 privind noțiunea de sediu profesional",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/286647"
+        }
+      ],
+      "related": [
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/furt-in-scop-de-folosinta",
+      "slug": "furt-in-scop-de-folosinta",
+      "breadcrumb": "Furt în scop de folosință",
+      "title": "Furt în scop de folosință - Avocat București, art. 230",
+      "description": "Ai luat o mașină fără acord și ai restituit-o? Vezi ce relevanță au intenția, permisiunea anterioară și traseul. Calculează limitele din art. 230.",
+      "h1": "Furt în scop de folosință. Ce prevede art. 230 din Codul penal?",
+      "intro": [
+        "Ai luat mașina pentru o deplasare și ai adus-o înapoi, dar proprietarul a făcut plângere? Contează dacă aveai voie să o folosești în acea zi și ce intenționai să faci cu ea când ai luat-o.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ". Verific discuțiile despre folosirea vehiculului, cine avea cheile și ce se poate stabili din traseu și din împrejurările restituirii."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce înseamnă furt în scop de folosință?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 230 alin. (1) privește furtul unui vehicul cu scopul de a-l folosi pe nedrept. Pentru a înțelege diferența față de "
+                },
+                {
+                  "text": "furtul prevăzut de art. 228 sau 229",
+                  "to": "/servicii/furt"
+                },
+                {
+                  "text": ", verific dacă persoana intenționa să păstreze vehiculul sau doar să îl folosească."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Predarea ulterioară a mașinii este un indiciu. Contează și cine a organizat returnarea, dacă exista o destinație stabilită și ce s-a întâmplat înainte ca proprietarul să descopere lipsa."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Aveai cheile. Aveai și acordul?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Ai mai folosit mașina proprietarului",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific dacă permisiunea era permanentă, limitată la anumite drumuri sau retrasă. Mesajele din săptămânile anterioare pot explica de ce ai crezut că o poți lua și în ziua respectivă."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai primit vehiculul pentru o sarcină precisă",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă mașina ți-a fost predată deja pentru reparații, transport sau o altă activitate, trebuie lămurit ce drepturi ai primit. Depășirea acordului inițial poate ridica problema unui "
+                    },
+                    {
+                      "text": "abuz de încredere",
+                      "to": "/servicii/abuz-de-incredere"
+                    },
+                    {
+                      "text": ". Contează în ce calitate dețineai vehiculul înainte să pleci."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Cum se calculează pedeapsa?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Limitele aplicabile potrivit art. 228 sau 229 se reduc cu o treime. Pentru varianta raportată la art. 228, limitele închisorii devin 4 luni și 2 ani, iar amenda rămâne o alternativă. Dacă se aplică art. 229 alin. (1), intervalul este de la 8 luni la 3 ani și 4 luni."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "CALC"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce se întâmplă dacă ai condus fără permis?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific separat locul conducerii, categoria vehiculului și situația permisului. Pentru "
+                },
+                {
+                  "text": "conducerea fără permis",
+                  "to": "/servicii/conducere-fara-permis"
+                },
+                {
+                  "text": ", analiza privește și circulația pe drumurile publice. Calculatorul de mai sus nu combină pedepsele pentru mai multe fapte."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dacă mașina este a unui părinte, mai poate exista dosar penal?",
+          "a": [
+            {
+              "text": "Da. Pentru fapte între membri de familie trebuie verificată condiția "
+            },
+            {
+              "text": "plângerii prealabile",
+              "to": "/blog/plangere-prealabila"
+            },
+            {
+              "text": ". Discutăm și despre acordul dat anterior pentru folosirea mașinii."
+            }
+          ]
+        },
+        {
+          "q": "Articolul 230 se aplică și unui telefon?",
+          "a": [
+            {
+              "text": "Alin. (2) privește folosirea fără drept a terminalului de comunicații al altuia sau a unui terminal racordat fără drept la o rețea, dacă s-a produs o pagubă. O factură detaliată poate lămuri ce serviciu a fost folosit și ce cost s-a produs."
+            }
+          ]
+        },
+        {
+          "q": "Dacă mașina s-a întors avariată, ce documente contează?",
+          "a": [
+            {
+              "text": "Păstrează fotografiile făcute la predare și la returnare, constatarea și devizul. Stabilim separat cauza avariei și dacă sunt indicii ale unei "
+            },
+            {
+              "text": "infracțiuni de distrugere",
+              "to": "/servicii/distrugere"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai fost chemat să explici cum ai luat mașina?",
+      "contact": [
+        {
+          "text": "Spune-mi cine folosea de obicei vehiculul și ce acord exista. Dacă în citație apar și alte "
+        },
+        {
+          "text": "infracțiuni contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": ", le verificăm împreună."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 159, 228, 229, 230, 231, 238, 335",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/talharie",
+      "slug": "talharie",
+      "breadcrumb": "Tâlhărie și tâlhărie calificată",
+      "title": "Avocat tâlhărie și tâlhărie calificată în București",
+      "description": "Află când furtul urmat de violență poate deveni tâlhărie, ce pedepse prevede legea și ce înregistrări trebuie păstrate înainte de audiere.",
+      "h1": "Avocat pentru tâlhărie și tâlhărie calificată în București",
+      "intro": [
+        "Ți se impută că ai împins o persoană după ce ai luat un bun? Ai fost de față când altcineva a amenințat victima? Pentru fiecare participant trebuie stabilit ce a făcut, ce știa și când a intervenit.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific succesiunea faptelor și imaginile disponibile. Dacă o persoană apropiată a fost reținută, spune-mi unitatea la care se află și ora la care a început măsura."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Când poate deveni furtul tâlhărie?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 233 privește luarea unui bun prin violență, amenințare sau punerea victimei în stare de inconștiență ori în imposibilitatea de a se apăra. Aceleași mijloace pot interveni după luarea bunului, pentru păstrarea lui, înlăturarea urmelor sau asigurarea scăpării."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, la ieșirea dintr-un magazin, o cameră poate surprinde doar o îmbrânceală. Pentru a stabili dacă este vorba despre "
+                },
+                {
+                  "text": "furt",
+                  "to": "/servicii/furt"
+                },
+                {
+                  "text": ", tâlhărie sau un incident separat, cer să fie analizate și secvențele dinaintea conflictului. Contează locul bunului, gesturile fiecărei persoane și scopul violenței."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce pedeapsă se poate aplica?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Tâlhăria prevăzută de art. 233 se pedepsește cu închisoare de la 2 la 7 ani și interzicerea exercitării unor drepturi."
+                  }
+                ],
+                [
+                  {
+                    "text": "Art. 234 alin. (1) prevede închisoare de la 3 la 10 ani și interzicerea exercitării unor drepturi. Exemplele includ folosirea unei arme, fapta comisă noaptea și profitarea de starea de vădită vulnerabilitate a victimei."
+                  }
+                ],
+                [
+                  {
+                    "text": "Pentru situațiile de la art. 234 alin. (2) și (3), inclusiv când urmarea este vătămarea corporală în sensul legii, intervalul este de la 5 la 12 ani, cu interzicerea unor drepturi."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă fapta a avut ca urmare moartea victimei, art. 236 prevede închisoare de la 7 la 18 ani și interzicerea exercitării unor drepturi."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific distinct eventualele consecințe deosebit de grave și actele medico-legale. O leziune nu atrage automat aplicarea art. 234 alin. (3)."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru tâlhărie și tâlhărie calificată, o pagubă materială mai mare de 2.000.000 de lei atrage majorarea cu jumătate a limitelor speciale de pedeapsă, potrivit art. 183 și 256¹ din Codul penal."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum pregătim apărarea dacă au fost mai multe persoane?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Compar declarațiile despre ce s-a stabilit înainte, cine a luat bunul și cine a intervenit ulterior. Dacă o persoană a primit bunul după incident, verific ce cunoștea și dacă a existat o promisiune anterioară. Acest detaliu poate schimba analiza dintre participație și "
+                },
+                {
+                  "text": "tăinuire",
+                  "to": "/servicii/tainuire"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă se discută despre "
+                },
+                {
+                  "text": "arestare preventivă",
+                  "to": "/servicii/arest-preventiv"
+                },
+                {
+                  "text": ", pregătesc separat argumentele privind necesitatea măsurii și împrejurările personale relevante."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Dacă tu ai fost agresat",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pune-te în siguranță. În caz de pericol imediat, apelează 112. Solicită îngrijiri pentru leziuni și păstrează documentele medicale. Notează cât mai curând ce ți s-a cerut, cuvintele folosite, bunurile luate și traseul parcurs. Te pot ajuta cu "
+                },
+                {
+                  "text": "reprezentarea ca persoană vătămată",
+                  "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Poate exista tâlhărie fără lovituri?",
+          "a": [
+            {
+              "text": "Da. Și amenințarea poate fi suficientă dacă a fost folosită în scopul prevăzut de lege. Verific formularea exactă și reacția persoanei."
+            }
+          ]
+        },
+        {
+          "q": "Contează dacă bunul a fost recuperat imediat?",
+          "a": [
+            {
+              "text": "Da, pentru pagubă și pentru reconstituirea incidentului. Recuperarea bunului nu înlătură automat răspunderea penală."
+            }
+          ]
+        },
+        {
+          "q": "Dacă victima își retrage declarația, cercetarea se oprește?",
+          "a": [
+            {
+              "text": "Tâlhăria se urmărește din oficiu. O nouă declarație este analizată împreună cu restul probelor."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai primit o citație sau cineva apropiat a fost reținut?",
+      "contact": [
+        {
+          "text": "Spune-mi ce acuzație a fost comunicată, dacă există imagini și când urmează audierea. Verific și eventualele acuzații privind alte "
+        },
+        {
+          "text": "infracțiuni contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 183, 233, 234, 236, 237, 256¹",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 20, 81",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/abuz-de-incredere",
+      "slug": "abuz-de-incredere",
+      "breadcrumb": "Abuz de încredere",
+      "title": "Abuz de încredere - Avocat București și model de plângere",
+      "description": "Ai împrumutat o mașină sau un bun și nu îl mai primești înapoi? Verifică art. 238, termenul plângerii prealabile și probele. Model Word și PDF.",
+      "h1": "Abuz de încredere. Avocat în București și model de plângere",
+      "intro": [
+        "Ai dat cuiva mașina pentru câteva zile, iar acum refuză să o restituie? Sau ai primit o citație după un conflict privind un bun pe care l-ai avut în grijă?",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". Verific în ce condiții a fost predat bunul, ce avea voie să facă persoana care l-a primit și cum a răspuns când i s-a cerut să îl înapoieze."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Când este abuz de încredere potrivit art. 238?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Bunul mobil al altuia trebuie să fi fost încredințat în baza unui titlu și cu un anumit scop. Legea sancționează însușirea, folosirea sau dispunerea pe nedrept de bun, precum și refuzul de a-l restitui. Pedeapsa este închisoarea de la 3 luni la 2 ani sau amenda."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, ai lăsat un aparat la reparat și afli că a fost vândut. Înainte de a discuta despre preț, verific fișa de predare, seria aparatului, ce lucrare s-a convenit și ce dovadă există despre vânzare."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum se deosebește de alte situații?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Bunul a fost luat fără permisiune",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă proprietarul nu a predat mașina și nici nu a autorizat folosirea ei, verific dacă este vorba despre "
+                    },
+                    {
+                      "text": "furt în scop de folosință",
+                      "to": "/servicii/furt-in-scop-de-folosinta"
+                    },
+                    {
+                      "text": ". Dacă bunul a fost luat pentru a fi păstrat, poate deveni relevantă acuzația de "
+                    },
+                    {
+                      "text": "furt",
+                      "to": "/servicii/furt"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai plătit un avans, iar lucrarea nu a fost executată",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Un termen depășit sau un împrumut de bani nerambursat nu dovedește, prin el însuși, abuzul de încredere. Verific ce obligație a fost asumată și dacă la început au fost prezentate informații false care te-au determinat să plătești. În acest caz analizăm și "
+                    },
+                    {
+                      "text": "înșelăciunea",
+                      "to": "/servicii/inselaciune-frauda"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Persoana administra mai multe bunuri",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă problema este o decizie luată în administrarea patrimoniului, verific obligațiile persoanei și paguba produsă prin acea decizie. Poate intra în discuție "
+                    },
+                    {
+                      "text": "gestiunea frauduloasă",
+                      "to": "/servicii/gestiune-frauduloasa"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Când începe termenul pentru plângerea prealabilă?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru art. 238 este necesară plângerea prealabilă. Termenul este, de regulă, de 3 luni din ziua în care ai aflat despre săvârșirea faptei."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pune în ordine data predării, termenul de restituire, cererile de înapoiere, răspunsurile și ziua în care ai aflat că bunul a fost vândut sau folosit fără drept. O nouă notificare nu îți deschide automat un alt termen. Dacă există mai multe date posibile, verifică-le înainte de a folosi "
+                },
+                {
+                  "text": "calculatorul pentru plângerea prealabilă",
+                  "to": "/blog/plangere-prealabila#calcul"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de plângere penală pentru abuz de încredere",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descrie scopul predării și conduita concretă pe care o reclami. Pentru un vehicul, include datele de identificare, cine avea cheile și actele, când trebuia înapoiat și unde se află, dacă știi."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descarcă Word",
+                  "to": "/documente/plangeri/abuz-incredere.docx"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Descarcă PDF",
+                  "to": "/documente/plangeri/abuz-incredere.pdf"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Vezi modelul pentru completare online",
+                  "to": "/blog/plangere-penala#model-abuz-incredere"
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot face plângere dacă nu am un contract scris?",
+          "a": [
+            {
+              "text": "Da. Mesajele, martorii, fotografiile și actele de predare pot ajuta la stabilirea acordului. Contează ce anume poate confirma fiecare."
+            }
+          ]
+        },
+        {
+          "q": "Ce fac dacă am încercat să restitui bunul, dar proprietarul nu l-a primit?",
+          "a": [
+            {
+              "text": "Păstrează propunerile de predare, răspunsurile și orice dovadă privind locul în care ai păstrat bunul. Verific dacă se poate susține că ai refuzat restituirea."
+            }
+          ]
+        },
+        {
+          "q": "Dacă primesc bunul înapoi, pot retrage plângerea?",
+          "a": [
+            {
+              "text": "În principiu, retragerea este posibilă până la pronunțarea unei hotărâri definitive. Potrivit art. 158 alin. (4), pentru a produce efecte, retragerea trebuie însușită de procuror. Verificăm și legea aplicabilă la data faptei."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai mesajul prin care s-a cerut restituirea?",
+      "contact": [
+        {
+          "text": "Spune-mi când a fost predat bunul și ce răspuns a urmat. Dacă ai primit o citație pentru o altă "
+        },
+        {
+          "text": "infracțiune contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": ", precizează formularea din document."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 158, 238, 244",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/tainuire",
+      "slug": "tainuire",
+      "breadcrumb": "Tăinuire",
+      "title": "Avocat tăinuire București - Ce prevede art. 270 Cod penal",
+      "description": "Ai cumpărat un telefon sau o mașină și poliția spune că bunul provine dintr-o infracțiune? Vezi ce contează la audiere și ce dovezi să păstrezi.",
+      "h1": "Avocat pentru tăinuire în București",
+      "intro": [
+        "Ai cumpărat un telefon, o mașină sau un utilaj și poliția te-a anunțat că bunul provine dintr-o infracțiune? Păstrează anunțul, dovada plății și conversația integrală cu vânzătorul.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific ce informații aveai la momentul tranzacției, ce ai aflat ulterior și ce anume ți se impută. Dacă ai fost citat, stabilim mai întâi în ce calitate urmează să fii audiat."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce înseamnă tăinuire?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 270 din Codul penal privește primirea, dobândirea sau transformarea unui bun, precum și ajutorul dat pentru valorificarea lui, dacă persoana cunoștea ori a prevăzut din împrejurările concrete că bunul provine dintr-o faptă prevăzută de legea penală. Nu este necesar să fi cunoscut exact ce faptă a fost comisă."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Tăinuirea este o infracțiune contra înfăptuirii justiției. Legătura cu "
+                },
+                {
+                  "text": "infracțiunile contra patrimoniului",
+                  "to": "/servicii/infractiuni-contra-patrimoniului"
+                },
+                {
+                  "text": " apare, de exemplu, când este cercetată revânzarea unor obiecte provenite dintr-un "
+                },
+                {
+                  "text": "furt",
+                  "to": "/servicii/furt"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce probe contează dacă ai cumpărat un bun online?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Prețul și starea bunului",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Compar prețul plătit cu cel al unor bunuri similare la data achiziției. Un telefon cu ecranul spart, fără accesorii și fără garanție poate avea altă valoare decât același model în stare bună. Păstrează fotografiile din anunț."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Identitatea vânzătorului și modul de predare",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Păstrează profilul, numărul anunțului, factura sau chitanța, dovada transferului, documentul de transport și mesajele despre proveniență. Pentru electronice pot conta seria și codul IMEI, iar pentru vehicule seria de șasiu."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Momentul în care ai aflat că există o problemă",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Separ ce știai la cumpărare de ceea ce ai aflat ulterior. Dacă ai primit între timp o notificare despre proveniența bunului, păstrează-l în starea în care se află și cere lămuriri înainte să îl predai ori să îl înstrăinezi."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Tăinuire sau complicitate?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Momentul promisiunii poate schimba încadrarea. Potrivit art. 48 alin. (2), promisiunea de a tăinui bunurile, făcută înainte sau în timpul faptei, poate atrage răspunderea pentru complicitate chiar dacă nu este îndeplinită ulterior. De aceea verific inclusiv conversațiile anterioare anunțului de vânzare."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă este vorba despre plăți succesive prin mai multe conturi, verific separat ce acuzație a fost formulată și dacă se invocă "
+                },
+                {
+                  "text": "spălarea banilor",
+                  "to": "/servicii/spalare-de-bani-si-ascundere-de-bunuri"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce pedeapsă prevede art. 270?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Limitele sunt de la 1 la 5 ani de închisoare sau amendă. Pedeapsa aplicată tăinuitorului nu poate depăși pedeapsa prevăzută de lege pentru fapta autorului. Tăinuirea săvârșită de un membru de familie nu se pedepsește. Verific relația cu autorul potrivit definiției legale și dacă au existat alte acte de participare."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Este suficient că am plătit sub prețul pieței?",
+          "a": [
+            {
+              "text": "Prețul poate avea valoare de indiciu. Trebuie analizate și starea bunului, actele, explicațiile vânzătorului și celelalte împrejurări ale tranzacției."
+            }
+          ]
+        },
+        {
+          "q": "Pot fi cercetat dacă am ajutat doar la vânzare?",
+          "a": [
+            {
+              "text": "Da. Înlesnirea valorificării este una dintre modalitățile prevăzute de lege. Verific ce ajutor ai dat efectiv și ce știai atunci."
+            }
+          ]
+        },
+        {
+          "q": "Ce pot face dacă poliția a ridicat bunul?",
+          "a": [
+            {
+              "text": "Păstrează actul de ridicare și verifică seria consemnată. Dacă ai fost indus în eroare la cumpărare, discutăm și despre o eventuală "
+            },
+            {
+              "text": "plângere pentru înșelăciune",
+              "to": "/servicii/inselaciune-frauda"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Urmează să dai o declarație despre proveniența unui bun?",
+      "contact": [
+        {
+          "text": "Spune-mi data cumpărării și ce document ai primit. Te pot asista la "
+        },
+        {
+          "text": "audierea de la poliție sau parchet",
+          "to": "/servicii/audiere-politie-parchet"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 48, 177, 270",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 83, 108",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/distrugere",
+      "slug": "distrugere",
+      "breadcrumb": "Distrugere",
+      "title": "Distrugere - Avocat București, art. 253 și model de plângere",
+      "description": "Mașină zgâriată, geam spart sau incendiu? Vezi când este necesară plângerea prealabilă, ce probe contează și cum documentezi paguba. Word și PDF.",
+      "h1": "Distrugere. Avocat în București și model de plângere penală",
+      "intro": [
+        "Ai găsit mașina zgâriată, geamul spart sau ușa forțată? Înainte de reparație, dacă este sigur, fotografiază bunul de aproape și de la distanță. Notează când l-ai văzut ultima dată intact și ce camere acoperă zona.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". Dacă ești acuzat de distrugere, verific ce deteriorări existau anterior, cine le-a constatat și cum s-a ajuns la suma cerută pentru reparație."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce intră în sfera art. 253 din Codul penal?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Forma de bază include distrugerea, degradarea sau aducerea în stare de neîntrebuințare a unui bun al altuia. Legea sancționează și împiedicarea măsurilor de conservare ori de salvare sau înlăturarea lor. Pedeapsa prevăzută de alin. (1) este închisoarea de la 3 luni la 2 ani sau amenda."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Distrugerea unui înscris sub semnătură privată care aparține, măcar în parte, altcuiva și dovedește un drept patrimonial are un regim separat dacă a produs o pagubă. Art. 253 alin. (2) prevede închisoare de la 6 luni la 3 ani sau amendă."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Incendiu, accident sau distrugere calificată?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Când contează pericolul pentru alte persoane sau bunuri?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru incendiere, explozie sau un mijloc asemănător, verific dacă fapta putea pune în pericol alte persoane ori bunuri. Art. 253 alin. (4) prevede închisoare de la 2 la 7 ani. Poate intra în discuție și bunul propriu. Pentru bunurile din patrimoniul cultural există regula distinctă din alin. (3)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Orice pagubă accidentală este distrugere din culpă?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "O avarie produsă din neatenție nu intră automat sub incidența art. 255. Forma de bază cere un mijloc precum incendierea ori explozia și pericolul prevăzut de lege. Verific documentele de intervenție, sursa incidentului și concluziile expertizei. Pentru forma de bază, limitele sunt de la 3 luni la un an de închisoare sau amendă."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ce înseamnă distrugere calificată?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Art. 254 cere producerea unui dezastru în sensul definit de lege, care presupune inclusiv moartea sau vătămarea corporală a cel puțin două persoane. Valoarea mare a reparației, luată separat, nu este suficientă. Limitele sunt de la 7 la 15 ani de închisoare și se interzice exercitarea unor drepturi."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Când se depune plângerea prealabilă?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 253 alin. (6) o cere pentru faptele de la alin. (1) și (2). Termenul este, de regulă, de 3 luni din ziua în care ai aflat despre faptă. Poți verifica "
+                },
+                {
+                  "text": "modul de calcul al termenului",
+                  "to": "/blog/plangere-prealabila#calcul"
+                },
+                {
+                  "text": ". Nu aștepta identificarea autorului sau devizul final dacă prin aceasta riști să depășești termenul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru distrugerea unui dispozitiv de monitorizare electronică folosit în proceduri judiciare ori execuțional penale, verific separat alin. (2¹). Regula plângerii prealabile de mai sus nu se extinde la această variantă."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de plângere penală pentru distrugere",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descrie starea inițială, deteriorările și costurile cunoscute. Dacă bunul a fost reparat între timp, păstrează fotografiile, factura, devizul și discuțiile cu atelierul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descarcă Word",
+                  "to": "/documente/plangeri/distrugere.docx"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Descarcă PDF",
+                  "to": "/documente/plangeri/distrugere.pdf"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Vezi modelul pentru completare online",
+                  "to": "/blog/plangere-penala#model-distrugere"
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot cere costul reparației dacă asigurătorul a plătit o parte?",
+          "a": [
+            {
+              "text": "Verific ce sumă a fost acoperită și ce pagubă ai suportat personal. Discutăm separat "
+            },
+            {
+              "text": "cererea de despăgubiri",
+              "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+            },
+            {
+              "text": " pentru diferența justificată."
+            }
+          ]
+        },
+        {
+          "q": "Ce se întâmplă dacă a fost spartă o ușă pentru a lua un bun?",
+          "a": [
+            {
+              "text": "Verific legătura dintre deteriorare și "
+            },
+            {
+              "text": "furtul prin efracție",
+              "to": "/servicii/furt"
+            },
+            {
+              "text": ", precum și dacă au existat acte distincte de distrugere. Contează ce s-a deteriorat și în ce moment."
+            }
+          ]
+        },
+        {
+          "q": "Dacă vecinul a rupt gardul, este și tulburare de posesie?",
+          "a": [
+            {
+              "text": "Verific dacă a ocupat efectiv o parte din teren și ce s-a întâmplat cu semnele de hotar. Aceste elemente pot indica o "
+            },
+            {
+              "text": "tulburare de posesie",
+              "to": "/servicii/tulburare-de-posesie"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai un deviz sau o citație pentru distrugere?",
+      "contact": [
+        {
+          "text": "Spune-mi când ai constatat paguba și dacă există imagini. Dacă sunt cercetate mai multe "
+        },
+        {
+          "text": "infracțiuni contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": ", precizează ce bun a fost afectat prin fiecare faptă."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 253, 254, 255",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 20, 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/tulburare-de-posesie",
+      "slug": "tulburare-de-posesie",
+      "breadcrumb": "Tulburare de posesie",
+      "title": "Tulburare de posesie - Avocat și model de plângere, art. 256",
+      "description": "Vecinul a mutat gardul sau a ocupat o parte din teren? Află când poate fi vorba despre o infracțiune și descarcă modelul de plângere prealabilă.",
+      "h1": "Tulburare de posesie. Avocat în București și model de plângere",
+      "intro": [
+        "Vecinul a mutat gardul și folosește acum o parte din terenul tău? Pentru analiza penală am nevoie să știu cine folosea acea suprafață înainte, ce s-a schimbat pe teren și cum s-a produs ocuparea.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", compar situația din teren cu fotografiile, actele și măsurătorile. Îți explic dacă împrejurările descrise pot intra sub incidența art. 256 sau dacă trebuie analizată o cale civilă."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Când este tulburarea de posesie o infracțiune?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 256 cere ocuparea fără drept, integrală sau parțială, a unui imobil aflat în posesia altuia. Pentru răspunderea penală contează și mijlocul folosit. Legea prevede violența, amenințarea, desființarea sau strămutarea semnelor de hotar."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pedeapsa este închisoarea de la 1 la 5 ani sau amenda. Acțiunea penală se pune în mișcare la plângerea prealabilă a persoanei vătămate."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Dacă a fost mutat gardul, ce trebuie verificat?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Unde era limita înainte de incident?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Caută fotografii în care apar repere fixe, de exemplu colțul unei clădiri, un cămin de apă ori un stâlp. Dacă există o măsurătoare anterioară, păstrează și schița care a însoțit-o. Verific dacă gardul avea rolul unui semn de hotar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ce suprafață a fost ocupată?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Descrie cum foloseai terenul înainte și ce nu mai poți face acum. O fotografie a unui gard rupt poate dovedi deteriorarea, dar trebuie lămurit și dacă altcineva a ocupat suprafața. Pentru paguba produsă gardului analizăm separat "
+                    },
+                    {
+                      "text": "distrugerea",
+                      "to": "/servicii/distrugere"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Cum s-a produs ocuparea?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă au existat amenințări, precizează cuvintele folosite, cui i-au fost adresate și când a început ocuparea. Dacă ai fost agresat, păstrează documentele despre "
+                    },
+                    {
+                      "text": "loviri sau vătămări corporale",
+                      "to": "/servicii/loviri-vatamare-corporala"
+                    },
+                    {
+                      "text": ". Evită o confruntare pentru a reface singur hotarul."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Plângere penală sau acțiune civilă?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "O neconcordanță între două planuri cadastrale poate necesita lămurirea hotarului pe cale civilă. Într-un dosar penal trebuie dovedite și ocuparea fără drept, posesia anterioară și modul concret în care s-a produs ocuparea. Dacă ai deja un litigiu civil, adu cererea, eventualele expertize și hotărârile pronunțate."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de plângere prealabilă pentru tulburare de posesie",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Termenul este, de regulă, de 3 luni din ziua în care ai aflat despre săvârșirea faptei. Notează separat data când ai văzut gardul mutat, când ai constatat ocuparea și când ai primit măsurătorile. Nu presupune că termenul reîncepe zilnic cât timp terenul rămâne ocupat. Dacă datele diferă, verifică "
+                },
+                {
+                  "text": "regulile plângerii prealabile",
+                  "to": "/blog/plangere-prealabila"
+                },
+                {
+                  "text": " înainte de a alege o dată pentru calcul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descarcă Word",
+                  "to": "/documente/plangeri/tulburare-de-posesie.docx"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Descarcă PDF",
+                  "to": "/documente/plangeri/tulburare-de-posesie.pdf"
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trebuie să aștept o expertiză topografică?",
+          "a": [
+            {
+              "text": "Poți descrie situația cunoscută și indica probele care trebuie obținute. Dacă termenul se apropie, verifică imediat ce poți depune cu actele disponibile."
+            }
+          ]
+        },
+        {
+          "q": "Este suficient să prezint actul de proprietate?",
+          "a": [
+            {
+              "text": "Actul este relevant. Trebuie să arăți și cine exercita efectiv posesia, ce parte a imobilului a fost ocupată și prin ce mijloace."
+            }
+          ]
+        },
+        {
+          "q": "Sunt acuzat că am mutat hotarul. Ce acte pregătesc?",
+          "a": [
+            {
+              "text": "Păstrează documentele pe baza cărora s-a făcut lucrarea, mesajele cu vecinul, datele persoanei care a trasat limita și fotografiile din timpul lucrărilor. Îți explic ce poate conta la "
+            },
+            {
+              "text": "audiere",
+              "to": "/servicii/audiere-politie-parchet"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Când ai observat prima schimbare pe teren?",
+      "contact": [
+        {
+          "text": "Spune-mi ce reper a dispărut sau a fost mutat și cine folosește acum suprafața. Dacă incidentul privește și alte "
+        },
+        {
+          "text": "infracțiuni contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": ", le analizăm separat."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 256",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt și furt calificat",
+          "to": "/servicii/furt"
+        },
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Abuz de încredere",
+          "to": "/servicii/abuz-de-incredere"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/insusirea-bunului-gasit",
+      "slug": "insusirea-bunului-gasit",
+      "breadcrumb": "Însușirea bunului găsit",
+      "title": "Însușirea bunului găsit - Termenul de 10 zile și art. 243",
+      "description": "Ai găsit un telefon sau ai primit bani din greșeală? Află ce înseamnă termenul de 10 zile, de când curge și cum poți dovedi predarea bunului.",
+      "h1": "Însușirea bunului găsit sau ajuns din eroare. Ce faci în primele 10 zile?",
+      "intro": [
+        "Ai găsit un telefon într-un taxi sau ai primit în cont o sumă pe care nu o așteptai? Păstrează dovezile despre momentul în care ai observat bunul sau plata și despre ce ai făcut apoi.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific dacă bunul era pierdut, dacă se afla încă în posesia cuiva și ce se poate dovedi despre intenția ta."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce înseamnă termenul de 10 zile?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru un bun găsit, art. 243 alin. (1) din Codul penal sancționează nepredarea lui în termen de 10 zile autorităților sau persoanei care l-a pierdut. Același alineat sancționează și faptul că dispui de bun ca și cum ar fi al tău. Dacă îl vinzi a doua zi, faptul că nu au trecut 10 zile nu te protejează."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă un bun mobil care aparține altcuiva ajunge la tine din eroare sau din întâmplare, alin. (2) are în vedere atât însușirea lui pe nedrept, cât și nepredarea în termen de 10 zile din momentul în care ai aflat că nu îți aparține."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum documentezi predarea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Notează locul și ora, descrierea bunului și persoana căreia i l-ai predat. La poliție, cere o dovadă a predării. Dacă proprietarul te contactează direct, verifică dacă poate identifica bunul fără să îi dai tu toate detaliile. Păstrează confirmarea restituirii."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit o plată neașteptată, contactează banca printr-un canal oficial și cere verificarea operațiunii. Nu muta banii într-un alt cont indicat de un necunoscut. Păstrează extrasul și numărul sesizării. O simplă notificare de plată nu permite stabilirea unei infracțiuni."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Bun pierdut sau bun lăsat pentru câteva minute?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Un telefon lăsat la masa prietenilor nu devine bun pierdut doar pentru că proprietarul a ieșit câteva minute din restaurant. Contează cine controla bunul în acel moment. Într-o astfel de situație poate fi analizată acuzația de "
+                },
+                {
+                  "text": "furt",
+                  "to": "/servicii/furt"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit telefonul pentru a-l repara, discutăm despre un bun încredințat. Verificăm în ce condiții a fost predat și dacă se pune problema unui "
+                },
+                {
+                  "text": "abuz de încredere",
+                  "to": "/servicii/abuz-de-incredere"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ce pedeapsă prevede art. 243?",
+          "a": [
+            {
+              "text": "Pentru ambele variante, legea prevede închisoarea de la o lună la 3 luni sau amenda penală."
+            }
+          ]
+        },
+        {
+          "q": "Dacă am restituit bunul, s-a închis dosarul?",
+          "a": [
+            {
+              "text": "Restituirea și împăcarea sunt lucruri diferite. Art. 243 alin. (3) permite împăcarea, care înlătură răspunderea penală dacă sunt îndeplinite condițiile art. 159. Verificăm momentul și conținutul declarațiilor."
+            }
+          ]
+        },
+        {
+          "q": "Cum reclam dispariția unui obiect dacă nu știu cine l-a luat?",
+          "a": [
+            {
+              "text": "Descrie unde l-ai văzut ultima dată, cum îl poți identifica și unde ar putea exista imagini. În "
+            },
+            {
+              "text": "plângerea penală",
+              "to": "/blog/plangere-penala"
+            },
+            {
+              "text": " separă ce ai observat personal de ceea ce presupui."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ai fost contactat de poliție după ce ai predat bunul?",
+      "contact": [
+        {
+          "text": "Spune-mi când l-ai găsit, când ai aflat cui îi aparține și ce dovadă ai primit la predare. Pornind de la aceste date, putem distinge între "
+        },
+        {
+          "text": "infracțiunile contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": " care ar putea fi avute în vedere."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 159, 228, 243",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 289",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Gestiune frauduloasă",
+          "to": "/servicii/gestiune-frauduloasa"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/gestiune-frauduloasa",
+      "slug": "gestiune-frauduloasa",
+      "breadcrumb": "Gestiune frauduloasă",
+      "title": "Avocat gestiune frauduloasă București - Art. 242 Cod penal",
+      "description": "Verifică atribuțiile administratorului, paguba și diferența față de delapidare. Descarcă modelul de plângere prealabilă în Word sau PDF.",
+      "h1": "Avocat pentru gestiune frauduloasă în București",
+      "intro": [
+        "Cine avea obligația să protejeze bunurile, ce decizie a luat și ce pierdere a produs? Acestea sunt primele întrebări pe care le verific atunci când un administrator este acuzat că a păgubit o firmă sau o persoană fizică.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", analizez mandatul, documentele contabile și explicațiile celor implicați. Te pot asista dacă ești cercetat sau dacă ai suferit paguba."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce înseamnă gestiune frauduloasă potrivit art. 242?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Legea are în vedere producerea unei pagube cu ocazia administrării sau conservării bunurilor altuia, de către persoana care are ori ar trebui să aibă grija acelor bunuri. O pierdere constatată în contabilitate nu dovedește singură intenția sau legătura dintre conduita administratorului și prejudiciu."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "De exemplu, dacă o firmă a vândut utilaje sub valoarea din contabilitate, verific starea lor la data vânzării, ofertele primite, costul depozitării și aprobările necesare. Prețul de achiziție de acum cinci ani poate spune foarte puțin despre valoarea actuală a utilajelor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Gestiune frauduloasă, delapidare sau abuz de încredere?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "La "
+                },
+                {
+                  "text": "delapidare",
+                  "to": "/servicii/delapidare"
+                },
+                {
+                  "text": " verific dacă persoana avea calitatea cerută de lege și dacă și-a însușit, a folosit sau a traficat bunurile gestionate ori administrate, în interes propriu sau pentru altcineva."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru "
+                },
+                {
+                  "text": "abuzul de încredere",
+                  "to": "/servicii/abuz-de-incredere"
+                },
+                {
+                  "text": ", punctul de plecare este bunul mobil predat în baza unui titlu și cu un anumit scop. La gestiunea frauduloasă urmăresc obligațiile de administrare sau conservare și paguba produsă cu acea ocazie."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce pedepse prevede legea?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Pentru forma de bază, închisoare de la 6 luni la 3 ani sau amendă."
+                  }
+                ],
+                [
+                  {
+                    "text": "Pentru fapta administratorului judiciar, a lichidatorului averii debitorului ori a unui reprezentant sau prepus al acestora, închisoare de la 1 la 5 ani."
+                  }
+                ],
+                [
+                  {
+                    "text": "Dacă fapta este comisă pentru a obține un folos patrimonial, închisoare de la 2 la 7 ani."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă paguba materială depășește 2.000.000 de lei, limitele speciale se majorează cu jumătate, potrivit art. 183 și 256¹ din Codul penal."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Model de plângere prealabilă pentru gestiune frauduloasă",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 242 alin. (4) cere "
+                },
+                {
+                  "text": "plângerea prealabilă",
+                  "to": "/blog/plangere-prealabila"
+                },
+                {
+                  "text": ". Termenul este, de regulă, de 3 luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei. Nu presupune că termenul începe la finalizarea auditului."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Descarcă Word",
+                  "to": "/documente/plangeri/gestiune-frauduloasa.docx"
+                },
+                {
+                  "text": " · "
+                },
+                {
+                  "text": "Descarcă PDF",
+                  "to": "/documente/plangeri/gestiune-frauduloasa.pdf"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Indică documentul din care rezultă atribuțiile, operațiunea contestată și modul de calcul al pagubei. Dacă suma este provizorie, explică ce informații mai lipsesc."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Poate un asociat să semneze în numele societății?",
+          "a": [
+            {
+              "text": "Simpla calitate de asociat nu îi conferă automat drept de reprezentare. Verificăm actele societății, cine a fost prejudiciat și dacă reprezentantul are un conflict de interese."
+            }
+          ]
+        },
+        {
+          "q": "Ce acte pregătesc dacă sunt acuzat?",
+          "a": [
+            {
+              "text": "Pregătește mandatul, limitele de aprobare, ofertele și corespondența de la data deciziei. Într-un dosar de "
+            },
+            {
+              "text": "criminalitate economică",
+              "to": "/servicii/criminalitate-economica"
+            },
+            {
+              "text": ", contează inclusiv informațiile disponibile atunci când ai ales între două variante."
+            }
+          ]
+        },
+        {
+          "q": "Am nevoie de o expertiză înainte de a depune plângerea?",
+          "a": [
+            {
+              "text": "Poți descrie operațiunea și indica probele cunoscute fără să aștepți o expertiză privată. Putem cere analizarea documentelor și stabilirea prejudiciului printr-o expertiză în dosar."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce operațiune este contestată?",
+      "contact": [
+        {
+          "text": "Spune-mi cine a aprobat-o, când a fost observată pierderea și dacă există un raport de control. Îți explic ce trebuie verificat pentru a deosebi o dispută contractuală de o posibilă "
+        },
+        {
+          "text": "infracțiune contra patrimoniului",
+          "to": "/servicii/infractiuni-contra-patrimoniului"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul penal, art. 183, 242, 256¹, 295, 308",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Codul de procedură penală, art. 20, 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Furt și furt calificat",
+          "to": "/servicii/furt"
+        },
+        {
+          "label": "Furt în scop de folosință",
+          "to": "/servicii/furt-in-scop-de-folosinta"
+        },
+        {
+          "label": "Tâlhărie și tâlhărie calificată",
+          "to": "/servicii/talharie"
+        },
+        {
+          "label": "Tăinuire",
+          "to": "/servicii/tainuire"
+        },
+        {
+          "label": "Distrugere",
+          "to": "/servicii/distrugere"
+        },
+        {
+          "label": "Tulburare de posesie",
+          "to": "/servicii/tulburare-de-posesie"
+        },
+        {
+          "label": "Însușirea bunului găsit",
+          "to": "/servicii/insusirea-bunului-gasit"
+        }
+      ]
+    }
+  ]
+}

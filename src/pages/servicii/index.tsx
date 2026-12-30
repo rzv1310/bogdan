@@ -91,17 +91,23 @@ export default function ServiciiPage() {
                   const isLast = card.wideWhenAlone && cardIndex === group.cards.length - 1;
                   const aloneOnTwo = isLast && group.cards.length % 2 === 1;
                   const aloneOnThree = isLast && !twoColumns && group.cards.length % 3 === 1;
-                  const spanClass = `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : aloneOnTwo && twoColumns ? "lg:col-span-2" : "lg:col-span-1"}`;
-                  const listClass = `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
+                  const spanClass = card.fullRow ? "lg:col-span-3" : `${aloneOnTwo ? "sm:col-span-2" : ""} ${aloneOnThree ? "lg:col-span-3" : aloneOnTwo && twoColumns ? "lg:col-span-2" : "lg:col-span-1"}`;
+                  const listClass = card.fullRow ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : `${aloneOnTwo ? "sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-2.5 sm:space-y-0" : ""} ${
                     aloneOnThree ? "lg:grid lg:grid-cols-2 lg:gap-x-6 lg:gap-y-2.5 lg:space-y-0" : aloneOnTwo && !twoColumns ? "lg:block lg:space-y-2.5" : ""
                   }`;
                   return (
                   <GlowCard key={card.to} customSize borderPx={1} blackBg borderRunner noShadow className={`w-full h-full hover:border-accent transition-colors ${spanClass}`}>
                     <article className="flex flex-col h-full text-hero-foreground">
                       <h3 className="text-lg font-semibold leading-snug mb-3">
-                        {card.title}
+                        {card.cta ? (
+                          card.title
+                        ) : (
+                          <Link to={card.to} className="underline underline-offset-2 transition-colors hover:text-accent">
+                            {card.title}
+                          </Link>
+                        )}
                       </h3>
-                      <p className="text-sm text-hero-foreground/80 leading-relaxed">{card.description}</p>
+                      {card.description && <p className="text-sm text-hero-foreground/80 leading-relaxed">{card.description}</p>}
                       <ul className={`mt-4 space-y-2.5 text-sm text-hero-foreground/90 ${listClass}`}>
                         {card.subServices.map((sub) => (
                           <li key={sub.label} className="flex items-start gap-2">
@@ -120,12 +126,14 @@ export default function ServiciiPage() {
                           </li>
                         ))}
                       </ul>
-                      <Link
-                        to={card.to}
-                        className="mt-auto pt-5 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:underline hover:underline-offset-2"
-                      >
-                        {card.cta} <ArrowRight className="h-3.5 w-3.5" />
-                      </Link>
+                      {card.cta && (
+                        <Link
+                          to={card.to}
+                          className="mt-auto pt-5 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:underline hover:underline-offset-2"
+                        >
+                          {card.cta} <ArrowRight className="h-3.5 w-3.5" />
+                        </Link>
+                      )}
                     </article>
                   </GlowCard>
                   );

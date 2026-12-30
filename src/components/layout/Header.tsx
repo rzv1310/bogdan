@@ -23,7 +23,7 @@ import { useLanguage } from "@/context/language";
 import { translations } from "@/lib/translations";
 import { useMobileScrollTop } from "@/hooks/useMobileScrollTop";
 
-import { services, servicesEn } from "@/lib/services";
+import { menuCurrent, services, servicesEn } from "@/lib/services";
 import { mapPathToLang } from "@/lib/routeMap";
 import LanguageSwitcher from "./LanguageSwitcher";
 
@@ -88,7 +88,11 @@ export default function Header() {
                     {svcList.map((s) => (
                       <li key={s.to}>
                         <NavigationMenuLink asChild>
-                          <Link to={s.to} className="block rounded-md px-3 py-2 hover:bg-muted text-sm leading-snug whitespace-normal break-words">
+                          <Link
+                            to={s.to}
+                            aria-current={menuCurrent(s.to, pathname)}
+                            className={`block rounded-md px-3 py-2 hover:bg-muted text-sm leading-snug whitespace-normal break-words${menuCurrent(s.to, pathname) ? " bg-primary/10 text-primary" : ""}`}
+                          >
                             {labelFor(s.to, s.label)}
                           </Link>
                         </NavigationMenuLink>
@@ -183,9 +187,9 @@ export default function Header() {
                               <Button
                                 asChild
                                 variant="ghost"
-                                className="w-full justify-start text-[15px] h-auto min-h-11 py-2 px-2 text-left whitespace-normal break-words leading-snug"
+                                className={`w-full justify-start text-[15px] h-auto min-h-11 py-2 px-2 text-left whitespace-normal break-words leading-snug${menuCurrent(s.to, pathname) ? " bg-primary/10 text-primary" : ""}`}
                               >
-                                <Link to={s.to} onClick={scrollToTop}>
+                                <Link to={s.to} onClick={scrollToTop} aria-current={menuCurrent(s.to, pathname)}>
                                   <span>{labelFor(s.to, s.label)}</span>
                                 </Link>
                               </Button>

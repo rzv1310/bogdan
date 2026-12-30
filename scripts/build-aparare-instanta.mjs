@@ -28,11 +28,16 @@ const chunksOf = (text) =>
     .map((chunk) => chunk.split("\n").map((line) => line.trimEnd()).filter(Boolean))
     .filter((lines) => lines.length && !(lines.length === 1 && lines[0] === "---"));
 
-function toBlock(label, lines, widgets) {
+function toBlock(label, lines, widgets, tables) {
   const first = lines[0];
   // {{NAME}} on its own line: an interactive block the page mounts there.
-  const widget = widgets && lines.length === 1 && first.match(/^\{\{([A-Z]+\d)\}\}$/);
+  const widget = widgets && lines.length === 1 && first.match(/^\{\{([A-Z]+\d?)\}\}$/);
   if (widget) return { type: "widget", name: widget[1] };
+  if (tables && lines.length > 2 && lines.every((line) => /^\|.*\|$/.test(line)) && /^[|-]+$/.test(lines[1])) {
+    const [head, , ...rows] = lines.map((line) => line.slice(1, -1).split("|").map((cell) => parseInline(cell.trim())));
+    if (rows.some((row) => row.length !== head.length)) fail(label, "uneven table rows");
+    return { type: "table", head, rows };
+  }
   if (lines.every((line) => line.startsWith("- "))) return { type: "ul", items: lines.map((line) => parseInline(line.slice(2))) };
   if (lines.every((line) => /^\d+\. /.test(line))) return { type: "ol", items: lines.map((line) => parseInline(line.replace(/^\d+\. /, ""))) };
   if (lines.length === 1 && !/^[#>|-]/.test(first)) return { type: "p", content: parseInline(first) };
@@ -51,9 +56,9 @@ const linkList = (label, block, internal) => {
 /**
  * One page of an approved document. Options: `widgets` accepts {{NAME}} blocks, `richIntro` keeps
  * links in the intro paragraphs, `relatedOptional` allows a page without "Servicii conexe",
- * `longFaq` allows answers of several paragraphs.
+ * `longFaq` allows answers of several paragraphs, `tables` accepts Markdown tables.
  */
-export function parsePage(id, breadcrumb, config, text, { widgets = false, richIntro = false, relatedOptional = false, longFaq = false } = {}) {
+export function parsePage(id, breadcrumb, config, text, { widgets = false, richIntro = false, relatedOptional = false, longFaq = false, tables = false } = {}) {
   const label = `RO ${id}`;
   const meta = {};
   for (const [key, name] of [["path", "URL"], ["title", "Title tag"], ["description", "Meta description"]]) {
@@ -111,7 +116,7 @@ export function parsePage(id, breadcrumb, config, text, { widgets = false, richI
       } else fail(label, `unexpected H3 "${h3}"`);
       continue;
     }
-    const block = toBlock(label, lines, widgets);
+    const block = toBlock(label, lines, widgets, tables);
     if (mode === "intro" && richIntro) {
       if (block.type !== "p") fail(label, "intro must be paragraphs");
       page.intro.push(block.content.length === 1 && !block.content[0].to ? block.content[0].text : block.content);

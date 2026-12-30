@@ -94,6 +94,8 @@ Contactează imediat banca printr-un canal oficial și cere securizarea contului
 
 Indică bunul, seria, valoarea aproximativă și intervalul în care a dispărut. Pentru un telefon, caută codul IMEI de pe cutie sau din documentele de achiziție. Menționează dacă locuiești cu persoana pe care o bănuiești. Relația dintre voi poate schimba procedura.
 
+Dacă un obiect a dispărut, împrejurările în care l-ai văzut ultima dată pot ajuta la diferențierea între [furt](/servicii/furt) și [însușirea bunului găsit](/servicii/insusirea-bunului-gasit).
+
 <!-- FILE:furt -->
 
 ### Model de plângere penală pentru amenințare {#model-amenintare}
@@ -118,6 +120,8 @@ Descrie fiecare act de violență, cine era de față și dacă agresorul este m
 
 Precizează cui îi aparține bunul, cum arăta înainte și cum ai constatat paguba. Dacă reparația este urgentă, fotografiază în siguranță deteriorarea și păstrează devizul și factura.
 
+Dacă paguba a apărut după mutarea unui gard, descrie separat deteriorarea bunului și ocuparea terenului. Pot fi relevante atât [distrugerea](/servicii/distrugere), cât și [tulburarea de posesie](/servicii/tulburare-de-posesie).
+
 <!-- FILE:distrugere -->
 
 ### Model de plângere penală pentru fals și uz de fals {#model-fals}
@@ -135,6 +139,8 @@ Pentru neplata pensiei de întreținere, anexează actul care stabilește obliga
 ### Model de plângere penală pentru abuz de încredere {#model-abuz-incredere}
 
 Arată în ce scop ai încredințat bunul și ce drept avea persoana să îl folosească. Anexează dovada predării și solicitările de restituire, împreună cu răspunsurile primite.
+
+Vezi ce trebuie să poți dovedi într-un dosar de [abuz de încredere](/servicii/abuz-de-incredere) despre scopul predării și obligația de restituire.
 
 <!-- FILE:abuz-incredere -->
 

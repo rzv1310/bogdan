@@ -1,14 +1,18 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
+import patrimoniu from "./schemas/patrimoniu-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import sentenceEnforcement from "./schemas/sentence-enforcement-index.json";
 
 export interface ServiceCard {
   title: string;
-  description: string;
+  /** Omitted together with `cta` when the title itself is the link to the page. */
+  description?: string;
   subServices: { label: string; to?: string }[];
   to: string;
-  cta: string;
+  cta?: string;
+  /** The card spans the row on wide screens and lists its links in two columns. */
+  fullRow?: boolean;
   /** When the card is the last one and alone on its row, it spans the row and lists its links in two columns. */
   wideWhenAlone?: boolean;
 }
@@ -223,6 +227,8 @@ export const roServiceGroups: ServiceGroup[] = [
         to: "/servicii/infractiuni-contra-persoanei",
         cta: "Vezi pagina privind infracțiunile contra persoanei",
       },
+      // Title and links of this card come from the approved document (content/patrimoniu/sursa.md).
+      patrimoniu.card,
       {
         title: "Malpraxis medical",
         description: "Reprezentare în cauze de neglijență profesională și malpraxis medical, inclusiv răspundere penală a personalului medical.",
@@ -531,6 +537,7 @@ const RO_INDEX_CARD_PATHS = new Set([
   "/servicii/cauze-penale-privind-droguri",
   "/servicii/infractiuni-rutiere-cu-victime",
   "/servicii/infractiuni-contra-persoanei",
+  "/servicii/infractiuni-contra-patrimoniului",
   "/servicii/neglijenta-profesionala-si-malpraxis",
   "/servicii/raspundere-penala-incidente-locul-de-munca",
   "/servicii/reprezentarea-victimelor-in-procese-penale",
@@ -542,13 +549,17 @@ export const roServiceIndexGroups: ServiceGroup[] = roServiceGroups
   .filter((group) => group.cards.length > 0);
 
 /**
- * Service paths in the order /servicii shows their links (each card: its sub-service links, then its own link),
+ * Service paths in the order /servicii shows their links (each card: its sub-service links, then its own link,
+ * which comes first when the title is the link),
  * first occurrence only. The JSON-LD ItemList of /servicii is built from this list, so it follows the page.
  */
 export const roServiceIndexPaths: string[] = [
   ...new Set(
     roServiceIndexGroups.flatMap((group) =>
-      group.cards.flatMap((card) => [...card.subServices.flatMap((sub) => (sub.to ? [sub.to] : [])), card.to]),
+      group.cards.flatMap((card) => {
+        const links = card.subServices.flatMap((sub) => (sub.to ? [sub.to] : []));
+        return card.cta ? [...links, card.to] : [card.to, ...links];
+      }),
     ),
   ),
 ];

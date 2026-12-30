@@ -14,6 +14,7 @@ export const services = [
   { label: "Răspundere penală pentru incidente la locul de muncă", to: "/servicii/raspundere-penala-incidente-locul-de-munca" },
   { label: "Reprezentarea victimelor în procese penale", to: "/servicii/reprezentarea-victimelor-in-procese-penale" },
   { label: "Infracțiuni contra persoanei", to: "/servicii/infractiuni-contra-persoanei" },
+  { label: "Infracțiuni contra patrimoniului", to: "/servicii/infractiuni-contra-patrimoniului" },
 ] as const;
 
 export const servicesEn = [
@@ -33,3 +34,25 @@ export const servicesEn = [
   { label: "Representation of victims in criminal proceedings", to: "/en/services/victim-representation-in-criminal-cases" },
   { label: "Violent Crime Defense Lawyer", to: "/en/services/offenses-against-persons" },
 ] as const;
+
+/** Pages under a menu category that is highlighted for all of them (kept in step with the approved document by a test). */
+const CATEGORY_PAGES: Record<string, string[]> = {
+  "/servicii/infractiuni-contra-patrimoniului": [
+    "/servicii/furt",
+    "/servicii/furt-in-scop-de-folosinta",
+    "/servicii/talharie",
+    "/servicii/abuz-de-incredere",
+    "/servicii/tainuire",
+    "/servicii/distrugere",
+    "/servicii/tulburare-de-posesie",
+    "/servicii/insusirea-bunului-gasit",
+    "/servicii/gestiune-frauduloasa",
+  ],
+};
+
+/** aria-current of a category in the menu: `page` on the category itself, `true` on a page under it. */
+export const menuCurrent = (category: string, pathname: string): "page" | "true" | undefined => {
+  if (!CATEGORY_PAGES[category]) return undefined;
+  if (category === pathname) return "page";
+  return CATEGORY_PAGES[category].includes(pathname) ? "true" : undefined;
+};

@@ -109,6 +109,16 @@ const services = [
   { url: "/servicii/suspendarea-executarii-pedepsei", title: "Suspendarea executării pedepsei sub supraveghere" },
   { url: "/servicii/prescriptia-executarii-pedepsei", title: "Prescripția executării pedepsei" },
   { url: "/servicii/revocarea-suspendarii", title: "Revocarea suspendării executării pedepsei" },
+  { url: "/servicii/infractiuni-contra-patrimoniului", title: "Infracțiuni contra patrimoniului" },
+  { url: "/servicii/furt", title: "Furt și furt calificat" },
+  { url: "/servicii/furt-in-scop-de-folosinta", title: "Furt în scop de folosință" },
+  { url: "/servicii/talharie", title: "Tâlhărie și tâlhărie calificată" },
+  { url: "/servicii/abuz-de-incredere", title: "Abuz de încredere" },
+  { url: "/servicii/tainuire", title: "Tăinuire" },
+  { url: "/servicii/distrugere", title: "Distrugere" },
+  { url: "/servicii/tulburare-de-posesie", title: "Tulburare de posesie" },
+  { url: "/servicii/insusirea-bunului-gasit", title: "Însușirea bunului găsit" },
+  { url: "/servicii/gestiune-frauduloasa", title: "Gestiune frauduloasă" },
 ];
 
 const legalPages = [
