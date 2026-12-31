@@ -10,6 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { toast } from "@/components/ui/use-toast";
 import { submitContactToNetlify, type ContactPayload } from "@/lib/contact";
 
+import { Link } from "react-router-dom";
 import ServicesQuickLinks from "@/components/ServicesQuickLinks";
 import LawyerBioBlock from "@/components/services/LawyerBioBlock";
 import GoogleReviewStars from "@/components/services/GoogleReviewStars";
@@ -380,7 +381,14 @@ export default function ContactEn() {
             referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
-        <ServicesQuickLinks lang="en" />
+        <ServicesQuickLinks
+          lang="en"
+          extra={
+            <>
+              See which documents to prepare for a <Link to="/en/services/criminal-law-consultation" className="text-primary underline underline-offset-2">criminal law consultation in Romania</Link>.
+            </>
+          }
+        />
         <Breadcrumb className="mt-8">
           <BreadcrumbList>
             <BreadcrumbItem>

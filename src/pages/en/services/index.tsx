@@ -19,6 +19,7 @@ const MAIN_SERVICE_PATHS = new Set([
   "/en/services/criminal-court-defense",
   "/en/services/international-criminal-law",
   "/en/services/criminal-sentence-enforcement",
+  "/en/services/criminal-law-consultation",
   "/en/services/financial-crime",
   "/en/services/corruption-and-public-office-offenses",
   "/en/services/money-laundering-and-asset-concealment",

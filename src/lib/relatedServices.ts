@@ -1,5 +1,6 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import consultanta from "./schemas/consultanta-index.json";
+import consultations from "./schemas/consultations-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import executarePedepse from "./schemas/executare-index.json";
 import patrimoniu from "./schemas/patrimoniu-index.json";
@@ -264,6 +265,7 @@ const extraLabelsEn: Record<string, string> = {
   ...Object.fromEntries(criminalTrialsAppeals.pages.map((page) => [page.path, page.label])),
   ...Object.fromEntries(sentenceEnforcement.pages.map((page) => [page.path, page.label])),
   ...Object.fromEntries(propertyCrimes.pages.map((page) => [page.path, page.label])),
+  ...Object.fromEntries(consultations.pages.map((page) => [page.path, page.label])),
   "/en/services/extradition": "Extradition",
   "/en/services/european-arrest-warrant": "European Arrest Warrant",
   "/en/services/interpol-red-notice": "INTERPOL Red Notices",
@@ -320,11 +322,11 @@ const extraLabelsEn: Record<string, string> = {
 export type RelatedLink = { to: string; label: string };
 
 /**
- * "Related services" of the English court, sentence enforcement and property crime pages: the exact lists of the approved
+ * "Related services" of the English court, sentence enforcement, property crime and consultation pages: the exact lists of the approved
  * document, which differ from the lists of their Romanian pairs.
  */
 const relatedServicesEn: Record<string, RelatedLink[]> = Object.fromEntries(
-  [...criminalTrialsAppeals.pages.slice(1), ...sentenceEnforcement.pages.slice(1), ...propertyCrimes.pages.slice(1)].map((page) => [page.path, page.related.map((link) => ({ to: link.to, label: link.label }))]),
+  [...criminalTrialsAppeals.pages.slice(1), ...sentenceEnforcement.pages.slice(1), ...propertyCrimes.pages.slice(1), ...consultations.pages.slice(1)].map((page) => [page.path, page.related.map((link) => ({ to: link.to, label: link.label }))]),
 );
 
 function labelRo(path: string): string | undefined {

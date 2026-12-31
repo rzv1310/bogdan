@@ -1,6 +1,7 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
 import consultanta from "./schemas/consultanta-index.json";
+import consultations from "./schemas/consultations-index.json";
 import patrimoniu from "./schemas/patrimoniu-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import propertyCrimes from "./schemas/property-crimes-index.json";
@@ -381,6 +382,8 @@ export const enServiceGroups: ServiceGroup[] = [
       },
       // Text and links of this card come from the approved document (content/sentence-enforcement/source.md).
       sentenceEnforcement.card,
+      // Text and links of this card come from the approved document (content/consultations/source.md).
+      consultations.card,
     ],
   },
   {

@@ -164,6 +164,9 @@ export default function CriminalInvestigation() {
               <strong>Negotiation with the prosecutor and alternative solutions.</strong> Depending on the case, I analyze the possibility of a waiver of criminal prosecution (art. 318 Criminal Procedure Code), a closing of the case (art. 314-315 Criminal Procedure Code) or a plea agreement (art. 478-488 Criminal Procedure Code), whenever it serves your interest.
             </li>
           </ol>
+          <p>
+            If you have only seen a summary, you can <Link to="/en/services/criminal-case-file-access" className="text-primary underline hover:text-primary/80">request access to the case file and copies of records</Link>.
+          </p>
           <CallCta />
           <p>
             In a <Link to="/en/services/theft" className="text-primary underline underline-offset-2">theft investigation</Link>, I can request footage covering the period before the item disappeared as well as the minutes that followed.
@@ -191,6 +194,9 @@ export default function CriminalInvestigation() {
           </p>
           <p>
             If the prosecutor proposes a <Link to="/en/services/plea-agreement" className="text-primary underline hover:text-primary/80">plea agreement</Link>, I review the exact facts and sentence before you sign. If you receive an indictment instead, keep the notice setting your <Link to="/en/services/preliminary-chamber" className="text-primary underline hover:text-primary/80">preliminary chamber deadline</Link>.
+          </p>
+          <p>
+            If the records appear to contradict each other, we can explain the discrepancy in a <Link to="/en/services/evidence-requests-and-submissions" className="text-primary underline hover:text-primary/80">written submission to the prosecutor</Link>.
           </p>
           <CallCta label="I need a lawyer!" />
         </CardContent>

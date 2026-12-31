@@ -30,16 +30,6 @@ const RO_ONLY = new Set([
   "/servicii/urmarire-penala",
   "/servicii/masuri-preventive",
   "/servicii/infractiuni-contra-persoanei",
-  "/servicii/consultanta-juridica-penala",
-  "/servicii/a-doua-opinie-dosar-penal",
-  "/servicii/avocat-martor",
-  "/servicii/avocat-minori",
-  "/servicii/schimbare-avocat",
-  "/servicii/studiu-dosar-penal",
-  "/servicii/redactare-plangere-penala",
-  "/servicii/cereri-memorii-penale",
-  "/servicii/consultanta-penala-online",
-  "/servicii/asistenta-penala-companii",
 ]);
 
 const errors = [];

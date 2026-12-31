@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
@@ -74,6 +75,9 @@ export default function FinancialCrimeEn() {
               <li>Banking, corporate, accounting and securities offenses</li>
               <li>Manipulation of public tenders and misuse of EU funds</li>
             </ul>
+            <p className="mt-3">
+              Where the company and a director both receive notices, check <Link to="/en/services/corporate-criminal-defense" className="text-primary underline hover:text-primary/80">who can instruct counsel for the company</Link>.
+            </p>
           </CardContent>
         </Card>
 

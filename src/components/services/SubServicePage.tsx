@@ -86,6 +86,8 @@ export interface SubServiceSection {
   calloutAfterSubsections?: string;
   /** Optional inline phone CTA button rendered inside the after-subsections callout. */
   calloutAfterSubsectionsCta?: string;
+  /** Blocks between the subsections and their call button. */
+  blocksAfterSubsections?: ContentBlock[];
   /** Content shown last in the section. */
   closingBlocks?: ContentBlock[];
   /** Optional main CTA rendered after the subsections block. */
@@ -581,6 +583,7 @@ export default function SubServicePage({ data }: { data: SubServicePageData }) {
                 ))}
               </div>
             )}
+            <ContentBlocks blocks={section.blocksAfterSubsections} />
             {(section.calloutAfterSubsections || section.ctaAfterSubsections) && (
               <SectionContent
                 calloutAfterBullets={section.calloutAfterSubsections}

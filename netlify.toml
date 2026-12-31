@@ -429,3 +429,60 @@ for = "/documente/consultanta/memoriu-procuror.pdf"
   X-Robots-Tag = "noindex"
   Content-Type = "application/pdf"
   Content-Disposition = "attachment; filename=\"memoriu-procuror.pdf\""
+
+# English request templates linked from the consultation pages: published exactly as supplied, kept out of the index.
+[[headers]]
+for = "/documente/consultanta/en/file-access.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"file-access.docx\""
+
+[[headers]]
+for = "/documente/consultanta/en/file-access.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"file-access.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/en/file-copies.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"file-copies.docx\""
+
+[[headers]]
+for = "/documente/consultanta/en/file-copies.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"file-copies.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/en/evidence-request.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"evidence-request.docx\""
+
+[[headers]]
+for = "/documente/consultanta/en/evidence-request.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"evidence-request.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/en/prosecutor-submission.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"prosecutor-submission.docx\""
+
+[[headers]]
+for = "/documente/consultanta/en/prosecutor-submission.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"prosecutor-submission.pdf\""

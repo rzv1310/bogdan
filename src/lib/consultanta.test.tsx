@@ -91,10 +91,9 @@ describe("consultanță și asistență juridică penală", () => {
     expect(total).toBe(90);
   });
 
-  it("sunt publicate doar în română, cu traseul și datele structurate cerute", () => {
+  it("au perechea engleză, traseul și datele structurate cerute", () => {
     for (const page of conPages) {
       expect(ROUTES).toContain(page.path);
-      expect(RO_TO_EN).not.toHaveProperty([page.path]);
       const graph = serviceGraph(page.path)!["@graph"] as unknown as Record<string, unknown>[];
       expect(graph.find((node) => node["@type"] === "Service")!.name).toBe(page.breadcrumb);
       const trail = graph.find((node) => node["@type"] === "BreadcrumbList") as { itemListElement: { name: string }[] };
@@ -103,7 +102,12 @@ describe("consultanță și asistență juridică penală", () => {
       );
       renderPage(page.path);
       expect(document.title).toBe(page.title);
-      expect(document.querySelectorAll("link[hreflang], meta[name=keywords]")).toHaveLength(0);
+      expect(document.querySelectorAll("meta[name=keywords]")).toHaveLength(0);
+      expect([...document.querySelectorAll("link[hreflang]")].map((link) => [link.getAttribute("hreflang"), new URL(link.getAttribute("href")!).pathname])).toEqual([
+        ["ro", page.path],
+        ["en", (RO_TO_EN as Record<string, string>)[page.path]],
+        ["x-default", page.path],
+      ]);
       cleanup();
     }
   });

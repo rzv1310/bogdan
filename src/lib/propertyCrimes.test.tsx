@@ -166,7 +166,9 @@ describe("English property crime pages", () => {
       expect(linksOf(found[0])).toEqual(links(paragraph));
       const before = [...container.querySelectorAll("h2")].filter((h) => h.compareDocumentPosition(found[0]) & Node.DOCUMENT_POSITION_FOLLOWING);
       expect(norm(before.at(-1)?.textContent)).toBe(h2);
-      expect(found[0].nextElementSibling).toBeNull();
+      // Only a paragraph added later for the consultation pages may follow it.
+      const next = found[0].nextElementSibling;
+      if (next) expect(next.querySelector('a[href="/en/services/juvenile-criminal-lawyer"], a[href="/en/services/criminal-complaint"]')).not.toBeNull();
       cleanup();
     }
   });

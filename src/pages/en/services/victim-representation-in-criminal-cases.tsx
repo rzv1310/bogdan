@@ -91,6 +91,9 @@ export default function VictimRepresentationEn() {
             <p>
               If a fence was taken down and someone occupied part of your plot, document the <Link to="/en/services/criminal-damage" className="text-primary underline hover:text-primary/80">damage to the fence</Link> separately from the <Link to="/en/services/disturbance-of-possession" className="text-primary underline hover:text-primary/80">occupation of the land</Link>.
             </p>
+            <p>
+              If you have yet to report the incident, I can help you <Link to="/en/services/criminal-complaint" className="text-primary underline hover:text-primary/80">prepare a criminal complaint in Romanian</Link>.
+            </p>
           </CardContent>
         </Card>
 

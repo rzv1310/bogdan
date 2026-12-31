@@ -1,0 +1,2397 @@
+{
+  "card": {
+    "title": "Criminal law consultations and legal assistance",
+    "description": "Received a Romanian summons or need a second opinion? Choose the help you need for an interview, a document or a decision about your case.",
+    "subServices": [
+      {
+        "label": "Second opinion on a criminal case",
+        "to": "/en/services/second-opinion-criminal-case"
+      },
+      {
+        "label": "Legal advice for witnesses",
+        "to": "/en/services/witness-lawyer"
+      },
+      {
+        "label": "Legal assistance for minors",
+        "to": "/en/services/juvenile-criminal-lawyer"
+      },
+      {
+        "label": "Changing your criminal lawyer",
+        "to": "/en/services/change-criminal-lawyer"
+      },
+      {
+        "label": "Case file access and review",
+        "to": "/en/services/criminal-case-file-access"
+      },
+      {
+        "label": "Drafting a criminal complaint",
+        "to": "/en/services/criminal-complaint"
+      },
+      {
+        "label": "Evidence requests and written submissions",
+        "to": "/en/services/evidence-requests-and-submissions"
+      },
+      {
+        "label": "Online criminal law consultation",
+        "to": "/en/services/online-criminal-law-consultation"
+      },
+      {
+        "label": "Criminal defense for companies",
+        "to": "/en/services/corporate-criminal-defense"
+      }
+    ],
+    "to": "/en/services/criminal-law-consultation"
+  },
+  "pages": [
+    {
+      "path": "/en/services/criminal-law-consultation",
+      "roPath": "/servicii/consultanta-juridica-penala",
+      "label": "Criminal law consultations and legal assistance",
+      "title": "Criminal Law Consultation in Romania | Bogdan Lamatic",
+      "description": "Received a Romanian summons, order or judgment? Find out what to bring to a consultation in English and how to arrange legal assistance in Bucharest.",
+      "h1": "Criminal law consultations and legal assistance in Romania",
+      "intro": [
+        [
+          {
+            "text": "A letter from Romania has arrived at your old address. The person who opened it says the police want to speak to you. Before booking a flight, find the name of the authority, the date you are expected to attend and the word that describes your role."
+          }
+        ],
+        [
+          {
+            "text": "I am Bogdan Lamatic, a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ". I can review the document with you in English, explain what it asks you to do and identify anything that needs attention before we meet."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What kind of help do you need?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Someone has been called for questioning",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Look for the words “în calitate de” on the summons. The next few words may tell you whether the authority wants to hear you as a witness, a suspect or someone who suffered harm."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the notice says “martor”, see how to "
+                    },
+                    {
+                      "text": "prepare for questioning as a witness",
+                      "to": "/en/services/witness-lawyer"
+                    },
+                    {
+                      "text": ". If the person named is under 18, start with the "
+                    },
+                    {
+                      "text": "safeguards for children in criminal proceedings",
+                      "to": "/en/services/juvenile-criminal-lawyer"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "You have a decision to make in an existing case",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you have only seen a summary of the evidence, we can start by "
+                    },
+                    {
+                      "text": "requesting access to the case file",
+                      "to": "/en/services/criminal-case-file-access"
+                    },
+                    {
+                      "text": ". If you have the records and want another assessment before deciding, you can ask for "
+                    },
+                    {
+                      "text": "a second opinion on your case",
+                      "to": "/en/services/second-opinion-criminal-case"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you want someone else to take over, the first question is who will attend the next hearing. Here is how I approach "
+                    },
+                    {
+                      "text": "changing lawyers during proceedings",
+                      "to": "/en/services/change-criminal-lawyer"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "You want the authorities to investigate something",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you are reporting an incident that caused you harm, I can help you "
+                    },
+                    {
+                      "text": "draft a criminal complaint",
+                      "to": "/en/services/criminal-complaint"
+                    },
+                    {
+                      "text": ". If a file already exists and you want the prosecutor to obtain a recording or consider a document, see the "
+                    },
+                    {
+                      "text": "evidence requests and written submissions",
+                      "to": "/en/services/evidence-requests-and-submissions"
+                    },
+                    {
+                      "text": " you can make."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "You live abroad or are contacting me for a company",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "We can arrange an "
+                    },
+                    {
+                      "text": "online consultation in English",
+                      "to": "/en/services/online-criminal-law-consultation"
+                    },
+                    {
+                      "text": " around the time difference. If the letter is addressed to your employer, check "
+                    },
+                    {
+                      "text": "who may instruct a lawyer for the company",
+                      "to": "/en/services/corporate-criminal-defense"
+                    },
+                    {
+                      "text": " before sending internal records."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What should you bring to the first consultation?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "The complete notice or decision, including the last page and any attachments."
+                  }
+                ],
+                [
+                  {
+                    "text": "The envelope, delivery record or original email. Note when you personally learned of the document as well."
+                  }
+                ],
+                [
+                  {
+                    "text": "A short timeline and the question you need answered first."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If someone is in custody, call with their location and the authority involved as soon as you know them. You can gather the remaining documents later."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What does the consultation cover?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "We start with what the document establishes. A summons may confirm the time of an interview without telling us what evidence the investigator holds. I will tell you which questions I can answer now, what I still need to see and who should take the next step."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you need me to attend an interview, study several volumes or act in court, we agree on the work, fee and expenses before I take it on."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I speak to you before I have a case number?",
+          "a": [
+            {
+              "text": "Yes. Give me the authority’s name, the date and how it contacted you. Do not guess the number."
+            }
+          ]
+        },
+        {
+          "q": "Can I call for a relative who does not speak Romanian?",
+          "a": [
+            {
+              "text": "Yes. I can explain how to arrange contact. Before discussing the case, I need to establish who the client is and what I may share with you."
+            }
+          ]
+        },
+        {
+          "q": "Will calling a lawyer change my appointment?",
+          "a": [
+            {
+              "text": "No. Keep the date on the notice unless the authority confirms a change. Tell me immediately if attending may be difficult."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What is the next date on your paperwork?",
+      "contact": [
+        {
+          "text": "Tell me when you received the document and what you have been asked to do. We can start there even if you are still waiting for a translation."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 10, 89, 90, 93, 94",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian rules governing the legal profession",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/en/services/second-opinion-criminal-case",
+      "roPath": "/servicii/a-doua-opinie-dosar-penal",
+      "label": "Second opinion on a criminal case",
+      "title": "Second Opinion on a Romanian Criminal Case | Bogdan Lamatic",
+      "description": "Considering a plea, a challenge to evidence or an appeal? Use the checklist to prepare for an independent review of a criminal case in Romania.",
+      "h1": "A second legal opinion on a criminal case in Romania",
+      "intro": [
+        [
+          {
+            "text": "Your lawyer recommends accepting an agreement. You understand the proposed sentence, but you are unsure which facts you would be accepting or how the agreement could affect a claim for damages. Those are two separate questions worth checking before you decide."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review a specific recommendation while your current lawyer continues to act for you. We agree on the question, the records I will examine and when you need an answer."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which decisions can I review?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Before you sign an agreement",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "I compare the proposed wording with your account and the evidence you give me. We identify what conduct you would acknowledge, how it is legally classified and what the proposed outcome would mean. If your document says “acord de recunoaștere a vinovăției”, read about the "
+                    },
+                    {
+                      "text": "Romanian plea agreement procedure",
+                      "to": "/en/services/plea-agreement"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "When a piece of evidence changes the advice",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Suppose an expert report places your phone near a building. The issue may be whether the data identifies the device, its user or a precise location. I look at the material the expert actually examined. If the supporting data is missing, we can discuss a "
+                    },
+                    {
+                      "text": "request for additional evidence",
+                      "to": "/en/services/evidence-requests-and-submissions"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "When a judgment has arrived",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "I check what the court decided, what reasons are available and which part you want to contest. Send proof of communication promptly. An independent review does not extend an "
+                    },
+                    {
+                      "text": "appeal deadline",
+                      "to": "/en/services/criminal-appeal"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Would a second opinion help you decide?",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "OPINION"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which documents should I send?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Start with the exact proposal, order or judgment and the document that makes you question it. If a translation uses a term such as “admission”, include the Romanian passage. A single translated phrase may omit what was being admitted."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If an opinion depends on documents you have never seen, I will identify which ones matter and whether we should arrange "
+                },
+                {
+                  "text": "a review of the criminal case file",
+                  "to": "/en/services/criminal-case-file-access"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What will you receive?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I explain which conclusions the available material supports, where I disagree or need more information and what could change the assessment. If you want a written opinion for use in a discussion with another lawyer, agree on the scope and delivery date with me in advance."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Will I have to change lawyers?",
+          "a": [
+            {
+              "text": "No. You can limit my work to a consultation. If you later decide to "
+            },
+            {
+              "text": "transfer representation",
+              "to": "/en/services/change-criminal-lawyer"
+            },
+            {
+              "text": ", we will agree separately on the handover."
+            }
+          ]
+        },
+        {
+          "q": "Can you review only one part of a large file?",
+          "a": [
+            {
+              "text": "Yes, if the issue can be assessed in isolation. I will explain any limits that missing material places on the opinion."
+            }
+          ]
+        },
+        {
+          "q": "Who files an appeal while the review is underway?",
+          "a": [
+            {
+              "text": "Confirm in writing who is responsible for filing and by when. Asking me for an opinion does not give me instructions to file an appeal."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What decision are you being asked to make?",
+      "contact": [
+        {
+          "text": "For our "
+        },
+        {
+          "text": "first conversation about your case",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", give me the decision, the date it is due and the document you want checked."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 10, 89, 94, 100, 410, 478-488",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian rules governing the legal profession",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/witness-lawyer",
+      "roPath": "/servicii/avocat-martor",
+      "label": "Legal advice for witnesses",
+      "title": "Called as a Witness in Romania? Legal Advice in English",
+      "description": "Read your Romanian witness summons, check when you can have a lawyer with you and prepare for questions that could involve your own conduct.",
+      "h1": "Called as a witness in a Romanian criminal case?",
+      "intro": [
+        [
+          {
+            "text": "The summons says “martor”. You remember approving a payment, but the investigator may also ask why you approved it. Before the interview, it helps to distinguish what you witnessed from questions about your own conduct."
+          }
+        ],
+        [
+          {
+            "text": "I am a "
+          },
+          {
+            "text": "Bucharest criminal defense lawyer",
+            "to": "/en"
+          },
+          {
+            "text": ". I can review the summons with you in English, explain the rights that apply to you and accompany you to questioning if we agree on that assistance."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Can a witness have a lawyer present?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Under Article 118(4) of the Romanian Code of Criminal Procedure, a lawyer who accompanies a witness may attend the interview. I can explain the procedure and identify questions that raise a risk for you. Your account must come from you."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If your notice says “suspect” or “inculpat”, different rules apply. See "
+                },
+                {
+                  "text": "questioning by the police or prosecutor",
+                  "to": "/en/services/police-prosecutor-questioning"
+                },
+                {
+                  "text": ". For a child, check the "
+                },
+                {
+                  "text": "rules for interviewing minors",
+                  "to": "/en/services/juvenile-criminal-lawyer"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When can you decline to answer?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "A question could incriminate you",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Article 118 protects a witness from having to give facts that would incriminate them. The authority must explain that right before questioning. If a question concerns your own possible involvement, raise the concern before answering and ask to discuss it with your lawyer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "The case concerns someone close to you",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Article 117 gives certain people, including specified family members, the right to decline to testify. Ask whether your relationship qualifies. Working with someone or knowing them socially is not enough on its own."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Neither issue should be treated as permission to ignore a summons."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Prepare for your interview",
+          "blocks": [
+            {
+              "type": "widget",
+              "name": "INTERVIEW"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What should you check before signing?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Read the entire statement or have it interpreted. Pay particular attention to names, amounts, dates and words that suggest certainty. If you said you recognized a voice but the statement says you saw the speaker, ask for the difference to be recorded before signing."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you need an interpreter, tell the authority early which language you understand. You can find "
+                },
+                {
+                  "text": "a short request in Romanian",
+                  "to": "/en/services/criminal-defense-foreigners"
+                },
+                {
+                  "text": " on the page for foreign nationals."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "What if I genuinely cannot remember?",
+          "a": [
+            {
+              "text": "Say what you remember and where your recollection ends. If a date comes from a calendar entry rather than memory, explain that distinction."
+            }
+          ]
+        },
+        {
+          "q": "Can my witness statement be used against me if my role changes?",
+          "a": [
+            {
+              "text": "Under Article 118(3), a statement given as a witness cannot be used against you in the same case if you held the status of suspect or defendant before giving the statement or acquired it afterwards. Other evidence needs separate assessment."
+            }
+          ]
+        },
+        {
+          "q": "My employer arranged a lawyer. Does that lawyer represent me?",
+          "a": [
+            {
+              "text": "Ask whom the lawyer is instructed to advise. If your personal interests may diverge from the company’s, consider "
+            },
+            {
+              "text": "independent advice for employees and directors",
+              "to": "/en/services/corporate-criminal-defense"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "When are you expected to attend?",
+      "contact": [
+        {
+          "text": "To arrange "
+        },
+        {
+          "text": "legal assistance before questioning",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", tell me the authority, interview date and your role on the summons. You do not need to send a detailed account in your first message."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 114-120, 123, 124",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/juvenile-criminal-lawyer",
+      "roPath": "/servicii/avocat-minori",
+      "label": "Legal assistance for minors",
+      "title": "Criminal Lawyer for Minors in Romania | Bogdan Lamatic",
+      "description": "Is your child a suspect, witness or injured person in Romania? Check who should attend questioning, what age matters and what to bring.",
+      "h1": "Legal assistance for minors in Romanian criminal cases",
+      "intro": [
+        [
+          {
+            "text": "A police officer has asked you to bring your child to an interview. Before you discuss the incident with your child, ask whether the authority wants to hear them as a witness, an injured person or a suspect. The answer determines which safeguards we need to check."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can explain the procedure to you in English and help your child understand who will be present and what happens during the interview."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which age matters for criminal responsibility?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Romanian law looks at the child’s age when the alleged act occurred. Their age on the interview date can also matter for the arrangements made for questioning."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                [
+                  {
+                    "text": "Age at the time of the act"
+                  }
+                ],
+                [
+                  {
+                    "text": "Rule under Article 113 of the Romanian Criminal Code"
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    {
+                      "text": "Under 14"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "The child cannot be held criminally responsible."
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "From 14 until the 16th birthday"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Criminal responsibility requires proof that the child acted with discernment."
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "From the 16th birthday until age 18"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Criminal responsibility is governed by the rules for minors."
+                    }
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For acts committed at ages 14 or 15, Article 184 provides for a forensic psychiatric assessment. I examine how the assessment addresses the child’s understanding at the time of the particular act."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Who should attend questioning?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "A minor suspect or defendant",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Legal assistance is mandatory. During the investigation, Article 505 requires the authority to summon the parents or other persons specified by law and the local child protection authority for questioning or confrontation. Special rules apply when parental involvement could harm the child’s interests."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A child witness",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For a witness under 14, Article 124 provides for a psychologist and, as a rule, a parent or another person specified by law. Tell the investigator if a parent is also a witness. This can affect who may attend. See the "
+                    },
+                    {
+                      "text": "rights of witnesses",
+                      "to": "/en/services/witness-lawyer"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "A child who suffered harm",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "We check the child’s age, legal capacity, who can represent them and whether there is a conflict with an adult involved. Rules for interviewing an injured child differ from those for a suspect. I can also advise on "
+                    },
+                    {
+                      "text": "seeking compensation in the criminal case",
+                      "to": "/en/services/victim-representation-in-criminal-cases"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "How can a parent prepare?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Bring the notice, the child’s identification and any relevant guardianship documents. Explain where you are going without rehearsing answers. If the child needs an interpreter or help communicating, tell the authority in advance."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I answer questions for my child?",
+          "a": [
+            {
+              "text": "The interviewer needs the child’s own account. Raise any difficulty with understanding a question and ask for it to be explained."
+            }
+          ]
+        },
+        {
+          "q": "Does a finding of responsibility mean detention?",
+          "a": [
+            {
+              "text": "The usual response is a noncustodial educational measure. A custodial measure requires the conditions set out in Article 114(2) of the Criminal Code."
+            }
+          ]
+        },
+        {
+          "q": "I live outside Romania. Can we speak before I travel?",
+          "a": [
+            {
+              "text": "We can arrange an "
+            },
+            {
+              "text": "online consultation",
+              "to": "/en/services/online-criminal-law-consultation"
+            },
+            {
+              "text": ". We should establish who is currently caring for the child and what the authority expects from you personally."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What does the notice say about your child?",
+      "contact": [
+        {
+          "text": "For the "
+        },
+        {
+          "text": "initial consultation",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", tell me the child’s age now and at the time of the incident, the role shown on the notice and the appointment date. Keep the child’s name and sensitive details out of the first message."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 90, 93, 111, 124, 184, 505",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian Criminal Code, Articles 113-115",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        }
+      ],
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/change-criminal-lawyer",
+      "roPath": "/servicii/schimbare-avocat",
+      "label": "Changing your criminal lawyer",
+      "title": "How to Change Criminal Lawyers in Romania | Bogdan Lamatic",
+      "description": "Check who will cover the next hearing, how to recover original documents and what happens to fees when you change lawyers in a Romanian criminal case.",
+      "h1": "How to change your criminal lawyer in Romania",
+      "intro": [
+        [
+          {
+            "text": "Your next hearing is on Monday. You want someone else to represent you, but your current lawyer holds the original documents and you are unsure whether a request for evidence has been filed. The immediate task is to establish who is covering Monday and what the court has received."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I check availability, possible conflicts and outstanding deadlines before I agree to take over. If you have doubts about one recommendation, a "
+          },
+          {
+            "text": "second legal opinion",
+            "to": "/en/services/second-opinion-criminal-case"
+          },
+          {
+            "text": " may answer your question without changing the existing arrangement."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What should happen before the handover?",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Identify the next deadline.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Send the most recent notice and proof of delivery. Tell me if anyone has promised to file a document or attend an interview."
+                  }
+                ],
+                [
+                  {
+                    "text": "Check whether I can act.",
+                    "bold": true
+                  },
+                  {
+                    "text": " I need enough information to check conflicts and estimate how much preparation the next step requires."
+                  }
+                ],
+                [
+                  {
+                    "text": "Decide on the scope.",
+                    "bold": true
+                  },
+                  {
+                    "text": " We can discuss one hearing, an appeal or the remainder of a particular stage. The agreement should identify the work and fee."
+                  }
+                ],
+                [
+                  {
+                    "text": "Coordinate the change.",
+                    "bold": true
+                  },
+                  {
+                    "text": " A lawyer taking over a matter must inform the previous lawyer before accepting the engagement under Article 148 of the Romanian professional rules. We also confirm who will notify the authority and provide proof of the new appointment."
+                  }
+                ],
+                [
+                  {
+                    "text": "Account for documents.",
+                    "bold": true
+                  },
+                  {
+                    "text": " We compare the material handed over with the procedural record and identify gaps."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Which documents should you request?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Ask for original records you supplied, copies of submissions, proof of filing, decisions and pending correspondence. A folder of draft submissions may look complete even though the final versions were never sent. Where necessary, I can "
+                },
+                {
+                  "text": "check what is actually in the case file",
+                  "to": "/en/services/criminal-case-file-access"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If the case is already before a court, check whether you are in the "
+                },
+                {
+                  "text": "preliminary chamber",
+                  "to": "/en/services/preliminary-chamber"
+                },
+                {
+                  "text": " or at trial. Different issues need attention at each stage."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What happens to the fee you have paid?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Ending the engagement does not cancel payment for work already performed or expenses incurred in your interest. Ask for a breakdown and compare it with your agreement and any advances paid. A dispute about fees should be handled separately from a deadline in the case."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need the previous lawyer’s permission?",
+          "a": [
+            {
+              "text": "You can end the engagement unilaterally. Keep a record of the notice and clarify which tasks are still being handled during the change."
+            }
+          ]
+        },
+        {
+          "q": "What if I have a court-appointed lawyer?",
+          "a": [
+            {
+              "text": "Under Article 91(4), the court-appointed lawyer’s mandate ends when your chosen lawyer appears. Confirm attendance before assuming someone else will be present."
+            }
+          ]
+        },
+        {
+          "q": "Will the court postpone my hearing?",
+          "a": [
+            {
+              "text": "Do not assume it will. We can assess whether to request preparation time, but plan for the existing date until the court decides otherwise."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Who is covering your next hearing?",
+      "contact": [
+        {
+          "text": "When you "
+        },
+        {
+          "text": "contact me about taking over a case",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", include the hearing date, the authority and the last action you know was completed."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 89-92, 410",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian rules governing the legal profession, Articles 147-149",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-case-file-access",
+      "roPath": "/servicii/studiu-dosar-penal",
+      "label": "Case file access and review",
+      "title": "Access a Criminal Case File in Romania | Request Forms",
+      "description": "Check your access rights under Article 94, prepare a request in English or Romanian and download forms for inspection and copies in Word or PDF.",
+      "h1": "How to access and review a criminal case file in Romania",
+      "intro": [
+        [
+          {
+            "text": "You can see your case number on the court portal, but you cannot find the witness statement mentioned in a decision. A public hearing listing and access to the evidence are two different things."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can request access under an agreed mandate, identify records that appear to be missing and explain in English what the documents show. You can also prepare your own access request below."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Who can inspect a criminal case file?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 94 of the Romanian Code of Criminal Procedure covers lawyers acting for parties and the main procedural subjects. Paragraph 8 applies the access rules, as appropriate, to these participants personally."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Check whether the latest notice identifies you as a suspect, defendant, injured person, civil party or party liable for civil damages. Being a "
+                },
+                {
+                  "text": "witness",
+                  "to": "/en/services/witness-lawyer"
+                },
+                {
+                  "text": " or a defendant’s relative does not by itself give you access to the whole file."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Inspection includes studying the documents, making notes and obtaining photocopies at your expense. A request to review the records will not automatically produce a full set of copies."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Where do you send the request?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "During a "
+                },
+                {
+                  "text": "criminal investigation",
+                  "to": "/en/services/criminal-investigation"
+                },
+                {
+                  "text": ", identify the prosecutor’s office conducting or supervising it. The prosecutor arranges the date and duration of access within a reasonable time and may delegate this task to the investigating authority."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The prosecutor may impose a reasoned restriction if access could prejudice the investigation. Once criminal action has been formally initiated, the restriction under Article 94(4) is limited to 10 days. That limit is not a general promise of an appointment within 10 days. A lawyer’s access to their own client’s statements cannot be restricted under this rule."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Once the file reaches court, check the court registry’s procedure. A separate application may be needed for electronic access."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Prepare a request to inspect the file",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Use this form if you are an adult applying for yourself. Copy the full number from a recent document. The court reference may differ from the prosecutor’s number."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "ACCESS"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Download the blank forms",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Each file includes an English review page and a separate Romanian template. Fill in the Romanian page before signing. Entries do not transfer between pages."
+                }
+              ]
+            }
+          ],
+          "subsections": [
+            {
+              "h3": "Request to inspect a case file",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Choose this if you want to examine the records and take notes. Identify any documents you especially need before an interview."
+                    }
+                  ]
+                },
+                {
+                  "type": "widget",
+                  "name": "FORM1"
+                }
+              ]
+            },
+            {
+              "h3": "Request for copies",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Use this if you can identify the documents you need. Include the volume and page numbers if known, and ask about payment and delivery before traveling."
+                    }
+                  ]
+                },
+                {
+                  "type": "widget",
+                  "name": "FORM2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "What can a lawyer check during a review?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I compare the documents relied on in an order with the records in the file. If an expert quotes a spreadsheet, I look for the actual spreadsheet and the instructions given to the expert. If a necessary record is missing, we can consider a "
+                },
+                {
+                  "text": "request to obtain evidence",
+                  "to": "/en/services/evidence-requests-and-submissions"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does the generator submit my request?",
+          "a": [
+            {
+              "text": "No. It creates a document on your device. Check the recipient, complete any blank fields, sign and submit it through a channel accepted by the authority."
+            }
+          ]
+        },
+        {
+          "q": "Will I get a translation of the entire file?",
+          "a": [
+            {
+              "text": "Do not assume so. Identify the documents you need to understand now. We can check your translation rights and whether additional translation should be arranged."
+            }
+          ]
+        },
+        {
+          "q": "I already have copies. Can you assess one issue?",
+          "a": [
+            {
+              "text": "Yes. A "
+            },
+            {
+              "text": "focused second opinion",
+              "to": "/en/services/second-opinion-criminal-case"
+            },
+            {
+              "text": " can cover a particular finding if the supporting material is available."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Which record are you missing?",
+      "contact": [
+        {
+          "text": "For a "
+        },
+        {
+          "text": "consultation about the file",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", tell me your role, where the case is pending and which statement, report or decision you need."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 77, 79, 81-83, 94, 95, 12",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Request to inspect a case file",
+          "docx": "/documente/consultanta/en/file-access.docx",
+          "pdf": "/documente/consultanta/en/file-access.pdf"
+        },
+        {
+          "name": "Request for copies",
+          "docx": "/documente/consultanta/en/file-copies.docx",
+          "pdf": "/documente/consultanta/en/file-copies.pdf"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-complaint",
+      "roPath": "/servicii/redactare-plangere-penala",
+      "label": "Drafting a criminal complaint",
+      "title": "File a Criminal Complaint in Romania | Bogdan Lamatic",
+      "description": "Find out what a Romanian lawyer checks before drafting a criminal complaint, who can sign it and how to preserve evidence when reporting from abroad.",
+      "h1": "Filing a criminal complaint in Romania with a lawyer",
+      "intro": [
+        [
+          {
+            "text": "You paid a supplier in Romania and the goods never arrived. The seller has stopped replying. Before you send the police a folder of screenshots, identify what the seller told you before you paid and what you later discovered was untrue."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review your evidence, draft the complaint in Romanian and explain it to you in English. We can agree separately on filing and assistance during the investigation."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "What should you preserve first?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Keep the original listing, complete message history, payment confirmation and any delivery information. Note when you discovered the problem. If a recording or online listing may disappear, point it out immediately."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A late delivery alone does not establish fraud. For a "
+                },
+                {
+                  "text": "suspected deception",
+                  "to": "/en/services/fraud-and-deception"
+                },
+                {
+                  "text": ", I compare the statements that influenced your decision with what can be verified about the seller, goods and payment account."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Is there a deadline for reporting the incident?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For certain offenses, Romanian law requires a specific complaint from the injured person, called a “plângere prealabilă”. The usual deadline is 3 months from the day the injured person learned of the act. Special rules may affect when time begins, particularly where a child is involved."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Do not wait to identify an unknown offender before checking the deadline. If you have already reported the matter, keep the exact text you submitted and any acknowledgment. We need to check what the authority actually received."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What goes into the complaint?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I identify the competent authority, the complainant and the capacity in which they act. I set out events in date order, identify the alleged offender and evidence where known, and list the attachments. When records are held by someone else, I explain what should be requested and why."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you also want compensation, we should discuss "
+                },
+                {
+                  "text": "joining the criminal case as a civil party",
+                  "to": "/en/services/victim-representation-in-criminal-cases"
+                },
+                {
+                  "text": ". Reporting a loss does not by itself settle how damages will be claimed."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Can I file from abroad?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A written complaint submitted personally must be signed. An electronic complaint must meet the applicable electronic signature requirements under Article 289(5). A scan attached to an ordinary email may leave a question about formal validity."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If I make the complaint on your behalf as your authorized representative, a special mandate is required and the power of attorney must be attached. We should agree on the paperwork before you arrange any overseas signing."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I report someone whose real name I do not know?",
+          "a": [
+            {
+              "text": "Yes. Identify the account, phone number, payment details or other information you have. Distinguish confirmed information from assumptions."
+            }
+          ]
+        },
+        {
+          "q": "Can you review a complaint I wrote in English?",
+          "a": [
+            {
+              "text": "Yes. I can check the sequence of events, missing details and supporting documents before we agree on the Romanian text."
+            }
+          ]
+        },
+        {
+          "q": "What if I find more evidence after filing?",
+          "a": [
+            {
+              "text": "Keep your registration reference. If a file is already open, a "
+            },
+            {
+              "text": "specific request for evidence",
+              "to": "/en/services/evidence-requests-and-submissions"
+            },
+            {
+              "text": " may be more useful than repeating the original complaint."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "How much will drafting cost?",
+      "contact": [
+        {
+          "text": "At the "
+        },
+        {
+          "text": "initial consultation",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", tell me the number of transactions, the language of the documents and any urgent deadline. I will quote for the agreed work and explain whether filing, translations or attendance at interviews would involve separate costs."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 20, 81, 289, 295, 296, 12",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/evidence-requests-and-submissions",
+      "roPath": "/servicii/cereri-memorii-penale",
+      "label": "Evidence requests and written submissions",
+      "title": "Evidence Requests in Romania | Forms for Criminal Cases",
+      "description": "Ask for CCTV footage or a witness interview, or explain a discrepancy to a Romanian prosecutor. Download bilingual Word and PDF templates.",
+      "h1": "Evidence requests and written submissions in Romanian criminal cases",
+      "intro": [
+        [
+          {
+            "text": "A witness places you at a warehouse at 2:15 p.m. A gate log appears to show that you left earlier. You may want the prosecutor to obtain the original footage, understand the discrepancy or do both."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can help you identify the fact that matters, who holds the evidence and which request is appropriate at the current stage."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Which document should you use?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Request to obtain or hear evidence",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Ask for a specific procedural step. Identify the source, the fact it could establish and why that fact matters. If the record could be overwritten, say so at once."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "For example, “Please obtain the footage from the camera facing the warehouse exit at [address] on 12 May [year], from 2:00 to 2:30 p.m. local time, to check when the vehicle left the premises.”"
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Where a clock may be inaccurate, explain why. If a vehicle has several drivers, footage showing the vehicle alone may not establish who drove it. Under Article 100, a decision granting or refusing a request for evidence must give reasons."
+                    }
+                  ]
+                },
+                {
+                  "type": "widget",
+                  "name": "FORM1"
+                }
+              ]
+            },
+            {
+              "h3": "Written submission to the prosecutor",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Use a written submission, known in Romanian as a “memoriu”, to explain how existing records fit together. Give the date and title of each record, the relevant page if known, and the conclusion you ask the prosecutor to consider."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If the log uses UTC and the witness used Romanian local time, first compare the times on the same basis. Attach a copy showing the time zone. If you have only seen a summary, consider "
+                    },
+                    {
+                      "text": "inspecting the case file",
+                      "to": "/en/services/criminal-case-file-access"
+                    },
+                    {
+                      "text": " before relying on it."
+                    }
+                  ]
+                },
+                {
+                  "type": "widget",
+                  "name": "FORM2"
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Each download includes a working page in English and a separate Romanian template. Add numbered pages if you need more space. Keep copies of the final document and attachments."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "When is another procedure needed?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you are reporting harm for the first time, start with "
+                },
+                {
+                  "text": "filing a criminal complaint",
+                  "to": "/en/services/criminal-complaint"
+                },
+                {
+                  "text": ". If you received a decision closing the case, check the communication date and the formal challenge procedure immediately. A general submission may not protect your deadline."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "In the "
+                },
+                {
+                  "text": "preliminary chamber",
+                  "to": "/en/services/preliminary-chamber"
+                },
+                {
+                  "text": ", the legality of obtaining evidence can be at issue. At "
+                },
+                {
+                  "text": "trial",
+                  "to": "/en/services/criminal-trial"
+                },
+                {
+                  "text": ", we can address what the evidence proves and what further evidence is needed."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I request a witness interview without a home address?",
+          "a": [
+            {
+              "text": "Give the identifying information you have, such as the person’s workplace and shift, and explain what they personally observed."
+            }
+          ]
+        },
+        {
+          "q": "Can I combine an explanation with a request?",
+          "a": [
+            {
+              "text": "Yes. List each action separately so the authority can identify what you want done and why."
+            }
+          ]
+        },
+        {
+          "q": "Is a saved draft proof of filing?",
+          "a": [
+            {
+              "text": "No. Keep the final version, the list of attachments and proof of registration or dispatch."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What fact do you need to establish?",
+      "contact": [
+        {
+          "text": "For a "
+        },
+        {
+          "text": "consultation on your next procedural step",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", identify the disputed fact, the person holding the record and any risk that it may be lost."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 81, 83, 97, 100, 336-340, 342, 374, 12",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Request to obtain or hear evidence",
+          "docx": "/documente/consultanta/en/evidence-request.docx",
+          "pdf": "/documente/consultanta/en/evidence-request.pdf"
+        },
+        {
+          "name": "Written submission to the prosecutor",
+          "docx": "/documente/consultanta/en/prosecutor-submission.docx",
+          "pdf": "/documente/consultanta/en/prosecutor-submission.pdf"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/online-criminal-law-consultation",
+      "roPath": "/servicii/consultanta-penala-online",
+      "label": "Online criminal law consultation",
+      "title": "Online Consultation With a Criminal Lawyer in Romania",
+      "description": "Discuss a Romanian criminal case in English from abroad. Arrange a call, prepare the notice you received and check when you may need to travel.",
+      "h1": "Online consultation with a criminal lawyer in Romania",
+      "intro": [
+        [
+          {
+            "text": "You live abroad and someone at your Romanian address has received a notice for you. You have a photo of the first page and need to know whether to travel."
+          }
+        ],
+        [
+          {
+            "text": "You can speak to me in English about the Romanian proceedings. As a "
+          },
+          {
+            "text": "criminal lawyer based in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can review the notice, explain which steps may be handled through a lawyer and check whether you are expected in person."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "How do we arrange a consultation from abroad?",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Contact me to arrange a time.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Tell me your country or time zone and the date on the notice. We will confirm the appointment in both local times."
+                  }
+                ],
+                [
+                  {
+                    "text": "Confirm whom I would advise.",
+                    "bold": true
+                  },
+                  {
+                    "text": " I will ask for the information needed to check possible conflicts before you share sensitive details."
+                  }
+                ],
+                [
+                  {
+                    "text": "Agree on the call and documents.",
+                    "bold": true
+                  },
+                  {
+                    "text": " We will decide whether to use a phone or video call, how to share the relevant papers and the fee for any detailed review."
+                  }
+                ],
+                [
+                  {
+                    "text": "Identify the next action.",
+                    "bold": true
+                  },
+                  {
+                    "text": " During the call we clarify who will contact the authority, what needs signing and which dates still apply."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "What should you have in front of you?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a summons, have all pages, the envelope and any delivery record. For a judgment, check whether you have the court’s reasoning or only the operative part. For "
+                },
+                {
+                  "text": "a second opinion on a decision",
+                  "to": "/en/services/second-opinion-criminal-case"
+                },
+                {
+                  "text": ", write down the specific point you want checked."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Avoid sending the entire case history through a first message. Use a private place for the conversation and tell me in advance if you would like a relative or interpreter to join."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Can a video call replace an interview in Romania?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "A call with your lawyer does not change a summons. If you cannot travel, we can check what evidence explains the difficulty and how to notify the authority. Allow for the original appointment until a change is confirmed."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you cannot understand the documents or the language of questioning, see "
+                },
+                {
+                  "text": "language assistance for foreign nationals",
+                  "to": "/en/services/criminal-defense-foreigners"
+                },
+                {
+                  "text": ". An English consultation with me is separate from interpretation during official proceedings."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I arrange a call for a relative?",
+          "a": [
+            {
+              "text": "Yes. First we need to establish who needs advice and what that person authorizes me to discuss with you."
+            }
+          ]
+        },
+        {
+          "q": "Is the full video appointment free?",
+          "a": [
+            {
+              "text": "The free initial contact covers the first phone call and preliminary document review. We agree on the cost of a detailed consultation before it takes place."
+            }
+          ]
+        },
+        {
+          "q": "Can you send a written assessment afterwards?",
+          "a": [
+            {
+              "text": "Tell me in advance if you need one. We will agree on the questions, documents, fee and delivery date."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "What time can you speak privately?",
+      "contact": [
+        {
+          "text": "Send your time zone and next scheduled appointment. If you are unsure what to book, see "
+        },
+        {
+          "text": "what a criminal law consultation covers",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 10, 12, 89, 90, 96, 120",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian rules governing the legal profession",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/corporate-criminal-defense",
+      "roPath": "/servicii/asistenta-penala-companii",
+      "label": "Criminal defense for companies",
+      "title": "Corporate Criminal Defense in Romania | Bogdan Lamatic",
+      "description": "A Romanian company has received a document request or faces a search. Check who can instruct counsel and when directors or employees need separate advice.",
+      "h1": "Corporate criminal defense in Romania",
+      "intro": [
+        [
+          {
+            "text": "Your Romanian subsidiary receives a request for records. Its managing director receives a separate summons. Before the group prepares one response for everyone, check the addressee and procedural role on each document."
+          }
+        ],
+        [
+          {
+            "text": "As a "
+          },
+          {
+            "text": "criminal defense lawyer in Bucharest",
+            "to": "/en"
+          },
+          {
+            "text": ", I can advise the company on the Romanian proceedings, help identify who is authorized to instruct counsel and assess whether directors or employees need independent representation."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "The company has received a document request",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Identify the authority, file reference, period covered, records requested and response date. Make a list of the people responsible for contracts, accounting records, email and document retention. Preserve originals and keep a record of what is handed over."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a disputed payment, I compare the approval process with what actually happened. Who negotiated the transaction? Who could release the funds? Which records show delivery? See also the "
+                },
+                {
+                  "text": "financial crime practice",
+                  "to": "/en/services/financial-crime"
+                },
+                {
+                  "text": " for offense-specific issues."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Investigators are at the company’s premises",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Notify the company’s legal representative and counsel promptly. Do not obstruct the search, delete messages or change files. If investigators remove equipment needed for daily operations, identify each item and check how it is described in the official record."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "I can review the scope of the authorization and the inventory during a "
+                },
+                {
+                  "text": "search of business premises",
+                  "to": "/en/services/home-search"
+                },
+                {
+                  "text": ". Tell me if several companies share the same office or devices."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "When can the company itself face criminal liability?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Article 135 of the Romanian Criminal Code covers offenses committed in carrying out a legal entity’s activities, in its interest or in its name. The law excludes the state and public authorities and provides a specific exception for certain activities of public institutions."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "For a business, I examine the transaction, actual responsibilities and controls in use at the time. Liability of the company does not exclude personal liability for an individual who contributed to the same offense."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Who represents the company if the director is also involved?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "The legal representative normally acts for the company. If criminal action has also been formally initiated against that representative for the same or related acts, Article 491 requires the company to appoint a representative for the proceedings. If it fails to do so, the competent judicial authority makes the appointment under the statutory procedure."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "There is a separate question about legal advice. If the director attributes a decision to an employee who says they followed instructions, their interests may conflict."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does a document request mean the company is a suspect?",
+          "a": [
+            {
+              "text": "No. The company may hold evidence in an investigation concerning someone else. The wording and legal basis of the request matter."
+            }
+          ]
+        },
+        {
+          "q": "Does the company’s lawyer automatically represent an employee?",
+          "a": [
+            {
+              "text": "No. The engagement identifies the client. An employee called to give evidence may need "
+            },
+            {
+              "text": "personal advice as a witness",
+              "to": "/en/services/witness-lawyer"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "What if the company has suffered a loss?",
+          "a": [
+            {
+              "text": "We establish who can act for it, preserve the records and assess the loss. I can help "
+            },
+            {
+              "text": "draft the company’s criminal complaint",
+              "to": "/en/services/criminal-complaint"
+            },
+            {
+              "text": " and prepare supporting material for a damages claim."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Who received the notice and when is the response due?",
+      "contact": [
+        {
+          "text": "When arranging "
+        },
+        {
+          "text": "an initial consultation",
+          "to": "/en/services/criminal-law-consultation"
+        },
+        {
+          "text": ", give your position, the entity named on the document and any action already underway. We can then establish who may instruct me and what needs attention first."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Romanian Code of Criminal Procedure, Articles 94, 159, 170, 489, 491, 493",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Romanian Criminal Code, Article 135",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Romanian rules governing the legal profession",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        }
+      ]
+    }
+  ]
+}

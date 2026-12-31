@@ -35,6 +35,7 @@ export const servicesEn = [
   { label: "Representation of victims in criminal proceedings", to: "/en/services/victim-representation-in-criminal-cases" },
   { label: "Violent Crime Defense Lawyer", to: "/en/services/offenses-against-persons" },
   { label: "Property crimes", to: "/en/services/property-crimes" },
+  { label: "Criminal law consultations and legal assistance", to: "/en/services/criminal-law-consultation" },
 ] as const;
 
 /** Pages under a menu category that is highlighted for all of them (kept in step with the approved document by a test). */
@@ -71,6 +72,17 @@ const CATEGORY_PAGES: Record<string, string[]> = {
     "/en/services/disturbance-of-possession",
     "/en/services/keeping-found-property",
     "/en/services/fraudulent-management",
+  ],
+  "/en/services/criminal-law-consultation": [
+    "/en/services/second-opinion-criminal-case",
+    "/en/services/witness-lawyer",
+    "/en/services/juvenile-criminal-lawyer",
+    "/en/services/change-criminal-lawyer",
+    "/en/services/criminal-case-file-access",
+    "/en/services/criminal-complaint",
+    "/en/services/evidence-requests-and-submissions",
+    "/en/services/online-criminal-law-consultation",
+    "/en/services/corporate-criminal-defense",
   ],
 };
 

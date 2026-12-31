@@ -583,6 +583,8 @@ I check whether the stop relates to a Romanian investigation, a travel restricti
 
 If you are leaving Romania soon, we can identify evidence to preserve, arrange how you will receive correspondence and discuss [representation as an injured person](/en/services/victim-representation-in-criminal-cases).
 
+If you are abroad, we can [review your Romanian notice online](/en/services/online-criminal-law-consultation) before you make travel arrangements.
+
 ## How do I ask for an interpreter in Romanian?
 
 Show the officer this sentence and fill in the language you understand.

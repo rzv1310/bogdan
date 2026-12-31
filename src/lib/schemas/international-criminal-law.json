@@ -1607,6 +1607,21 @@
                       "text": "."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you are abroad, we can "
+                    },
+                    {
+                      "text": "review your Romanian notice online",
+                      "to": "/en/services/online-criminal-law-consultation"
+                    },
+                    {
+                      "text": " before you make travel arrangements."
+                    }
+                  ]
                 }
               ]
             }

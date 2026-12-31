@@ -190,6 +190,21 @@
                       "text": " before choosing a remedy."
                     }
                   ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "If you plan to "
+                    },
+                    {
+                      "text": "change lawyers before a hearing",
+                      "to": "/en/services/change-criminal-lawyer"
+                    },
+                    {
+                      "text": ", confirm who has the file and who will appear in court."
+                    }
+                  ]
                 }
               ]
             }
@@ -257,6 +272,21 @@
                     "text": "."
                   }
                 ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you are unsure which options remain, you may want "
+                },
+                {
+                  "text": "an independent review of the decision",
+                  "to": "/en/services/second-opinion-criminal-case"
+                },
+                {
+                  "text": "."
+                }
               ]
             }
           ],
@@ -429,6 +459,21 @@
               "content": [
                 {
                   "text": "I identify the rule breached, the record that proves it and the remedy we can request. Where the law requires proof of prejudice, I explain how the irregularity affected your defense."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If records are missing, "
+                },
+                {
+                  "text": "ask to inspect the file",
+                  "to": "/en/services/criminal-case-file-access"
+                },
+                {
+                  "text": " promptly and keep track of the deadline for objections."
                 }
               ]
             }
@@ -637,6 +682,21 @@
                     },
                     {
                       "text": " is a realistic option, we can discuss the supervision obligations and the documents the court may need."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "When we "
+                    },
+                    {
+                      "text": "request evidence for trial",
+                      "to": "/en/services/evidence-requests-and-submissions"
+                    },
+                    {
+                      "text": ", we identify the fact each witness or record could establish."
                     }
                   ]
                 }
@@ -898,6 +958,21 @@
                 },
                 {
                   "text": "."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "If you already have advice and want "
+                },
+                {
+                  "text": "a second opinion on an appeal",
+                  "to": "/en/services/second-opinion-criminal-case"
+                },
+                {
+                  "text": ", confirm who will file it while the review is underway."
                 }
               ]
             }

@@ -123,4 +123,8 @@
 # Consultanță și asistență juridică penală (RO)
 - [x] Ten Romanian-only pages from `content/consultanta/sursa.md`, two questionnaires and the request generator in isolated frames, eight supplied downloads, card, menu, footer, 15 links on 12 older pages, schema and sitemaps. All tests, full build (229 routes, 0 errors), old and new builds compared (English unchanged), Chromium at 1440/390 px with axe-core.
 - [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the ten pages (H1 and content, not only 200), 90 + 10 + 15 links, instruments, eight downloads with headers and checksums, totals 106/228/229 (EN 96/115), Schema.org Validator and Google Rich Results Test. Waits on the deploy that starts after this turn ends.
-- [ ] Owner review: three "Nu" answers in the questionnaires show no message of their own, as supplied.
+- [x] Three "Nu" answers in the questionnaires show no message of their own: confirmed as intended.
+
+# Criminal law consultations and legal assistance (EN)
+- [x] Ten English pages from `content/consultations/source.md` (only the Criminal Code address and the long dashes changed), paired both ways with the Romanian ones; two checklists and the request generator in isolated frames, eight supplied downloads, card, menu, footer, 15 links on 12 older pages. All tests, full build (239 routes, 0 errors), old and new builds compared, Chromium at 1440/390/320 px with axe-core.
+- [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the ten pages (H1 and content, not only 200), 20 language switches, 90 + 10 + 15 links, tools, eight downloads with headers and checksums, totals 106/238/125/239, Schema.org Validator and Google Rich Results Test. Same round: the Romanian consultation pages. Waits on the deploy that starts after this turn ends.

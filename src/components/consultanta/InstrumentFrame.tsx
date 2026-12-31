@@ -16,12 +16,13 @@ export function frameDocument(html: string) {
 }
 
 /**
- * Shows one of the supplied instruments (src/instrumente/consultanta, kept exactly as received) in an isolated
+ * Shows one of the supplied instruments (src/instrumente/consultanta and consultations, kept exactly as received) in an isolated
  * frame: opaque origin, no network, no storage, no access to this page. The only message accepted is its height.
+ * The English files already contain the look and the height report, so they are shown exactly as they are.
  */
-export default function InstrumentFrame({ html, title }: { html: string; title: string }) {
+export default function InstrumentFrame({ html, title, lang = "ro" }: { html: string; title: string; lang?: "ro" | "en" }) {
   const frame = useRef<HTMLIFrameElement>(null);
-  const srcDoc = useMemo(() => frameDocument(html), [html]);
+  const srcDoc = useMemo(() => (lang === "en" ? html : frameDocument(html)), [html, lang]);
   // Mounted only in the browser, after the listener below exists, so the first height is never missed.
   const [mounted, setMounted] = useState(false);
   const [height, setHeight] = useState(640);
@@ -41,7 +42,7 @@ export default function InstrumentFrame({ html, title }: { html: string; title: 
   return (
     <div className="overflow-hidden rounded-lg border border-[#e8d9c5] bg-white">
       <noscript>
-        <p className="p-4">Pentru a folosi acest instrument, activează JavaScript.</p>
+        <p className="p-4">{lang === "en" ? "Enable JavaScript to use this tool." : "Pentru a folosi acest instrument, activează JavaScript."}</p>
       </noscript>
       {mounted && (
         <iframe

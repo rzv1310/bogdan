@@ -48,8 +48,11 @@ function tableBlock(id, lines) {
   return { type: "table", head, rows };
 }
 
-/** One page of an approved English document: its data sheet, its text and its row of the route table. */
-export function parsePage(id, sheet, text, pair) {
+/**
+ * One page of an approved English document: its data sheet, its text and its row of the route table.
+ * With `manyForms`, every pair of downloads becomes its own block, named after the heading above it.
+ */
+export function parsePage(id, sheet, text, pair, { manyForms = false } = {}) {
   const meta = (name) => sheet.match(new RegExp(`^- ${name}: (.+?)\\s*$`, "m"))?.[1] ?? fail(id, `missing ${name}`);
   if (!pair || pair.en !== meta("URL")) fail(id, "the URL is missing from the route table");
   const page = {
@@ -103,16 +106,21 @@ export function parsePage(id, sheet, text, pair) {
       } else fail(id, `unexpected H3 "${heading[2]}"`);
     } else if (mode === "resources" || mode === "related") page[mode].push(...linkList(id, lines, mode === "related"));
     else if (mode === "body") {
-      const widget = lines.length === 1 && first.match(/^\{\{(CALC\d?|GEN|GUIDE)\}\}$/);
+      const widget = lines.length === 1 && first.match(/^\{\{(CALC\d?|GEN|GUIDE|OPINION|INTERVIEW|ACCESS)\}\}$/);
       const form = lines.length === 1 && first.match(FORM_LINE);
       const table = tableBlock(id, lines);
       if (table) target.blocks.push(table);
       else if (widget) target.blocks.push({ type: "widget", name: widget[1] });
-      else if (form) {
+      else if (form && manyForms) {
+        page.forms = [...(page.forms ?? []), { name: target.h3 ?? target.h2, docx: form[1], pdf: form[2] }];
+        target.blocks.push({ type: "widget", name: `FORM${page.forms.length}` });
+      } else if (form) {
         if (page.form) fail(id, "more than one form");
         page.form = { docx: form[1], pdf: form[2], ...(form[3] && { ro: form[3] }) };
         target.blocks.push({ type: "widget", name: "FORM" });
       } else if (lines.every((line) => line.startsWith("- "))) target.blocks.push({ type: "ul", items: lines.map((line) => parseInline(line.slice(2))) });
+      else if (lines.length > 1 && lines.every((line, index) => line.startsWith(`${index + 1}. `)))
+        target.blocks.push({ type: "ol", items: lines.map((line) => parseInline(line.replace(/^\d+\. /, ""))) });
       else if (lines.length === 1 && !/^[#>|{-]/.test(first)) target.blocks.push({ type: "p", content: parseInline(first) });
       else fail(id, `unsupported block "${first}"`);
     } else {

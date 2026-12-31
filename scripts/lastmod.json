@@ -227,5 +227,15 @@
   "/servicii/redactare-plangere-penala": "2026-12-31",
   "/servicii/cereri-memorii-penale": "2026-12-31",
   "/servicii/consultanta-penala-online": "2026-12-31",
-  "/servicii/asistenta-penala-companii": "2026-12-31"
+  "/servicii/asistenta-penala-companii": "2026-12-31",
+  "/en/services/criminal-law-consultation": "2026-12-31",
+  "/en/services/second-opinion-criminal-case": "2026-12-31",
+  "/en/services/witness-lawyer": "2026-12-31",
+  "/en/services/juvenile-criminal-lawyer": "2026-12-31",
+  "/en/services/change-criminal-lawyer": "2026-12-31",
+  "/en/services/criminal-case-file-access": "2026-12-31",
+  "/en/services/criminal-complaint": "2026-12-31",
+  "/en/services/evidence-requests-and-submissions": "2026-12-31",
+  "/en/services/online-criminal-law-consultation": "2026-12-31",
+  "/en/services/corporate-criminal-defense": "2026-12-31"
 }

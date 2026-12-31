@@ -150,6 +150,8 @@ Look at the last paragraph for the words *cu drept de apel*. If the judgment all
 
 If the decision is already final, check the [rules on sentence enforcement](/en/services/criminal-sentence-enforcement) before choosing a remedy.
 
+If you plan to [change lawyers before a hearing](/en/services/change-criminal-lawyer), confirm who has the file and who will appear in court.
+
 ## What if the decision says “definitivă”?
 
 A final decision sharply limits the issues a court can examine. The reason you want to challenge it determines which documents I need.
@@ -158,6 +160,8 @@ A final decision sharply limits the issues a court can examine. The reason you w
 - If the appeal went ahead without lawful summons, I examine the grounds for a [challenge for annulment](/en/services/challenge-for-annulment).
 - If you discovered a fact the court did not know, I assess whether it supports [revision of the judgment](/en/services/revision-criminal-judgment).
 - If you learned about the conviction through an arrest abroad, I check the conditions for [reopening a trial held in your absence](/en/services/trial-in-absentia).
+
+If you are unsure which options remain, you may want [an independent review of the decision](/en/services/second-opinion-criminal-case).
 
 ## Frequently asked questions
 
@@ -218,6 +222,8 @@ A witness who gave two different accounts raises a separate question. The reliab
 Under Article 344, the judge sets a period of at least 20 days from service for written requests and objections. Check the actual period in your notice. If you have only a translation or an incomplete copy, tell me when each document arrived.
 
 I identify the rule breached, the record that proves it and the remedy we can request. Where the law requires proof of prejudice, I explain how the irregularity affected your defense.
+
+If records are missing, [ask to inspect the file](/en/services/criminal-case-file-access) promptly and keep track of the deadline for objections.
 
 ## What can happen next?
 
@@ -288,6 +294,8 @@ If the papers still refer to the [preliminary chamber](/en/services/preliminary-
 For each witness, I identify what they saw or heard personally. For technical evidence, I review the expert’s instructions, the data used and any gaps that call for clarification. We discuss whether you wish to give a statement and how to exercise your right to remain silent.
 
 If a [suspended sentence](/en/services/suspended-sentence) is a realistic option, we can discuss the supervision obligations and the documents the court may need.
+
+When we [request evidence for trial](/en/services/evidence-requests-and-submissions), we identify the fact each witness or record could establish.
 
 ## What happens when the court reads the charge?
 
@@ -366,6 +374,8 @@ The notice goes to the court that delivered the judgment under challenge. I conf
 For example, if the judgment relies on one witness placing you at a meeting, I compare the exact testimony with travel records and explain why a new hearing or additional evidence could change the finding.
 
 If the final order is unclear or the wrong person is named in enforcement records, ask about a [challenge to enforcement](/en/services/sentence-enforcement-challenge).
+
+If you already have advice and want [a second opinion on an appeal](/en/services/second-opinion-criminal-case), confirm who will file it while the review is underway.
 
 ## Can the appeal court increase the sentence?
 

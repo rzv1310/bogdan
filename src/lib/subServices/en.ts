@@ -44,6 +44,13 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
         "I check how the statement is recorded before you sign it, so the written record reflects exactly what you said (Article 110 of the Criminal Procedure Code).",
         "I raise objections or file requests if the hearing does not respect your procedural rights.",
       ],
+      paragraphsAfterBullets: [
+        [
+          { text: "If your notice says “martor”, check " },
+          { text: "what to expect as a witness", to: "/en/services/witness-lawyer" },
+          { text: " before the interview." },
+        ],
+      ],
       cta: "I need a lawyer!",
     },
     {
@@ -95,6 +102,14 @@ export const policeProsecutorQuestioningEn: SubServicePageData = {
             { text: "If police ask how an item came into your hands, check the differences between " },
             { text: "property crimes in Romania", to: "/en/services/property-crimes" },
             { text: " before the interview." },
+          ],
+        },
+        {
+          type: "p",
+          content: [
+            { text: "If the summons is for your child, check " },
+            { text: "who should attend a minor’s interview", to: "/en/services/juvenile-criminal-lawyer" },
+            { text: "." },
           ],
         },
       ],
@@ -160,6 +175,13 @@ export const homeSearchEn: SubServicePageData = {
         "I verify compliance with the legal hours - a home search cannot start before 6:00 or after 20:00, with limited exceptions provided by law (Article 159 of the Criminal Procedure Code).",
         "I analyse the search record and the items seized, in order to identify any irregularities.",
         "Where appropriate, I file challenges or requests regarding the way the search was carried out.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "If investigators are at a business address, check " },
+          { text: "who can represent the company during a search", to: "/en/services/corporate-criminal-defense" },
+          { text: "." },
+        ],
       ],
       cta: "I need a lawyer!",
     },
@@ -1229,6 +1251,16 @@ export const fraudAndDeceptionEn: SubServicePageData = {
         {
           h3: "You are investigated in a file with large damage or several injured parties",
           paragraphs: ["These files usually involve precautionary measures and related charges. The defense must be organised for each set of facts, not globally."],
+        },
+      ],
+      blocksAfterSubsections: [
+        {
+          type: "p",
+          content: [
+            { text: "If you made the payment, keep the original messages and payment confirmation for the lawyer " },
+            { text: "drafting your criminal complaint", to: "/en/services/criminal-complaint" },
+            { text: "." },
+          ],
         },
       ],
       ctaAfterSubsections: "I want to discuss my file",

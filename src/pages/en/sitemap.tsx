@@ -109,6 +109,16 @@ const services = [
   { url: "/en/services/disturbance-of-possession", title: "Unlawful occupation of land" },
   { url: "/en/services/keeping-found-property", title: "Keeping found property" },
   { url: "/en/services/fraudulent-management", title: "Fraudulent management of assets" },
+  { url: "/en/services/criminal-law-consultation", title: "Criminal law consultations and legal assistance" },
+  { url: "/en/services/second-opinion-criminal-case", title: "Second opinion on a criminal case" },
+  { url: "/en/services/witness-lawyer", title: "Legal advice for witnesses" },
+  { url: "/en/services/juvenile-criminal-lawyer", title: "Legal assistance for minors" },
+  { url: "/en/services/change-criminal-lawyer", title: "Changing your criminal lawyer" },
+  { url: "/en/services/criminal-case-file-access", title: "Case file access and review" },
+  { url: "/en/services/criminal-complaint", title: "Drafting a criminal complaint" },
+  { url: "/en/services/evidence-requests-and-submissions", title: "Evidence requests and written submissions" },
+  { url: "/en/services/online-criminal-law-consultation", title: "Online criminal law consultation" },
+  { url: "/en/services/corporate-criminal-defense", title: "Criminal defense for companies" },
 ];
 
 const romanianPages = [

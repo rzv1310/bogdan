@@ -1,0 +1,352 @@
+{
+  "card": {
+    "title": "Criminal law consultations and legal assistance",
+    "description": "Received a Romanian summons or need a second opinion? Choose the help you need for an interview, a document or a decision about your case.",
+    "subServices": [
+      {
+        "label": "Second opinion on a criminal case",
+        "to": "/en/services/second-opinion-criminal-case"
+      },
+      {
+        "label": "Legal advice for witnesses",
+        "to": "/en/services/witness-lawyer"
+      },
+      {
+        "label": "Legal assistance for minors",
+        "to": "/en/services/juvenile-criminal-lawyer"
+      },
+      {
+        "label": "Changing your criminal lawyer",
+        "to": "/en/services/change-criminal-lawyer"
+      },
+      {
+        "label": "Case file access and review",
+        "to": "/en/services/criminal-case-file-access"
+      },
+      {
+        "label": "Drafting a criminal complaint",
+        "to": "/en/services/criminal-complaint"
+      },
+      {
+        "label": "Evidence requests and written submissions",
+        "to": "/en/services/evidence-requests-and-submissions"
+      },
+      {
+        "label": "Online criminal law consultation",
+        "to": "/en/services/online-criminal-law-consultation"
+      },
+      {
+        "label": "Criminal defense for companies",
+        "to": "/en/services/corporate-criminal-defense"
+      }
+    ],
+    "to": "/en/services/criminal-law-consultation"
+  },
+  "pages": [
+    {
+      "path": "/en/services/criminal-law-consultation",
+      "roPath": "/servicii/consultanta-juridica-penala",
+      "label": "Criminal law consultations and legal assistance",
+      "title": "Criminal Law Consultation in Romania | Bogdan Lamatic",
+      "description": "Received a Romanian summons, order or judgment? Find out what to bring to a consultation in English and how to arrange legal assistance in Bucharest.",
+      "related": []
+    },
+    {
+      "path": "/en/services/second-opinion-criminal-case",
+      "roPath": "/servicii/a-doua-opinie-dosar-penal",
+      "label": "Second opinion on a criminal case",
+      "title": "Second Opinion on a Romanian Criminal Case | Bogdan Lamatic",
+      "description": "Considering a plea, a challenge to evidence or an appeal? Use the checklist to prepare for an independent review of a criminal case in Romania.",
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/witness-lawyer",
+      "roPath": "/servicii/avocat-martor",
+      "label": "Legal advice for witnesses",
+      "title": "Called as a Witness in Romania? Legal Advice in English",
+      "description": "Read your Romanian witness summons, check when you can have a lawyer with you and prepare for questions that could involve your own conduct.",
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/juvenile-criminal-lawyer",
+      "roPath": "/servicii/avocat-minori",
+      "label": "Legal assistance for minors",
+      "title": "Criminal Lawyer for Minors in Romania | Bogdan Lamatic",
+      "description": "Is your child a suspect, witness or injured person in Romania? Check who should attend questioning, what age matters and what to bring.",
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/change-criminal-lawyer",
+      "roPath": "/servicii/schimbare-avocat",
+      "label": "Changing your criminal lawyer",
+      "title": "How to Change Criminal Lawyers in Romania | Bogdan Lamatic",
+      "description": "Check who will cover the next hearing, how to recover original documents and what happens to fees when you change lawyers in a Romanian criminal case.",
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-case-file-access",
+      "roPath": "/servicii/studiu-dosar-penal",
+      "label": "Case file access and review",
+      "title": "Access a Criminal Case File in Romania | Request Forms",
+      "description": "Check your access rights under Article 94, prepare a request in English or Romanian and download forms for inspection and copies in Word or PDF.",
+      "related": [
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/criminal-complaint",
+      "roPath": "/servicii/redactare-plangere-penala",
+      "label": "Drafting a criminal complaint",
+      "title": "File a Criminal Complaint in Romania | Bogdan Lamatic",
+      "description": "Find out what a Romanian lawyer checks before drafting a criminal complaint, who can sign it and how to preserve evidence when reporting from abroad.",
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/evidence-requests-and-submissions",
+      "roPath": "/servicii/cereri-memorii-penale",
+      "label": "Evidence requests and written submissions",
+      "title": "Evidence Requests in Romania | Forms for Criminal Cases",
+      "description": "Ask for CCTV footage or a witness interview, or explain a discrepancy to a Romanian prosecutor. Download bilingual Word and PDF templates.",
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/online-criminal-law-consultation",
+      "roPath": "/servicii/consultanta-penala-online",
+      "label": "Online criminal law consultation",
+      "title": "Online Consultation With a Criminal Lawyer in Romania",
+      "description": "Discuss a Romanian criminal case in English from abroad. Arrange a call, prepare the notice you received and check when you may need to travel.",
+      "related": [
+        {
+          "label": "Legal advice for witnesses",
+          "to": "/en/services/witness-lawyer"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Drafting a criminal complaint",
+          "to": "/en/services/criminal-complaint"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Criminal defense for companies",
+          "to": "/en/services/corporate-criminal-defense"
+        }
+      ]
+    },
+    {
+      "path": "/en/services/corporate-criminal-defense",
+      "roPath": "/servicii/asistenta-penala-companii",
+      "label": "Criminal defense for companies",
+      "title": "Corporate Criminal Defense in Romania | Bogdan Lamatic",
+      "description": "A Romanian company has received a document request or faces a search. Check who can instruct counsel and when directors or employees need separate advice.",
+      "related": [
+        {
+          "label": "Second opinion on a criminal case",
+          "to": "/en/services/second-opinion-criminal-case"
+        },
+        {
+          "label": "Legal assistance for minors",
+          "to": "/en/services/juvenile-criminal-lawyer"
+        },
+        {
+          "label": "Changing your criminal lawyer",
+          "to": "/en/services/change-criminal-lawyer"
+        },
+        {
+          "label": "Case file access and review",
+          "to": "/en/services/criminal-case-file-access"
+        },
+        {
+          "label": "Evidence requests and written submissions",
+          "to": "/en/services/evidence-requests-and-submissions"
+        },
+        {
+          "label": "Online criminal law consultation",
+          "to": "/en/services/online-criminal-law-consultation"
+        }
+      ]
+    }
+  ]
+}

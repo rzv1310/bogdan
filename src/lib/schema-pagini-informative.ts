@@ -780,6 +780,46 @@ const snapshot: SitemapLink[] = [
     "name": "Fraudulent management of assets"
   },
   {
+    "href": "/en/services/criminal-law-consultation",
+    "name": "Criminal law consultations and legal assistance"
+  },
+  {
+    "href": "/en/services/second-opinion-criminal-case",
+    "name": "Second opinion on a criminal case"
+  },
+  {
+    "href": "/en/services/witness-lawyer",
+    "name": "Legal advice for witnesses"
+  },
+  {
+    "href": "/en/services/juvenile-criminal-lawyer",
+    "name": "Legal assistance for minors"
+  },
+  {
+    "href": "/en/services/change-criminal-lawyer",
+    "name": "Changing your criminal lawyer"
+  },
+  {
+    "href": "/en/services/criminal-case-file-access",
+    "name": "Case file access and review"
+  },
+  {
+    "href": "/en/services/criminal-complaint",
+    "name": "Drafting a criminal complaint"
+  },
+  {
+    "href": "/en/services/evidence-requests-and-submissions",
+    "name": "Evidence requests and written submissions"
+  },
+  {
+    "href": "/en/services/online-criminal-law-consultation",
+    "name": "Online criminal law consultation"
+  },
+  {
+    "href": "/en/services/corporate-criminal-defense",
+    "name": "Criminal defense for companies"
+  },
+  {
     "href": "/en/services/offenses-against-persons",
     "name": "Offenses Against Persons - Criminal Defense"
   },

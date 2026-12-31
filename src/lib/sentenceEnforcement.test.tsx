@@ -139,7 +139,7 @@ describe("English sentence enforcement and rehabilitation pages", () => {
   it("the card is the fifth of the first group and only the pillar enters the English menu", () => {
     const group = enServiceGroups.find((item) => item.title === "Criminal defense and representation")!;
     const at = group.cards.findIndex((card) => card.to === PATHS[0]);
-    expect(at).toBe(group.cards.length - 1);
+    expect(at).toBe(group.cards.length - 2); // followed by the consultation card
     expect(group.cards[at - 1].to).toBe("/en/services/international-criminal-law");
     expect(group.cards[at].subServices).toEqual(PAIRS.slice(1).map((pair) => ({ label: pair.label, to: pair.en })));
     expect(source).toContain(group.cards[at].description);

@@ -226,6 +226,16 @@ const CriminalDamageEn = lazyRoute(() => import("./pages/en/services/criminal-da
 const DisturbanceOfPossessionEn = lazyRoute(() => import("./pages/en/services/disturbance-of-possession"));
 const KeepingFoundPropertyEn = lazyRoute(() => import("./pages/en/services/keeping-found-property"));
 const FraudulentManagementEn = lazyRoute(() => import("./pages/en/services/fraudulent-management"));
+const CriminalLawConsultationEn = lazyRoute(() => import("./pages/en/services/criminal-law-consultation"));
+const SecondOpinionCriminalCaseEn = lazyRoute(() => import("./pages/en/services/second-opinion-criminal-case"));
+const WitnessLawyerEn = lazyRoute(() => import("./pages/en/services/witness-lawyer"));
+const JuvenileCriminalLawyerEn = lazyRoute(() => import("./pages/en/services/juvenile-criminal-lawyer"));
+const ChangeCriminalLawyerEn = lazyRoute(() => import("./pages/en/services/change-criminal-lawyer"));
+const CriminalCaseFileAccessEn = lazyRoute(() => import("./pages/en/services/criminal-case-file-access"));
+const CriminalComplaintEn = lazyRoute(() => import("./pages/en/services/criminal-complaint"));
+const EvidenceRequestsAndSubmissionsEn = lazyRoute(() => import("./pages/en/services/evidence-requests-and-submissions"));
+const OnlineCriminalLawConsultationEn = lazyRoute(() => import("./pages/en/services/online-criminal-law-consultation"));
+const CorporateCriminalDefenseEn = lazyRoute(() => import("./pages/en/services/corporate-criminal-defense"));
 const CompensationCalculatorEn = lazyRoute(() => import("./pages/en/compensation-calculator"));
 const AlcoolLaVolan = lazyRoute(() => import("./pages/services/alcool-la-volan"));
 const DrunkDrivingEn = lazyRoute(() => import("./pages/en/services/drunk-driving"));
@@ -472,6 +482,16 @@ export default function AppRoutes() {
           <Route path="/en/services/disturbance-of-possession" element={<DisturbanceOfPossessionEn />} />
           <Route path="/en/services/keeping-found-property" element={<KeepingFoundPropertyEn />} />
           <Route path="/en/services/fraudulent-management" element={<FraudulentManagementEn />} />
+          <Route path="/en/services/criminal-law-consultation" element={<CriminalLawConsultationEn />} />
+          <Route path="/en/services/second-opinion-criminal-case" element={<SecondOpinionCriminalCaseEn />} />
+          <Route path="/en/services/witness-lawyer" element={<WitnessLawyerEn />} />
+          <Route path="/en/services/juvenile-criminal-lawyer" element={<JuvenileCriminalLawyerEn />} />
+          <Route path="/en/services/change-criminal-lawyer" element={<ChangeCriminalLawyerEn />} />
+          <Route path="/en/services/criminal-case-file-access" element={<CriminalCaseFileAccessEn />} />
+          <Route path="/en/services/criminal-complaint" element={<CriminalComplaintEn />} />
+          <Route path="/en/services/evidence-requests-and-submissions" element={<EvidenceRequestsAndSubmissionsEn />} />
+          <Route path="/en/services/online-criminal-law-consultation" element={<OnlineCriminalLawConsultationEn />} />
+          <Route path="/en/services/corporate-criminal-defense" element={<CorporateCriminalDefenseEn />} />
           <Route path="/en/services/financial-crime" element={<FinancialCrimeEn />} />
           <Route path="/en/services/tax-evasion" element={<TaxEvasionEn />} />
           <Route path="/en/services/fraud-and-deception" element={<FraudAndDeceptionEn />} />
