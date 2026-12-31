@@ -1,0 +1,2471 @@
+{
+  "card": {
+    "title": "Consultanță și asistență juridică penală",
+    "description": "Ai nevoie de o a doua opinie, de ajutor la audiere sau de verificarea unui document? Alege serviciul potrivit situației tale.",
+    "subServices": [
+      {
+        "label": "A doua opinie juridică într-un dosar penal",
+        "to": "/servicii/a-doua-opinie-dosar-penal"
+      },
+      {
+        "label": "Avocat pentru martori",
+        "to": "/servicii/avocat-martor"
+      },
+      {
+        "label": "Avocat pentru minori",
+        "to": "/servicii/avocat-minori"
+      },
+      {
+        "label": "Schimbarea avocatului",
+        "to": "/servicii/schimbare-avocat"
+      },
+      {
+        "label": "Studiul dosarului penal",
+        "to": "/servicii/studiu-dosar-penal"
+      },
+      {
+        "label": "Redactarea plângerilor penale",
+        "to": "/servicii/redactare-plangere-penala"
+      },
+      {
+        "label": "Cereri și memorii în dosare penale",
+        "to": "/servicii/cereri-memorii-penale"
+      },
+      {
+        "label": "Consultanță juridică penală online",
+        "to": "/servicii/consultanta-penala-online"
+      },
+      {
+        "label": "Asistență juridică penală pentru companii",
+        "to": "/servicii/asistenta-penala-companii"
+      }
+    ],
+    "to": "/servicii/consultanta-juridica-penala"
+  },
+  "pages": [
+    {
+      "path": "/servicii/consultanta-juridica-penala",
+      "slug": "consultanta-juridica-penala",
+      "breadcrumb": "Consultanță și asistență juridică penală",
+      "title": "Consultanță juridică penală în București - Bogdan Lamatic",
+      "description": "Ai primit o citație, o ordonanță sau o hotărâre? Află ce documente să pregătești, ce putem clarifica la prima discuție și ce presupune asistența juridică.",
+      "h1": "Consultanță și asistență juridică în dosare penale",
+      "intro": [
+        "Ai primit o citație și nu știi ce ți se cere? Uită-te mai întâi cine a semnat-o, în ce calitate ești chemat și la ce dată. Dacă ai primit o ordonanță sau o hotărâre, păstrează și dovada comunicării. Uneori, prima întrebare la care trebuie să răspundem este cât timp mai ai la dispoziție.",
+        [
+          {
+            "text": "Sunt "
+          },
+          {
+            "text": "Bogdan Lamatic, avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ". La prima discuție stabilim ce trebuie verificat imediat, ce documente îmi lipsesc și dacă ai nevoie de o consultație, de redactarea unui act sau de asistență în dosar."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce fel de ajutor îți trebuie acum?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Urmează o audiere",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă pe citație scrie „martor”, putem discuta despre "
+                    },
+                    {
+                      "text": "asistența unui avocat la audierea martorului",
+                      "to": "/servicii/avocat-martor"
+                    },
+                    {
+                      "text": ". Mă interesează în special dacă întrebările ar putea privi și propriile tale acțiuni."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă este chemat copilul tău, spune-mi ce vârstă avea la data faptelor, ce vârstă are acum și în ce calitate va fi ascultat. Pentru "
+                    },
+                    {
+                      "text": "asistența juridică a unui minor",
+                      "to": "/servicii/avocat-minori"
+                    },
+                    {
+                      "text": ", fiecare dintre aceste informații poate schimba pregătirea audierii."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ai un dosar în curs și trebuie să iei o decizie",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă nu cunoști conținutul dosarului, începem cu "
+                    },
+                    {
+                      "text": "studiul actelor și al probelor",
+                      "to": "/servicii/studiu-dosar-penal"
+                    },
+                    {
+                      "text": ". Dacă ai deja o recomandare și vrei să îi verifici consecințele, îmi poți cere "
+                    },
+                    {
+                      "text": "o a doua opinie juridică",
+                      "to": "/servicii/a-doua-opinie-dosar-penal"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă vrei să preiau apărarea, discutăm înainte de "
+                    },
+                    {
+                      "text": "schimbarea avocatului",
+                      "to": "/servicii/schimbare-avocat"
+                    },
+                    {
+                      "text": " despre următorul termen, actele deja depuse și disponibilitatea mea."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Vrei să sesizezi o faptă sau să depui un act",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă ai suferit o pagubă, pot să mă ocup de "
+                    },
+                    {
+                      "text": "redactarea plângerii penale",
+                      "to": "/servicii/redactare-plangere-penala"
+                    },
+                    {
+                      "text": ". Dacă există deja un dosar și vrei să fie audiată o persoană sau verificată o înregistrare, putem pregăti "
+                    },
+                    {
+                      "text": "o cerere de probe sau un memoriu",
+                      "to": "/servicii/cereri-memorii-penale"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Ești departe de București sau reprezinți o firmă",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Putem începe printr-o "
+                    },
+                    {
+                      "text": "consultație juridică online",
+                      "to": "/servicii/consultanta-penala-online"
+                    },
+                    {
+                      "text": " dacă ai primit un act în România, dar locuiești în altă țară. Dacă solicitarea autorităților privește o firmă, verific întâi cine poate cere "
+                    },
+                    {
+                      "text": "asistență în numele societății",
+                      "to": "/servicii/asistenta-penala-companii"
+                    },
+                    {
+                      "text": " și dacă interesele persoanelor implicate coincid."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce pregătești pentru prima discuție?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Ultimul document primit, inclusiv ultima pagină, unde poate fi indicată o cale de atac."
+                  }
+                ],
+                [
+                  {
+                    "text": "Data la care l-ai primit și dovada comunicării, dacă o ai."
+                  }
+                ],
+                [
+                  {
+                    "text": "Următoarea audiere sau înfățișare, cu ora și locul."
+                  }
+                ],
+                [
+                  {
+                    "text": "Întrebarea pe care vrei să o lămurim înainte să iei o decizie."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit doar un telefon, notează numele persoanei care te-a sunat și unitatea indicată. Putem începe cu aceste informații. Nu este nevoie să trimiți de la primul mesaj întregul dosar."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce include o consultație și când începe asistența în dosar?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Într-o consultație putem verifica, de exemplu, ce înseamnă o ordonanță și ce opțiuni ai după comunicare. Dacă vrei să formulez o cerere sau să vin cu tine la "
+                },
+                {
+                  "text": "audierea la poliție ori la parchet",
+                  "to": "/servicii/audiere-politie-parchet"
+                },
+                {
+                  "text": ", stabilim expres activitățile, termenul și onorariul."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Înainte să discutăm detaliile confidențiale, verific dacă te pot asista în raport cu celelalte persoane implicate. Dacă este nevoie de studierea mai multor volume, îți spun ce pot clarifica imediat și ce concluzii trebuie să aștepte analiza actelor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prima discuție include o opinie scrisă?",
+          "a": [
+            {
+              "text": "Prima discuție telefonică și analiza preliminară a actelor sunt gratuite. Pentru o opinie scrisă stabilim separat întrebările, documentele, costul și momentul în care îți pot comunica răspunsul."
+            }
+          ]
+        },
+        {
+          "q": "Pot solicita ajutor pentru o singură etapă?",
+          "a": [
+            {
+              "text": "Da. Putem conveni, de exemplu, doar pregătirea și asistența la o audiere. Dacă apar alte demersuri, verificăm ce acoperă contractul înainte să le încep."
+            }
+          ]
+        },
+        {
+          "q": "Pot suna pentru o rudă reținută?",
+          "a": [
+            {
+              "text": "Da. Spune-mi unde se află, când a fost reținută și ce instituție se ocupă de dosar. Îți explic ce pot verifica și ce informații îți pot comunica, cu respectarea confidențialității."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce trebuie să lămurești înainte de următorul termen?",
+      "contact": [
+        {
+          "text": "Spune-mi ce act ai primit și până când trebuie să iei o decizie. Îți spun ce pot verifica în timpul rămas."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 10, 89, 90, 93, 94",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Statutul profesiei de avocat",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": []
+    },
+    {
+      "path": "/servicii/a-doua-opinie-dosar-penal",
+      "slug": "a-doua-opinie-dosar-penal",
+      "breadcrumb": "A doua opinie juridică într-un dosar penal",
+      "title": "A doua opinie într-un dosar penal - Avocat Bogdan Lamatic",
+      "description": "Ai deja avocat și vrei o evaluare independentă înainte să iei o decizie? Află ce acte sunt utile și ce întrebări merită verificate înainte de termen.",
+      "h1": "A doua opinie juridică într-un dosar penal",
+      "intro": [
+        "Ai primit recomandarea de a recunoaște fapta, dar nu îți este clar ce se întâmplă cu despăgubirile? Sau te gândești să declari apel și vrei să înțelegi dacă instanța a răspuns argumentului care te interesa cel mai mult?",
+        [
+          {
+            "text": "Îmi poți cere, ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", o evaluare independentă a unei întrebări din dosar. Poți continua să lucrezi cu avocatul tău după ce discutăm concluziile."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce pot verifica înainte să iei o decizie?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "O întrebare precisă ne ajută să alegem actele care merită citite prima dată. Dacă îmi spui că o expertiză este greșită, vreau să știu ce concluzie contează pentru acuzație și pe ce document se bazează obiecția ta."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                [
+                  {
+                    "text": "Decizia pe care o ai de luat"
+                  }
+                ],
+                [
+                  {
+                    "text": "De unde încep verificarea"
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    {
+                      "text": "Să accepți un acord de recunoaștere a vinovăției"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Faptele descrise, încadrarea, soluția discutată și efectele asupra celorlalte aspecte ale cauzei"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Să soliciți o nouă expertiză"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Obiectivele inițiale, datele folosite și contradicțiile care au rămas după explicațiile expertului"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Să formulezi apel"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Hotărârea, dovada comunicării, cererile formulate în prima instanță și răspunsul instanței"
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "Să contești legalitatea unei probe"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Actul prin care proba a fost obținută, etapa procesuală și termenul în care problema poate fi invocată"
+                    }
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai doar o parte din documente, îți precizez ce concluzii se pot susține pe baza lor. Când răspunsul depinde de materiale pe care nu le ai, putem conveni mai întâi "
+                },
+                {
+                  "text": "consultarea dosarului",
+                  "to": "/servicii/studiu-dosar-penal"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Când este utilă o a doua opinie juridică?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Parcurge cele cinci întrebări ca să identifici decizia, actele necesare și eventualele termene apropiate. Dacă ai primit deja o comunicare, verifică termenul cu avocatul care te asistă."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "OPINIE"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum îți prezint concluziile?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru fiecare întrebare discutăm ce rezultă din documente, ce rămâne neclar și ce efect ar avea o altă abordare. Dacă două variante sunt plauzibile, îți explic ce împrejurare ar înclina analiza în favoarea uneia dintre ele."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Să presupunem că vrei să contești o sumă dintr-o expertiză contabilă. Prima verificare ar putea arăta că aceeași factură apare în două anexe. Înainte de a propune "
+                },
+                {
+                  "text": "o cerere de administrare a probelor",
+                  "to": "/servicii/cereri-memorii-penale"
+                },
+                {
+                  "text": ", verific dacă suma a fost adunată de două ori și în calculul final. Aceeași factură poate fi menționată în două locuri fără să fi fost contabilizată de două ori."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce facem dacă se apropie termenul de apel?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Trimite-mi mai întâi actul comunicat și dovada primirii, prin canalul convenit. Stabilim cine verifică termenul și cine depune, dacă este cazul, "
+                },
+                {
+                  "text": "declarația de apel",
+                  "to": "/servicii/apel-penal"
+                },
+                {
+                  "text": ". Solicitarea unei opinii nu suspendă termenul și nu înseamnă că am preluat reprezentarea."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Trebuie să renunț la avocatul actual?",
+          "a": [
+            {
+              "text": "Nu. Putem limita discuția la o singură problemă. Dacă ulterior vrei să preiau cauza, discutăm separat despre "
+            },
+            {
+              "text": "schimbarea avocatului",
+              "to": "/servicii/schimbare-avocat"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Pot primi opinia în scris?",
+          "a": [
+            {
+              "text": "Da, dacă stabilim această formă de la început. Convenim ce întrebări acoperă analiza, termenul realist și onorariul înainte de studierea aprofundată."
+            }
+          ]
+        },
+        {
+          "q": "Ce se întâmplă dacă ajungi la aceeași concluzie?",
+          "a": [
+            {
+              "text": "Îți explic de ce documentele susțin soluția recomandată și ce riscuri rămân. Poți folosi explicația ca să iei decizia sau să ceri lămuriri suplimentare."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Între ce variante ai de ales?",
+      "contact": [
+        {
+          "text": "Spune-mi ce ți s-a recomandat și când trebuie să răspunzi. La prima "
+        },
+        {
+          "text": "discuție de consultanță penală",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": " putem stabili cât de amplă trebuie să fie verificarea."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 10, 89, 94, 100, 410, 478-488",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Statutul profesiei de avocat",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/avocat-martor",
+      "slug": "avocat-martor",
+      "breadcrumb": "Avocat pentru martori",
+      "title": "Avocat pentru martor la Poliție sau Parchet în București",
+      "description": "Ai fost citat ca martor într-un dosar penal? Vezi când poți veni cu avocat, ce înseamnă neautoincriminarea și ce trebuie să verifici înainte de audiere.",
+      "h1": "Avocat pentru martori la poliție, la parchet și în instanță",
+      "intro": [
+        "Ai fost chemat ca martor pentru o plată făcută de firmă, dar chiar tu ai semnat ordinul de plată? Este important să înțelegi ce ai făcut personal, ce ai văzut și ce ai aflat ulterior de la colegi.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", îți explic înainte de audiere ce obligații ai ca martor și cum îți poți exercita drepturile dacă o întrebare privește propria ta răspundere penală."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Pot veni cu avocat dacă sunt doar martor?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Da. Art. 118 alin. (4) din Codul de procedură penală prevede că avocatul care însoțește martorul poate asista la audiere. Îmi poți cere să discutăm înainte, să vin cu tine sau să facem ambele lucruri."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Înainte să dau un răspuns despre disponibilitate, am nevoie de data, ora, unitatea și calitatea din citație. Dacă ai fost contactat telefonic, citește și "
+                },
+                {
+                  "text": "cum verifici chemarea la poliție prin telefon",
+                  "to": "/te-cheama-politia-prin-telefon"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce înseamnă dreptul martorului de a nu se autoincrimina?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Ai dreptul să nu declari fapte sau împrejurări care te-ar incrimina. Organul judiciar trebuie să îți comunice acest drept înainte de fiecare audiere. Simplul fapt că o întrebare este incomodă nu îți permite să refuzi orice răspuns."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În exemplul plății, una este să fii întrebat dacă ai văzut o factură și alta să ți se ceară să explici ce știai despre document atunci când ai autorizat plata. Dacă răspunsul te-ar putea incrimina, poți invoca dreptul prevăzut de art. 118 cu privire la acele împrejurări."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Separat, art. 117 le permite anumitor persoane apropiate suspectului sau inculpatului să refuze să fie audiate ca martori. Verificăm relația concretă. Prietenia ori simpla legătură profesională nu sunt suficiente."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Am nevoie de avocat la audiere?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Răspunsurile te ajută să identifici lucrurile pe care merită să le clarifici înainte să te prezinți. Dacă în citație scrie „suspect” sau „inculpat”, vezi și pagina despre "
+                },
+                {
+                  "text": "audierea la poliție sau la parchet",
+                  "to": "/servicii/audiere-politie-parchet"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "AUDIERE"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cum ne pregătim fără să influențăm declarația?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Reconstituim ordinea evenimentelor folosind documentele pe care le deții legal."
+                  }
+                ],
+                [
+                  {
+                    "text": "Separăm ce ai perceput direct de relatările celorlalți."
+                  }
+                ],
+                [
+                  {
+                    "text": "Identificăm datele de care nu ești sigur. Poți spune că nu îți amintești, atunci când acesta este adevărul."
+                  }
+                ],
+                [
+                  {
+                    "text": "Discutăm cum să ceri lămurirea unei întrebări și cum să verifici ce s-a consemnat."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "La final, citește declarația integral. Dacă o dată sau o formulare nu redă ce ai spus, cere completarea ori rectificarea înainte de a semna. Nu încerca să îți armonizezi relatarea cu cea a altui martor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dacă vin cu avocat, mai trebuie să mă prezint personal?",
+          "a": [
+            {
+              "text": "Da, dacă ai fost legal citat și nu ai primit alte instrucțiuni de la organul judiciar. Avocatul nu poate declara în locul tău. Dacă există un impediment, anunță-l imediat și cere instrucțiuni."
+            }
+          ]
+        },
+        {
+          "q": "Pot deveni suspect după ce am fost audiat ca martor?",
+          "a": [
+            {
+              "text": "Da. Dacă dobândești ulterior calitatea de suspect sau inculpat în aceeași cauză, declarația ta de martor nu poate fi folosită împotriva ta, potrivit art. 118 alin. (3). Verific separat ce alte probe există."
+            }
+          ]
+        },
+        {
+          "q": "Ce fac dacă martorul este copilul meu?",
+          "a": [
+            {
+              "text": "Spune-mi vârsta lui și dacă tu ai un rol în aceeași cauză. Pentru "
+            },
+            {
+              "text": "audierea unui minor",
+              "to": "/servicii/avocat-minori"
+            },
+            {
+              "text": " se aplică reguli speciale privind persoanele prezente."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Când și unde ai fost chemat?",
+      "contact": [
+        {
+          "text": "Spune-mi ce calitate apare în citație și dacă ai mai dat o declarație în același dosar. Putem începe cu o "
+        },
+        {
+          "text": "consultație înainte de audiere",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 114-120, 123, 124",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/avocat-minori",
+      "slug": "avocat-minori",
+      "breadcrumb": "Avocat pentru minori",
+      "title": "Avocat pentru minori în dosare penale în București",
+      "description": "Copilul tău este chemat la audiere? Află ce se schimbă în funcție de vârstă și de calitatea de martor, suspect, inculpat sau persoană vătămată.",
+      "h1": "Avocat pentru minori în dosare penale în București",
+      "intro": [
+        "Ai aflat că fiul sau fiica ta trebuie să meargă la poliție după un incident la școală? Întreabă în ce calitate este chemat copilul. Poate fi persoana care a suferit agresiunea, poate să fi văzut incidentul sau poate fi acuzat că a participat.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific actul primit și discut cu tine și cu minorul, într-un limbaj pe care îl poate înțelege, despre ce urmează la audiere."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "De la ce vârstă răspunde penal un minor?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru răspunderea penală contează vârsta la data faptei. Dacă audierea are loc după câteva luni sau după împlinirea vârstei de 18 ani, verificăm distinct regulile procedurale aplicabile atunci."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                [
+                  {
+                    "text": "Vârsta la data faptei"
+                  }
+                ],
+                [
+                  {
+                    "text": "Ce prevede art. 113 din Codul penal"
+                  }
+                ]
+              ],
+              "rows": [
+                [
+                  [
+                    {
+                      "text": "Sub 14 ani"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Minorul nu răspunde penal."
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "De la 14 ani până la împlinirea vârstei de 16 ani"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Răspunde penal numai dacă se dovedește că a acționat cu discernământ."
+                    }
+                  ]
+                ],
+                [
+                  [
+                    {
+                      "text": "De la 16 ani până la împlinirea vârstei de 18 ani"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "Răspunde penal potrivit legii, în regimul aplicabil minorilor."
+                    }
+                  ]
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru faptele comise între 14 și 16 ani, art. 184 CPP prevede efectuarea unei expertize medico-legale psihiatrice. Verific ce informații despre momentul faptei au avut la dispoziție experții și cum au motivat concluzia."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cine participă la audierea copilului?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Minorul este suspect sau inculpat",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Asistența juridică este obligatorie. Dacă nu are avocat ales, organul judiciar ia măsuri pentru desemnarea unuia din oficiu. În cursul urmăririi penale, art. 505 CPP reglementează citarea părinților sau a persoanelor prevăzute de lege și a direcției de asistență socială și protecția copilului la ascultare sau confruntare. Există reguli speciale când participarea unui adult ar afecta interesele copilului."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Minorul este martor",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru martorul care nu a împlinit 14 ani, art. 124 CPP prevede participarea unui psiholog și, de regulă, a unui părinte sau a altei persoane prevăzute de lege. Dacă părintele este și el martor în cauză, se aplică regulile de înlocuire. Vezi și "
+                    },
+                    {
+                      "text": "drepturile martorului la audiere",
+                      "to": "/servicii/avocat-martor"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Minorul este persoană vătămată",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Verific măsurile de protecție necesare și condițiile în care audierea poate avea loc fără repetarea inutilă a relatării. Dacă persoana vătămată este lipsită de capacitate de exercițiu sau are capacitate restrânsă, asistența juridică este obligatorie. Putem discuta și despre "
+                    },
+                    {
+                      "text": "reprezentarea copilului pentru obținerea despăgubirilor",
+                      "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce poate face părintele înainte de audiere?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Păstrează mesajele originale, informările școlii și actele medicale. Notează dacă există camere și intervalul în care s-a produs incidentul. Evită să distribui imaginile cu alți copii sau să îi ceri copilului să repete o versiune pregătită de un adult."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă este vorba despre o altercație, contează și ce s-a întâmplat înaintea secvenței filmate. Pentru o acuzație de "
+                },
+                {
+                  "text": "lovire sau vătămare corporală",
+                  "to": "/servicii/loviri-vatamare-corporala"
+                },
+                {
+                  "text": ", solicitarea de păstrare a filmării complete poate fi urgentă."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Prezența mea înlocuiește avocatul copilului?",
+          "a": [
+            {
+              "text": "Nu. Părintele și avocatul au roluri diferite. Când legea impune asistența juridică, simpla prezență a părintelui nu este suficientă."
+            }
+          ]
+        },
+        {
+          "q": "Ce măsuri se pot lua dacă minorul răspunde penal?",
+          "a": [
+            {
+              "text": "Regula este o măsură educativă neprivativă de libertate, cum ar fi supravegherea. O măsură privativă de libertate poate fi luată în condițiile art. 114 alin. (2) din Codul penal. Verific fapta și eventualele măsuri anterioare."
+            }
+          ]
+        },
+        {
+          "q": "Pot solicita ajutor dacă sunt plecat din țară?",
+          "a": [
+            {
+              "text": "Da. Putem clarifica printr-o "
+            },
+            {
+              "text": "consultație la distanță",
+              "to": "/servicii/consultanta-penala-online"
+            },
+            {
+              "text": " ce prevede citația și cine se poate prezenta cu minorul. Discuția cu mine nu înlocuiește participarea cerută de organul judiciar."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Când trebuie să se prezinte copilul?",
+      "contact": [
+        {
+          "text": "Spune-mi vârsta, data incidentului și ce scrie în citație. Pentru o primă "
+        },
+        {
+          "text": "discuție de asistență juridică",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": ", nu îmi trimite imagini cu minorul printr-un mesaj public."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 90, 93, 111, 124, 184, 505",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Codul penal, art. 113-115",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        }
+      ],
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/schimbare-avocat",
+      "slug": "schimbare-avocat",
+      "breadcrumb": "Schimbarea avocatului",
+      "title": "Cum schimbi avocatul într-un dosar penal - Bogdan Lamatic",
+      "description": "Vrei să schimbi avocatul înainte de audiere sau de un termen? Verifică pașii pentru încetarea mandatului, predarea actelor și preluarea apărării.",
+      "h1": "Cum schimbi avocatul într-un dosar penal?",
+      "intro": [
+        "Ai următorul termen peste câteva zile și vrei ca alt avocat să preia dosarul? Înainte să rămâi fără reprezentare, verifică ce acte mai trebuie depuse, cine are documentele originale și dacă noul avocat poate ajunge la termen.",
+        [
+          {
+            "text": "Dacă îmi soliciți preluarea apărării ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", îți spun după verificările inițiale ce pot face până la data stabilită și ce parte din dosar trebuie să studiez."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Poți schimba avocatul în timpul procesului?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Da. Dacă ai un avocat ales, verificăm contractul de asistență juridică și modul în care îi comunici încetarea mandatului. Statutul profesiei de avocat reglementează renunțarea unilaterală, obligațiile în cazul preluării unei cauze și predarea documentelor."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă îți dorești doar să verifici o recomandare, îmi poți solicita "
+                },
+                {
+                  "text": "o a doua opinie asupra dosarului",
+                  "to": "/servicii/a-doua-opinie-dosar-penal"
+                },
+                {
+                  "text": " înainte să decizi dacă schimbi avocatul."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce verificăm înainte de preluare?",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Următoarea dată importantă.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Verificăm când ai primit ultima comunicare, ce termen curge și dacă s-a depus deja actul necesar."
+                  }
+                ],
+                [
+                  {
+                    "text": "Posibilitatea preluării.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Verific dacă există un conflict de interese și dacă am timp să pregătesc apărarea pentru etapa în care te afli."
+                  }
+                ],
+                [
+                  {
+                    "text": "Întinderea noului mandat.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Stabilim dacă mă ocup de un singur termen, de o cale de atac sau de întreaga etapă. Consemnăm activitățile și onorariul în contract."
+                  }
+                ],
+                [
+                  {
+                    "text": "Informarea celor implicați.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Clarificăm cine notifică încetarea mandatului anterior și cine depune noua împuternicire. Înainte de angajare, avocatul care preia cauza trebuie să își informeze confratele, potrivit art. 148 din Statut."
+                  }
+                ],
+                [
+                  {
+                    "text": "Predarea documentelor.",
+                    "bold": true
+                  },
+                  {
+                    "text": " Comparăm ce ai primit cu actele din dosar și solicităm ceea ce lipsește."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce documente ceri de la avocatul anterior?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Începe cu originalele încredințate, copiile cererilor depuse, dovezile de înregistrare, comunicările primite și răspunsurile autorităților. Pentru o cerere trimisă în ultima zi, dovada expedierii poate fi la fel de importantă ca textul cererii."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu ai toate documentele, verificăm ce poate fi obținut prin "
+                },
+                {
+                  "text": "consultarea dosarului penal",
+                  "to": "/servicii/studiu-dosar-penal"
+                },
+                {
+                  "text": ". Un termen de "
+                },
+                {
+                  "text": "apel penal",
+                  "to": "/servicii/apel-penal"
+                },
+                {
+                  "text": " trebuie verificat imediat, chiar dacă predarea dosarului nu s-a încheiat."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce se întâmplă cu onorariul plătit?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Încetarea contractului nu înlătură obligația de a achita serviciile prestate și cheltuielile făcute în interesul tău. Pentru sumele plătite în avans, comparăm clauzele cu activitățile efectiv realizate. Dacă există un dezacord privind onorariul, discutăm procedura aplicabilă separat de preluarea apărării."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Se amână automat procesul dacă schimb avocatul?",
+          "a": [
+            {
+              "text": "Nu. Instanța decide asupra unei cereri de amânare. Pregătim apărarea ținând cont de data deja stabilită și justificăm concret eventuala nevoie de timp."
+            }
+          ]
+        },
+        {
+          "q": "Pot angaja un avocat dacă am unul din oficiu?",
+          "a": [
+            {
+              "text": "Da. În situația reglementată de art. 91 alin. (4) CPP, delegația apărătorului din oficiu încetează la prezentarea apărătorului ales. Verificăm prezența efectivă la următorul act."
+            }
+          ]
+        },
+        {
+          "q": "Pot primi actele originale dacă există onorarii restante?",
+          "a": [
+            {
+              "text": "Statutul profesiei exclude din dreptul de retenție al avocatului înscrisurile originale pe care i le-ai pus la dispoziție. Cere predarea lor și păstrează o listă a documentelor primite."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Cât timp mai este până la următorul termen?",
+      "contact": [
+        {
+          "text": "Spune-mi când trebuie să te prezinți, unde se află dosarul și ce acte ai la tine. La prima "
+        },
+        {
+          "text": "consultație juridică penală",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": ", îți spun dacă pot prelua cauza în timp util."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 89-92, 410",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Statutul profesiei de avocat, art. 147-149",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/studiu-dosar-penal",
+      "slug": "studiu-dosar-penal",
+      "breadcrumb": "Studiul dosarului penal",
+      "title": "Studiu dosar penal și cerere de consultare - Art. 94 CPP",
+      "description": "Află cum poți consulta dosarul, obține copii și cere analiza actelor de către un avocat. Completează cererea online sau descarcă modelele Word și PDF.",
+      "h1": "Studiul dosarului penal și cererea de consultare",
+      "intro": [
+        "Ai primit o ordonanță care face trimitere la o declarație pe care nu ai văzut-o? Înainte să tragem o concluzie, trebuie să citim pasajul în context și să verificăm dacă persoana a mai dat și alte declarații.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", pot solicita accesul la dosar în baza mandatului primit, pot identifica actele care lipsesc și îți pot explica pe ce probe se sprijină acuzația sau cererea ta."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Cine poate consulta dosarul penal potrivit art. 94 CPP?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Avocatul părților și al subiecților procesuali principali poate solicita consultarea dosarului pe parcursul procesului penal. Art. 94 alin. (8) extinde în mod corespunzător regulile și la accesul personal al acestor participanți."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ești suspect, inculpat, persoană vătămată, parte civilă sau parte responsabilă civilmente, verifică denumirea exactă din ultimul act. Simpla calitate de "
+                },
+                {
+                  "text": "martor",
+                  "to": "/servicii/avocat-martor"
+                },
+                {
+                  "text": " sau de rudă a inculpatului nu îți conferă prin ea însăși acces la întregul dosar."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Consultarea permite studierea actelor, luarea de notițe și obținerea de fotocopii pe cheltuiala solicitantului. Accesul la materialul dosarului diferă de verificarea termenelor de judecată pe portalul instanțelor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Unde depui cererea și cât durează?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În "
+                },
+                {
+                  "text": "faza de urmărire penală",
+                  "to": "/servicii/urmarire-penala"
+                },
+                {
+                  "text": ", identifică parchetul care efectuează sau supraveghează urmărirea. Procurorul stabilește data și durata consultării într-un termen rezonabil și poate delega acest drept organului de cercetare penală."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă dosarul se află la instanță, verifică procedura și programul arhivei. Pentru acces electronic, urmărește instrucțiunile instanței respective. Cererea completată aici nu activează accesul la dosarul electronic."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Completează online cererea de consultare a dosarului penal",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Folosește formularul dacă ești major și soliciți acces pentru tine. Ia numărul dosarului dintr-un act recent. Dacă dosarul a trecut de la poliție la parchet sau instanță, este posibil ca numărul să fie diferit."
+                }
+              ]
+            },
+            {
+              "type": "widget",
+              "name": "GEN"
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Modele de cereri în Word și PDF",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Cerere de consultare a dosarului penal",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Folosește acest model dacă vrei să studiezi actele. Poți preciza ce documente te interesează și dacă ai o audiere apropiată."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Descarcă Word",
+                      "to": "/documente/consultanta/consultare-dosar-penal.docx",
+                      "label": "Descarcă Word - Cerere de consultare a dosarului penal"
+                    },
+                    {
+                      "text": " · "
+                    },
+                    {
+                      "text": "Descarcă PDF",
+                      "to": "/documente/consultanta/consultare-dosar-penal.pdf",
+                      "label": "Descarcă PDF - Cerere de consultare a dosarului penal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Cerere de eliberare a copiilor din dosarul penal",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă știi ce document îți lipsește, indică denumirea și data lui. Când ai consultat dosarul, adaugă volumul și filele. Solicită informații despre cost și modalitatea în care primești copiile."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Descarcă Word",
+                      "to": "/documente/consultanta/copii-dosar-penal.docx",
+                      "label": "Descarcă Word - Cerere de eliberare a copiilor din dosarul penal"
+                    },
+                    {
+                      "text": " · "
+                    },
+                    {
+                      "text": "Descarcă PDF",
+                      "to": "/documente/consultanta/copii-dosar-penal.pdf",
+                      "label": "Descarcă PDF - Cerere de eliberare a copiilor din dosarul penal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Ce verific atunci când studiez dosarul pentru tine?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Încep cu actele care stabilesc acuzația sau limitele cererii tale. Apoi compar datele din declarații cu documentele, înregistrările și rapoartele tehnice. Notez pentru fiecare neconcordanță unde apare și ce consecință ar putea avea."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă o declarație indică o întâlnire la ora 16, iar documentele de acces arată o intrare la 17, verific întâi data, intrarea folosită și ce anume înregistrează sistemul. Abia apoi putem decide dacă merită formulată "
+                },
+                {
+                  "text": "o cerere de probe",
+                  "to": "/servicii/cereri-memorii-penale"
+                },
+                {
+                  "text": ". Pentru o întrebare punctuală despre strategia deja propusă, poți cere "
+                },
+                {
+                  "text": "o a doua opinie",
+                  "to": "/servicii/a-doua-opinie-dosar-penal"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Procurorul poate restricționa consultarea?",
+          "a": [
+            {
+              "text": "În urmărirea penală, o poate restricționa motivat dacă accesul ar putea afecta buna desfășurare a anchetei. După punerea în mișcare a acțiunii penale, restricția poate fi dispusă pentru cel mult 10 zile. Cele 10 zile nu reprezintă un termen general de răspuns la cerere."
+            }
+          ]
+        },
+        {
+          "q": "Avocatul poate citi declarațiile pe care le-am dat?",
+          "a": [
+            {
+              "text": "Potrivit art. 94 alin. (6), avocatului nu îi poate fi restricționat accesul la declarațiile părții sau ale subiectului procesual principal pe care îl asistă ori îl reprezintă."
+            }
+          ]
+        },
+        {
+          "q": "Dacă am copii, mai trebuie să mergi la arhivă?",
+          "a": [
+            {
+              "text": "Depinde de întrebare. Pentru a explica un document poate fi suficientă copia integrală. Pentru verificarea tuturor probelor, trebuie să știm dacă setul primit este complet și actualizat."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce document din dosar îți lipsește?",
+      "contact": [
+        {
+          "text": "Spune-mi unde se află cauza, în ce calitate participi și ce vrei să verificăm. În cadrul unei "
+        },
+        {
+          "text": "consultații penale",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": " putem stabili dacă ai nevoie de o copie sau de analiza mai multor volume."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 77, 79, 81-83, 94, 95",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/redactare-plangere-penala",
+      "slug": "redactare-plangere-penala",
+      "breadcrumb": "Redactarea plângerilor penale",
+      "title": "Redactare plângere penală de către avocat - Bogdan Lamatic",
+      "description": "Ce verific înainte să redactez plângerea penală, cum alegem probele și când pot depune plângerea pentru tine. Află cum stabilim onorariul.",
+      "h1": "Redactarea plângerii penale de către avocat",
+      "intro": [
+        "Ai plătit un avans, iar vânzătorul a dispărut. Ai conversațiile, ordinul de plată și o adresă de e-mail. Ce merită să incluzi în plângere și cum explici de ce crezi că ai fost indus în eroare?",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", verific împreună cu tine cronologia, documentele și termenul în care trebuie să acționezi. Putem conveni să mă ocup doar de redactare sau să te asist și după depunere."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce verific înainte să redactez plângerea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În exemplul avansului, încep cu mesajele primite înainte de plată. Ce ți-a promis vânzătorul? Ce informații ai verificat ulterior? Dacă ți-a trimis o fotografie a bunului, păstrează conversația în care apare. Simpla întârziere la livrare nu dovedește că vânzătorul te-a înșelat."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Verific apoi dacă este necesară o "
+                },
+                {
+                  "text": "plângere prealabilă",
+                  "to": "/blog/plangere-prealabila"
+                },
+                {
+                  "text": ". În acest caz, termenul este, de regulă, de 3 luni din ziua în care ai aflat despre săvârșirea faptei. Spune-mi dacă ai dat deja o declarație la poliție și dacă ai primit un număr de înregistrare."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce primești când îmi ceri să redactez plângerea?",
+          "blocks": [
+            {
+              "type": "ul",
+              "items": [
+                [
+                  {
+                    "text": "Un document adresat organului competent, cu datele de identificare și calitatea în care formulezi plângerea."
+                  }
+                ],
+                [
+                  {
+                    "text": "Descrierea faptelor în ordine cronologică, cu indicarea autorului și a probelor cunoscute."
+                  }
+                ],
+                [
+                  {
+                    "text": "Lista anexelor și solicitările privind probele care trebuie obținute, dacă este cazul."
+                  }
+                ]
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Îți trimit textul pentru verificare înainte de semnare. Dacă nu cunoști identitatea autorului, folosim datele pe care le ai, de exemplu contul în care ai făcut plata."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cine semnează și cine depune documentul?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă depui personal plângerea scrisă, o semnezi. Dacă o formulez în numele tău ca mandatar, este necesar un mandat special, iar procura se atașează plângerii. Stabilim separat cine urmărește răspunsul și cine te asistă la audiere."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru recuperarea prejudiciului, verificăm și condițiile constituirii ca parte civilă. Găsești detalii despre "
+                },
+                {
+                  "text": "reprezentarea persoanei vătămate",
+                  "to": "/servicii/reprezentarea-victimelor-in-procese-penale"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cât costă redactarea unei plângeri penale?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Contează câte acte trebuie verificate, câte operațiuni trebuie explicate și cât de repede trebuie cerute anumite probe. Îți comunic onorariul și serviciile incluse înainte de a începe redactarea. Dacă preferi să scrii singur documentul, poți folosi gratuit "
+                },
+                {
+                  "text": "modelele și formularul online pentru plângerea penală",
+                  "to": "/blog/plangere-penala"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Poți verifica o plângere scrisă deja de mine?",
+          "a": [
+            {
+              "text": "Da. Compar relatarea cu documentele, verific datele și îți spun ce informații lipsesc sau ce pasaje pot crea confuzie."
+            }
+          ]
+        },
+        {
+          "q": "Trebuie să știu articolul din Codul penal?",
+          "a": [
+            {
+              "text": "Nu. Spune-mi ce ai observat direct, ce ai aflat de la alte persoane și ce poți susține cu documente."
+            }
+          ]
+        },
+        {
+          "q": "Am depus deja plângerea. Cum adaug o probă?",
+          "a": [
+            {
+              "text": "Pregătește dovada depunerii și documentul nou. Putem formula o "
+            },
+            {
+              "text": "cerere de administrare a probelor",
+              "to": "/servicii/cereri-memorii-penale"
+            },
+            {
+              "text": " în care explicăm ce fapt poate fi dovedit."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce s-ar putea pierde dacă mai aștepți?",
+      "contact": [
+        {
+          "text": "Dacă există o înregistrare care ar putea fi suprascrisă, spune-mi de la început unde se află și ce interval orar contează. La "
+        },
+        {
+          "text": "prima consultație",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": " stabilim ce demers este urgent."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 20, 81, 289, 295, 296",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/cereri-memorii-penale",
+      "slug": "cereri-memorii-penale",
+      "breadcrumb": "Cereri și memorii în dosare penale",
+      "title": "Cerere de probe și memoriu către procuror - Modele și avocat",
+      "description": "Când depui o cerere de administrare a probelor și când este util un memoriu? Vezi exemple de formulare și descarcă modelele editabile pentru dosarul penal.",
+      "h1": "Cereri și memorii în dosare penale",
+      "intro": [
+        "Vrei ca procurorul să obțină înregistrarea unei camere video sau să verifice de ce orele din două declarații nu coincid? În primul caz ai nevoie de o cerere precisă privind proba. În al doilea poate fi util un memoriu care pune declarațiile în context.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", te ajut să alegi cui îi adresăm documentul, ce solicităm și cu ce acte susținem cererea."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce document îți este util?",
+          "blocks": [],
+          "subsections": [
+            {
+              "h3": "Cerere de administrare a probelor",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Arată ce fapt trebuie lămurit, prin ce mijloc și unde poate fi găsită proba. În loc să ceri toate imaginile dintr-o intersecție, indică adresa, sensul de deplasare, data, intervalul și ce anume se poate vedea."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "De exemplu, „Solicit obținerea imaginilor surprinse de camera de la intrarea în depozit la 12 mai, între orele 14.00 și 14.30, pentru a verifica ora la care autoturismul a părăsit incinta.”"
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă imaginile riscă să fie șterse, semnalează urgent acest lucru. Potrivit art. 100 CPP, admiterea sau respingerea cererii trebuie motivată."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Descarcă Word",
+                      "to": "/documente/consultanta/administrare-probe.docx",
+                      "label": "Descarcă Word - Cerere de administrare a probelor"
+                    },
+                    {
+                      "text": " · "
+                    },
+                    {
+                      "text": "Descarcă PDF",
+                      "to": "/documente/consultanta/administrare-probe.pdf",
+                      "label": "Descarcă PDF - Cerere de administrare a probelor"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "h3": "Memoriu adresat procurorului",
+              "blocks": [
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Un memoriu îți permite să explici ce rezultă din mai multe acte citite împreună. Identifică fiecare document prin dată și, dacă ai acces la dosar, prin volum și filă. Separă constatările de concluziile tale. La final, precizează ce soliciți procurorului."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă nu ai văzut declarația la care vrei să te referi, verifică mai întâi cum poți cere "
+                    },
+                    {
+                      "text": "consultarea dosarului și copii",
+                      "to": "/servicii/studiu-dosar-penal"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Descarcă Word",
+                      "to": "/documente/consultanta/memoriu-procuror.docx",
+                      "label": "Descarcă Word - Memoriu adresat procurorului"
+                    },
+                    {
+                      "text": " · "
+                    },
+                    {
+                      "text": "Descarcă PDF",
+                      "to": "/documente/consultanta/memoriu-procuror.pdf",
+                      "label": "Descarcă PDF - Memoriu adresat procurorului"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h2": "Când trebuie să alegi altă procedură?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă vrei să sesizezi pentru prima dată o faptă care te-a vătămat, vezi cum te pot ajuta cu "
+                },
+                {
+                  "text": "redactarea plângerii penale",
+                  "to": "/servicii/redactare-plangere-penala"
+                },
+                {
+                  "text": ". Dacă ai primit o soluție de clasare, verifică imediat data comunicării și procedura de contestare. Un memoriu generic nu îți garantează respectarea termenului pentru plângere."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În "
+                },
+                {
+                  "text": "camera preliminară",
+                  "to": "/servicii/camera-preliminara"
+                },
+                {
+                  "text": " putem ridica probleme de legalitate privind administrarea probelor. Pentru "
+                },
+                {
+                  "text": "judecata în primă instanță",
+                  "to": "/servicii/judecata-prima-instanta"
+                },
+                {
+                  "text": " pregătim și cererile privind probele necesare pentru lămurirea faptelor."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot cere audierea unui martor dacă nu știu adresa lui?",
+          "a": [
+            {
+              "text": "Indică datele pe care le cunoști, cum poate fi identificat și ce a perceput direct. Menționează, de exemplu, unde lucra în ziua incidentului."
+            }
+          ]
+        },
+        {
+          "q": "Pot depune un memoriu împreună cu o cerere de probe?",
+          "a": [
+            {
+              "text": "Da. Formulează fiecare solicitare distinct, astfel încât să fie clar ce demers ceri pentru fiecare probă."
+            }
+          ]
+        },
+        {
+          "q": "Cum dovedesc că am depus anexele?",
+          "a": [
+            {
+              "text": "Numerotează anexele, enumeră-le în document și păstrează exemplarul depus împreună cu dovada înregistrării sau a expedierii."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce vrei să demonstrezi prin documentul pe care îl ai?",
+      "contact": [
+        {
+          "text": "Spune-mi în ce fază este dosarul și ce aspect a rămas neclar. Putem stabili într-o "
+        },
+        {
+          "text": "consultație juridică penală",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": " ce cerere merită formulată și când."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 81, 83, 97, 100, 336-340, 342, 374",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        }
+      ],
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/consultanta-penala-online",
+      "slug": "consultanta-penala-online",
+      "breadcrumb": "Consultanță juridică penală online",
+      "title": "Consultație online cu avocat penalist - Bogdan Lamatic",
+      "description": "Ai un dosar penal în România și ești în alt oraș sau în străinătate? Află cum stabilim consultația, ce acte sunt utile și când e necesară prezența ta.",
+      "h1": "Consultanță juridică penală online",
+      "intro": [
+        "Ești în străinătate și ai primit în România o citație la adresa părinților? Spune-mi data la care a ajuns documentul, când ai aflat despre el și când trebuie să te prezinți. Dacă termenul este apropiat, menționează-l în primul mesaj.",
+        [
+          {
+            "text": "Poți discuta cu mine, ca "
+          },
+          {
+            "text": "avocat penalist în București",
+            "to": "/"
+          },
+          {
+            "text": ", despre un dosar din România chiar dacă te afli în alt oraș sau în altă țară. Stabilim în prealabil ora, modalitatea de comunicare și actele necesare."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Cum programezi o consultație la distanță?",
+          "blocks": [
+            {
+              "type": "ol",
+              "items": [
+                [
+                  {
+                    "text": "Sună-mă sau scrie-mi pentru programare. Spune-mi în ce țară te afli și în ce interval poți vorbi. Precizăm ora României și ora locală."
+                  }
+                ],
+                [
+                  {
+                    "text": "Verific dacă pot prelua solicitarea. Înainte de a primi detalii confidențiale, îți spun ce date sunt necesare pentru verificarea unui posibil conflict de interese."
+                  }
+                ],
+                [
+                  {
+                    "text": "Stabilim dacă discutăm telefonic sau prin apel video, cum îmi transmiți documentele și care este onorariul pentru analiza solicitată."
+                  }
+                ],
+                [
+                  {
+                    "text": "În timpul discuției, verificăm actele relevante și stabilim ce poți face de la distanță, ce pot face eu în baza mandatului și ce impune prezența ta."
+                  }
+                ]
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Ce acte pregătești înainte de apel?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ai primit o citație, ai nevoie de toate paginile și de dovada comunicării. Dacă ai primit o hotărâre, verifică dacă ai și motivarea. Pentru o "
+                },
+                {
+                  "text": "a doua opinie",
+                  "to": "/servicii/a-doua-opinie-dosar-penal"
+                },
+                {
+                  "text": ", notează întrebarea asupra căreia vrei să mă pronunț și ce decizie trebuie să iei."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Evită să trimiți întregul dosar prin primul mesaj. Alege un loc în care poți vorbi fără să fii auzit. Dacă dorești să participe o rudă sau un interpret, discutăm acest lucru înaintea apelului."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Consultația online poate înlocui prezentarea la poliție?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Consultația cu avocatul nu modifică obligațiile din citație. Dacă nu poți ajunge la data indicată, verificăm motivul, documentele justificative și cum anunțăm autoritatea. Până la confirmarea unei schimbări, ține cont de data comunicată."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu înțelegi limba în care este redactat documentul, vezi și informațiile despre "
+                },
+                {
+                  "text": "asistența pentru cetățeni străini în România",
+                  "to": "/servicii/avocat-cetateni-straini"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pot programa o discuție pentru o rudă?",
+          "a": [
+            {
+              "text": "Poți stabili primul contact. Înainte de a discuta detalii despre dosarul rudei tale, clarific pe cine asist și ce informații îți pot comunica."
+            }
+          ]
+        },
+        {
+          "q": "Este gratuită întreaga consultație video?",
+          "a": [
+            {
+              "text": "Gratuitatea privește prima discuție telefonică și analiza preliminară a actelor. Pentru analiza aprofundată stabilim în prealabil ce include consultația și cât costă."
+            }
+          ]
+        },
+        {
+          "q": "Pot primi o opinie scrisă după apel?",
+          "a": [
+            {
+              "text": "Spune-mi înainte de programare dacă ai nevoie de un răspuns scris. Stabilim întrebările, documentele pe care le verific, termenul și onorariul."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "În ce interval poți vorbi?",
+      "contact": [
+        {
+          "text": "Comunică-mi fusul orar și data următoarei audieri. Dacă încă nu știi de ce serviciu ai nevoie, vezi "
+        },
+        {
+          "text": "ce putem clarifica la prima discuție",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 10, 12, 89, 90, 96, 120",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Statutul profesiei de avocat",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/asistenta-penala-companii",
+      "slug": "asistenta-penala-companii",
+      "breadcrumb": "Asistență juridică penală pentru companii",
+      "title": "Avocat pentru companii în dosare penale - Bogdan Lamatic",
+      "description": "Firma a primit o solicitare de documente sau are loc o percheziție? Află cine reprezintă societatea și când administratorul are nevoie de apărare separată.",
+      "h1": "Asistență juridică penală pentru companii",
+      "intro": [
+        "Societatea a primit o solicitare de documente, iar administratorul a fost citat personal. Înainte să pregătim un răspuns comun, verificăm cui îi este adresat fiecare act și în ce calitate este chemată fiecare persoană.",
+        [
+          {
+            "text": "Ca "
+          },
+          {
+            "text": "avocat de drept penal în București",
+            "to": "/"
+          },
+          {
+            "text": ", pot analiza obligațiile societății, documentele solicitate și eventualele conflicte dintre interesele firmei și cele ale administratorilor ori angajaților."
+          }
+        ]
+      ],
+      "sections": [
+        {
+          "h2": "Ce faci dacă firmei i se cer documente?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Identifică autoritatea, numărul dosarului, perioada vizată, categoriile de documente și termenul indicat. Desemnează persoanele care pot localiza contractele, evidențele contabile și corespondența relevantă. Păstrează fișierele originale și evidența documentelor predate."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă solicitarea privește o tranzacție, verificăm împreună cine a negociat-o, cine a aprobat plata și ce documente confirmă livrarea. Pentru dosarele privind operațiuni comerciale sau financiare, vezi și secțiunea despre "
+                },
+                {
+                  "text": "criminalitatea economică",
+                  "to": "/servicii/criminalitate-economica"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Are loc o percheziție la sediu?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Anunță reprezentantul societății și avocatul. Nu împiedica activitatea organelor judiciare. Păstrează datele și sistemele în starea în care se află. Nu șterge conversații și nu modifica documente. Dacă sunt ridicate echipamente folosite zilnic, identifică-le și verifică modul în care sunt consemnate în procesul-verbal."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Vezi ce pot urmări în timpul unei "
+                },
+                {
+                  "text": "percheziții la sediul firmei",
+                  "to": "/servicii/perchezitie-domiciliara"
+                },
+                {
+                  "text": "."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Când poate răspunde penal societatea?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Art. 135 din Codul penal privește infracțiunile săvârșite în realizarea obiectului de activitate, în interesul ori în numele persoanei juridice. Legea prevede excepții pentru stat și autoritățile publice, precum și un regim distinct pentru anumite activități ale instituțiilor publice."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Pentru o societate comercială, verificăm cum a fost luată decizia, ce atribuții avea fiecare persoană și ce controale au funcționat efectiv. Răspunderea societății nu exclude răspunderea persoanei fizice care a contribuit la săvârșirea aceleiași fapte."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        },
+        {
+          "h2": "Cine reprezintă firma în procesul penal?",
+          "blocks": [
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "În principiu, societatea participă prin reprezentantul legal. Dacă acțiunea penală a fost pusă în mișcare și împotriva acestuia pentru aceeași faptă sau pentru fapte conexe, societatea își numește un mandatar potrivit art. 491 CPP."
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Separat, verific dacă pot asista persoanele implicate fără conflict de interese. Dacă administratorul atribuie decizia unui angajat, iar angajatul invocă instrucțiunile primite, fiecare poate avea nevoie de consiliere separată."
+                }
+              ]
+            }
+          ],
+          "subsections": []
+        }
+      ],
+      "faq": [
+        {
+          "q": "Firma trebuie să fie suspectă ca să primească o solicitare de acte?",
+          "a": [
+            {
+              "text": "Nu. Poate deține documente relevante pentru o anchetă privind alte persoane. Verificăm ce scrie în solicitare înainte de a trage concluzii."
+            }
+          ]
+        },
+        {
+          "q": "Avocatul firmei îl asistă automat și pe angajatul citat?",
+          "a": [
+            {
+              "text": "Nu. Mandatul societății privește interesele acesteia. Angajatul poate cere separat "
+            },
+            {
+              "text": "asistență la audierea ca martor",
+              "to": "/servicii/avocat-martor"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "q": "Ce facem dacă firma a suferit o pagubă?",
+          "a": [
+            {
+              "text": "Identificăm cine poate acționa în numele societății, păstrăm probele și evaluăm prejudiciul. Putem pregăti "
+            },
+            {
+              "text": "plângerea penală a societății",
+              "to": "/servicii/redactare-plangere-penala"
+            },
+            {
+              "text": " și documentele necesare pentru solicitarea despăgubirilor."
+            }
+          ]
+        }
+      ],
+      "contactTitle": "Ce act a primit compania și când expiră termenul?",
+      "contact": [
+        {
+          "text": "Pentru "
+        },
+        {
+          "text": "prima discuție despre dosar",
+          "to": "/servicii/consultanta-juridica-penala"
+        },
+        {
+          "text": ", precizează funcția ta, cine este destinatarul actului și dacă există o măsură în curs. Stabilim apoi cine poate acorda mandatul și ce documente trebuie analizate cu prioritate."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Codul de procedură penală, art. 94, 159, 170, 489, 491, 493",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/120611"
+        },
+        {
+          "label": "Codul penal, art. 135",
+          "href": "https://legislatie.just.ro/Public/DetaliiDocument/317405"
+        },
+        {
+          "label": "Statutul profesiei de avocat",
+          "href": "https://unbr.ro/statutul-profesiei-de-avocat/"
+        }
+      ],
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        }
+      ]
+    }
+  ]
+}

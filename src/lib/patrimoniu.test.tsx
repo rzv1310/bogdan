@@ -125,7 +125,7 @@ describe("infracțiuni contra patrimoniului", () => {
     const { container } = render(<MemoryRouter><ServiciiPage /></MemoryRouter>);
     const card = container.querySelector(`h3 a[href="${patPillar.path}"]`)!.closest("article")!;
     expect(linksOf(card)).toEqual(patPages.map((page) => [page.breadcrumb, page.path]));
-    expect(roServiceIndexPaths).toHaveLength(96);
+    expect(roServiceIndexPaths).toHaveLength(106);
   });
 
   it("meniul conține numai pagina principală, evidențiată pe toate cele zece adrese", () => {

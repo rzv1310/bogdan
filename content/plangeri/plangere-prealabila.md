@@ -69,6 +69,8 @@ Pentru persoana lipsită de capacitate de exercițiu acționează reprezentantul
 
 Nu te baza pe faptul că soțul, soția ori copilul major a anunțat deja Poliția în numele tău. Art. 295 alin. (3) CPP nu preia regula de la art. 289 alin. (7) pentru plângerea prealabilă. Verifică cine a semnat și în ce calitate.
 
+Când persoana vătămată este un copil, vezi și ce presupune [asistența juridică pentru minori](/servicii/avocat-minori).
+
 ## În cât timp trebuie depusă plângerea prealabilă? {#termen}
 
 Potrivit [art. 296 CPP](https://penal.ro/codul-de-procedura-penala/articolul/296), termenul este de **3 luni din ziua în care persoana vătămată a aflat despre săvârșirea faptei**. De aceea, în plângere merită să precizezi separat data evenimentului și data aflării lui.

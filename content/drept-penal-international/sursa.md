@@ -710,6 +710,8 @@ Nu este nevoie să trimiți fotografia pașaportului în primul mesaj.
 
 Dacă te afli în străinătate și ai primit o citație din România, poți discuta cu un [avocat penalist în București](/) înainte de a-ți organiza deplasarea, pentru a clarifica în ce calitate ai fost chemat și ce presupune audierea.
 
+Dacă ești încă în străinătate, putem discuta actele într-o [consultație juridică online](/servicii/consultanta-penala-online) înainte de deplasare.
+
 {{WA}}
 
 ## Ce poți spune dacă ai nevoie de interpret?

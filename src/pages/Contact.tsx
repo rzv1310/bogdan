@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Send, Paperclip, AlertCircle, CheckCircle2, ArrowRight, Phone, Loader2 } from "lucide-react";
@@ -395,7 +396,13 @@ export default function Contact() {
           referrerPolicy="strict-origin-when-cross-origin"
         />
       </div>
-      <ServicesQuickLinks />
+      <ServicesQuickLinks
+        extra={
+          <>
+            Vezi ce acte să pregătești pentru o <Link to="/servicii/consultanta-juridica-penala" className="text-primary underline underline-offset-2">consultație juridică penală</Link>.
+          </>
+        }
+      />
       <Breadcrumb className="mt-8">
         <BreadcrumbList>
           <BreadcrumbItem>

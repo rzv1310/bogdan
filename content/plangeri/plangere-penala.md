@@ -316,6 +316,8 @@ Pentru o primă discuție, nu este nevoie să ai deja toate documentele. Spune-m
 
 În calitate de [avocat penal în București](/), pot să analizez documentele, să redactez plângerea, să formulez cereri de administrare a probelor și să te asist la audieri. Dacă urmărești recuperarea prejudiciului, discutăm și despre [reprezentarea ta ca persoană vătămată](/servicii/reprezentarea-victimelor-in-procese-penale).
 
+Dacă preferi să mă ocup eu de document, vezi ce include [redactarea plângerii penale de către avocat](/servicii/redactare-plangere-penala).
+
 [Sună-mă la 0745 506 443](tel:+40745506443) · [Date de contact](/contact)
 
 ### Despre autor

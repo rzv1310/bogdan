@@ -1,0 +1,356 @@
+{
+  "card": {
+    "title": "Consultanță și asistență juridică penală",
+    "description": "Ai nevoie de o a doua opinie, de ajutor la audiere sau de verificarea unui document? Alege serviciul potrivit situației tale.",
+    "subServices": [
+      {
+        "label": "A doua opinie juridică într-un dosar penal",
+        "to": "/servicii/a-doua-opinie-dosar-penal"
+      },
+      {
+        "label": "Avocat pentru martori",
+        "to": "/servicii/avocat-martor"
+      },
+      {
+        "label": "Avocat pentru minori",
+        "to": "/servicii/avocat-minori"
+      },
+      {
+        "label": "Schimbarea avocatului",
+        "to": "/servicii/schimbare-avocat"
+      },
+      {
+        "label": "Studiul dosarului penal",
+        "to": "/servicii/studiu-dosar-penal"
+      },
+      {
+        "label": "Redactarea plângerilor penale",
+        "to": "/servicii/redactare-plangere-penala"
+      },
+      {
+        "label": "Cereri și memorii în dosare penale",
+        "to": "/servicii/cereri-memorii-penale"
+      },
+      {
+        "label": "Consultanță juridică penală online",
+        "to": "/servicii/consultanta-penala-online"
+      },
+      {
+        "label": "Asistență juridică penală pentru companii",
+        "to": "/servicii/asistenta-penala-companii"
+      }
+    ],
+    "to": "/servicii/consultanta-juridica-penala"
+  },
+  "pages": [
+    {
+      "path": "/servicii/consultanta-juridica-penala",
+      "slug": "consultanta-juridica-penala",
+      "breadcrumb": "Consultanță și asistență juridică penală",
+      "title": "Consultanță juridică penală în București - Bogdan Lamatic",
+      "description": "Ai primit o citație, o ordonanță sau o hotărâre? Află ce documente să pregătești, ce putem clarifica la prima discuție și ce presupune asistența juridică.",
+      "related": []
+    },
+    {
+      "path": "/servicii/a-doua-opinie-dosar-penal",
+      "slug": "a-doua-opinie-dosar-penal",
+      "breadcrumb": "A doua opinie juridică într-un dosar penal",
+      "title": "A doua opinie într-un dosar penal - Avocat Bogdan Lamatic",
+      "description": "Ai deja avocat și vrei o evaluare independentă înainte să iei o decizie? Află ce acte sunt utile și ce întrebări merită verificate înainte de termen.",
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/avocat-martor",
+      "slug": "avocat-martor",
+      "breadcrumb": "Avocat pentru martori",
+      "title": "Avocat pentru martor la Poliție sau Parchet în București",
+      "description": "Ai fost citat ca martor într-un dosar penal? Vezi când poți veni cu avocat, ce înseamnă neautoincriminarea și ce trebuie să verifici înainte de audiere.",
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/avocat-minori",
+      "slug": "avocat-minori",
+      "breadcrumb": "Avocat pentru minori",
+      "title": "Avocat pentru minori în dosare penale în București",
+      "description": "Copilul tău este chemat la audiere? Află ce se schimbă în funcție de vârstă și de calitatea de martor, suspect, inculpat sau persoană vătămată.",
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/schimbare-avocat",
+      "slug": "schimbare-avocat",
+      "breadcrumb": "Schimbarea avocatului",
+      "title": "Cum schimbi avocatul într-un dosar penal - Bogdan Lamatic",
+      "description": "Vrei să schimbi avocatul înainte de audiere sau de un termen? Verifică pașii pentru încetarea mandatului, predarea actelor și preluarea apărării.",
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/studiu-dosar-penal",
+      "slug": "studiu-dosar-penal",
+      "breadcrumb": "Studiul dosarului penal",
+      "title": "Studiu dosar penal și cerere de consultare - Art. 94 CPP",
+      "description": "Află cum poți consulta dosarul, obține copii și cere analiza actelor de către un avocat. Completează cererea online sau descarcă modelele Word și PDF.",
+      "related": [
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/redactare-plangere-penala",
+      "slug": "redactare-plangere-penala",
+      "breadcrumb": "Redactarea plângerilor penale",
+      "title": "Redactare plângere penală de către avocat - Bogdan Lamatic",
+      "description": "Ce verific înainte să redactez plângerea penală, cum alegem probele și când pot depune plângerea pentru tine. Află cum stabilim onorariul.",
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/cereri-memorii-penale",
+      "slug": "cereri-memorii-penale",
+      "breadcrumb": "Cereri și memorii în dosare penale",
+      "title": "Cerere de probe și memoriu către procuror - Modele și avocat",
+      "description": "Când depui o cerere de administrare a probelor și când este util un memoriu? Vezi exemple de formulare și descarcă modelele editabile pentru dosarul penal.",
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/consultanta-penala-online",
+      "slug": "consultanta-penala-online",
+      "breadcrumb": "Consultanță juridică penală online",
+      "title": "Consultație online cu avocat penalist - Bogdan Lamatic",
+      "description": "Ai un dosar penal în România și ești în alt oraș sau în străinătate? Află cum stabilim consultația, ce acte sunt utile și când e necesară prezența ta.",
+      "related": [
+        {
+          "label": "Avocat pentru martori",
+          "to": "/servicii/avocat-martor"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Redactarea plângerilor penale",
+          "to": "/servicii/redactare-plangere-penala"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Asistență juridică penală pentru companii",
+          "to": "/servicii/asistenta-penala-companii"
+        }
+      ]
+    },
+    {
+      "path": "/servicii/asistenta-penala-companii",
+      "slug": "asistenta-penala-companii",
+      "breadcrumb": "Asistență juridică penală pentru companii",
+      "title": "Avocat pentru companii în dosare penale - Bogdan Lamatic",
+      "description": "Firma a primit o solicitare de documente sau are loc o percheziție? Află cine reprezintă societatea și când administratorul are nevoie de apărare separată.",
+      "related": [
+        {
+          "label": "A doua opinie juridică într-un dosar penal",
+          "to": "/servicii/a-doua-opinie-dosar-penal"
+        },
+        {
+          "label": "Avocat pentru minori",
+          "to": "/servicii/avocat-minori"
+        },
+        {
+          "label": "Schimbarea avocatului",
+          "to": "/servicii/schimbare-avocat"
+        },
+        {
+          "label": "Studiul dosarului penal",
+          "to": "/servicii/studiu-dosar-penal"
+        },
+        {
+          "label": "Cereri și memorii în dosare penale",
+          "to": "/servicii/cereri-memorii-penale"
+        },
+        {
+          "label": "Consultanță juridică penală online",
+          "to": "/servicii/consultanta-penala-online"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import aparareInstanta from "./schemas/aparare-instanta.json";
 import executarePedepse from "./schemas/executare-index.json";
+import consultanta from "./schemas/consultanta-index.json";
 import patrimoniu from "./schemas/patrimoniu-index.json";
 import criminalTrialsAppeals from "./schemas/criminal-trials-appeals.json";
 import propertyCrimes from "./schemas/property-crimes-index.json";
@@ -72,6 +73,8 @@ export const roServiceGroups: ServiceGroup[] = [
       },
       // Text and links of this card come from the approved document (content/executare-pedepse/sursa.md).
       executarePedepse.card,
+      // Text and links of this card come from the approved document (content/consultanta/sursa.md).
+      consultanta.card,
       {
         title: "Audiere la Poliție sau Parchet",
         description: "Asistență la declarație, ca suspect, inculpat sau martor, pregătită împreună înainte de audiere.",
@@ -541,6 +544,7 @@ const RO_INDEX_CARD_PATHS = new Set([
   "/servicii/infractiuni-rutiere-cu-victime",
   "/servicii/infractiuni-contra-persoanei",
   "/servicii/infractiuni-contra-patrimoniului",
+  "/servicii/consultanta-juridica-penala",
   "/servicii/neglijenta-profesionala-si-malpraxis",
   "/servicii/raspundere-penala-incidente-locul-de-munca",
   "/servicii/reprezentarea-victimelor-in-procese-penale",

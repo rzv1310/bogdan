@@ -6,6 +6,8 @@ export type InlineSegment = {
   bold?: boolean;
   to?: string;
   href?: string;
+  /** Accessible name of a download link whose text alone does not say what it downloads. */
+  label?: string;
   /** Language of a term quoted in another language; shown in italics. */
   lang?: string;
 };
@@ -28,7 +30,7 @@ export function Inline({ segments }: { segments: InlineSegment[] }) {
         const text = segment.bold ? <strong>{segment.text}</strong> : segment.text;
         if (segment.to?.startsWith("/documente/")) {
           return (
-            <a key={index} href={segment.to} download={segment.to.split("/").pop()} className={`${LINK_CLASS} inline-block py-1`}>
+            <a key={index} href={segment.to} aria-label={segment.label} download={segment.to.split("/").pop()} className={`${LINK_CLASS} inline-block py-1`}>
               {text}
             </a>
           );

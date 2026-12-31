@@ -85,6 +85,9 @@ export default function ReprezentareaVictimelor() {
           <p>
             Acord asistență juridică și pentru <Link to="/servicii/avocat-cetateni-straini" className="text-primary underline underline-offset-2">cetățenii străini victime ale unor infracțiuni în România</Link>, inclusiv atunci când aceștia se întorc în țara de origine înainte de finalizarea dosarului penal.
           </p>
+          <p>
+            Dacă nu ai sesizat încă autoritățile, pot începe cu <Link to="/servicii/redactare-plangere-penala" className="text-primary underline underline-offset-2">redactarea plângerii penale</Link>.
+          </p>
         </CardContent>
       </Card>
 

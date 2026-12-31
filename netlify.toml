@@ -372,3 +372,60 @@ for = "/forms/sentence-enforcement/sentence-enforcement-limitation.pdf"
   X-Robots-Tag = "noindex"
   Content-Type = "application/pdf"
   Content-Disposition = "attachment; filename=\"sentence-enforcement-limitation.pdf\""
+
+# Request models linked from the consultation pages: published exactly as supplied, kept out of the index.
+[[headers]]
+for = "/documente/consultanta/consultare-dosar-penal.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"consultare-dosar-penal.docx\""
+
+[[headers]]
+for = "/documente/consultanta/consultare-dosar-penal.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"consultare-dosar-penal.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/copii-dosar-penal.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"copii-dosar-penal.docx\""
+
+[[headers]]
+for = "/documente/consultanta/copii-dosar-penal.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"copii-dosar-penal.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/administrare-probe.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"administrare-probe.docx\""
+
+[[headers]]
+for = "/documente/consultanta/administrare-probe.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"administrare-probe.pdf\""
+
+[[headers]]
+for = "/documente/consultanta/memoriu-procuror.docx"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  Content-Disposition = "attachment; filename=\"memoriu-procuror.docx\""
+
+[[headers]]
+for = "/documente/consultanta/memoriu-procuror.pdf"
+  [headers.values]
+  X-Robots-Tag = "noindex"
+  Content-Type = "application/pdf"
+  Content-Disposition = "attachment; filename=\"memoriu-procuror.pdf\""

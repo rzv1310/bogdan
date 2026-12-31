@@ -81,6 +81,16 @@ const Distrugere = lazyRoute(() => import("./pages/services/distrugere"));
 const TulburareDePosesie = lazyRoute(() => import("./pages/services/tulburare-de-posesie"));
 const InsusireaBunuluiGasit = lazyRoute(() => import("./pages/services/insusirea-bunului-gasit"));
 const GestiuneFrauduloasa = lazyRoute(() => import("./pages/services/gestiune-frauduloasa"));
+const ConsultantaJuridicaPenala = lazyRoute(() => import("./pages/services/consultanta-juridica-penala"));
+const ADouaOpinieDosarPenal = lazyRoute(() => import("./pages/services/a-doua-opinie-dosar-penal"));
+const AvocatMartor = lazyRoute(() => import("./pages/services/avocat-martor"));
+const AvocatMinori = lazyRoute(() => import("./pages/services/avocat-minori"));
+const SchimbareAvocat = lazyRoute(() => import("./pages/services/schimbare-avocat"));
+const StudiuDosarPenal = lazyRoute(() => import("./pages/services/studiu-dosar-penal"));
+const RedactarePlangerePenala = lazyRoute(() => import("./pages/services/redactare-plangere-penala"));
+const CereriMemoriiPenale = lazyRoute(() => import("./pages/services/cereri-memorii-penale"));
+const ConsultantaPenalaOnline = lazyRoute(() => import("./pages/services/consultanta-penala-online"));
+const AsistentaPenalaCompanii = lazyRoute(() => import("./pages/services/asistenta-penala-companii"));
 const DreptPenalInternational = lazyRoute(() => import("./pages/services/drept-penal-international"));
 const Extradare = lazyRoute(() => import("./pages/services/extradare"));
 const MandatEuropeanArestare = lazyRoute(() => import("./pages/services/mandat-european-arestare"));
@@ -332,6 +342,16 @@ export default function AppRoutes() {
           <Route path="/servicii/tulburare-de-posesie" element={<TulburareDePosesie />} />
           <Route path="/servicii/insusirea-bunului-gasit" element={<InsusireaBunuluiGasit />} />
           <Route path="/servicii/gestiune-frauduloasa" element={<GestiuneFrauduloasa />} />
+          <Route path="/servicii/consultanta-juridica-penala" element={<ConsultantaJuridicaPenala />} />
+          <Route path="/servicii/a-doua-opinie-dosar-penal" element={<ADouaOpinieDosarPenal />} />
+          <Route path="/servicii/avocat-martor" element={<AvocatMartor />} />
+          <Route path="/servicii/avocat-minori" element={<AvocatMinori />} />
+          <Route path="/servicii/schimbare-avocat" element={<SchimbareAvocat />} />
+          <Route path="/servicii/studiu-dosar-penal" element={<StudiuDosarPenal />} />
+          <Route path="/servicii/redactare-plangere-penala" element={<RedactarePlangerePenala />} />
+          <Route path="/servicii/cereri-memorii-penale" element={<CereriMemoriiPenale />} />
+          <Route path="/servicii/consultanta-penala-online" element={<ConsultantaPenalaOnline />} />
+          <Route path="/servicii/asistenta-penala-companii" element={<AsistentaPenalaCompanii />} />
           <Route path="/servicii/criminalitate-economica" element={<CriminalitateEconomica />} />
           <Route path="/servicii/infractiuni-de-coruptie-si-fapte-legate-de-exercitarea-functiei-publice" element={<CoruptieSiFunctiePublica />} />
           <Route path="/servicii/investigatii-privind-activele-cripto" element={<InvestigatiiCripto />} />

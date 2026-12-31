@@ -2028,6 +2028,21 @@
                   "text": " înainte de a-ți organiza deplasarea, pentru a clarifica în ce calitate ai fost chemat și ce presupune audierea."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă ești încă în străinătate, putem discuta actele într-o "
+                },
+                {
+                  "text": "consultație juridică online",
+                  "to": "/servicii/consultanta-penala-online"
+                },
+                {
+                  "text": " înainte de deplasare."
+                }
+              ]
             }
           ],
           "subsections": [],

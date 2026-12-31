@@ -119,6 +119,16 @@ const services = [
   { url: "/servicii/tulburare-de-posesie", title: "Tulburare de posesie" },
   { url: "/servicii/insusirea-bunului-gasit", title: "Însușirea bunului găsit" },
   { url: "/servicii/gestiune-frauduloasa", title: "Gestiune frauduloasă" },
+  { url: "/servicii/consultanta-juridica-penala", title: "Consultanță și asistență juridică penală" },
+  { url: "/servicii/a-doua-opinie-dosar-penal", title: "A doua opinie juridică într-un dosar penal" },
+  { url: "/servicii/avocat-martor", title: "Avocat pentru martori" },
+  { url: "/servicii/avocat-minori", title: "Avocat pentru minori" },
+  { url: "/servicii/schimbare-avocat", title: "Schimbarea avocatului" },
+  { url: "/servicii/studiu-dosar-penal", title: "Studiul dosarului penal" },
+  { url: "/servicii/redactare-plangere-penala", title: "Redactarea plângerilor penale" },
+  { url: "/servicii/cereri-memorii-penale", title: "Cereri și memorii în dosare penale" },
+  { url: "/servicii/consultanta-penala-online", title: "Consultanță juridică penală online" },
+  { url: "/servicii/asistenta-penala-companii", title: "Asistență juridică penală pentru companii" },
 ];
 
 const legalPages = [

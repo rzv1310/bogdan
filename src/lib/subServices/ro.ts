@@ -60,6 +60,11 @@ export const audierePolitieParchetRo: SubServicePageData = {
           { text: "asistență juridică pentru cetățeni străini", to: "/servicii/avocat-cetateni-straini" },
           { text: "." },
         ],
+        [
+          { text: "Dacă ai primit o citație pentru copilul tău, verifică " },
+          { text: "regulile privind audierea minorilor", to: "/servicii/avocat-minori" },
+          { text: " în funcție de calitatea indicată în act." },
+        ],
       ],
       cta: "Am primit o citație - vreau să discut",
     },
@@ -75,6 +80,13 @@ export const audierePolitieParchetRo: SubServicePageData = {
         "ești chemat într-un dosar instrumentat de DNA sau DIICOT;",
         "ai dat deja o declarație și urmează o nouă audiere;",
         "situația ta procesuală s-a modificat pe parcursul dosarului.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "Dacă în citație scrie „martor”, vezi ce presupune " },
+          { text: "asistența unui avocat la audierea martorului", to: "/servicii/avocat-martor" },
+          { text: "." },
+        ],
       ],
     },
     {
@@ -188,6 +200,13 @@ export const perchezitieDomiciliaraRo: SubServicePageData = {
       ],
       paragraphs: [
         "Codul prevede inclusiv că organul judiciar trebuie, în principiu, să se limiteze la ridicarea obiectelor și înscrisurilor care au legătură cu fapta cercetată, existând excepții pentru bunurile cu circulație sau deținere interzisă ori pentru cele susceptibile să aibă legătură cu alte infracțiuni urmărite din oficiu.",
+      ],
+      paragraphsAfterBullets: [
+        [
+          { text: "În cazul unui sediu comercial, stabilim de la început " },
+          { text: "cine reprezintă societatea în dosarul penal", to: "/servicii/asistenta-penala-companii" },
+          { text: "." },
+        ],
       ],
     },
     {

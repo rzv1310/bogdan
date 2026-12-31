@@ -15,6 +15,7 @@ export const services = [
   { label: "Reprezentarea victimelor în procese penale", to: "/servicii/reprezentarea-victimelor-in-procese-penale" },
   { label: "Infracțiuni contra persoanei", to: "/servicii/infractiuni-contra-persoanei" },
   { label: "Infracțiuni contra patrimoniului", to: "/servicii/infractiuni-contra-patrimoniului" },
+  { label: "Consultanță și asistență juridică penală", to: "/servicii/consultanta-juridica-penala" },
 ] as const;
 
 export const servicesEn = [
@@ -48,6 +49,17 @@ const CATEGORY_PAGES: Record<string, string[]> = {
     "/servicii/tulburare-de-posesie",
     "/servicii/insusirea-bunului-gasit",
     "/servicii/gestiune-frauduloasa",
+  ],
+  "/servicii/consultanta-juridica-penala": [
+    "/servicii/a-doua-opinie-dosar-penal",
+    "/servicii/avocat-martor",
+    "/servicii/avocat-minori",
+    "/servicii/schimbare-avocat",
+    "/servicii/studiu-dosar-penal",
+    "/servicii/redactare-plangere-penala",
+    "/servicii/cereri-memorii-penale",
+    "/servicii/consultanta-penala-online",
+    "/servicii/asistenta-penala-companii",
   ],
   "/en/services/property-crimes": [
     "/en/services/theft",

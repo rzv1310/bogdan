@@ -119,3 +119,8 @@
 # Property crimes (EN)
 - [x] Ten English pages from `content/property-crimes/source.md` (only the Criminal Code address changed to the version in force), paired both ways with the Romanian ones; two calculators, guide, ten supplied downloads, card, menu, footer, 14 paragraphs with 15 links on 11 older pages. 578 tests, full build (219 routes, 0 errors), old and new builds compared, Chromium at 1440/390 px with axe-core.
 - [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the ten pages (H1 and content, not only 200), 20 language switches, 90 + 15 links, tools, ten downloads with headers and checksums, totals 96/218/115/219, Schema.org Validator and Google Rich Results Test. Waits on the deploy that starts after this turn ends.
+
+# Consultanță și asistență juridică penală (RO)
+- [x] Ten Romanian-only pages from `content/consultanta/sursa.md`, two questionnaires and the request generator in isolated frames, eight supplied downloads, card, menu, footer, 15 links on 12 older pages, schema and sitemaps. All tests, full build (229 routes, 0 errors), old and new builds compared (English unchanged), Chromium at 1440/390 px with axe-core.
+- [ ] After Netlify deploys this commit ("verifică live"): on avocatpenalbucuresti.ro check the ten pages (H1 and content, not only 200), 90 + 10 + 15 links, instruments, eight downloads with headers and checksums, totals 106/228/229 (EN 96/115), Schema.org Validator and Google Rich Results Test. Waits on the deploy that starts after this turn ends.
+- [ ] Owner review: three "Nu" answers in the questionnaires show no message of their own, as supplied.

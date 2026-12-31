@@ -186,6 +186,7 @@ describe("paginile de apărare în instanță și căi de atac", () => {
       "Apărare în instanță și căi de atac",
       "Drept penal internațional",
       "Executarea pedepselor și reabilitare",
+      "Consultanță și asistență juridică penală",
     ]);
     const card = group.cards[2];
     expect(card.description).toBe(

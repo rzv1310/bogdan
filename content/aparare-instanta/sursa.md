@@ -224,6 +224,8 @@ Judecătorul stabilește termenul în funcție de dosar. Potrivit art. 344 alin.
 
 Dacă ai primit doar o parte dintre documente sau încă nu ai consultat dosarul, spune-mi când ai cerut acces și ce răspuns ai primit. Nu presupune că termenul s-a prelungit automat.
 
+Dacă nu ai primit toate documentele, vezi cum poți solicita [acces la dosar](/servicii/studiu-dosar-penal) fără să pierzi din vedere termenul pentru cereri și excepții.
+
 ## Ce verific în dosarul tău?
 
 ### Rechizitoriul
@@ -239,6 +241,8 @@ Pentru o [percheziție domiciliară](/servicii/perchezitie-domiciliara), compar 
 Poți citi cum am pregătit apărarea într-un [dosar în care am contestat legalitatea percheziției](/cazuri-reprezentative#perchezitie-titlu).
 
 Pentru fiecare neregulă indic actul, norma încălcată și consecința pe care o solicit. Dacă legea cere dovedirea unei vătămări, explic ce posibilitate concretă de apărare ai pierdut și de ce problema nu poate fi remediată altfel.
+
+Dacă vrei să preiau apărarea în această etapă, verificăm mai întâi termenele care curg în timpul [schimbării avocatului](/servicii/schimbare-avocat).
 
 ## Ce poate decide judecătorul?
 
@@ -320,6 +324,8 @@ Dacă doi martori descriu diferit același incident, verific unde se afla fiecar
 ### Schimbarea încadrării juridice
 
 Aceleași fapte pot primi o altă încadrare juridică în cursul judecății. Dacă se discută o schimbare, îți explic efectele și, când avem nevoie de timp pentru pregătirea apărării, cer amânarea.
+
+Pentru fiecare martor sau înscris, explicăm în [cererea de administrare a probelor](/servicii/cereri-memorii-penale) ce împrejurare vrem să lămurim.
 
 ## Ce soluție putem cere instanței?
 
@@ -406,6 +412,8 @@ Verific limitele aplicabile și cum a motivat judecătorul pedeapsa aleasă. Dac
 ### Contești despăgubirile
 
 Compar suma acordată cu pretențiile formulate și probele administrate la [judecata în primă instanță](/servicii/judecata-prima-instanta). Identific ce cheltuieli au fost respinse, ce sume se suprapun și ce documente mai putem prezenta.
+
+Dacă ai deja o strategie și vrei să verifici un motiv de apel, poți cere [o a doua opinie asupra dosarului](/servicii/a-doua-opinie-dosar-penal).
 
 ## Ce poate decide instanța de apel?
 

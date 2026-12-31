@@ -417,6 +417,21 @@
                   "text": "Dacă ai primit doar o parte dintre documente sau încă nu ai consultat dosarul, spune-mi când ai cerut acces și ce răspuns ai primit. Nu presupune că termenul s-a prelungit automat."
                 }
               ]
+            },
+            {
+              "type": "p",
+              "content": [
+                {
+                  "text": "Dacă nu ai primit toate documentele, vezi cum poți solicita "
+                },
+                {
+                  "text": "acces la dosar",
+                  "to": "/servicii/studiu-dosar-penal"
+                },
+                {
+                  "text": " fără să pierzi din vedere termenul pentru cereri și excepții."
+                }
+              ]
             }
           ],
           "subsections": []
@@ -488,6 +503,21 @@
                   "content": [
                     {
                       "text": "Pentru fiecare neregulă indic actul, norma încălcată și consecința pe care o solicit. Dacă legea cere dovedirea unei vătămări, explic ce posibilitate concretă de apărare ai pierdut și de ce problema nu poate fi remediată altfel."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă vrei să preiau apărarea în această etapă, verificăm mai întâi termenele care curg în timpul "
+                    },
+                    {
+                      "text": "schimbării avocatului",
+                      "to": "/servicii/schimbare-avocat"
+                    },
+                    {
+                      "text": "."
                     }
                   ]
                 }
@@ -721,6 +751,21 @@
                   "content": [
                     {
                       "text": "Aceleași fapte pot primi o altă încadrare juridică în cursul judecății. Dacă se discută o schimbare, îți explic efectele și, când avem nevoie de timp pentru pregătirea apărării, cer amânarea."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Pentru fiecare martor sau înscris, explicăm în "
+                    },
+                    {
+                      "text": "cererea de administrare a probelor",
+                      "to": "/servicii/cereri-memorii-penale"
+                    },
+                    {
+                      "text": " ce împrejurare vrem să lămurim."
                     }
                   ]
                 }
@@ -986,6 +1031,21 @@
                     },
                     {
                       "text": ". Identific ce cheltuieli au fost respinse, ce sume se suprapun și ce documente mai putem prezenta."
+                    }
+                  ]
+                },
+                {
+                  "type": "p",
+                  "content": [
+                    {
+                      "text": "Dacă ai deja o strategie și vrei să verifici un motiv de apel, poți cere "
+                    },
+                    {
+                      "text": "o a doua opinie asupra dosarului",
+                      "to": "/servicii/a-doua-opinie-dosar-penal"
+                    },
+                    {
+                      "text": "."
                     }
                   ]
                 }

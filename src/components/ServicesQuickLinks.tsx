@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 
@@ -6,6 +7,8 @@ interface ServicesQuickLinksProps {
   className?: string;
   exclude?: string[];
   replace?: Record<string, { to: string; label: string }>;
+  /** A last list item with its own wording, used only by the page that passes it. */
+  extra?: ReactNode;
 }
 
 
@@ -33,7 +36,7 @@ const linksEn = [
   { to: "/en/contact", label: "Contact - book an assessment" },
 ];
 
-const ServicesQuickLinks = ({ lang = "ro", className = "", exclude = [], replace = {} }: ServicesQuickLinksProps) => {
+const ServicesQuickLinks = ({ lang = "ro", className = "", exclude = [], replace = {}, extra }: ServicesQuickLinksProps) => {
   const { pathname } = useLocation();
   const currentPath = pathname.replace(/\/$/, "") || "/";
   const links = (lang === "en" ? linksEn : linksRo).map((l) => replace[l.to] ?? l).filter(
@@ -61,6 +64,7 @@ const ServicesQuickLinks = ({ lang = "ro", className = "", exclude = [], replace
             </Link>
           </li>
         ))}
+        {extra && <li className="text-base">{extra}</li>}
       </ul>
     </nav>
   );

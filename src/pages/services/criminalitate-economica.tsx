@@ -118,6 +118,9 @@ export default function CriminalitateEconomica() {
             <p className="mt-4">
               Dacă dosarul privește administrarea ori restituirea unor bunuri, verific și regulile privind <Link to="/servicii/infractiuni-contra-patrimoniului" className="text-primary underline underline-offset-2">infracțiunile contra patrimoniului</Link>.
             </p>
+            <p className="mt-3">
+              Dacă solicitarea de acte este adresată firmei, verifică ce presupune <Link to="/servicii/asistenta-penala-companii" className="text-primary underline underline-offset-2">asistența penală pentru companii</Link> și cine poate acorda mandatul.
+            </p>
           </section>
 
           <figure className="py-4">

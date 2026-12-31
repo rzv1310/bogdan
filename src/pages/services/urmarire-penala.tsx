@@ -147,6 +147,9 @@ export default function UrmarirePenala() {
           <p>
             Dacă procurorul îți propune un <Link to="/servicii/acord-recunoastere-vinovatie" className="text-primary underline underline-offset-2">acord de recunoaștere a vinovăției</Link>, verificăm faptele și soluția propusă înainte să semnezi. Dacă ai fost deja trimis în judecată, vezi ce putem contesta în <Link to="/servicii/camera-preliminara" className="text-primary underline underline-offset-2">camera preliminară</Link>.
           </p>
+          <p>
+            Dacă îți lipsesc acte din anchetă, vezi cum poți cere <Link to="/servicii/studiu-dosar-penal" className="text-primary underline underline-offset-2">consultarea dosarului penal și eliberarea de copii</Link>.
+          </p>
           <CallCta />
         </CardContent>
       </Card>
@@ -168,6 +171,9 @@ export default function UrmarirePenala() {
           </p>
           <p>
             <strong>D) Reprezentare completă până la soluția procurorului.</strong> Te reprezint personal pe tot parcursul urmăririi penale, indiferent dacă aceasta se finalizează prin clasare, renunțare la urmărire sau trimitere în judecată - și continui apărarea, fără întrerupere, dacă dosarul ajunge în instanță.
+          </p>
+          <p>
+            Dacă două acte din dosar se contrazic, putem explica diferențele într-un <Link to="/servicii/cereri-memorii-penale" className="text-primary underline underline-offset-2">memoriu adresat procurorului</Link>.
           </p>
           <CallCta label="Vreau avocat!" />
         </CardContent>
